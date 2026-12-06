@@ -1,0 +1,1 @@
+Italian Academy 5 web beta. Upload index.html to a NEW GitHub Pages repository for HTTPS microphone access. Open locally for offline study. Browser speech and recognition depend on device support. Existing repository remains unchanged. Curriculum is partial, not certified. Progress stored locally.
