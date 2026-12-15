@@ -50,7 +50,7 @@ Still needed:
    - 15 new units (125–139): café ordering, c'è and ci sono, age and birthdays, nationalities, describing people, free time, phone calls, hotel check-in, train tickets, restaurant meals, opening hours, invitations, *sapere* vs *conoscere*, classroom language, and market quantities.
    - Greetings (unit 0) upgraded to the full standard.
    - The complete A1 final exam: 100 tasks (reading 20, listening 20, vocabulary 20, grammar 30, writing 5, speaking 5).
-6. **Offline fix.** `sw.js` now installs with `cache: 'reload'`. Before, a new service worker could save a stale `index.html` from the browser's HTTP cache. That reproduced in testing and would affect GitHub Pages, which tells browsers to cache files for 10 minutes. The cache name is now `studio-6` and must be bumped on every release.
+6. **Offline fix.** `sw.js` now installs with `cache: 'reload'`. Before, a new service worker could save a stale `index.html` from the browser's HTTP cache. That reproduced in testing and would affect GitHub Pages, which tells browsers to cache files for 10 minutes. The cache name is now `studio-7` and must be bumped on every release.
 7. **Validator** (`tools/validate.js`) checks:
    - counts by level
    - sequential, unique, frozen IDs
@@ -75,7 +75,8 @@ Still needed:
   - Breadcrumbs no longer repeat after moving between Home and Learn several times. They now read, for example, "Home › Learn › Colors".
   - Menu and back-bar labels are now English only and match the bottom tabs: "Learn" instead of "Percorso / Course", and "Home" instead of "Home & intensive plan".
   - A1 path units show a topic name, such as "Core grammar: essere, avere and the present". Other levels still show their first two lesson titles until they are completed.
-- The offline cache was bumped to `studio-6`.
+- **Bug fix (apostrophes).** In three older quizzes (Articles & prepositions, the level quiz and the placement test), tapping an answer containing an apostrophe, such as *nell'* or *l'amica*, did nothing, because the apostrophe broke the button's code. A new `jsArg` helper fixes all three. Typed answers in verb drills, the course translation check and the level practice exams now also accept any apostrophe style (' ’ ‘) and a space after it ("l' amica"), as the final exams already did.
+- The offline cache was bumped to `studio-7`.
 
 ## Complete-lesson standard (`lesson-standard.js`)
 
