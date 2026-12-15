@@ -2404,3 +2404,208 @@ expandedLessons[97] = {
     ['What does Che ne pensi? mean?', ['What do you think about it?', 'How many do you want?', 'Where are you going?'], 0, 'Fixed expression with ne.']
   ]
 };
+
+expandedLessons[98] = {
+  level: 'A2', title: 'Relative che', focus: 'Joining sentences with che, and cui after prepositions.',
+  objectives: ['Join two sentences with the relative pronoun che.', 'Use che for people and things, as subject or object.', 'Use preposition + cui (con cui, in cui, di cui).'],
+  explanation: [
+    'Che unisce due frasi e sostituisce un nome già detto: Ho un’amica. L’amica vive a Parigi → Ho un’amica che vive a Parigi. Che non cambia mai e si usa per persone e cose, come soggetto (Il treno che parte alle otto) o come oggetto (Il libro che leggo). Dopo una preposizione si usa cui: la persona con cui lavoro, la città in cui sono nato, il film di cui ti ho parlato.',
+    'Che (who / which / that) is invariable and cannot be left out as it often is in English: Il film che ho visto (the film I saw). After a preposition use cui: con cui (with whom / which), in cui (in which, where), di cui (about which / whom), a cui (to whom), per cui (for which). Don’t use che after a preposition: la ragazza con cui esco, not con che.'
+  ],
+  pronunciation: ['Che: KE. Cui: KOO-ee, one quick syllable. Keep the relative clause in one breath: il-ra-GAZ-zo-che-ho-co-no-SCIU-to.', 'Il ragazzo che ho conosciuto ieri lavora nel bar in cui facciamo colazione.'],
+  words: [
+    ['che', 'relative pronoun', '—', 'who, which, that', 'La signora che abita sopra è molto gentile.', 'The lady who lives upstairs is very kind.'],
+    ['cui', 'relative pronoun', '—', 'whom, which (after a preposition)', 'È l’amico di cui ti ho parlato.', 'He’s the friend I told you about.'],
+    ['il collega', 'masculine', 'i colleghi', 'colleague', 'Il collega con cui lavoro è spagnolo.', 'The colleague I work with is Spanish.'],
+    ['il quartiere', 'masculine', 'i quartieri', 'neighbourhood', 'Il quartiere in cui vivo è tranquillo.', 'The neighbourhood I live in is quiet.'],
+    ['consigliare', 'verb', '—', 'to recommend', 'Il ristorante che mi hai consigliato è ottimo.', 'The restaurant you recommended is excellent.'],
+    ['il motivo', 'masculine', 'i motivi', 'reason', 'Il motivo per cui studio italiano è il lavoro.', 'The reason I study Italian is work.']
+  ],
+  construction: 'Noun + che + verb (subject): la ragazza che canta. Noun + che + subject + verb (object): la canzone che canto. Noun + preposition + cui + verb: la casa in cui vivo, l’amico con cui esco, il libro di cui parlo. Il motivo per cui… = the reason why…',
+  patterns: [['La persona che cerchi non è in ufficio.', 'The person you’re looking for isn’t in the office.'], ['È il paese in cui sono cresciuto.', 'It’s the village where I grew up.'], ['Ecco la ragione per cui sono in ritardo.', 'Here’s the reason why I’m late.']],
+  verb: ['Conoscere · in relative clauses', 'la donna che conosco, le persone che conosci, il ragazzo che ha conosciuto Marta, gli amici che abbiamo conosciuto'],
+  registers: [['Formal', 'Le invio il documento di cui abbiamo parlato.', 'I’m sending you the document we discussed.'], ['Informal', 'Hai visto la serie che ti ho detto?', 'Did you watch the series I told you about?']],
+  dialogue: [
+    ['Nadia', 'Chi è il ragazzo che parla con Francesca?', 'Who is the boy talking to Francesca?'],
+    ['Luca', 'È Tommaso, il collega di cui ti ho parlato.', 'It’s Tommaso, the colleague I told you about.'],
+    ['Nadia', 'Quello che suona la chitarra?', 'The one who plays the guitar?'],
+    ['Luca', 'Sì! E la ragazza con cui è venuto è sua sorella.', 'Yes! And the girl he came with is his sister.'],
+    ['Nadia', 'Lavorano nell’ufficio in cui lavori tu?', 'Do they work in the office where you work?'],
+    ['Luca', 'Lui sì, lei no. Lei ha aperto la pasticceria che c’è in piazza.', 'He does, she doesn’t. She opened the pastry shop that’s in the square.'],
+    ['Nadia', 'Davvero? È la pasticceria che fa i cornetti più buoni della città!', 'Really? It’s the pastry shop that makes the best croissants in town!']
+  ],
+  reading: ['Il paese in cui sono nata è piccolissimo: ci abitano trecento persone. C’è una sola strada che porta in città e un bar che è anche negozio e ufficio postale. La signora che gestisce il bar conosce tutti. La scuola in cui ho studiato adesso è chiusa, perché i bambini sono pochi. Ma la festa che si fa ogni agosto porta in paese tantissimi turisti.', 'What else is the bar, and why is the school closed now?', 'It is also a shop and post office; there are few children.'],
+  listening: ['Il ristorante che mi hai consigliato era chiuso, così siamo andati in quello in cui siamo stati a Natale.', 'Listen. What happened to the recommended restaurant, and where did they go?', 'It was closed; to the one where they went at Christmas.'],
+  speaking: 'Describe three people and two places in your life with relative clauses: la persona che…, il posto in cui…, l’amico con cui…',
+  writing: ['Write 60–80 words about your street or neighbourhood with at least four relative clauses.', 'Abito in una via che si chiama via dei Mille. È una strada in cui ci sono tanti negozi. Il mio preferito è la libreria che sta all’angolo: il libraio, con cui parlo spesso, mi consiglia sempre libri bellissimi. Di fronte c’è il bar in cui faccio colazione la domenica. Il motivo per cui amo questa via è la gente che ci vive.', 'Check: che for subject and object, preposition + cui, and no che after prepositions.'],
+  corrections: [
+    ['La ragazza con che esco è medico.', 'La ragazza con cui esco è medico.', 'After a preposition, use cui.'],
+    ['Il film ho visto ieri era bello.', 'Il film che ho visto ieri era bello.', 'Italian cannot drop che as English drops “that”.']
+  ],
+  questions: [
+    ['Who is the boy talking to Francesca?', ['Tommaso, Luca’s colleague', 'Francesca’s brother', 'A guitar teacher'], 0, 'È Tommaso, il collega di cui ti ho parlato.'],
+    ['Who came with Tommaso?', ['His sister', 'His girlfriend', 'Luca'], 0, 'La ragazza con cui è venuto è sua sorella.'],
+    ['What did Tommaso’s sister open?', ['A pastry shop', 'A bar', 'A bookshop'], 0, 'Lei ha aperto la pasticceria che c’è in piazza.'],
+    ['How many people live in the writer’s village?', ['Three hundred', 'Three thousand', 'Thirty'], 0, 'Ci abitano trecento persone.'],
+    ['What brings many tourists to the village?', ['The festival in August', 'The school', 'The post office'], 0, 'La festa che si fa ogni agosto.'],
+    ['Listen. Why didn’t they eat at the recommended restaurant?', ['It was closed', 'It was full', 'It was too expensive'], 0, 'Il ristorante che mi hai consigliato era chiuso.', 'listen'],
+    ['Complete: Il treno ___ prendo parte alle sette.', ['che', 'cui', 'in cui'], 0, 'Object of prendo: che.'],
+    ['Complete: L’amico ___ vado in vacanza è simpatico.', ['con cui', 'che', 'con che'], 0, 'With a preposition: con cui.'],
+    ['Complete: La città ___ abito è Torino.', ['in cui', 'che', 'cui in'], 0, 'In cui = where.'],
+    ['“The reason why I’m here”:', ['Il motivo per cui sono qui', 'Il motivo che perché sono qui', 'Il motivo cui sono qui'], 0, 'Per cui = why / for which.']
+  ]
+};
+
+expandedLessons[99] = {
+  level: 'A2', title: 'Superlatives', focus: 'Il più / il meno… di, -issimo, and ottimo, pessimo, il migliore, il peggiore.',
+  objectives: ['Form the relative superlative: il più / il meno + adjective + di.', 'Form the absolute superlative with -issimo or molto.', 'Use irregular forms: il migliore, il peggiore, ottimo, pessimo.'],
+  explanation: [
+    'Il superlativo relativo confronta una cosa con un gruppo: È il ristorante più caro della città. È la meno costosa di tutte. Si forma con articolo + (nome) + più / meno + aggettivo + di. Il superlativo assoluto indica una qualità al massimo grado, senza confronto: bellissimo, carissima, velocissimi (oppure molto bello). Forme irregolari: buono → il migliore / ottimo; cattivo → il peggiore / pessimo.',
+    'Relative: article + noun + più / meno + adjective + di + group: la città più grande d’Italia, lo studente meno stanco della classe. Absolute: drop the final vowel and add -issimo/a/i/e: bello → bellissimo, facile → facilissimo; -co / -go add h: ricchissimo, larghissimo. Irregular: migliore / peggiore (relative: il migliore), ottimo / pessimo (absolute). Don’t say “molto bellissimo” or “più migliore”.'
+  ],
+  pronunciation: ['Stress -issimo on the first i: bel-LIS-si-mo, ca-RIS-si-ma. Ottimo and pessimo are stressed on the first syllable: OT-ti-mo, PES-si-mo.', 'È la pizzeria più famosa di Napoli e la pizza è buonissima.'],
+  words: [
+    ['famoso', 'adjective', 'famosi', 'famous', 'È la piazza più famosa di Siena.', 'It’s the most famous square in Siena.'],
+    ['ottimo', 'adjective', 'ottimi', 'excellent, very good', 'Questo vino è ottimo.', 'This wine is excellent.'],
+    ['pessimo', 'adjective', 'pessimi', 'terrible, very bad', 'Il servizio è stato pessimo.', 'The service was terrible.'],
+    ['il migliore', 'adjective', 'i migliori', 'the best', 'È il migliore amico che ho.', 'He’s the best friend I have.'],
+    ['alto', 'adjective', 'alti', 'tall, high', 'Il Monte Bianco è la montagna più alta d’Europa occidentale.', 'Mont Blanc is the highest mountain in Western Europe.'],
+    ['antico', 'adjective', 'antichi', 'ancient, old', 'È la chiesa più antica della città.', 'It’s the oldest church in the city.']
+  ],
+  construction: 'Relative: il / la / i / le + (noun) + più / meno + adjective + di (+ article) + group. Absolute: adjective stem + -issimo/a/i/e, or molto + adjective. Irregular: il migliore / il peggiore (of a group), ottimo / pessimo (very good / very bad).',
+  patterns: [['È il giorno più bello della mia vita.', 'It’s the most beautiful day of my life.'], ['Questo esercizio è facilissimo.', 'This exercise is very easy.'], ['Secondo me è il peggiore film dell’anno.', 'In my opinion it’s the worst film of the year.']],
+  verb: ['Essere · superlatives', 'sono il più giovane, sei la più brava, è il migliore, siamo i più veloci, siete le meno stanche, sono bravissimi'],
+  registers: [['Formal', 'Il nostro albergo offre le camere più spaziose della zona.', 'Our hotel offers the most spacious rooms in the area.'], ['Informal', 'Questo gelato è buonissimo, il migliore della città!', 'This ice cream is delicious, the best in town!']],
+  dialogue: [
+    ['Turista', 'Qual è il museo più importante di Firenze?', 'What is the most important museum in Florence?'],
+    ['Guida', 'Gli Uffizi, senza dubbio. Ma è anche il più affollato.', 'The Uffizi, without a doubt. But it’s also the most crowded.'],
+    ['Turista', 'E il meno caro?', 'And the cheapest?'],
+    ['Guida', 'Il museo del Bargello costa pochissimo ed è bellissimo.', 'The Bargello museum costs very little and is beautiful.'],
+    ['Turista', 'Dove si mangia la migliore bistecca?', 'Where do you eat the best steak?'],
+    ['Guida', 'In una trattoria vicino al mercato: è ottima e non è carissima.', 'In a trattoria near the market: it’s excellent and not very expensive.'],
+    ['Turista', 'Grazie, lei è la guida più gentile che ho conosciuto!', 'Thank you, you’re the kindest guide I’ve met!']
+  ],
+  reading: ['Italia dei record. Il fiume più lungo d’Italia è il Po (652 km). Il lago più grande è il lago di Garda. La regione più piccola è la Valle d’Aosta, mentre la più grande è la Sicilia. La città più visitata è Roma, ma Venezia è forse la più fotografata. E il vulcano attivo più alto d’Europa? L’Etna, altissimo e bellissimo, in Sicilia.', 'What is the smallest region, and which is the highest active volcano in Europe?', 'Valle d’Aosta; Etna.'],
+  listening: ['Abbiamo provato tre pizzerie: la prima era buona, la seconda pessima, ma la terza era la migliore di tutte.', 'Listen. Which pizzeria was the best and which was terrible?', 'The third was the best; the second was terrible.'],
+  speaking: 'Talk about records in your country or family: the biggest city, the most beautiful place, the best dish, the oldest person, using relative and absolute superlatives.',
+  writing: ['Write a short review (60–80 words) of a holiday, using at least five superlatives.', 'Le vacanze in Puglia sono state le più belle della mia vita! Il mare era limpidissimo e le spiagge erano pulitissime. Abbiamo dormito in una masseria antichissima. Il ristorante migliore è stato una trattoria a Polignano: la pasta era ottima. L’unica cosa negativa? Il traffico in agosto era pessimo!', 'Check: il più… di for comparisons in a group, -issimo with correct agreement, and ottimo / pessimo / il migliore.'],
+  corrections: [
+    ['È la città più bella in Italia.', 'È la città più bella d’Italia.', 'The relative superlative takes di (+ article) for the group.'],
+    ['Questa torta è molto buonissima.', 'Questa torta è buonissima. / Questa torta è molto buona.', 'Don’t combine molto with -issimo.']
+  ],
+  questions: [
+    ['What is the most important museum in Florence?', ['The Uffizi', 'The Bargello', 'Palazzo Pitti'], 0, 'Gli Uffizi, senza dubbio.'],
+    ['What is the drawback of the Uffizi?', ['It’s the most crowded', 'It’s the most expensive', 'It’s closed on Sundays'], 0, 'È anche il più affollato.'],
+    ['Where can you eat the best steak, according to the guide?', ['In a trattoria near the market', 'In a hotel', 'At the Bargello'], 0, 'In una trattoria vicino al mercato.'],
+    ['What is the longest river in Italy?', ['The Po', 'The Tiber', 'The Arno'], 0, 'Il fiume più lungo d’Italia è il Po.'],
+    ['Which is the largest Italian region?', ['Sicily', 'Valle d’Aosta', 'Lombardy'], 0, 'La più grande è la Sicilia.'],
+    ['Listen. How was the second pizzeria?', ['Terrible', 'The best', 'Good'], 0, 'La seconda pessima.', 'listen'],
+    ['Absolute superlative of ricco:', ['ricchissimo', 'riccissimo', 'più ricco'], 0, '-co adds h: ricchissimo.'],
+    ['Complete: È il ristorante più caro ___ città.', ['della', 'in', 'che la'], 0, 'Relative superlative: di + la.'],
+    ['Which means “excellent”?', ['ottimo', 'pessimo', 'peggiore'], 0, 'Ottimo = very good.'],
+    ['Correct form:', ['il migliore', 'il più migliore', 'il più buonissimo'], 0, 'Migliore already contains “more”.']
+  ]
+};
+
+expandedLessons[100] = {
+  level: 'A2', title: 'Housing and services', focus: 'Renting a flat: viewings, contracts, bills and deposits.',
+  objectives: ['Ask about a flat: rent, bills, deposit and contract.', 'Understand a rental advertisement.', 'Arrange a viewing and ask polite questions with vorrei sapere and potrebbe.'],
+  explanation: [
+    'Per cercare casa leggi gli annunci: bilocale (due stanze), arredato (con i mobili), spese condominiali (costi del palazzo), caparra o deposito cauzionale (soldi di garanzia), contratto 4+4 (quattro anni rinnovabili). Per chiedere informazioni: Vorrei sapere se l’appartamento è ancora libero. Le spese sono incluse? Quanto è la caparra? Quando si può vedere?',
+    'Housing words: l’affitto (rent), le bollette (utility bills: luce, gas, acqua), le spese condominiali (building charges), la caparra / il deposito (deposit, usually two or three months), il contratto (4+4, 3+2 canone concordato, transitorio), arredato / non arredato, il proprietario / la proprietaria (landlord). Polite questions: Vorrei sapere se…, Potrebbe dirmi…, Sarebbe possibile vedere l’appartamento…?'
+  ],
+  pronunciation: ['Bilocale: bi-lo-KA-le. Condominiali: kon-do-mi-NYA-li. Caparra: ka-PAR-ra, long rr.', 'Vorrei sapere se le spese condominiali sono incluse nell’affitto.'],
+  words: [
+    ['l’affitto', 'masculine', 'gli affitti', 'rent', 'L’affitto è di 650 euro al mese.', 'The rent is 650 euros a month.'],
+    ['la bolletta', 'feminine', 'le bollette', 'utility bill', 'Le bollette sono a parte.', 'The bills are extra.'],
+    ['la caparra', 'feminine', 'le caparre', 'deposit', 'Chiedono tre mesi di caparra.', 'They’re asking for three months’ deposit.'],
+    ['arredato', 'adjective', 'arredati', 'furnished', 'Cerco un monolocale arredato.', 'I’m looking for a furnished studio.'],
+    ['il proprietario', 'masculine', 'i proprietari', 'owner, landlord', 'Il proprietario abita al piano di sopra.', 'The landlord lives upstairs.'],
+    ['le spese condominiali', 'feminine plural', '—', 'building service charges', 'Le spese condominiali sono 50 euro al mese.', 'The building charges are 50 euros a month.']
+  ],
+  construction: 'Asking: Vorrei sapere se + clause; Potrebbe dirmi + question word…; È ancora disponibile? Le spese sono incluse? Quanto è la caparra? Viewing: Sarebbe possibile vederlo + day / time? Contract: Che tipo di contratto è? Per quanto tempo?',
+  patterns: [['L’appartamento è ancora disponibile?', 'Is the flat still available?'], ['Le bollette sono comprese nell’affitto?', 'Are the bills included in the rent?'], ['Sarebbe possibile vederlo giovedì pomeriggio?', 'Would it be possible to see it on Thursday afternoon?']],
+  verb: ['Affittare · present and passato prossimo', 'affitto, affitti, affitta, affittiamo, affittate, affittano · ho affittato'],
+  registers: [['Formal', 'Buongiorno, la chiamo per l’annuncio del bilocale in via Verdi.', 'Good morning, I’m calling about the ad for the two-room flat in Via Verdi.'], ['Informal', 'Ho trovato casa! Un bilocale vicino al lavoro.', 'I’ve found a flat! A two-room place near work.']],
+  dialogue: [
+    ['Wei', 'Buongiorno, la chiamo per l’annuncio del bilocale in via Garibaldi. È ancora libero?', 'Good morning, I’m calling about the ad for the two-room flat in Via Garibaldi. Is it still available?'],
+    ['Proprietaria', 'Sì, è libero dal primo del mese. È arredato e al terzo piano con ascensore.', 'Yes, it’s free from the first of the month. It’s furnished and on the third floor with a lift.'],
+    ['Wei', 'Vorrei sapere se le spese condominiali sono incluse.', 'I’d like to know whether the building charges are included.'],
+    ['Proprietaria', 'Sì, sono incluse nei 700 euro. Le bollette invece sono a parte.', 'Yes, they’re included in the 700 euros. The bills, however, are extra.'],
+    ['Wei', 'E quanto chiede di caparra?', 'And how much deposit are you asking?'],
+    ['Proprietaria', 'Due mesi. Il contratto è un 4+4.', 'Two months. The contract is a 4+4.'],
+    ['Wei', 'Perfetto. Sarebbe possibile vederlo sabato mattina?', 'Perfect. Would it be possible to see it on Saturday morning?'],
+    ['Proprietaria', 'Sì, alle dieci va bene. Porti un documento e la busta paga.', 'Yes, ten o’clock is fine. Bring an ID and your payslip.']
+  ],
+  reading: ['AFFITTASI – Bologna, zona universitaria. Bilocale arredato di 50 mq al secondo piano senza ascensore: soggiorno con angolo cottura, camera matrimoniale, bagno con doccia. Riscaldamento autonomo. Affitto 750 €/mese + 60 € di spese condominiali. Caparra tre mensilità. Contratto transitorio di 18 mesi. No animali. Libero da settembre. Tel. 051 223 344 (ore serali).', 'What is the monthly total including building charges, and are pets allowed?', '810 euros; no.'],
+  listening: ['L’appartamento mi piace, ma l’affitto è troppo alto per me. E poi la caparra di tre mesi non posso pagarla subito.', 'Listen. What two problems does the speaker have?', 'The rent is too high, and she can’t pay a three-month deposit right away.'],
+  speaking: 'Call about a flat (role-play): ask if it’s available, the rent, bills, deposit and contract, and arrange a viewing.',
+  writing: ['Write an email replying to a rental ad: introduce yourself, ask three questions and propose a viewing time.', 'Gentile signora Neri, ho letto il Suo annuncio per il bilocale in via Saragozza. Sono un’infermiera di 30 anni e lavoro all’ospedale Maggiore. Vorrei sapere se l’appartamento è ancora disponibile, se le bollette sono comprese e che tipo di contratto offre. Sarebbe possibile vederlo martedì dopo le 18? Cordiali saluti, Maria Santos.', 'Check: formal greeting, who you are, polite indirect questions (vorrei sapere se…), a viewing proposal and a formal closing.'],
+  corrections: [
+    ['Voglio sapere se è libero l’appartamento?', 'Vorrei sapere se l’appartamento è libero.', 'Vorrei sapere introduces an indirect question: no question mark, normal word order.'],
+    ['Le spese sono incluse nel affitto?', 'Le spese sono incluse nell’affitto?', 'In + l’ = nell’ before a vowel.']
+  ],
+  questions: [
+    ['Which floor is the flat in Via Garibaldi on?', ['Third, with a lift', 'Second, no lift', 'Ground floor'], 0, 'Al terzo piano con ascensore.'],
+    ['What is included in the 700 euros?', ['Building charges', 'All bills', 'Internet'], 0, 'Sono incluse nei 700 euro.'],
+    ['How much is the deposit in the dialogue?', ['Two months', 'Three months', 'One month'], 0, 'Due mesi.'],
+    ['What must Wei bring to the viewing?', ['ID and payslip', 'Cash', 'A reference letter'], 0, 'Porti un documento e la busta paga.'],
+    ['How long is the contract in the Bologna ad?', ['18 months', '4+4 years', '2 years'], 0, 'Contratto transitorio di 18 mesi.'],
+    ['Listen. Why can’t the speaker take the flat?', ['The rent and deposit are too high', 'It’s too small', 'It’s too far'], 0, 'L’affitto è troppo alto… la caparra di tre mesi non posso pagarla.', 'listen'],
+    ['What does arredato mean?', ['Furnished', 'Rented', 'Heated'], 0, 'Arredato = with furniture.'],
+    ['What are le bollette?', ['Utility bills', 'Building charges', 'Keys'], 0, 'Luce, gas, acqua.'],
+    ['Polite indirect question:', ['Vorrei sapere quanto costa l’affitto.', 'Quanto costa l’affitto, dimmi.', 'Voglio sapere quanto costa?'], 0, 'Vorrei sapere + indirect question.'],
+    ['What is un bilocale?', ['A two-room flat', 'A shared room', 'A detached house'], 0, 'Bilocale = two rooms (plus kitchen / bath).']
+  ]
+};
+
+expandedLessons[115] = {
+  level: 'A2', title: 'Quantity and degree', focus: 'Molto, poco, troppo, tanto, abbastanza: agreement with nouns vs invariable with adjectives.',
+  objectives: ['Use molto, poco, troppo, tanto with nouns (agreeing).', 'Use them as adverbs with adjectives and verbs (invariable).', 'Use abbastanza, un po’ and per niente.'],
+  explanation: [
+    'Molto, poco, troppo e tanto cambiano quando accompagnano un nome: molta acqua, pochi soldi, troppe persone, tanto lavoro. Quando modificano un aggettivo, un verbo o un avverbio non cambiano: è molto stanca, lavorano troppo, sono poco gentili. Abbastanza non cambia mai: abbastanza tempo, abbastanza grandi. Un po’ di + nome indica una piccola quantità; per niente rafforza la negazione: Non sono per niente stanco.',
+    'Before a noun these words are adjectives and agree: molto / molta / molti / molte (also poco, troppo, tanto). Before an adjective or after a verb they are adverbs and never change: Le scarpe sono troppo care. Lavoriamo molto. Abbastanza (enough, quite) is invariable. Un po’ di + noun (some, a bit of); un po’ + adjective (a bit). Per niente (not at all) needs non: non mi piace per niente.'
+  ],
+  pronunciation: ['Molto: MOL-to. Troppo has a long pp: TROP-po. Un po’ is one syllable: un-PO.', 'C’è troppa gente e la musica è troppo alta.'],
+  words: [
+    ['molto', 'adjective / adverb', 'molti', 'much, many; very', 'Ho molti amici, ma sono molto timido.', 'I have many friends, but I’m very shy.'],
+    ['poco', 'adjective / adverb', 'pochi', 'little, few; not very', 'C’è poco latte nel frigo.', 'There’s not much milk in the fridge.'],
+    ['troppo', 'adjective / adverb', 'troppi', 'too much / many; too', 'Hai messo troppo sale.', 'You’ve put in too much salt.'],
+    ['abbastanza', 'invariable', '—', 'enough; quite', 'Abbiamo abbastanza sedie?', 'Do we have enough chairs?'],
+    ['un po’ di', 'expression', '—', 'a bit of, some', 'Vuoi un po’ di torta?', 'Do you want some cake?'],
+    ['per niente', 'expression', '—', 'not at all', 'Non è per niente difficile.', 'It isn’t difficult at all.']
+  ],
+  construction: 'molto / poco / troppo / tanto + noun → agree: molta pazienza, pochi giorni, troppe tasse. + adjective / adverb, or after a verb → invariable: molto bella, troppo presto, dorme poco. abbastanza + noun or adjective → invariable. un po’ di + noun; non… per niente.',
+  patterns: [['In questa città ci sono troppe macchine.', 'There are too many cars in this city.'], ['La camera è abbastanza grande per due.', 'The room is big enough for two.'], ['Non ho per niente fame.', 'I’m not hungry at all.']],
+  verb: ['Lavorare · with degree words', 'lavoro molto, lavori poco, lavora troppo, lavoriamo abbastanza, lavorate tanto, non lavorano per niente'],
+  registers: [['Formal', 'La ringrazio molto per la Sua pazienza.', 'Thank you very much for your patience.'], ['Informal', 'Sono troppo stanca, stasera non esco.', 'I’m too tired, I’m not going out tonight.']],
+  dialogue: [
+    ['Medico', 'Come va il sonno?', 'How’s your sleep?'],
+    ['Paziente', 'Male. Dormo poco, cinque ore al massimo.', 'Bad. I sleep little, five hours at most.'],
+    ['Medico', 'Quanti caffè beve al giorno?', 'How many coffees do you drink a day?'],
+    ['Paziente', 'Molti… forse sei. E lavoro tante ore al computer.', 'Lots… maybe six. And I work many hours at the computer.'],
+    ['Medico', 'Sei caffè sono troppi. E fa abbastanza movimento?', 'Six coffees is too many. And do you get enough exercise?'],
+    ['Paziente', 'No, per niente. Ho poco tempo.', 'No, not at all. I have little time.'],
+    ['Medico', 'Allora: meno caffè, un po’ di sport e niente schermi dopo le dieci. Vedrà che dorme molto meglio.', 'So: less coffee, a bit of sport and no screens after ten. You’ll see you sleep much better.']
+  ],
+  reading: ['Recensione dell’Hotel Panorama: la posizione è ottima e le camere sono abbastanza grandi, ma ci sono alcuni problemi. Al mattino c’è troppa gente a colazione e poche sedie libere. Il personale è molto gentile, però la reception è chiusa dopo mezzanotte. Il prezzo? Un po’ alto per i servizi offerti. Il wi-fi non funziona per niente nelle camere al terzo piano.', 'What problems are there at breakfast, and where does the wi-fi not work?', 'Too many people and few free chairs; in the rooms on the third floor.'],
+  listening: ['Non c’è abbastanza pasta per tutti: siamo in otto e ne abbiamo solo mezzo chilo. Compra un po’ di pane, per favore.', 'Listen. What is the problem, and what does the speaker ask?', 'There isn’t enough pasta for eight; to buy some bread.'],
+  speaking: 'Describe your city or workplace: what there is too much of, too little of, and whether there is enough of something; use molto as both adjective and adverb.',
+  writing: ['Write a short online review (60–80 words) of a café, restaurant or gym.', 'Il bar Aurora è molto carino e abbastanza economico. I cornetti sono buonissimi, ma ce ne sono pochi dopo le dieci. Il personale è molto simpatico, anche se a volte c’è troppa gente e bisogna aspettare tanto. La musica è un po’ alta. Il wi-fi non funziona per niente. In generale però ci torno volentieri: voto 4 su 5!', 'Check: agreement before nouns (troppa gente, pochi cornetti), invariable forms before adjectives (molto carino), abbastanza and per niente.'],
+  corrections: [
+    ['Ci sono molto persone.', 'Ci sono molte persone.', 'Before a noun, molto agrees: molte persone.'],
+    ['Le scarpe sono molte care.', 'Le scarpe sono molto care.', 'Before an adjective, molto is an adverb and doesn’t change.']
+  ],
+  questions: [
+    ['How many hours does the patient sleep?', ['Five at most', 'Eight', 'Seven'], 0, 'Cinque ore al massimo.'],
+    ['How many coffees does the patient drink?', ['About six', 'Two', 'None'], 0, 'Forse sei.'],
+    ['Why doesn’t the patient exercise?', ['Little time', 'Back pain', 'No gym nearby'], 0, 'Ho poco tempo.'],
+    ['What is good about the Hotel Panorama?', ['Location and very kind staff', 'The wi-fi', 'The breakfast room'], 0, 'La posizione è ottima… il personale è molto gentile.'],
+    ['What does the reviewer think of the price?', ['A bit high', 'Very cheap', 'Fair'], 0, 'Un po’ alto per i servizi offerti.'],
+    ['Listen. How many people are there?', ['Eight', 'Six', 'Four'], 0, 'Siamo in otto.', 'listen'],
+    ['Complete: Ho ___ cose da fare oggi.', ['tante', 'tanto', 'tanta'], 0, 'Cose is feminine plural: tante.'],
+    ['Complete: Questi esercizi sono ___ facili.', ['molto', 'molti', 'molte'], 0, 'Before an adjective: invariable molto.'],
+    ['Complete: Non abbiamo ___ tempo.', ['abbastanza', 'abbastanzo', 'abbastanze'], 0, 'Abbastanza never changes.'],
+    ['“I don’t like it at all”:', ['Non mi piace per niente.', 'Mi piace per niente.', 'Non mi piace per tutto.'], 0, 'Non… per niente.']
+  ]
+};
