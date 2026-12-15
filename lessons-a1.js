@@ -1127,3 +1127,203 @@ expandedLessons[7] = {
     ['Which sentence says “I am in a hurry”?', ['Ho fretta.', 'Sono fretta.', 'Ho fame.'], 0, 'Avere fretta.']
   ]
 };
+
+expandedLessons[8] = {
+  level: 'A1', title: 'Regular present', focus: 'The three regular verb groups: -are, -ere, -ire.',
+  objectives: ['Conjugate regular -are, -ere and -ire verbs in the present.', 'Recognise -isc- verbs like finire and capire.', 'Talk about everyday actions.'],
+  explanation: [
+    'I verbi regolari hanno tre gruppi. Togli -are, -ere o -ire e aggiungi le desinenze: parlo, parli, parla, parliamo, parlate, parlano; scrivo, scrivi, scrive, scriviamo, scrivete, scrivono; dormo, dormi, dorme, dormiamo, dormite, dormono. Alcuni verbi in -ire aggiungono -isc-: finisco, finisci, finisce, finiamo, finite, finiscono.',
+    'Remove -are, -ere or -ire and add the endings. The io form always ends in -o and the noi form in -iamo. -ere and -ire share most endings, except voi (-ete / -ite) and loro (-ono for both). Many -ire verbs insert -isc- in io, tu, lui/lei and loro: capisco, preferisci, pulisce, finiscono. The present also covers near-future plans: Domani parto.'
+  ],
+  pronunciation: ['In the loro form, stress falls on the third-last syllable: PAR-la-no, SCRI-vo-no, DOR-mo-no, fi-NI-sco-no. Do not stress the ending -ano.', 'Parlano, scrivono, dormono, finiscono.'],
+  words: [
+    ['parlare', 'verb', '—', 'to speak', 'Parliamo italiano in classe.', 'We speak Italian in class.'],
+    ['abitare', 'verb', '—', 'to live (reside)', 'Abito in via Verdi.', 'I live in Via Verdi.'],
+    ['leggere', 'verb', '—', 'to read', 'Leggi il giornale ogni giorno?', 'Do you read the newspaper every day?'],
+    ['dormire', 'verb', '—', 'to sleep', 'Il gatto dorme sul divano.', 'The cat sleeps on the sofa.'],
+    ['finire', 'verb (-isc-)', '—', 'to finish', 'Finisco di lavorare alle sei.', 'I finish work at six.'],
+    ['ogni giorno', 'expression', '—', 'every day', 'Studio un po’ ogni giorno.', 'I study a little every day.']
+  ],
+  construction: 'Subject (often omitted) + present verb + rest: (Io) lavoro in un ufficio. Questions keep the same order: Lavori il sabato? Negation: non + verb.',
+  patterns: [['Dove abiti? Abito a Pavia.', 'Where do you live? I live in Pavia.'], ['A che ora finite la lezione?', 'What time do you (all) finish the lesson?'], ['Non leggono molto.', 'They don’t read much.']],
+  verb: ['Regular endings', '-are: -o, -i, -a, -iamo, -ate, -ano · -ere: -o, -i, -e, -iamo, -ete, -ono · -ire: -o, -i, -e, -iamo, -ite, -ono'],
+  registers: [['Formal', 'Dove abita, signor Galli? Lavora qui vicino?', 'Where do you live, Mr Galli? Do you work nearby?'], ['Informal', 'Dove abiti? Lavori qui vicino?', 'Where do you live? Do you work nearby?']],
+  dialogue: [
+    ['Sara', 'Ciao! Abiti qui?', 'Hi! Do you live here?'],
+    ['Omar', 'Sì, abito al terzo piano. Tu?', 'Yes, I live on the third floor. You?'],
+    ['Sara', 'Io abito al primo. Lavori in centro?', 'I live on the first. Do you work in the centre?'],
+    ['Omar', 'No, insegno in una scuola fuori città. E tu cosa fai?', 'No, I teach at a school outside town. What about you?'],
+    ['Sara', 'Studio medicina e la sera lavoro in un ristorante.', 'I study medicine and in the evening I work in a restaurant.'],
+    ['Omar', 'Allora dormi poco!', 'So you don’t sleep much!']
+  ],
+  reading: ['La giornata di Ines: si sveglia presto e prende il treno alle sette. Lavora in una libreria dalle nove alle cinque. In pausa pranzo legge un libro al parco. La sera cucina con il suo compagno e guardano un film. Non dormono mai prima di mezzanotte.', 'Where does Ines work, and what does she do in her lunch break?', 'In a bookshop; she reads a book in the park.'],
+  listening: ['Io e mia sorella abitiamo insieme. Io pulisco la cucina e lei pulisce il bagno. Il sabato puliamo tutta la casa.', 'Listen. Who cleans the bathroom, and when do they clean the whole house?', 'The sister cleans the bathroom; they clean the whole house on Saturdays.'],
+  speaking: 'Talk about your normal week using at least one -are, one -ere and one -ire verb, including one -isc- verb.',
+  writing: ['Write five sentences about the daily life of a friend or family member, in the third person.', 'Mio fratello abita a Torino. Lavora in una banca e finisce alle sei. La sera legge o guarda la TV. Il sabato gioca a calcio. Dorme otto ore ogni notte.', 'Check: third-person endings (-a, -e), the -isc- form finisce, and time expressions.'],
+  corrections: [
+    ['Loro parlono inglese.', 'Loro parlano inglese.', '-are verbs take -ano in the loro form.'],
+    ['Io capo la domanda.', 'Io capisco la domanda.', 'Capire is an -isc- verb: capisco.']
+  ],
+  questions: [
+    ['Which floor does Omar live on?', ['First', 'Third', 'Fifth'], 1, 'Abito al terzo piano.'],
+    ['What does Sara do in the evening?', ['She studies', 'She works in a restaurant', 'She teaches'], 1, 'La sera lavoro in un ristorante.'],
+    ['What is Omar’s job?', ['Doctor', 'Teacher', 'Cook'], 1, 'Insegno in una scuola.'],
+    ['What time does Ines take the train?', ['At seven', 'At nine', 'At five'], 0, 'Prende il treno alle sette.'],
+    ['Listen. Who cleans the kitchen?', ['The speaker', 'The sister', 'Both together'], 0, 'Io pulisco la cucina.', 'listen'],
+    ['Complete: Voi ___ (dormire) troppo!', ['dormete', 'dormite', 'dormiate'], 1, '-ire verbs: voi dormite.'],
+    ['Complete: Loro ___ (scrivere) una mail.', ['scrivono', 'scrivano', 'scriveno'], 0, '-ere verbs: loro scrivono.'],
+    ['Complete: Tu ___ (finire) alle sei?', ['fini', 'finisci', 'finiscono'], 1, '-isc- verb: tu finisci.'],
+    ['Complete: Noi ___ (abitare) in centro.', ['abitamo', 'abitiamo', 'abitano'], 1, 'Noi always ends in -iamo.'],
+    ['Which sentence means “She doesn’t read much”?', ['Non legge molto.', 'Legge non molto.', 'Non leggo molto.'], 0, 'Non + third-person legge.']
+  ]
+};
+
+expandedLessons[9] = {
+  level: 'A1', title: 'Articles and plurals', focus: 'Definite articles and how nouns make the plural.',
+  objectives: ['Choose il, lo, la, l’, i, gli, le correctly.', 'Make regular nouns plural.', 'Recognise common irregular plurals.'],
+  explanation: [
+    'L’articolo determinativo dipende dal genere e dalla prima lettera del nome. Maschile: il (il libro), lo davanti a s + consonante, z, gn, ps, y (lo studente, lo zaino), l’ davanti a vocale (l’albero); plurale i o gli. Femminile: la, l’ davanti a vocale; plurale sempre le. Plurale dei nomi: -o → -i, -a → -e, -e → -i.',
+    'Masculine: il / i before most consonants; lo / gli before s + consonant, z, gn, ps, y; l’ / gli before a vowel. Feminine: la (l’ before a vowel) / le. Plurals: -o → -i (libro, libri), -a → -e (casa, case), -e → -i (chiave, chiavi). Words ending in an accented vowel or a consonant do not change: la città, le città; il bar, i bar. Some plurals are irregular: l’uomo, gli uomini; l’uovo, le uova.'
+  ],
+  pronunciation: ['Gli sounds like lli in million; before a vowel it is not written as gl’ today: gli amici. Lo and la are never stressed: lo ZAI-no, la CA-sa.', 'Lo zaino, gli zaini; l’amica, le amiche.'],
+  words: [
+    ['il libro', 'masculine', 'i libri', 'book', 'Il libro è sul tavolo.', 'The book is on the table.'],
+    ['lo zaino', 'masculine', 'gli zaini', 'backpack', 'Gli zaini sono in classe.', 'The backpacks are in the classroom.'],
+    ['l’amico', 'masculine', 'gli amici', 'friend (male)', 'Gli amici di Luca sono simpatici.', 'Luca’s friends are nice.'],
+    ['la chiave', 'feminine', 'le chiavi', 'key', 'Dove sono le chiavi?', 'Where are the keys?'],
+    ['la città', 'feminine', 'le città', 'city', 'Le città italiane sono belle.', 'Italian cities are beautiful.'],
+    ['l’uomo', 'masculine', 'gli uomini', 'man', 'Gli uomini aspettano fuori.', 'The men are waiting outside.']
+  ],
+  construction: 'Look at gender and the first letter: il/lo/l’ (m.), la/l’ (f.); plural i/gli (m.), le (f.). Then change the ending: -o→-i, -a→-e, -e→-i; accented vowels and foreign words stay the same.',
+  patterns: [['Lo studente legge un libro.', 'The student reads a book.'], ['Gli studenti leggono i libri.', 'The students read the books.'], ['Le amiche di Anna sono qui.', 'Anna’s friends (female) are here.']],
+  verb: ['Leggere · present', 'leggo, leggi, legge, leggiamo, leggete, leggono'],
+  registers: [['Formal', 'Scusi, dove sono gli uffici?', 'Excuse me, where are the offices?'], ['Informal', 'Hai visto le mie chiavi?', 'Have you seen my keys?']],
+  dialogue: [
+    ['Papà', 'Bambini, avete gli zaini?', 'Kids, have you got your backpacks?'],
+    ['Lisa', 'Sì, ma non trovo l’astuccio.', 'Yes, but I can’t find my pencil case.'],
+    ['Papà', 'L’astuccio è sul tavolo, vicino ai libri.', 'The pencil case is on the table, next to the books.'],
+    ['Tommi', 'E le chiavi di casa?', 'And the house keys?'],
+    ['Papà', 'Le chiavi sono nella borsa. Andiamo, gli amici aspettano!', 'The keys are in the bag. Let’s go, your friends are waiting!'],
+    ['Lisa', 'Un momento, prendo gli occhiali!', 'One moment, I’ll get my glasses!']
+  ],
+  reading: ['Oggetti smarriti in biblioteca questa settimana: due ombrelli neri, uno zaino blu, tre libri di storia, gli occhiali di un signore, le chiavi di una macchina e un’agenda rossa. Gli oggetti sono alla reception fino a venerdì.', 'Which lost item is red, and until when are the items at reception?', 'A diary (un’agenda rossa); until Friday.'],
+  listening: ['Sul tavolo ci sono i piatti, i bicchieri, le forchette e i coltelli. Mancano solo gli asciugamani in bagno.', 'Listen. What is missing?', 'The towels in the bathroom (gli asciugamani).'],
+  speaking: 'Look around you and name six objects with the definite article, then say three of them in the plural.',
+  writing: ['Write a list of eight things in your bag or on your desk with the correct articles, four of them plural.', 'Nella mia borsa ci sono il telefono, il portafoglio, lo specchio, l’agenda, le chiavi, gli occhiali, i fazzoletti e le penne.', 'Check: lo for s + consonant and z, l’ before vowels, gli for masculine plural before vowels and s + consonant, le for all feminine plurals.'],
+  corrections: [
+    ['I studenti sono in aula.', 'Gli studenti sono in aula.', 'Studente starts with s + consonant, so the plural article is gli.'],
+    ['Le cittè sono grandi.', 'Le città sono grandi.', 'Nouns ending in an accented vowel do not change in the plural.']
+  ],
+  questions: [
+    ['What can’t Lisa find?', ['Her backpack', 'Her pencil case', 'Her keys'], 1, 'Non trovo l’astuccio.'],
+    ['Where are the house keys?', ['On the table', 'In the bag', 'In the car'], 1, 'Le chiavi sono nella borsa.'],
+    ['How many umbrellas are in the lost property list?', ['One', 'Two', 'Three'], 1, 'Due ombrelli neri.'],
+    ['Whose glasses were lost?', ['A lady’s', 'A child’s', 'A man’s'], 2, 'Gli occhiali di un signore.'],
+    ['Listen. Which room are the towels missing from?', ['The kitchen', 'The bathroom', 'The bedroom'], 1, 'Gli asciugamani in bagno.', 'listen'],
+    ['Choose the article: ___ zucchero', ['il', 'lo', 'l’'], 1, 'Before z: lo.'],
+    ['Choose the article: ___ isole', ['gli', 'le', 'l’'], 1, 'Feminine plural: le.'],
+    ['Plural of il caffè?', ['i caffè', 'i caffi', 'gli caffè'], 0, 'Accented ending: no change.'],
+    ['Plural of l’uovo?', ['gli uovi', 'le uova', 'le uove'], 1, 'Irregular: le uova.'],
+    ['Plural of lo psicologo?', ['gli psicologi', 'i psicologi', 'le psicologhe'], 0, 'Ps takes lo / gli.']
+  ]
+};
+
+expandedLessons[10] = {
+  level: 'A1', title: 'Questions', focus: 'Yes/no questions and question words.',
+  objectives: ['Ask yes/no questions with intonation.', 'Use chi, che cosa, dove, quando, perché, come, quanto, quale.', 'Answer with perché and short replies.'],
+  explanation: [
+    'In italiano una domanda sì/no ha lo stesso ordine di una frase: Parli inglese? Cambia solo l’intonazione, che sale alla fine. Le parole interrogative vanno all’inizio: Dove abiti? Quando parti? Perché sei qui? La risposta a perché comincia con perché: Perché lavoro qui. Quanto e quale concordano: Quanti anni hai? Quali libri leggi?',
+    'Yes/no questions use statement word order with rising intonation. Question words go first, usually followed by the verb: Dove lavora Marco? Perché means both “why” and “because”. Quanto agrees with the noun (quanto, quanta, quanti, quante) and quale has the plural quali; before è, quale becomes qual: Qual è il tuo numero?'
+  ],
+  pronunciation: ['Let your voice rise at the end of a yes/no question (Parli inglese? ↗) and fall at the end of a question with a question word (Dove abiti? ↘). Perché has a closed final é.', 'Parli inglese? Dove abiti? Perché studi italiano?'],
+  words: [
+    ['chi', 'question word', '—', 'who', 'Chi è quella ragazza?', 'Who is that girl?'],
+    ['che cosa', 'question word', '—', 'what', 'Che cosa fai stasera?', 'What are you doing tonight?'],
+    ['dove', 'question word', '—', 'where', 'Dove sono i bagni?', 'Where are the toilets?'],
+    ['quando', 'question word', '—', 'when', 'Quando arriva il treno?', 'When does the train arrive?'],
+    ['perché', 'question word / conjunction', '—', 'why; because', 'Perché ridi? Perché sono felice.', 'Why are you laughing? Because I’m happy.'],
+    ['la domanda', 'feminine', 'le domande', 'question', 'Posso fare una domanda?', 'May I ask a question?']
+  ],
+  construction: 'Yes/no: statement + rising tone (Sei stanco?). Question word + verb (+ subject): Dove lavora tua sorella? Quanto/quanta/quanti/quante + noun. Qual è + singular, Quali sono + plural.',
+  patterns: [['Come ti chiami? Mi chiamo Ivo.', 'What’s your name? My name is Ivo.'], ['Quante sorelle hai?', 'How many sisters do you have?'], ['Qual è il tuo indirizzo?', 'What’s your address?']],
+  verb: ['Fare · present', 'faccio, fai, fa, facciamo, fate, fanno · Che cosa fai?'],
+  registers: [['Formal', 'Come si chiama? Di dov’è? Che lavoro fa?', 'What’s your name? Where are you from? What do you do?'], ['Informal', 'Come ti chiami? Di dove sei? Che lavoro fai?', 'What’s your name? Where are you from? What do you do?']],
+  dialogue: [
+    ['Giornalista', 'Buongiorno, posso fare qualche domanda?', 'Good morning, may I ask a few questions?'],
+    ['Signora', 'Certo. Che cosa vuole sapere?', 'Of course. What would you like to know?'],
+    ['Giornalista', 'Dove abita e quanti anni ha?', 'Where do you live and how old are you?'],
+    ['Signora', 'Abito qui a Siena e ho sessantotto anni.', 'I live here in Siena and I’m sixty-eight.'],
+    ['Giornalista', 'Perché va al mercato ogni mattina?', 'Why do you go to the market every morning?'],
+    ['Signora', 'Perché la frutta è fresca e perché incontro le amiche!', 'Because the fruit is fresh and because I meet my friends!']
+  ],
+  reading: ['Modulo di iscrizione al corso di yoga. Nome e cognome: ______. Quanti anni hai? ______. Dove abiti? ______. Perché vuoi fare yoga? ______. Quale giorno preferisci: martedì o giovedì? ______. Come conosci la nostra scuola? ______.', 'Which question asks about your preferred day, and which asks how you heard about the school?', 'Quale giorno preferisci?; Come conosci la nostra scuola?'],
+  listening: ['Chi viene alla festa? Quando comincia? E dove? Perché non mi dici niente?', 'Listen. Which four question words do you hear?', 'Chi, quando, dove, perché.'],
+  speaking: 'Interview a partner: ask six questions using six different question words, and answer one perché question.',
+  writing: ['Write six questions to ask a new flatmate, each with a different question word.', 'Come ti chiami? Di dove sei? Che cosa studi? Quando torni a casa la sera? Quanti anni hai? Perché hai scelto questa città?', 'Check: question word first, correct verb form for tu, quanto agreeing with the noun, and question marks.'],
+  corrections: [
+    ['Dove tu abiti?', 'Dove abiti?', 'Put the verb right after the question word; the subject pronoun is usually omitted.'],
+    ['Quale è il tuo numero?', 'Qual è il tuo numero?', 'Before è, quale drops the e without an apostrophe: qual è.']
+  ],
+  questions: [
+    ['Where does the woman live?', ['In Siena', 'In Pisa', 'In Florence'], 0, 'Abito qui a Siena.'],
+    ['How old is she?', ['58', '68', '78'], 1, 'Sessantotto anni.'],
+    ['Why does she go to the market? Choose the reason she gives.', ['To meet her friends', 'To work', 'To sell fruit'], 0, 'Perché incontro le amiche (and the fruit is fresh).'],
+    ['Which form question asks your reason for doing yoga?', ['Quale giorno preferisci?', 'Perché vuoi fare yoga?', 'Dove abiti?'], 1, 'Perché asks why.'],
+    ['Listen. Which question word is NOT in the recording?', ['Chi', 'Quanto', 'Dove'], 1, 'The speaker says chi, quando, dove and perché.', 'listen'],
+    ['Choose the word: ___ costa questo libro?', ['Quanto', 'Quale', 'Chi'], 0, 'Quanto costa asks the price.'],
+    ['Choose the word: ___ ore lavori al giorno?', ['Quanto', 'Quante', 'Quanti'], 1, 'Ore is feminine plural: quante.'],
+    ['Choose the word: ___ è quel signore?', ['Che', 'Chi', 'Come'], 1, 'Chi asks who.'],
+    ['Which question asks a stranger their job?', ['Che lavoro fai?', 'Che lavoro fa?', 'Che lavoro fanno?'], 1, 'Formal Lei: fa.'],
+    ['How does the intonation of Parli francese? change?', ['It rises at the end', 'It falls at the end', 'It stays flat'], 0, 'Yes/no questions rise at the end.']
+  ]
+};
+
+expandedLessons[11] = {
+  level: 'A1', title: 'Irregular present', focus: 'The most frequent irregular verbs: andare, fare, venire, stare, dare, uscire, dire.',
+  objectives: ['Conjugate the key irregular verbs in the present.', 'Use andare a/in and venire da correctly.', 'Talk about plans and movements.'],
+  explanation: [
+    'Alcuni verbi molto frequenti sono irregolari: andare (vado, vai, va, andiamo, andate, vanno), fare (faccio, fai, fa, facciamo, fate, fanno), venire (vengo, vieni, viene, veniamo, venite, vengono), stare (sto, stai, sta, stiamo, state, stanno), uscire (esco, esci, esce, usciamo, uscite, escono), dire (dico, dici, dice, diciamo, dite, dicono).',
+    'The noi and voi forms are usually regular (andiamo, andate) while the others change the stem (vad-, vai, va, vanno). Use andare a + city/infinitive (Vado a Roma, Vado a dormire) and andare in + country or place like ufficio, banca (Vado in banca). Venire means come towards the speaker: Vieni con me?'
+  ],
+  pronunciation: ['Faccio and facciamo have a long cc (cch sound): FAT-cho. Esco has a hard sc (sk), while esci and esce have a soft sc (sh): ES-ko, E-shi, E-she.', 'Esco alle otto. Esci con noi? Esce sempre tardi.'],
+  words: [
+    ['andare', 'verb (irregular)', '—', 'to go', 'Vado al lavoro in bici.', 'I go to work by bike.'],
+    ['venire', 'verb (irregular)', '—', 'to come', 'Vieni al cinema con noi?', 'Are you coming to the cinema with us?'],
+    ['uscire', 'verb (irregular)', '—', 'to go out', 'Il venerdì esco con gli amici.', 'On Fridays I go out with friends.'],
+    ['dire', 'verb (irregular)', '—', 'to say, to tell', 'Cosa dice il professore?', 'What does the teacher say?'],
+    ['stare', 'verb (irregular)', '—', 'to stay; to be (health)', 'Oggi sto a casa.', 'Today I’m staying at home.'],
+    ['la banca', 'feminine', 'le banche', 'bank', 'Vado in banca prima di pranzo.', 'I’m going to the bank before lunch.']
+  ],
+  construction: 'andare a + city / infinitive; andare in + country / banca / ufficio / montagna; andare al / alla + other places (al cinema, alla stazione). venire da + place of origin. uscire con + person.',
+  patterns: [['Andiamo a mangiare?', 'Shall we go and eat?'], ['Vengono da Bari in macchina.', 'They are coming from Bari by car.'], ['Che cosa dici?', 'What are you saying?']],
+  verb: ['Andare / venire · present', 'vado, vai, va, andiamo, andate, vanno · vengo, vieni, viene, veniamo, venite, vengono'],
+  registers: [['Formal', 'Viene anche Lei alla cena di venerdì, dottore?', 'Are you coming to Friday’s dinner too, doctor?'], ['Informal', 'Esci stasera? Dove vai?', 'Are you going out tonight? Where are you going?']],
+  dialogue: [
+    ['Fabio', 'Che fai stasera?', 'What are you doing tonight?'],
+    ['Nora', 'Esco con Giulia. Andiamo a un concerto in piazza.', 'I’m going out with Giulia. We’re going to a concert in the square.'],
+    ['Fabio', 'Bello! Posso venire anch’io?', 'Nice! Can I come too?'],
+    ['Nora', 'Certo! Vieni con la macchina o a piedi?', 'Of course! Are you coming by car or on foot?'],
+    ['Fabio', 'Vengo a piedi. A che ora andate?', 'I’ll come on foot. What time are you going?'],
+    ['Nora', 'Usciamo alle nove. Ti dico dove ci troviamo.', 'We’re leaving at nine. I’ll tell you where we’re meeting.']
+  ],
+  reading: ['Nel fine settimana la famiglia Conti fa sempre qualcosa di diverso. Il sabato mattina i genitori vanno al mercato e i figli vanno in piscina. Il pomeriggio stanno a casa e fanno i compiti. La domenica vengono i nonni a pranzo e la sera tutti escono a fare una passeggiata.', 'Who comes on Sunday, and what does everyone do on Sunday evening?', 'The grandparents come for lunch; in the evening everyone goes out for a walk.'],
+  listening: ['Domani vado in banca, poi vado a Milano in treno. Torno la sera, ma non esco perché sto male.', 'Listen. Where does the speaker go first, and why won’t he go out in the evening?', 'First to the bank; he won’t go out because he feels unwell.'],
+  speaking: 'Describe your weekend plans using andare, fare, uscire and venire.',
+  writing: ['Write a message to a friend about your plans for Saturday: where you are going, what you are doing and who is coming.', 'Ciao Pia! Sabato mattina vado in palestra, poi faccio la spesa. La sera esco con Marco: andiamo a una festa. Vieni anche tu?', 'Check: andare in/a correctly, irregular forms (vado, faccio, esco), and a question with vieni.'],
+  corrections: [
+    ['Io ando al cinema.', 'Io vado al cinema.', 'Andare is irregular: vado.'],
+    ['Loro fano i compiti.', 'Loro fanno i compiti.', 'Fare: loro fanno, with a double n.']
+  ],
+  questions: [
+    ['Where are Nora and Giulia going?', ['To a concert', 'To a restaurant', 'To the cinema'], 0, 'Andiamo a un concerto in piazza.'],
+    ['How will Fabio get there?', ['By car', 'On foot', 'By bus'], 1, 'Vengo a piedi.'],
+    ['What time are they leaving?', ['At eight', 'At nine', 'At ten'], 1, 'Usciamo alle nove.'],
+    ['Where do the Conti children go on Saturday morning?', ['To the market', 'To the swimming pool', 'To their grandparents'], 1, 'I figli vanno in piscina.'],
+    ['Listen. How does the speaker travel to Milan?', ['By car', 'By train', 'By plane'], 1, 'Vado a Milano in treno.', 'listen'],
+    ['Complete: Noi ___ (venire) da Lecce.', ['veniamo', 'vengiamo', 'vengono'], 0, 'Venire: noi veniamo.'],
+    ['Complete: Tu ___ (uscire) stasera?', ['uschi', 'esci', 'esce'], 1, 'Uscire: tu esci.'],
+    ['Complete: Cosa ___ (dire) voi?', ['dicete', 'dite', 'dicono'], 1, 'Dire: voi dite.'],
+    ['Choose the preposition: Vado ___ banca.', ['a', 'in', 'da'], 1, 'Andare in banca.'],
+    ['Complete: Oggi Marta ___ (stare) a casa.', ['sta', 'stai', 'stanno'], 0, 'Stare: lei sta.']
+  ]
+};
