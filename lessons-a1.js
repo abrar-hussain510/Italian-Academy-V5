@@ -2127,3 +2127,203 @@ expandedLessons[93] = {
     ['Voi imperative of scrivere:', ['scrivi', 'scrivete', 'scrivere'], 1, 'Voi = present form: scrivete!']
   ]
 };
+
+expandedLessons[94] = {
+  level: 'A1', title: 'Directions', focus: 'Ask the way politely and understand where a place is.',
+  objectives: ['Stop a passer-by and ask where a place is.', 'Understand distance and position words like vicino, lontano, di fronte.', 'Thank people and check you have understood.'],
+  explanation: [
+    'Per chiedere la strada si comincia con Scusi (formale): Scusi, dov’è la stazione? / Sa dov’è una farmacia? / C’è un bancomat qui vicino? Le risposte spesso indicano la posizione: è qui vicino, è lontano, è a cinque minuti a piedi, è di fronte alla chiesa, è all’angolo. Per controllare: Quindi è dopo il ponte, giusto?',
+    'Start with Scusi to a stranger. Use dov’è…? for a known place (the station) and c’è un / una… qui vicino? for any place of that type (a pharmacy). Answers give position: vicino / lontano (near / far), di fronte a (opposite), all’angolo (on the corner), a due passi (very close), a dieci minuti a piedi. Repeat the key detail to check: Dopo il ponte, giusto?'
+  ],
+  pronunciation: ['Dov’è links into one word: do-VE. Angolo is stressed on the first syllable: AN-go-lo. Di fronte: di-FRON-te.', 'Scusi, sa dov’è la stazione? È lontano?'],
+  words: [
+    ['la strada', 'feminine', 'le strade', 'road, way', 'Mi sono perso: mi indica la strada?', 'I’m lost: can you show me the way?'],
+    ['vicino', 'adverb / adjective', 'vicini', 'near, nearby', 'C’è un supermercato qui vicino?', 'Is there a supermarket nearby?'],
+    ['lontano', 'adverb / adjective', 'lontani', 'far', 'Il porto è lontano da qui?', 'Is the port far from here?'],
+    ['l’angolo', 'masculine', 'gli angoli', 'corner', 'Il bar è all’angolo.', 'The bar is on the corner.'],
+    ['la piazza', 'feminine', 'le piazze', 'square', 'La chiesa è in piazza.', 'The church is in the square.'],
+    ['il bancomat', 'masculine', 'i bancomat', 'cash machine; debit card', 'Dov’è il bancomat più vicino?', 'Where is the nearest cash machine?']
+  ],
+  construction: 'Scusi, dov’è + il / la + place? C’è un / una + place + qui vicino? È lontano? Quanto ci vuole a piedi? Answers: È + vicino / lontano / di fronte a / accanto a / all’angolo. Ci vogliono + time.',
+  patterns: [['Scusi, c’è una farmacia qui vicino?', 'Excuse me, is there a pharmacy nearby?'], ['È a cinque minuti a piedi.', 'It’s five minutes’ walk.'], ['Quanto ci vuole a piedi?', 'How long does it take on foot?']],
+  verb: ['Sapere (to know information)', 'so, sai, sa, sappiamo, sapete, sanno · Scusi, sa dov’è…?'],
+  registers: [['Formal', 'Mi scusi, sa se c’è un bancomat qui vicino?', 'Excuse me, do you know if there’s a cash machine nearby?'], ['Informal', 'Sai dov’è la biblioteca?', 'Do you know where the library is?']],
+  dialogue: [
+    ['Turista', 'Scusi, sa dov’è il Duomo?', 'Excuse me, do you know where the cathedral is?'],
+    ['Passante', 'Sì, non è lontano. È a dieci minuti a piedi.', 'Yes, it isn’t far. It’s ten minutes’ walk.'],
+    ['Turista', 'E c’è una farmacia vicino al Duomo?', 'And is there a pharmacy near the cathedral?'],
+    ['Passante', 'Sì, proprio di fronte, accanto a un bar.', 'Yes, right opposite, next to a bar.'],
+    ['Turista', 'Quindi la farmacia è di fronte al Duomo, giusto?', 'So the pharmacy is opposite the cathedral, right?'],
+    ['Passante', 'Esatto. Buona giornata!', 'Exactly. Have a nice day!']
+  ],
+  reading: ['Come arrivare al nostro B&B: siamo in centro, a due passi da piazza Garibaldi. Dalla piazza, la nostra casa è nella prima strada a destra, di fronte a una gelateria. Il portone è verde. La stazione è un po’ lontana: ci vogliono venti minuti a piedi o cinque in taxi.', 'What is opposite the B&B, and how long does it take from the station on foot?', 'An ice-cream shop; twenty minutes.'],
+  listening: ['Il supermercato non è lontano: è all’angolo, accanto alla banca. Ci vogliono due minuti.', 'Listen. Where is the supermarket?', 'On the corner, next to the bank, two minutes away.'],
+  speaking: 'Stop a passer-by (role-play): ask if there is a cash machine nearby, how far it is, and check the answer.',
+  writing: ['Write a short message telling a guest where the nearest pharmacy and bus stop are from your home.', 'La farmacia è vicina: è all’angolo, di fronte al supermercato. La fermata dell’autobus è un po’ più lontana, a cinque minuti a piedi, in piazza Verdi.', 'Check: vicino / lontano, di fronte a + article, all’angolo, and time with a piedi.'],
+  corrections: [
+    ['Dove è una farmacia qui vicino?', 'C’è una farmacia qui vicino?', 'For “any” pharmacy, ask C’è una…? Use dov’è for a specific place.'],
+    ['È di fronte la chiesa.', 'È di fronte alla chiesa.', 'Di fronte needs a: di fronte alla chiesa.']
+  ],
+  questions: [
+    ['How far is the cathedral?', ['Five minutes on foot', 'Ten minutes on foot', 'Twenty minutes by bus'], 1, 'È a dieci minuti a piedi.'],
+    ['Where is the pharmacy?', ['Opposite the cathedral', 'Behind the station', 'In the square'], 0, 'Proprio di fronte.'],
+    ['What is next to the pharmacy?', ['A bank', 'A bar', 'A church'], 1, 'Accanto a un bar.'],
+    ['What colour is the B&B’s front door?', ['Green', 'Red', 'Blue'], 0, 'Il portone è verde.'],
+    ['Listen. What is next to the supermarket?', ['The bank', 'The pharmacy', 'The station'], 0, 'Accanto alla banca.', 'listen'],
+    ['Ask if there is a bank nearby.', ['C’è una banca qui vicino?', 'Dov’è banca vicino?', 'Ci sono banca vicino?'], 0, 'C’è una… qui vicino?'],
+    ['What does a due passi mean?', ['Very close', 'Two kilometres away', 'Up two floors'], 0, 'Literally “two steps”: very close.'],
+    ['Complete: Il bar è ___ angolo.', ['all’', 'nell’', 'dall’'], 0, 'All’angolo = on the corner.'],
+    ['Ask how long it takes on foot.', ['Quanto ci vuole a piedi?', 'Quanto costa a piedi?', 'Quando a piedi?'], 0, 'Volerci for time.'],
+    ['Formal: “Do you know where the station is?”', ['Sai dov’è la stazione?', 'Sa dov’è la stazione?', 'Sapete dov’è stazione?'], 1, 'Lei: sa.']
+  ]
+};
+
+expandedLessons[95] = {
+  level: 'A1', title: 'Personal information', focus: 'Give and spell personal details for forms and registrations.',
+  objectives: ['Give your name, address, date of birth, phone number and email.', 'Understand the fields on an Italian form.', 'Spell and read out numbers clearly.'],
+  explanation: [
+    'Nei moduli italiani trovi: nome, cognome, data e luogo di nascita, indirizzo (via, numero civico, CAP, città), telefono, email, cittadinanza e codice fiscale. Le date si scrivono giorno/mese/anno. Per l’email si dice chiocciola per @ e punto per il punto. I numeri di telefono si leggono spesso a gruppi: tre quattro sette, due due…',
+    'Italian forms ask for nome (first name), cognome (surname), data e luogo di nascita (date and place of birth, day/month/year), indirizzo (address: via + number, postcode CAP, city), cittadinanza (citizenship) and often the codice fiscale (tax code). Say emails with chiocciola (@), punto (.), trattino (-) and trattino basso (_). Read phone numbers in single digits or pairs.'
+  ],
+  pronunciation: ['Chiocciola has hard ch and soft cc: KYOT-cho-la. CAP is said as a word: kap. Codice fiscale: KO-di-che fi-SKA-le.', 'La mia email è anna punto ricci chiocciola mail punto it.'],
+  words: [
+    ['l’indirizzo', 'masculine', 'gli indirizzi', 'address', 'Qual è il suo indirizzo?', 'What is your address?'],
+    ['la data di nascita', 'feminine', 'le date di nascita', 'date of birth', 'La data di nascita è il 3 maggio 1995.', 'The date of birth is 3 May 1995.'],
+    ['il luogo', 'masculine', 'i luoghi', 'place', 'Luogo di nascita: Casablanca.', 'Place of birth: Casablanca.'],
+    ['la cittadinanza', 'feminine', 'le cittadinanze', 'citizenship', 'Ho la cittadinanza brasiliana.', 'I have Brazilian citizenship.'],
+    ['il modulo', 'masculine', 'i moduli', 'form', 'Compili questo modulo, per favore.', 'Fill in this form, please.'],
+    ['la firma', 'feminine', 'le firme', 'signature', 'Metta la firma qui in basso.', 'Put your signature here at the bottom.']
+  ],
+  construction: 'Qual è il suo / tuo + indirizzo / numero / email? Sono nato / nata a + city il + date. Abito in via + name + number. Il mio numero è… Email: name chiocciola domain punto it. Compilare un modulo, firmare.',
+  patterns: [['Sono nata a Lagos il 12 marzo 1998.', 'I was born in Lagos on 12 March 1998.'], ['Abito in via Roma 15, a Pisa.', 'I live at Via Roma 15, in Pisa.'], ['Mi può scrivere l’email qui?', 'Could you write the email here for me?']],
+  verb: ['Compilare · present', 'compilo, compili, compila, compiliamo, compilate, compilano'],
+  registers: [['Formal', 'Mi può dire la sua data di nascita?', 'Could you tell me your date of birth?'], ['Informal', 'Mi dai il tuo numero?', 'Will you give me your number?']],
+  dialogue: [
+    ['Segretaria', 'Buongiorno. Per l’iscrizione mi servono alcuni dati. Nome e cognome?', 'Good morning. For the enrolment I need some details. First name and surname?'],
+    ['Studente', 'Tariq Hamdan. Hamdan si scrive acca, a, emme, di, a, enne.', 'Tariq Hamdan. Hamdan is spelled H, A, M, D, A, N.'],
+    ['Segretaria', 'Data e luogo di nascita?', 'Date and place of birth?'],
+    ['Studente', 'Sono nato ad Amman il 7 ottobre 2001.', 'I was born in Amman on 7 October 2001.'],
+    ['Segretaria', 'Indirizzo e numero di telefono?', 'Address and phone number?'],
+    ['Studente', 'Via Mazzini 22, Firenze. Il numero è 347 228 9105.', 'Via Mazzini 22, Florence. The number is 347 228 9105.']
+  ],
+  reading: ['Modulo di iscrizione alla palestra. Nome: Lucia. Cognome: Moretti. Nata a: Bari. Data di nascita: 14/02/1990. Indirizzo: via Dante 8, 70121 Bari. Telefono: 333 456 7890. Email: lucia.moretti@posta.it. Corso scelto: pilates, martedì e giovedì. Firma: Lucia Moretti.', 'When was Lucia born, and which course did she choose?', '14 February 1990; pilates on Tuesdays and Thursdays.'],
+  listening: ['La mia email è marco trattino bianchi chiocciola libero punto it.', 'Listen. Write the email address.', 'marco-bianchi@libero.it'],
+  speaking: 'Role-play registering at a language school: give your name and spell your surname, your date and place of birth, your address and your phone number.',
+  writing: ['Fill in a short registration card for a library in sentence form.', 'Mi chiamo Ines Duarte. Sono nata a Porto il 30 giugno 1993. Ho la cittadinanza portoghese. Abito in via Garibaldi 4, a Genova. Il mio numero è 340 112 2334 e la mia email è ines.duarte@email.it.', 'Check: sono nato/a a + city il + date, abito in via…, and correct email words.'],
+  corrections: [
+    ['Sono nato in 7 ottobre.', 'Sono nato il 7 ottobre.', 'Dates take the article il.'],
+    ['Abito a via Mazzini.', 'Abito in via Mazzini.', 'Streets take in: in via, in piazza.']
+  ],
+  questions: [
+    ['Where was Tariq born?', ['Amman', 'Florence', 'Cairo'], 0, 'Sono nato ad Amman.'],
+    ['When was Tariq born?', ['7 October 2001', '17 October 2001', '7 August 2001'], 0, 'Il 7 ottobre 2001.'],
+    ['What is Tariq’s street?', ['Via Mazzini', 'Via Dante', 'Via Roma'], 0, 'Via Mazzini 22.'],
+    ['Which course did Lucia choose?', ['Yoga', 'Pilates', 'Swimming'], 1, 'Corso scelto: pilates.'],
+    ['Listen. Which symbol is between marco and bianchi?', ['A dot', 'A hyphen', 'An underscore'], 1, 'Trattino = hyphen.', 'listen'],
+    ['How do you say @ in Italian?', ['chiocciola', 'punto', 'trattino'], 0, '@ = chiocciola.'],
+    ['What is the CAP?', ['The postcode', 'The tax code', 'The phone prefix'], 0, 'CAP = codice di avviamento postale.'],
+    ['Complete: Sono nata ___ Roma.', ['a', 'in', 'di'], 0, 'Born in a city: a.'],
+    ['Ask formally for someone’s address.', ['Qual è il tuo indirizzo?', 'Qual è il suo indirizzo?', 'Dove è tuo indirizzo?'], 1, 'Formal: il suo.'],
+    ['Complete: Abito ___ piazza Cavour.', ['in', 'a', 'su'], 0, 'In piazza.']
+  ]
+};
+
+expandedLessons[111] = {
+  level: 'A1', title: 'Speed and manner', focus: 'Say how something is done with adverbs: piano, veloce, bene, male, -mente.',
+  objectives: ['Use common adverbs of manner: bene, male, piano, forte, veloce.', 'Form adverbs with -mente.', 'Ask someone to speak slowly or louder.'],
+  explanation: [
+    'Gli avverbi di modo dicono come si fa un’azione e non cambiano: parla bene, guida male, cammina piano. Molti si formano con il femminile dell’aggettivo + -mente (lenta → lentamente, attenta → attentamente). Gli aggettivi in -e aggiungono solo -mente (veloce → velocemente), quelli in -le e -re perdono la e (facile → facilmente, regolare → regolarmente).',
+    'Adverbs describe how an action is done and never change form. Make them from the feminine adjective + -mente: rapida → rapidamente. Adjectives in -e just add -mente (veloce → velocemente), but those ending in -le or -re drop the e (gentile → gentilmente, regolare → regolarmente). Some short adverbs are very common: bene, male, piano (slowly / quietly), forte (loudly / hard), veloce, presto, tardi. Compare: È un buon cuoco (adjective) / Cucina bene (adverb).'
+  ],
+  pronunciation: ['In -mente adverbs the stress falls on men: len-ta-MEN-te, fa-cil-MEN-te. Piano has two syllables: PYA-no.', 'Parli piano, per favore. Parla velocemente!'],
+  words: [
+    ['piano', 'adverb', '—', 'slowly; quietly', 'Può parlare più piano?', 'Could you speak more slowly?'],
+    ['forte', 'adverb', '—', 'loudly; hard', 'Parla più forte, non ti sento!', 'Speak louder, I can’t hear you!'],
+    ['veloce', 'adjective / adverb', 'veloci', 'fast', 'Il treno va veloce.', 'The train goes fast.'],
+    ['lentamente', 'adverb', '—', 'slowly', 'Leggo lentamente in italiano.', 'I read slowly in Italian.'],
+    ['attentamente', 'adverb', '—', 'carefully', 'Ascoltate attentamente.', 'Listen carefully.'],
+    ['purtroppo', 'adverb', '—', 'unfortunately', 'Purtroppo non posso venire.', 'Unfortunately I can’t come.']
+  ],
+  construction: 'Verb + adverb: Guida piano. Adjective (feminine) + -mente: tranquilla → tranquillamente. -le / -re adjectives drop -e: facilmente. Comparisons: più piano, più forte, più lentamente. Requests: Può parlare più piano?',
+  patterns: [['Scusi, può parlare più lentamente?', 'Excuse me, could you speak more slowly?'], ['Mia figlia nuota benissimo.', 'My daughter swims very well.'], ['Guida con attenzione: piove!', 'Drive carefully: it’s raining!']],
+  verb: ['Guidare · present', 'guido, guidi, guida, guidiamo, guidate, guidano'],
+  registers: [['Formal', 'Mi scusi, può ripetere più lentamente?', 'Excuse me, could you repeat more slowly?'], ['Informal', 'Parla più forte, c’è rumore!', 'Speak up, it’s noisy!']],
+  dialogue: [
+    ['Istruttore', 'Bene, partiamo. Guida piano, mi raccomando.', 'Right, let’s go. Drive slowly, please.'],
+    ['Allieva', 'Così va bene?', 'Is this all right?'],
+    ['Istruttore', 'Sì, ma gira il volante più lentamente.', 'Yes, but turn the wheel more slowly.'],
+    ['Allieva', 'Scusi, non sento bene. Può parlare più forte?', 'Sorry, I can’t hear well. Could you speak louder?'],
+    ['Istruttore', 'Ho detto: più lentamente! E guarda attentamente lo specchietto.', 'I said: more slowly! And look carefully in the mirror.'],
+    ['Allieva', 'Va bene. Purtroppo sono un po’ nervosa.', 'OK. Unfortunately I’m a bit nervous.']
+  ],
+  reading: ['Consigli per imparare una lingua: ascolta regolarmente la radio, anche solo dieci minuti al giorno. Leggi lentamente e ad alta voce. Non parlare velocemente all’inizio: è meglio parlare piano e chiaramente. Ripeti spesso le parole nuove e scrivi brevemente cosa hai fatto ogni giorno.', 'How often should you listen to the radio, and how should you speak at first?', 'Regularly, even just ten minutes a day; slowly and clearly.'],
+  listening: ['Il mio collega parla velocemente e non capisco niente. Per fortuna mi scrive sempre chiaramente le istruzioni.', 'Listen. What is the problem with the colleague, and what helps?', 'He speaks fast; luckily he always writes the instructions clearly.'],
+  speaking: 'Say how you do five things (cook, drive, sing, study, speak Italian) using different adverbs, and ask someone politely to speak more slowly.',
+  writing: ['Write a short message to a new colleague describing how your manager works, using four adverbs.', 'Il nostro capo parla velocemente ma spiega tutto chiaramente. Lavora tranquillamente e risponde sempre gentilmente alle email. Purtroppo arriva spesso tardi alle riunioni!', 'Check: -mente formed from the feminine (chiaramente), -le adjectives dropping e (gentilmente), and adverbs after the verb.'],
+  corrections: [
+    ['Parla italiano molto buono.', 'Parla italiano molto bene.', 'After a verb, use the adverb bene, not the adjective buono.'],
+    ['Guida lentomente.', 'Guida lentamente.', '-mente attaches to the feminine form: lenta → lentamente.']
+  ],
+  questions: [
+    ['How should the student drive?', ['Fast', 'Slowly', 'Loudly'], 1, 'Guida piano.'],
+    ['What does the student ask the instructor?', ['To speak louder', 'To stop the car', 'To drive'], 0, 'Può parlare più forte?'],
+    ['How does the student feel?', ['Tired', 'Nervous', 'Happy'], 1, 'Sono un po’ nervosa.'],
+    ['According to the tips, how should you read?', ['Quickly and silently', 'Slowly and aloud', 'Only at night'], 1, 'Leggi lentamente e ad alta voce.'],
+    ['Listen. How does the colleague write instructions?', ['Quickly', 'Clearly', 'Badly'], 1, 'Mi scrive sempre chiaramente le istruzioni.', 'listen'],
+    ['Adverb from facile:', ['facilemente', 'facilmente', 'facilamente'], 1, '-le adjectives drop e: facilmente.'],
+    ['Adverb from attento:', ['attentomente', 'attentamente', 'attentemente'], 1, 'Feminine attenta + -mente.'],
+    ['Complete: Marco canta molto ___. (well)', ['buono', 'bene', 'bello'], 1, 'Adverb: bene.'],
+    ['Ask politely for slower speech.', ['Può parlare più piano?', 'Parli più alto?', 'Può parlare più forte?'], 0, 'Più piano = more slowly.'],
+    ['What does purtroppo mean?', ['Fortunately', 'Unfortunately', 'Too much'], 1, 'Purtroppo = unfortunately.']
+  ]
+};
+
+expandedLessons[112] = {
+  level: 'A1', title: 'Distance and position', focus: 'Prepositions of place and saying how far things are.',
+  objectives: ['Describe position with sopra, sotto, dentro, fuori, davanti, dietro, tra.', 'Say how far something is in metres, kilometres or minutes.', 'Combine a, di, da, in, su with the article.'],
+  explanation: [
+    'Per la posizione si usano sopra, sotto, dentro, fuori, davanti a, dietro, accanto a, tra / fra. Molte preposizioni si uniscono all’articolo: a + il = al, di + la = della, da + i = dai, in + lo = nello, su + le = sulle. Per la distanza si dice: Il lago è a tre chilometri da qui. La scuola è a cento metri dalla stazione. È lontano dal centro?',
+    'Position words: sopra (on top of, above), sotto (under), dentro (inside), fuori (outside), davanti a (in front of), dietro (behind), accanto a (next to), tra / fra (between). Simple prepositions a, di, da, in, su join the article: sul tavolo, nella borsa, dalla finestra, agli amici. Distance: a + amount + da + place: a due chilometri dal mare, a cinque minuti dalla stazione.'
+  ],
+  pronunciation: ['Combined forms keep a double consonant: nella (NEL-la), sulla (SUL-la), dalla (DAL-la). Chilometri: ki-LO-me-tri.', 'Le chiavi sono sul tavolo, nella borsa o sotto il libro?'],
+  words: [
+    ['sopra', 'preposition / adverb', '—', 'on, above', 'Il gatto dorme sopra l’armadio.', 'The cat sleeps on top of the wardrobe.'],
+    ['sotto', 'preposition / adverb', '—', 'under, below', 'Le scarpe sono sotto il letto.', 'The shoes are under the bed.'],
+    ['dentro', 'preposition / adverb', '—', 'inside', 'Il portafoglio è dentro lo zaino.', 'The wallet is inside the backpack.'],
+    ['dietro', 'preposition / adverb', '—', 'behind', 'Il parcheggio è dietro la chiesa.', 'The car park is behind the church.'],
+    ['il chilometro', 'masculine', 'i chilometri', 'kilometre', 'L’aeroporto è a venti chilometri.', 'The airport is twenty kilometres away.'],
+    ['il metro', 'masculine', 'i metri', 'metre', 'La fermata è a cento metri.', 'The stop is a hundred metres away.']
+  ],
+  construction: 'Position: sopra / sotto / dentro / dietro + article + noun; davanti a / accanto a + article (davanti alla porta). Combined prepositions: al, allo, alla, ai, agli, alle (and nel, sul, dal, del…). Distance: È a + number + metri / chilometri / minuti + da + place.',
+  patterns: [['Il telecomando è sul divano.', 'The remote is on the sofa.'], ['La spiaggia è a due chilometri dall’albergo.', 'The beach is two kilometres from the hotel.'], ['Il bagno è tra la cucina e la camera.', 'The bathroom is between the kitchen and the bedroom.']],
+  verb: ['Trovare · present', 'trovo, trovi, trova, troviamo, trovate, trovano · Non trovo le chiavi!'],
+  registers: [['Formal', 'Scusi, il parcheggio è lontano dall’albergo?', 'Excuse me, is the car park far from the hotel?'], ['Informal', 'Dove hai messo il caricabatterie?', 'Where did you put the charger?']],
+  dialogue: [
+    ['Giada', 'Mamma, non trovo il telefono!', 'Mum, I can’t find my phone!'],
+    ['Mamma', 'Hai guardato sul tavolo della cucina?', 'Have you looked on the kitchen table?'],
+    ['Giada', 'Sì, e anche nella borsa e sotto il divano.', 'Yes, and in my bag and under the sofa too.'],
+    ['Mamma', 'E dentro la giacca? È lì, dietro la porta.', 'And inside your jacket? It’s there, behind the door.'],
+    ['Giada', 'Eccolo! Era nella tasca della giacca.', 'Here it is! It was in the jacket pocket.'],
+    ['Mamma', 'Brava. Adesso vai, l’autobus è a cinque minuti!', 'Well done. Now go, the bus is five minutes away!']
+  ],
+  reading: ['Il campeggio “Le Pinete” è a cinquecento metri dal mare e a tre chilometri dal paese. Le tende sono tra gli alberi, dietro il ristorante. Il supermercato è dentro il campeggio, accanto alla reception. Davanti all’ingresso c’è la fermata dell’autobus per la città, che è a venticinque chilometri.', 'How far is the campsite from the sea, and where is the supermarket?', '500 metres; inside the campsite, next to reception.'],
+  listening: ['Il parcheggio è dietro il museo, a duecento metri. L’ingresso è tra la biglietteria e il bar.', 'Listen. Where is the car park, and where is the entrance?', 'Behind the museum, 200 metres away; between the ticket office and the bar.'],
+  speaking: 'Describe the position of five things in your room and how far your home is from work, a station and a shop.',
+  writing: ['Write a message to a guest explaining where things are in your flat and how far it is from the station.', 'Le chiavi sono sotto il vaso, davanti alla porta. Gli asciugamani sono nell’armadio del bagno. La macchina del caffè è sul tavolo, accanto al frigo. La stazione è a dieci minuti a piedi.', 'Check: combined prepositions (sul, nell’, al), davanti a / accanto a with a, and distance with a + amount.'],
+  corrections: [
+    ['Il libro è su il tavolo.', 'Il libro è sul tavolo.', 'Su + il combine into sul.'],
+    ['La scuola è due chilometri da qui.', 'La scuola è a due chilometri da qui.', 'Distance needs a before the amount.']
+  ],
+  questions: [
+    ['Where had Giada already looked?', ['On the table, in her bag, under the sofa', 'In the car', 'In her room only'], 0, 'Sul tavolo, nella borsa, sotto il divano.'],
+    ['Where was the phone?', ['In the jacket pocket', 'Under the bed', 'On the sofa'], 0, 'Era nella tasca della giacca.'],
+    ['Where is the jacket?', ['Behind the door', 'On the chair', 'In the bag'], 0, 'Dietro la porta.'],
+    ['How far is the campsite from the village?', ['500 metres', '3 kilometres', '25 kilometres'], 1, 'A tre chilometri dal paese.'],
+    ['Listen. How far is the car park?', ['200 metres', '2 kilometres', '20 metres'], 0, 'A duecento metri.', 'listen'],
+    ['Complete: Le chiavi sono ___ borsa. (in + la)', ['nella', 'in la', 'nela'], 0, 'In + la = nella.'],
+    ['Complete: Il gatto è ___ tetto. (su + il)', ['sul', 'su il', 'sullo'], 0, 'Su + il = sul.'],
+    ['Complete: Abito ___ due passi dal centro.', ['a', 'in', 'da'], 0, 'Distance: a due passi.'],
+    ['Opposite of sopra:', ['sotto', 'dietro', 'fuori'], 0, 'Sopra / sotto.'],
+    ['Complete: La banca è davanti ___ posta.', ['alla', 'la', 'della'], 0, 'Davanti a + la = alla.']
+  ]
+};
