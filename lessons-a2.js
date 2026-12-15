@@ -2199,3 +2199,208 @@ expandedLessons[39] = {
     ['A formal closing:', ['Cordiali saluti', 'Baci', 'A dopo!'], 0, 'Cordiali saluti = kind regards.']
   ]
 };
+
+expandedLessons[40] = {
+  level: 'A2', title: 'Subjunctive intro', focus: 'Present subjunctive after penso che, credo che, spero che, è importante che.',
+  objectives: ['Recognise when che + opinion or wish needs the subjunctive.', 'Form the present subjunctive of regular verbs and of essere, avere, fare, andare.', 'Give opinions with penso che / credo che + subjunctive, or di + infinitive when the subject is the same.'],
+  explanation: [
+    'Dopo verbi di opinione, speranza, desiderio e dubbio (penso che, credo che, spero che, voglio che, mi sembra che, è importante che) si usa il congiuntivo presente: Penso che Marco sia stanco. Spero che tu stia meglio. Forme regolari: parlare → parli, prendere → prenda, partire → parta; per noi -iamo, per loro -ino / -ano. Irregolari: sia, abbia, faccia, vada, possa, debba, voglia, venga, stia. Se il soggetto è lo stesso, si usa di + infinito: Penso di partire domani.',
+    'Trigger + che + different subject → subjunctive: Credo che il negozio chiuda alle otto. Facts after so che, è vero che, sono sicuro che stay in the indicative. Singular forms are identical (che io / tu / lui parli), so add the subject when needed: Penso che tu abbia ragione. Same subject → di + infinitive: Spero di vederti presto (not Spero che io ti veda). At A2 you mainly need sia, abbia, faccia, vada, possa and regular -i / -a endings.'
+  ],
+  pronunciation: ['Sia: SEE-a, two syllables. Abbia: AB-bya, long bb. Faccia: FAC-cha.', 'Penso che sia una buona idea, ma spero che non costi troppo.'],
+  words: [
+    ['penso che', 'expression', '—', 'I think that', 'Penso che sia tardi.', 'I think it’s late.'],
+    ['credo che', 'expression', '—', 'I believe that', 'Credo che abbiano ragione.', 'I believe they are right.'],
+    ['spero che', 'expression', '—', 'I hope that', 'Spero che domani faccia bel tempo.', 'I hope the weather is good tomorrow.'],
+    ['è importante che', 'expression', '—', 'it’s important that', 'È importante che tu dorma bene.', 'It’s important that you sleep well.'],
+    ['mi sembra che', 'expression', '—', 'it seems to me that', 'Mi sembra che il prezzo sia giusto.', 'It seems to me the price is fair.'],
+    ['avere ragione', 'expression', '—', 'to be right', 'Penso che tu abbia ragione.', 'I think you’re right.']
+  ],
+  construction: 'Penso / Credo / Spero / Voglio / Mi sembra / È importante + che + different subject + subjunctive. Regular: -are → -i (parli), -ere / -ire → -a (prenda, parta); noi -iamo; loro -ino / -ano. Irregular: sia, abbia, faccia, vada, stia, possa. Same subject: penso / spero di + infinitive. Facts: so che / sono sicuro che + indicative.',
+  patterns: [['Credo che il museo apra alle nove.', 'I believe the museum opens at nine.'], ['Spero che vi divertiate!', 'I hope you have fun!'], ['Penso di cambiare lavoro.', 'I’m thinking of changing jobs.']],
+  verb: ['Essere and avere · congiuntivo presente', 'che io sia, tu sia, lui sia, noi siamo, voi siate, loro siano · che io abbia, tu abbia, lui abbia, noi abbiamo, voi abbiate, loro abbiano'],
+  registers: [['Formal', 'Credo che il direttore sia in riunione fino alle undici.', 'I believe the director is in a meeting until eleven.'], ['Informal', 'Spero che tu stia meglio, fammi sapere!', 'I hope you’re feeling better, let me know!']],
+  dialogue: [
+    ['Rosa', 'Secondo te, Marta viene alla cena?', 'Do you think Marta is coming to dinner?'],
+    ['Ivan', 'Penso che venga, ma credo che arrivi tardi: lavora fino alle otto.', 'I think she’s coming, but I believe she’ll arrive late: she works until eight.'],
+    ['Rosa', 'Allora è meglio che cominciamo alle nove.', 'Then it’s better that we start at nine.'],
+    ['Ivan', 'Sì. Spero che non piova, perché mangiamo in terrazza.', 'Yes. I hope it doesn’t rain, because we’re eating on the terrace.'],
+    ['Rosa', 'Mi sembra che le previsioni siano buone.', 'It seems to me that the forecast is good.'],
+    ['Ivan', 'Bene. Ah, è importante che tu porti il vino: io non ho tempo di comprarlo.', 'Good. Oh, it’s important that you bring the wine: I don’t have time to buy it.'],
+    ['Rosa', 'Tranquillo, penso di passare dall’enoteca domani.', 'Don’t worry, I’m planning to drop by the wine shop tomorrow.']
+  ],
+  reading: ['Cara Martina, ho saputo che cambi città! Penso che sia una scelta coraggiosa e credo che Torino ti piacerà moltissimo. È importante che tu trovi subito una casa vicino al lavoro, perché i trasporti la mattina sono pieni. Spero che i nuovi colleghi siano simpatici. Io penso di venirti a trovare a maggio. Un abbraccio forte, Giovanna.', 'What does Giovanna think about Martina’s choice, and when does she plan to visit?', 'She thinks it is a brave choice; in May.'],
+  listening: ['Non so se Luca abbia ricevuto il messaggio. Spero che lo legga prima della riunione.', 'Listen. What does the speaker hope?', 'That Luca reads the message before the meeting.'],
+  speaking: 'Give your opinion on three things (your city, a new law, a film) with penso che / credo che / mi sembra che + subjunctive, then say one hope for a friend.',
+  writing: ['Write a short message (50–70 words) to a friend who is starting a new job, with opinions and hopes.', 'Ciao Ahmed! Domani è il tuo primo giorno: in bocca al lupo! Penso che tu sia la persona giusta per quel lavoro. Credo che all’inizio sia un po’ difficile, ma è importante che tu faccia domande. Spero che i colleghi siano gentili e che il capo non sia troppo severo. Penso di chiamarti domani sera per sapere com’è andata!', 'Check: subjunctive after penso / credo / spero / è importante che with a different subject, and di + infinitive with the same subject.'],
+  corrections: [
+    ['Penso che Marco è stanco.', 'Penso che Marco sia stanco.', 'Penso che + different subject takes the subjunctive.'],
+    ['Spero che io trovo lavoro.', 'Spero di trovare lavoro.', 'Same subject: spero di + infinitive.']
+  ],
+  questions: [
+    ['Why will Marta arrive late?', ['She works until eight', 'Her train is late', 'She lives far away'], 0, 'Lavora fino alle otto.'],
+    ['Where will they eat?', ['On the terrace', 'At a restaurant', 'In the kitchen'], 0, 'Mangiamo in terrazza.'],
+    ['What must Rosa bring?', ['The wine', 'The dessert', 'Chairs'], 0, 'È importante che tu porti il vino.'],
+    ['Where is Martina moving to?', ['Turin', 'Milan', 'Rome'], 0, 'Credo che Torino ti piacerà moltissimo.'],
+    ['Why should Martina live near work?', ['Morning transport is crowded', 'Rents are cheaper', 'It’s safer'], 0, 'I trasporti la mattina sono pieni.'],
+    ['Listen. When should Luca read the message?', ['Before the meeting', 'Tonight', 'Tomorrow'], 0, 'Spero che lo legga prima della riunione.', 'listen'],
+    ['Complete: Credo che lui ___ ragione. (avere)', ['abbia', 'ha avuto', 'avrebbe'], 0, 'Credo che + subjunctive: abbia.'],
+    ['Complete: Spero che voi ___ bene. (stare)', ['stiate', 'state', 'stavate'], 0, 'Subjunctive voi: stiate.'],
+    ['Which sentence needs the indicative?', ['So che è tardi.', 'Penso che sia tardi.', 'Spero che non sia tardi.'], 0, 'So che states a fact: indicative.'],
+    ['Same subject: “I hope to see you soon.”', ['Spero di vederti presto.', 'Spero che io ti veda presto.', 'Spero che ti vedo presto.'], 0, 'Same subject → di + infinitive.']
+  ]
+};
+
+expandedLessons[41] = {
+  level: 'A2', title: 'Past perfect', focus: 'Trapassato prossimo: an action before another past action.',
+  objectives: ['Form the trapassato prossimo with avevo / ero + participle.', 'Order two past events with già, prima, quando, perché.', 'Tell a story where something had already happened.'],
+  explanation: [
+    'Il trapassato prossimo indica un’azione passata avvenuta prima di un’altra azione passata: Quando sono arrivato alla stazione, il treno era già partito. Si forma con l’imperfetto di avere o essere + participio: avevo mangiato, eri uscita, eravamo arrivati. Con essere il participio concorda. Spesso compare con già, prima, perché, dato che e mai.',
+    'Use the trapassato for the earlier of two past events: Non avevo mai visto il mare prima di quel viaggio. Auxiliary choice is the same as in the passato prossimo: avere (avevo finito) or essere (ero andata), with agreement after essere. Typical frames: Quando + passato prossimo, + trapassato (Quando sono arrivata, la lezione era già cominciata); perché + trapassato to explain the cause (Ero stanco perché avevo lavorato tutta la notte).'
+  ],
+  pronunciation: ['Avevo and ero are unstressed helpers: a-VE-vo fi-NI-to, E-ro u-SCI-to. Già: JA, one syllable.', 'Quando sono arrivata, il film era già cominciato.'],
+  words: [
+    ['già', 'adverb', '—', 'already', 'Avevo già mangiato.', 'I had already eaten.'],
+    ['prima', 'adverb', '—', 'before, earlier', 'Non ero mai stato a Roma prima.', 'I had never been to Rome before.'],
+    ['dimenticare', 'verb', '—', 'to forget', 'Avevo dimenticato le chiavi in ufficio.', 'I had forgotten my keys at the office.'],
+    ['chiudere', 'verb', '—', 'to close', 'Il negozio aveva già chiuso.', 'The shop had already closed.'],
+    ['finire', 'verb', '—', 'to finish', 'Quando mi hai chiamato, avevo appena finito.', 'When you called me, I had just finished.'],
+    ['appena', 'adverb', '—', 'just (with past tenses)', 'Erano appena usciti.', 'They had just gone out.']
+  ],
+  construction: 'Imperfetto of avere / essere + participle: avevo letto, ero partito/a. Two past events: Quando + passato prossimo, trapassato (+ già). Cause: perché + trapassato. Never before: Non avevo mai + participle + prima. Just: avevo appena + participle.',
+  patterns: [['Quando sono arrivato, il treno era già partito.', 'When I arrived, the train had already left.'], ['Ero stanchissima perché avevo dormito poco.', 'I was exhausted because I had slept little.'], ['Non avevo mai mangiato il pesce crudo prima.', 'I had never eaten raw fish before.']],
+  verb: ['Partire and finire · trapassato prossimo', 'ero partito/a, eri partito/a, era partito/a, eravamo partiti/e… · avevo finito, avevi finito, aveva finito, avevamo finito…'],
+  registers: [['Formal', 'Quando ho ricevuto la Sua mail, avevo già spedito il pacco.', 'When I received your email, I had already sent the parcel.'], ['Informal', 'Scusa, non ti avevo visto!', 'Sorry, I hadn’t seen you!']],
+  dialogue: [
+    ['Valentina', 'Com’è andato il concerto ieri sera?', 'How did the concert go last night?'],
+    ['Hugo', 'Un disastro! Quando siamo arrivati, aveva già cominciato.', 'A disaster! When we arrived, it had already started.'],
+    ['Valentina', 'Perché siete arrivati tardi?', 'Why did you arrive late?'],
+    ['Hugo', 'Perché avevo dimenticato i biglietti a casa e sono dovuto tornare.', 'Because I’d forgotten the tickets at home and had to go back.'],
+    ['Valentina', 'Oh no! E poi?', 'Oh no! And then?'],
+    ['Hugo', 'Poi abbiamo scoperto che Sara aveva già mandato i biglietti sul telefono!', 'Then we found out that Sara had already sent the tickets to our phones!'],
+    ['Valentina', 'Ah ah! La prossima volta controlla la mail prima di uscire.', 'Ha ha! Next time check your email before you go out.']
+  ],
+  reading: ['Quando Amir è arrivato in Italia nel 2019, non aveva mai studiato l’italiano. Aveva lavorato per cinque anni in un ristorante a Il Cairo e aveva imparato un po’ di inglese con i turisti. I primi mesi sono stati difficili, ma un vicino gli aveva consigliato una scuola serale. Dopo un anno parlava già bene e aveva trovato lavoro come cuoco in una trattoria di Bari.', 'What had Amir done in Cairo, and who had advised him to go to the evening school?', 'He had worked for five years in a restaurant; a neighbour.'],
+  listening: ['Sono andata al supermercato alle nove, ma aveva già chiuso. Così ho cenato con pane e formaggio.', 'Listen. Why couldn’t she do her shopping?', 'The supermarket had already closed.'],
+  speaking: 'Tell about a day when something went wrong because you had forgotten, missed or not done something earlier.',
+  writing: ['Write 60–80 words about your first day in a new place, using at least three trapassato verbs.', 'Il mio primo giorno a Milano è stato strano. Non ero mai stato in una città così grande. Avevo prenotato una stanza vicino alla stazione, ma quando sono arrivato ho scoperto che il proprietario aveva dato la stanza a un altro. Per fortuna un amico mi aveva lasciato il numero di un ostello. Quella sera ero stanchissimo perché avevo viaggiato per dodici ore.', 'Check: trapassato for earlier events, passato prossimo for the main events, and agreement with essere.'],
+  corrections: [
+    ['Quando sono arrivato, il film è già cominciato.', 'Quando sono arrivato, il film era già cominciato.', 'The earlier action takes the trapassato.'],
+    ['Avevo andato a Parigi prima.', 'Ero andato a Parigi prima.', 'Andare takes essere also in the trapassato.']
+  ],
+  questions: [
+    ['What had happened when Hugo arrived at the concert?', ['It had already started', 'It had been cancelled', 'It had finished'], 0, 'Aveva già cominciato.'],
+    ['Why did Hugo go back home?', ['He had forgotten the tickets', 'He had forgotten his wallet', 'He felt ill'], 0, 'Avevo dimenticato i biglietti a casa.'],
+    ['Who had sent the tickets to their phones?', ['Sara', 'Valentina', 'The theatre'], 0, 'Sara aveva già mandato i biglietti sul telefono!'],
+    ['When did Amir arrive in Italy?', ['In 2019', 'In 2015', 'In 2021'], 0, 'Nel 2019.'],
+    ['Where does Amir work now?', ['In a trattoria in Bari', 'In a hotel in Milan', 'In a school'], 0, 'Come cuoco in una trattoria di Bari.'],
+    ['Listen. What did she have for dinner?', ['Bread and cheese', 'Pasta', 'Nothing'], 0, 'Ho cenato con pane e formaggio.', 'listen'],
+    ['Trapassato of uscire, lei:', ['era uscita', 'aveva uscito', 'è uscita'], 0, 'Essere + agreeing participle.'],
+    ['Complete: Non ___ mai visto la neve prima. (io)', ['avevo', 'ero', 'ho avuto'], 0, 'Vedere takes avere: avevo visto.'],
+    ['Which action happened first? “Quando ho chiamato, Luca era già uscito.”', ['Luca went out', 'I called', 'At the same time'], 0, 'The trapassato marks the earlier action.'],
+    ['Complete: Ero stanco perché ___ tutto il giorno. (lavorare)', ['avevo lavorato', 'ho lavorato', 'lavoravo stato'], 0, 'Cause before the state: trapassato.']
+  ]
+};
+
+expandedLessons[96] = {
+  level: 'A2', title: 'Ci for places', focus: 'Ci = there (a / in + place), and ci in fixed expressions (ci vuole, ci metto, ci penso).',
+  objectives: ['Replace a / in / da + place with ci.', 'Place ci correctly with modal verbs and the passato prossimo.', 'Use common expressions: ci vuole / ci vogliono, metterci, pensarci.'],
+  explanation: [
+    'Ci sostituisce un luogo introdotto da a, in, da, su: Vai in palestra? Sì, ci vado ogni lunedì. Sei mai stato a Napoli? Sì, ci sono stato due volte. Ci va prima del verbo coniugato o si attacca all’infinito: Ci devo tornare / Devo tornarci. Si usa anche in espressioni frequenti: ci vuole un’ora (it takes an hour), ci vogliono due ore, ci metto venti minuti (it takes me twenty minutes), ci penso io (I’ll take care of it).',
+    'Ci = “there”, replacing a place already mentioned: Abiti a Torino? Sì, ci abito da tre anni. With essere in the passato prossimo: ci sono andato/a. With modals: ci posso andare = posso andarci. Expressions: volerci (ci vuole + singular, ci vogliono + plural — impersonal time / things needed), metterci (personal: ci metto, ci metti…), pensarci (to think about it / deal with it), crederci (to believe in it).'
+  ],
+  pronunciation: ['Ci sounds like “chee”. Ci vogliono: chi-VOL-lyo-no. Andarci: an-DAR-chi.', 'Quanto ci vuole per arrivare a Siena? Ci vuole un’ora in macchina.'],
+  words: [
+    ['andarci', 'verb + ci', '—', 'to go there', 'Domani non posso andarci.', 'I can’t go there tomorrow.'],
+    ['tornarci', 'verb + ci', '—', 'to go back there', 'Ci torno volentieri.', 'I’d happily go back there.'],
+    ['volerci', 'verb + ci', '—', 'to take (time), to be needed', 'Ci vogliono tre uova.', 'It takes three eggs.'],
+    ['metterci', 'verb + ci', '—', 'to take (someone time)', 'Ci metto mezz’ora per arrivare.', 'It takes me half an hour to get there.'],
+    ['pensarci', 'verb + ci', '—', 'to think about it; to see to it', 'Non ti preoccupare, ci penso io.', 'Don’t worry, I’ll see to it.'],
+    ['la palestra', 'feminine', 'le palestre', 'gym', 'Vai in palestra oggi? No, ci vado domani.', 'Are you going to the gym today? No, I’m going tomorrow.']
+  ],
+  construction: 'Ci + conjugated verb (ci vado); infinitive + ci (andarci); ci + essere + participle (ci sono stato/a). Volerci: ci vuole + singular / ci vogliono + plural. Metterci: ci metto / ci metti / ci mette + time. Negative: non ci vado.',
+  patterns: [['Sei mai stata in Puglia? No, non ci sono mai stata.', 'Have you ever been to Puglia? No, I’ve never been there.'], ['Quanto ci metti per andare al lavoro?', 'How long does it take you to get to work?'], ['Per fare il tiramisù ci vogliono i savoiardi.', 'To make tiramisu you need ladyfingers.']],
+  verb: ['Andarci · present and passato prossimo', 'ci vado, ci vai, ci va, ci andiamo, ci andate, ci vanno · ci sono andato/a…'],
+  registers: [['Formal', 'Quanto ci vuole per avere il permesso? Ci vogliono circa due mesi.', 'How long does it take to get the permit? It takes about two months.'], ['Informal', 'Al mercato? Ci vado io, tu resta a casa.', 'To the market? I’ll go, you stay at home.']],
+  dialogue: [
+    ['Zoe', 'Sei mai stato a Matera?', 'Have you ever been to Matera?'],
+    ['Pietro', 'Sì, ci sono stato l’anno scorso con i miei. È bellissima!', 'Yes, I went there last year with my parents. It’s beautiful!'],
+    ['Zoe', 'Ci vorrei andare a giugno. Quanto ci vuole da Bari?', 'I’d like to go there in June. How long does it take from Bari?'],
+    ['Pietro', 'In autobus ci vuole circa un’ora e mezza. In macchina ci metti un’ora.', 'By bus it takes about an hour and a half. By car it takes you an hour.'],
+    ['Zoe', 'E per vedere i Sassi quanti giorni ci vogliono?', 'And how many days do you need to see the Sassi?'],
+    ['Pietro', 'Ci vogliono almeno due giorni. Io ci tornerei subito!', 'You need at least two days. I’d go back there right away!'],
+    ['Zoe', 'Allora vieni con me! Per l’hotel ci penso io.', 'Then come with me! I’ll take care of the hotel.']
+  ],
+  reading: ['Il lago di Braies è uno dei luoghi più fotografati delle Dolomiti. In estate ci vanno migliaia di turisti, quindi è meglio arrivarci presto la mattina. Dalla stazione di Villabassa ci vogliono venti minuti in autobus. Il giro completo del lago è facile: ci si mette circa un’ora a piedi. D’inverno il lago è ghiacciato e ci si può camminare sopra, ma solo quando è sicuro.', 'Why is it better to get there early, and how long does the walk around the lake take?', 'Thousands of tourists go there in summer; about an hour on foot.'],
+  listening: ['In ufficio ci vado in bici: ci metto un quarto d’ora. In macchina, con il traffico, ci vorrebbe il doppio.', 'Listen. How does the speaker get to the office and how long does it take?', 'By bike, a quarter of an hour; by car it would take twice as long.'],
+  speaking: 'Talk about three places you go regularly (how often, how long it takes you) and one place you have been to and would like to go back to.',
+  writing: ['Answer a friend’s questions about your town in a short message, using ci at least four times.', 'Ciao Lisa! Il museo? Sì, ci sono andata domenica: è gratis la prima domenica del mese. Per arrivarci dalla stazione ci vogliono dieci minuti a piedi. Il castello invece è fuori città: in autobus ci metti mezz’ora. Io ci torno a maggio con mia sorella: vieni anche tu? Per i biglietti ci penso io!', 'Check: ci for places, ci vuole / ci vogliono vs ci metto, and ci + essere + agreeing participle.'],
+  corrections: [
+    ['A Roma? Sì, sono stato là ci.', 'A Roma? Sì, ci sono stato.', 'Ci goes before the auxiliary.'],
+    ['Ci vuole due ore per arrivare.', 'Ci vogliono due ore per arrivare.', 'With a plural (due ore), use ci vogliono.']
+  ],
+  questions: [
+    ['When did Pietro go to Matera?', ['Last year', 'Last month', 'Never'], 0, 'Ci sono stato l’anno scorso.'],
+    ['How long does it take from Bari by bus?', ['About 1.5 hours', 'About 30 minutes', 'About 3 hours'], 0, 'In autobus ci vuole circa un’ora e mezza.'],
+    ['How many days do you need for the Sassi?', ['At least two', 'One', 'A week'], 0, 'Ci vogliono almeno due giorni.'],
+    ['Who will take care of the hotel?', ['Zoe', 'Pietro', 'His parents'], 0, 'Per l’hotel ci penso io.'],
+    ['How long is the bus ride from Villabassa to the lake?', ['Twenty minutes', 'An hour', 'Ten minutes'], 0, 'Ci vogliono venti minuti in autobus.'],
+    ['Listen. How would the car journey compare?', ['It would take twice as long', 'It would be faster', 'The same'], 0, 'Ci vorrebbe il doppio.', 'listen'],
+    ['Replace the place: Vado in banca → ___ vado.', ['Ci', 'Ne', 'La'], 0, 'Ci replaces in + place.'],
+    ['Complete: Quanto ci ___ tu per arrivare a scuola? (metterci)', ['metti', 'vuole', 'metto'], 0, 'Metterci is personal: tu ci metti.'],
+    ['Complete: Per questa torta ci ___ quattro uova.', ['vogliono', 'vuole', 'metto'], 0, 'Plural noun: ci vogliono.'],
+    ['Which means “I’ll see to it”?', ['Ci penso io.', 'Ci credo io.', 'Ci sono io.'], 0, 'Pensarci = take care of it.']
+  ]
+};
+
+expandedLessons[97] = {
+  level: 'A2', title: 'Ne for quantities', focus: 'Ne for “of it / of them” with numbers and quantities, and ne in the passato prossimo.',
+  objectives: ['Use ne to replace a noun after a number or quantity word.', 'Make the participle agree after ne in the passato prossimo.', 'Use ne in fixed expressions (non ne posso più, che ne pensi?).'],
+  explanation: [
+    'Ne sostituisce un nome quando parliamo di una quantità: Quanti fratelli hai? Ne ho due. Vuoi delle mele? Sì, ne prendo un chilo. Con nessuno o niente: Non ne ho nessuno. Ne va prima del verbo, ma si attacca all’infinito: Ne voglio comprare tre / Voglio comprarne tre. Al passato prossimo il participio concorda con la quantità: Quante pizze hai mangiato? Ne ho mangiate due.',
+    'Ne = “of it / of them / some / any”. You must keep the number or quantity word: Ne ho tre, Ne voglio un po’, Non ne ho. Compare: Li compro (I’m buying them — all of them) vs Ne compro due (I’m buying two of them). In the passato prossimo the participle agrees with the noun ne replaces: Ne ho letti tre (libri), Ne ho bevute due (birre). Fixed expressions: Che ne pensi? (What do you think about it?), Non ne posso più (I can’t take it any more), Me ne vado (I’m leaving).'
+  ],
+  pronunciation: ['Ne: NE, with an open e. Comprarne: kom-PRAR-ne. Non ne posso più: non-ne-POS-so-PYU.', 'Quanti caffè bevi al giorno? Ne bevo tre, a volte quattro.'],
+  words: [
+    ['un etto', 'masculine', 'gli etti', '100 grams', 'Ne vorrei due etti.', 'I’d like 200 grams of it.'],
+    ['un paio', 'masculine', 'le paia', 'a couple, a pair', 'Ne ho un paio a casa.', 'I’ve got a couple at home.'],
+    ['un sacco', 'expression', '—', 'loads, a lot', 'Di amici? Ne ha un sacco.', 'Friends? He has loads.'],
+    ['la fetta', 'feminine', 'le fette', 'slice', 'Ne vuoi un’altra fetta?', 'Do you want another slice of it?'],
+    ['avanzare', 'verb (essere)', '—', 'to be left over', 'Di pizza ne è avanzata poca.', 'There’s a little pizza left over.'],
+    ['bastare', 'verb (essere)', '—', 'to be enough', 'Ne basta un cucchiaino.', 'One teaspoon of it is enough.']
+  ],
+  construction: 'Ne + verb + quantity: ne ho due / ne compro un chilo / non ne ho. Infinitive: voglio comprarne tre. Passato prossimo: ne ho comprati / comprate + quantity (agreement). Questions: Quanti / Quante… ? → Ne + verb + number. Expressions: Che ne pensi? Non ne posso più.',
+  patterns: [['Quante lingue parli? Ne parlo tre.', 'How many languages do you speak? I speak three.'], ['Vuoi del formaggio? No, grazie, ne ho già mangiato troppo.', 'Do you want some cheese? No thanks, I’ve already eaten too much.'], ['Che ne pensi del nuovo direttore?', 'What do you think of the new director?']],
+  verb: ['Avere · with ne', 'ne ho, ne hai, ne ha, ne abbiamo, ne avete, ne hanno · non ne ho più'],
+  registers: [['Formal', 'Quante copie Le servono? Ne servono dieci.', 'How many copies do you need? Ten are needed.'], ['Informal', 'Quanti biscotti hai mangiato? Ne ho mangiati solo due, giuro!', 'How many biscuits did you eat? I only ate two, I swear!']],
+  dialogue: [
+    ['Salumiere', 'Buongiorno, desidera?', 'Good morning, what would you like?'],
+    ['Cliente', 'Vorrei del prosciutto crudo.', 'I’d like some cured ham.'],
+    ['Salumiere', 'Quanto ne vuole?', 'How much of it would you like?'],
+    ['Cliente', 'Ne prendo due etti. E ha ancora le olive di ieri?', 'I’ll take 200 grams. And do you still have yesterday’s olives?'],
+    ['Salumiere', 'Mi dispiace, non ne ho più. Ho venduto le ultime stamattina.', 'Sorry, I haven’t got any left. I sold the last ones this morning.'],
+    ['Cliente', 'Peccato! Allora mi dia del parmigiano. Ne basta un pezzo piccolo.', 'Pity! Then give me some Parmesan. A small piece is enough.'],
+    ['Salumiere', 'Ecco qua. Altro?', 'Here you are. Anything else?'],
+    ['Cliente', 'No, grazie. Quanto le devo?', 'No, thanks. How much do I owe you?']
+  ],
+  reading: ['Indagine sul caffè in ufficio. Abbiamo chiesto ai dipendenti quanti caffè bevono al lavoro. Il 45% ne beve due al giorno, il 30% ne beve tre o più e il 25% non ne beve nessuno. Chi ne beve di più? I colleghi dell’amministrazione: alcuni ne prendono anche cinque! Le macchinette, però, sono solo due: secondo molti ne servirebbero almeno quattro.', 'What percentage drinks no coffee at work, and how many machines do many people think are needed?', '25%; at least four.'],
+  listening: ['Ho comprato sei uova, ma ne ho rotte due tornando a casa. Me ne servono altre due per la torta.', 'Listen. How many eggs broke, and how many more does she need?', 'Two broke; she needs two more.'],
+  speaking: 'Answer with ne: How many siblings / pets / languages / coffees a day do you have or drink? How many books have you read this year?',
+  writing: ['Write a short shopping conversation at a market stall, using ne at least four times.', '— Buongiorno! Vorrei dei pomodori. — Quanti ne vuole? — Ne prendo un chilo. Le pesche sono buone? — Buonissime, ne ho vendute tante oggi. — Allora ne prendo sei. E le fragole? — Mi dispiace, non ne ho più. — Va bene, grazie. Quanto le devo?', 'Check: ne + quantity, non ne ho più, and agreement after ne in the passato prossimo (ne ho vendute).'],
+  corrections: [
+    ['Quanti figli hai? Ho due.', 'Quanti figli hai? Ne ho due.', 'With a number and no noun, Italian needs ne.'],
+    ['Delle birre? Ne ho bevuto tre.', 'Delle birre? Ne ho bevute tre.', 'After ne, the participle agrees with the noun replaced (birre → bevute).']
+  ],
+  questions: [
+    ['How much ham does the customer take?', ['200 grams', '100 grams', 'Half a kilo'], 0, 'Ne prendo due etti.'],
+    ['Why can’t she buy olives?', ['There are none left', 'They are too expensive', 'They are not fresh'], 0, 'Non ne ho più.'],
+    ['How much Parmesan does she want?', ['A small piece', 'Half a kilo', 'Grated cheese'], 0, 'Ne basta un pezzo piccolo.'],
+    ['What percentage of employees drink two coffees a day?', ['45%', '30%', '25%'], 0, 'Il 45% ne beve due al giorno.'],
+    ['Which department drinks the most coffee?', ['Administration', 'Sales', 'IT'], 0, 'I colleghi dell’amministrazione.'],
+    ['Listen. What does she need the eggs for?', ['A cake', 'An omelette', 'Pasta'], 0, 'Me ne servono altre due per la torta.', 'listen'],
+    ['Complete: Hai sigarette? No, non ___ ho.', ['ne', 'le', 'ci'], 0, 'Non ne ho = I don’t have any.'],
+    ['Complete: Quante lettere hai scritto? Ne ho ___ cinque.', ['scritte', 'scritto', 'scritti'], 0, 'Lettere is feminine plural: scritte.'],
+    ['Same meaning as “Ne voglio comprare due”:', ['Voglio comprarne due.', 'Voglio ne comprare due.', 'Voglio comprare due ne.'], 0, 'Ne can attach to the infinitive.'],
+    ['What does Che ne pensi? mean?', ['What do you think about it?', 'How many do you want?', 'Where are you going?'], 0, 'Fixed expression with ne.']
+  ]
+};
