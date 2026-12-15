@@ -972,3 +972,207 @@ addedLessons.push({
     ['Informal: “Don’t throw the batteries away!”', ['Non buttare le pile!', 'Non butti le pile!', 'Non buttate pile tu!'], 0, 'Negative tu imperative: non + infinitive.']
   ]
 });
+
+addedLessons.push({
+  id: 159, level: 'A2', title: 'Get a document at the town hall', emoji: '🏛️',
+  objectives: ['Ask which office handles a document and what you need to bring.', 'Understand opening hours, appointments and requirements.', 'Use bisogna, serve / servono and è necessario.'],
+  explanation: [
+    'Per i documenti (residenza, carta d’identità, certificati) si va in Comune, spesso all’Ufficio Anagrafe. Molti uffici ricevono solo su appuntamento, che si prende online o per telefono. Per chiedere cosa portare: Che documenti servono? Si risponde con Serve il passaporto, Servono due foto, È necessario portare il contratto d’affitto. La marca da bollo è una tassa che si compra in tabaccheria.',
+    'Town-hall services are run by il Comune; residence and ID cards are handled by l’Ufficio Anagrafe. Many offices work su appuntamento (by appointment). Requirements: serve + singular, servono + plural, è necessario + infinitive, bisogna + infinitive. A marca da bollo is a revenue stamp bought at a tabaccheria and attached to some applications.'
+  ],
+  pronunciation: ['Anagrafe is stressed on the first a after n: a-NA-gra-fe. Residenza: re-si-DEN-tsa. Marca da bollo: MAR-ka da BOL-lo.', 'Scusi, per la carta d’identità serve l’appuntamento?'],
+  words: [
+    ['il Comune', 'masculine', 'i Comuni', 'town hall, municipality', 'Il Comune è aperto la mattina.', 'The town hall is open in the morning.'],
+    ['l’anagrafe', 'feminine', 'le anagrafi', 'registry office', 'All’anagrafe c’è sempre la fila.', 'There’s always a queue at the registry office.'],
+    ['la residenza', 'feminine', 'le residenze', 'official residence', 'Ho chiesto la residenza a Bologna.', 'I applied for residence in Bologna.'],
+    ['la carta d’identità', 'feminine', 'le carte d’identità', 'identity card', 'La carta d’identità elettronica arriva per posta.', 'The electronic ID card arrives by post.'],
+    ['la marca da bollo', 'feminine', 'le marche da bollo', 'revenue stamp', 'Serve una marca da bollo da 16 euro.', 'You need a 16-euro revenue stamp.'],
+    ['lo sportello', 'masculine', 'gli sportelli', 'service counter', 'Vada allo sportello 4.', 'Go to counter 4.']
+  ],
+  construction: 'Which office: A quale ufficio devo andare per + noun? Requirements: Serve + singular / Servono + plural / È necessario + infinitive / Bisogna + infinitive. Appointment: Si riceve solo su appuntamento; Si prenota online. Timing: Quanto tempo ci vuole?',
+  patterns: [['Per la residenza servono il passaporto e il contratto d’affitto.', 'For residence you need your passport and rental contract.'], ['È necessario prenotare online.', 'You need to book online.'], ['Quanto tempo ci vuole per avere la carta?', 'How long does it take to get the card?']],
+  verb: ['Servire (to be needed) · present', 'serve (singular), servono (plural) · mi serve, ti servono…'],
+  registers: [['Formal', 'Buongiorno, vorrei sapere quali documenti servono per la residenza.', 'Good morning, I’d like to know which documents are needed for residence.'], ['Informal', 'Sai se in Comune bisogna prendere appuntamento?', 'Do you know if you need an appointment at the town hall?']],
+  dialogue: [
+    ['Cittadino', 'Buongiorno, vorrei fare la carta d’identità. È questo l’ufficio giusto?', 'Good morning, I’d like to get an identity card. Is this the right office?'],
+    ['Impiegata', 'Sì, è l’Anagrafe. Ha l’appuntamento?', 'Yes, this is the registry office. Do you have an appointment?'],
+    ['Cittadino', 'No, non sapevo che serviva.', 'No, I didn’t know I needed one.'],
+    ['Impiegata', 'Per la carta d’identità bisogna prenotare online, sul sito del Comune.', 'For an ID card you need to book online, on the town hall website.'],
+    ['Cittadino', 'D’accordo. E che cosa devo portare?', 'All right. And what do I need to bring?'],
+    ['Impiegata', 'Servono una foto recente, il vecchio documento e il codice fiscale. Si paga con il bancomat.', 'You need a recent photo, your old document and your tax code. You pay by card.'],
+    ['Cittadino', 'Perfetto, prenoto subito. Grazie.', 'Perfect, I’ll book right away. Thank you.']
+  ],
+  reading: ['Comune di Parma – Cambio di residenza. Chi si trasferisce a Parma deve comunicarlo entro 20 giorni. La domanda si presenta online o allo sportello, su appuntamento. Servono: un documento d’identità, il codice fiscale e il contratto d’affitto o di acquisto della casa. Dopo la domanda, un vigile urbano viene a controllare l’indirizzo. La residenza è confermata entro 45 giorni.', 'Within how many days must you report the move, and who checks the address?', 'Within 20 days; a local police officer (vigile urbano).'],
+  listening: ['Per il certificato di nascita non serve l’appuntamento. Venga allo sportello 3 dal lunedì al venerdì, dalle nove alle dodici.', 'Listen. Do you need an appointment for a birth certificate? When can you go?', 'No; Monday to Friday, 9 to 12, at counter 3.'],
+  speaking: 'At the town hall (role-play): ask which office handles residence, what documents you need, whether an appointment is required and how long it takes.',
+  writing: ['Write an email to the town hall asking for information about changing your residence.', 'Gentile Ufficio Anagrafe, mi sono trasferita a Parma il mese scorso e vorrei chiedere il cambio di residenza. Quali documenti servono? È necessario prendere un appuntamento? Grazie per l’attenzione. Cordiali saluti, Lena Fischer.', 'Check: formal opening, the situation (mi sono trasferita…), two clear questions with servono / è necessario, and a formal closing.'],
+  corrections: [
+    ['Serve due foto.', 'Servono due foto.', 'Plural items take servono.'],
+    ['È necessario di prenotare.', 'È necessario prenotare.', 'È necessario takes the infinitive directly.']
+  ],
+  questions: [
+    ['What document does the citizen want?', ['An identity card', 'A passport', 'A driving licence'], 0, 'Vorrei fare la carta d’identità.'],
+    ['How do you book for an ID card?', ['Online on the town hall website', 'By phone only', 'At the counter'], 0, 'Bisogna prenotare online, sul sito del Comune.'],
+    ['Which of these is NOT in the list of things to bring?', ['A recent photo', 'A rental contract', 'The old document'], 1, 'Photo, old document and tax code are needed.'],
+    ['How do you pay?', ['By card', 'In cash only', 'With a revenue stamp'], 0, 'Si paga con il bancomat.'],
+    ['Within how many days is residence confirmed?', ['20', '30', '45'], 2, 'Entro 45 giorni.'],
+    ['Listen. Which counter handles birth certificates?', ['Counter 1', 'Counter 3', 'Counter 4'], 1, 'Venga allo sportello 3.', 'listen'],
+    ['Complete: Per la domanda ___ il contratto d’affitto.', ['serve', 'servono', 'servi'], 0, 'Singular: serve.'],
+    ['Where do you buy a marca da bollo?', ['At a tabaccheria', 'At the bank', 'At the post office only'], 0, 'Si compra in tabaccheria.'],
+    ['What does su appuntamento mean?', ['By appointment', 'Without waiting', 'Online only'], 0, 'Su appuntamento = by appointment.'],
+    ['Which office handles residence?', ['L’Anagrafe', 'La Questura', 'La Posta'], 0, 'L’Ufficio Anagrafe.']
+  ]
+});
+
+addedLessons.push({
+  id: 160, level: 'A2', title: 'Rent a car and fill up', emoji: '🚗',
+  objectives: ['Rent a car: ask about prices, insurance and fuel policy.', 'Understand instructions at a petrol station.', 'Use the future and conditional in practical requests.'],
+  explanation: [
+    'Al noleggio auto chiedi: Vorrei noleggiare una macchina per tre giorni. Ti chiederanno la patente e la carta di credito per il deposito. Chiedi se l’assicurazione è inclusa e come funziona il carburante: pieno/pieno significa che la ritiri con il serbatoio pieno e la restituisci piena. Al distributore puoi scegliere self-service o servito; benzina e gasolio (diesel) sono carburanti diversi.',
+    'Car hire: noleggiare (to rent), il noleggio (rental), la patente (driving licence), il deposito / la cauzione (deposit), l’assicurazione (insurance), il chilometraggio illimitato (unlimited mileage). Fuel policy pieno/pieno = full-to-full. At the pump: benzina (petrol), gasolio / diesel, self (you serve yourself) or servito (attendant, more expensive). Watch for ZTL (limited traffic zones) in city centres.'
+  ],
+  pronunciation: ['Noleggiare has long gg: no-led-JA-re. Gasolio: ga-ZO-lyo. Assicurazione: as-si-ku-ra-TSYO-ne.', 'Vorrei noleggiare una macchina piccola per tre giorni.'],
+  words: [
+    ['la patente', 'feminine', 'le patenti', 'driving licence', 'Mi fa vedere la patente, per favore?', 'Can I see your driving licence, please?'],
+    ['noleggiare', 'verb', '—', 'to rent, hire', 'Abbiamo noleggiato una macchina all’aeroporto.', 'We rented a car at the airport.'],
+    ['l’assicurazione', 'feminine', 'le assicurazioni', 'insurance', 'L’assicurazione completa costa di più.', 'Full insurance costs more.'],
+    ['il serbatoio', 'masculine', 'i serbatoi', 'fuel tank', 'Il serbatoio è quasi vuoto.', 'The tank is almost empty.'],
+    ['il distributore', 'masculine', 'i distributori', 'petrol station', 'C’è un distributore all’uscita dell’autostrada.', 'There’s a petrol station at the motorway exit.'],
+    ['la ZTL', 'feminine', 'le ZTL', 'limited traffic zone', 'Non entrare nella ZTL: arriva la multa!', 'Don’t enter the ZTL: you’ll get a fine!']
+  ],
+  construction: 'Vorrei noleggiare + vehicle + per + time. È inclusa l’assicurazione? Il chilometraggio è illimitato? Fuel: Devo restituirla con il pieno? At the pump: Il pieno, per favore / Venti euro di benzina. Return: La riporterò domenica alle sei.',
+  patterns: [['Venti euro di gasolio, per favore.', 'Twenty euros of diesel, please.'], ['Devo restituirla con il serbatoio pieno?', 'Do I have to return it with a full tank?'], ['La riporterò all’aeroporto lunedì mattina.', 'I’ll bring it back to the airport on Monday morning.']],
+  verb: ['Restituire · present and future', 'restituisco, restituisci, restituisce… · restituirò, restituirai, restituirà…'],
+  registers: [['Formal', 'Potrebbe spiegarmi come funziona il deposito?', 'Could you explain how the deposit works?'], ['Informal', 'Facciamo benzina prima di partire?', 'Shall we get petrol before we leave?']],
+  dialogue: [
+    ['Impiegato', 'Buongiorno. Ha una prenotazione?', 'Good morning. Do you have a booking?'],
+    ['Cliente', 'No. Vorrei noleggiare una macchina piccola per tre giorni.', 'No. I’d like to rent a small car for three days.'],
+    ['Impiegato', 'Abbiamo una Panda a quaranta euro al giorno. Mi servono la patente e una carta di credito per il deposito.', 'We have a Panda at forty euros a day. I need your licence and a credit card for the deposit.'],
+    ['Cliente', 'L’assicurazione è inclusa?', 'Is insurance included?'],
+    ['Impiegato', 'Quella base sì. Quella completa costa dodici euro in più al giorno.', 'The basic one is. Full cover costs twelve euros more per day.'],
+    ['Cliente', 'E il carburante?', 'And the fuel?'],
+    ['Impiegato', 'Pieno/pieno: la ritira con il pieno e la riporta con il pieno. Attenzione alle ZTL in centro!', 'Full-to-full: you collect it full and bring it back full. Watch out for the ZTLs in the centre!']
+  ],
+  reading: ['Al distributore: le colonnine self-service sono aperte 24 ore su 24 e accettano carte e contanti. Scegli il numero della pompa, inserisci la carta o i soldi e poi scegli il carburante: verde per la benzina, nero o giallo per il gasolio. Attenzione: se metti la benzina in una macchina diesel, il motore si può rompere. Il servizio con l’addetto costa circa 20 centesimi in più al litro.', 'What colour is the petrol nozzle, and how much more does attended service cost?', 'Green; about 20 cents more per litre.'],
+  listening: ['La macchina va restituita domenica entro le diciotto, con il pieno. Se arriva in ritardo, paga un giorno in più.', 'Listen. When must the car be returned, and what happens if you are late?', 'By 6 p.m. on Sunday with a full tank; you pay an extra day.'],
+  speaking: 'At a car-rental desk (role-play): ask for a car for a weekend, ask about insurance and fuel, and say when you will return it.',
+  writing: ['Write a message to a friend explaining the car-rental arrangements for your trip.', 'Ciao Ali! Ho noleggiato una macchina per il weekend: una Fiat 500 a 45 euro al giorno, assicurazione base inclusa. La ritiriamo venerdì alle 10 all’aeroporto e la riporteremo domenica entro le 18, con il pieno. Porta la patente!', 'Check: passato prossimo for what you have done (ho noleggiato), future for plans (la riporteremo), prices and times, and a reminder.'],
+  corrections: [
+    ['Vorrei affittare una macchina per tre giorni.', 'Vorrei noleggiare una macchina per tre giorni.', 'For short-term car hire, Italians say noleggiare; affittare is mostly for homes.'],
+    ['Dieci euro della benzina, per favore.', 'Dieci euro di benzina, per favore.', 'Quantities take di without an article.']
+  ],
+  questions: [
+    ['How long does the customer want the car for?', ['One day', 'Three days', 'A week'], 1, 'Per tre giorni.'],
+    ['How much does the Panda cost per day?', ['€30', '€40', '€52'], 1, 'Quaranta euro al giorno.'],
+    ['How much extra is full insurance per day?', ['€10', '€12', '€20'], 1, 'Dodici euro in più al giorno.'],
+    ['What does pieno/pieno mean?', ['Collect it full, return it full', 'Pay for fuel in advance', 'Fuel is free'], 0, 'La ritira con il pieno e la riporta con il pieno.'],
+    ['What colour is diesel at the pump, according to the text?', ['Green', 'Black or yellow', 'Red'], 1, 'Nero o giallo per il gasolio.'],
+    ['Listen. What time must the car be returned on Sunday?', ['By 10 a.m.', 'By 6 p.m.', 'By midnight'], 1, 'Entro le diciotto.', 'listen'],
+    ['What is la patente?', ['Driving licence', 'Petrol station', 'Car key'], 0, 'Patente = driving licence.'],
+    ['Complete: Domenica la ___ con il pieno. (riportare, io, future)', ['riporterò', 'riporto stato', 'riportavo'], 0, 'Future io: riporterò.'],
+    ['What is a ZTL?', ['A limited traffic zone', 'A toll road', 'A car park'], 0, 'Zona a traffico limitato.'],
+    ['Ask for twenty euros of petrol.', ['Venti euro di benzina, per favore.', 'Venti euro della benzina.', 'Benzina per venti, grazie euro.'], 0, 'Amount + di + fuel.']
+  ]
+});
+
+addedLessons.push({
+  id: 161, level: 'A2', title: 'Report a lost wallet', emoji: '👛',
+  objectives: ['Report a loss or theft and describe the item.', 'Tell what happened with imperfetto and passato prossimo.', 'Understand what to do: block cards, make a report (denuncia).'],
+  explanation: [
+    'Se perdi il portafoglio o te lo rubano, prima blocchi le carte chiamando la banca, poi fai la denuncia ai Carabinieri o alla Polizia. Devi spiegare quando e dove è successo: Ero sull’autobus e quando sono sceso non avevo più il portafoglio. Descrivi l’oggetto: È di pelle marrone, dentro c’erano la carta d’identità e due carte. Il numero di emergenza è il 112.',
+    'Losing something vs theft: ho perso il portafoglio / mi hanno rubato il portafoglio. First block your cards (bloccare le carte), then file a report (fare la denuncia) at the Carabinieri or Polizia — you need it to replace documents. Narrate with imperfetto for the situation (ero in metro, c’era tanta gente) and passato prossimo for events (mi sono accorto, ho chiamato). 112 is the single emergency number.'
+  ],
+  pronunciation: ['Denuncia: de-NUN-cha. Carabinieri: ka-ra-bi-NYE-ri. Portafoglio uses gli: por-ta-FOL-lyo.', 'Mi hanno rubato il portafoglio in metro. Vorrei fare la denuncia.'],
+  words: [
+    ['il portafoglio', 'masculine', 'i portafogli', 'wallet', 'Il portafoglio era nella tasca della giacca.', 'The wallet was in my jacket pocket.'],
+    ['la denuncia', 'feminine', 'le denunce', 'police report', 'Per il nuovo documento serve la denuncia.', 'You need the police report for the new document.'],
+    ['rubare', 'verb', '—', 'to steal', 'Mi hanno rubato il telefono.', 'Someone stole my phone.'],
+    ['accorgersi', 'reflexive verb', '—', 'to notice, realise', 'Mi sono accorta del furto a casa.', 'I noticed the theft at home.'],
+    ['bloccare', 'verb', '—', 'to block, cancel', 'Ho bloccato subito le carte.', 'I blocked my cards straight away.'],
+    ['la pelle', 'feminine', 'le pelli', 'leather; skin', 'È un portafoglio di pelle nera.', 'It’s a black leather wallet.']
+  ],
+  construction: 'Loss / theft: Ho perso + item / Mi hanno rubato + item. Situation (imperfetto): Ero…, c’era…, stavo… Events (passato prossimo): Mi sono accorto/a…, ho chiamato… Description: È di + material + colour; Dentro c’erano + items. Request: Vorrei fare la denuncia.',
+  patterns: [['Quando mi sono accorto, era troppo tardi.', 'By the time I noticed, it was too late.'], ['Dentro c’erano la patente e cinquanta euro.', 'Inside were my driving licence and fifty euros.'], ['Ho chiamato la banca per bloccare la carta.', 'I called the bank to block the card.']],
+  verb: ['Accorgersi · passato prossimo', 'mi sono accorto/a, ti sei accorto/a, si è accorto/a… (irregular participle: accorto)'],
+  registers: [['Formal', 'Buongiorno, vorrei denunciare il furto del mio portafoglio.', 'Good morning, I’d like to report the theft of my wallet.'], ['Informal', 'Non trovo più il portafoglio! L’hai visto?', 'I can’t find my wallet! Have you seen it?']],
+  dialogue: [
+    ['Carabiniere', 'Buongiorno. Mi dica.', 'Good morning. How can I help?'],
+    ['Turista', 'Vorrei fare una denuncia. Mi hanno rubato il portafoglio.', 'I’d like to make a report. My wallet has been stolen.'],
+    ['Carabiniere', 'Quando e dove è successo?', 'When and where did it happen?'],
+    ['Turista', 'Stamattina verso le dieci. Ero sull’autobus 40, c’era tantissima gente. Quando sono sceso, la borsa era aperta.', 'This morning around ten. I was on bus 40 and it was very crowded. When I got off, my bag was open.'],
+    ['Carabiniere', 'Com’è il portafoglio? Cosa c’era dentro?', 'What’s the wallet like? What was inside?'],
+    ['Turista', 'È di pelle rossa. Dentro c’erano il passaporto, due carte e circa ottanta euro. Le carte le ho già bloccate.', 'It’s red leather. Inside were my passport, two cards and about eighty euros. I’ve already blocked the cards.'],
+    ['Carabiniere', 'Bene. Compiliamo il verbale. Con la copia della denuncia può andare al consolato per il passaporto.', 'Good. Let’s fill in the report. With a copy of the report you can go to the consulate for your passport.']
+  ],
+  reading: ['Cosa fare se perdi i documenti: 1. Blocca subito carte di credito e bancomat chiamando il numero verde della tua banca. 2. Fai la denuncia presso una stazione dei Carabinieri o un commissariato di Polizia: è gratuita. 3. Con la denuncia puoi chiedere una nuova carta d’identità in Comune. 4. Se sei straniero, contatta il tuo consolato per il passaporto. In caso di pericolo, chiama il 112.', 'What do you need in order to request a new ID card, and whom should foreign visitors contact for a passport?', 'The police report (denuncia); their consulate.'],
+  listening: ['Stavo pagando alla cassa del supermercato quando mi sono accorta che il telefono non c’era più. Forse l’ho lasciato sul bancone del bar.', 'Listen. When did she notice the phone was missing, and where might she have left it?', 'While paying at the supermarket till; on the bar counter.'],
+  speaking: 'At the police station (role-play): say what was lost or stolen, when and where, describe the item and its contents, and what you have already done.',
+  writing: ['Write a short statement for a police report about a lost bag.', 'Il giorno 12 maggio, verso le 18, ero alla stazione Centrale di Milano. Aspettavo il treno e c’era molta confusione. Quando sono salita sul treno, mi sono accorta che non avevo più la borsa. È una borsa di tela blu. Dentro c’erano il portafoglio, le chiavi di casa e gli occhiali. Ho già bloccato la carta di credito.', 'Check: date, time and place; imperfetto for the situation; passato prossimo for events; a description with di + material; what you already did.'],
+  corrections: [
+    ['Hanno rubato a me il portafoglio.', 'Mi hanno rubato il portafoglio.', 'Use the indirect pronoun mi before the verb.'],
+    ['Quando sono sceso, ho avuto la borsa aperta.', 'Quando sono sceso, la borsa era aperta.', 'A state or description in the past uses the imperfetto.']
+  ],
+  questions: [
+    ['Where was the tourist robbed?', ['On a bus', 'In a museum', 'At the station'], 0, 'Ero sull’autobus 40.'],
+    ['What colour is the wallet?', ['Red', 'Black', 'Brown'], 0, 'È di pelle rossa.'],
+    ['How much money was inside?', ['About €50', 'About €80', 'About €100'], 1, 'Circa ottanta euro.'],
+    ['What has the tourist already done?', ['Blocked the cards', 'Called the consulate', 'Got a new passport'], 0, 'Le carte le ho già bloccate.'],
+    ['Is making a police report free, according to the guide?', ['Yes', 'No, it costs €16', 'Only for residents'], 0, 'È gratuita.'],
+    ['Listen. What did she lose?', ['Her phone', 'Her wallet', 'Her keys'], 0, 'Il telefono non c’era più.', 'listen'],
+    ['What is the single emergency number in Italy?', ['112', '911', '999'], 0, 'Chiama il 112.'],
+    ['Complete: Mi ___ del furto a casa. (accorgersi, io, f.)', ['sono accorta', 'ho accorto', 'sono accorgiuta'], 0, 'Essere auxiliary; participle accorto/a.'],
+    ['Choose the background description:', ['C’era tanta gente.', 'C’è stata tanta gente un’ora.', 'Ha avuto tanta gente.'], 0, 'Imperfetto for the situation.'],
+    ['What is la denuncia?', ['A police report', 'A fine', 'A receipt'], 0, 'Denuncia = official report.']
+  ]
+});
+
+addedLessons.push({
+  id: 162, level: 'A2', title: 'Get help with a phone or internet problem', emoji: '📱',
+  objectives: ['Describe a technical problem with a phone, computer or internet connection.', 'Follow simple step-by-step instructions.', 'Use stare + gerundio and non… più for problems.'],
+  explanation: [
+    'Per un problema tecnico descrivi cosa succede: Il telefono non si accende più, Internet non funziona da stamattina, Lo schermo è rotto. Con stare + gerundio dici cosa stai facendo in questo momento: Sto provando a riavviare. Il tecnico ti darà istruzioni: Spenga il router e lo riaccenda, Controlli che il cavo sia collegato… Per dire che una cosa prima funzionava e adesso no: non… più.',
+    'Describe the issue: non si accende (won’t turn on), si blocca (freezes), non si connette (won’t connect), la batteria si scarica subito (drains fast). Use stare + gerund for what is happening now (sta caricando, sto aspettando) and non… più for things that stopped working. Instructions use the formal imperative: spenga, riaccenda, tenga premuto (press and hold), aspetti.'
+  ],
+  pronunciation: ['Riavviare has long vv: ri-av-VYA-re. Router is often said ROO-ter. Schermo starts with sk: SKER-mo.', 'Sto provando a riavviare il router, ma internet non funziona più.'],
+  words: [
+    ['lo schermo', 'masculine', 'gli schermi', 'screen', 'Lo schermo del telefono è rotto.', 'The phone screen is broken.'],
+    ['la batteria', 'feminine', 'le batterie', 'battery', 'La batteria si scarica in due ore.', 'The battery runs down in two hours.'],
+    ['riavviare', 'verb', '—', 'to restart, reboot', 'Prova a riavviare il computer.', 'Try restarting the computer.'],
+    ['la connessione', 'feminine', 'le connessioni', 'connection', 'La connessione è molto lenta.', 'The connection is very slow.'],
+    ['la password', 'feminine', 'le password', 'password', 'Ho dimenticato la password del wi-fi.', 'I’ve forgotten the wi-fi password.'],
+    ['l’assistenza', 'feminine', '—', 'support, help desk', 'Ho chiamato l’assistenza tecnica.', 'I called technical support.']
+  ],
+  construction: 'Problem: [device] non si accende / non funziona più / si blocca. In progress: stare + gerund (sto scaricando, sta aggiornando). Gerund: -are → -ando, -ere / -ire → -endo. Instructions (formal): spenga, riaccenda, tenga premuto, controlli. Asking: Cosa devo fare? Ha provato a…?',
+  patterns: [['Il computer si blocca quando apro la posta.', 'The computer freezes when I open my email.'], ['Sto aspettando l’aggiornamento.', 'I’m waiting for the update.'], ['Tenga premuto il tasto per dieci secondi.', 'Press and hold the button for ten seconds.']],
+  verb: ['Stare + gerundio', 'sto provando, stai scrivendo, sta caricando, stiamo aspettando, state uscendo, stanno dormendo'],
+  registers: [['Formal', 'Ha già provato a spegnere e riaccendere il modem?', 'Have you already tried turning the modem off and on again?'], ['Informal', 'Mi aiuti? Il telefono non si accende più!', 'Can you help me? My phone won’t turn on any more!']],
+  dialogue: [
+    ['Tecnico', 'Assistenza clienti, buongiorno. Qual è il problema?', 'Customer support, good morning. What’s the problem?'],
+    ['Cliente', 'Internet non funziona più da stamattina. La spia del modem è rossa.', 'The internet hasn’t worked since this morning. The modem light is red.'],
+    ['Tecnico', 'Ha provato a riavviare il modem?', 'Have you tried restarting the modem?'],
+    ['Cliente', 'Sì, due volte, ma non è cambiato niente.', 'Yes, twice, but nothing changed.'],
+    ['Tecnico', 'Allora controlli che il cavo grigio sia collegato bene dietro al modem.', 'Then check that the grey cable is properly connected behind the modem.'],
+    ['Cliente', 'Un momento… Ecco, era staccato! Adesso la spia sta diventando verde.', 'One moment… There, it was unplugged! Now the light is turning green.'],
+    ['Tecnico', 'Perfetto. Aspetti un paio di minuti e la connessione tornerà.', 'Perfect. Wait a couple of minutes and the connection will come back.']
+  ],
+  reading: ['Il telefono non si accende? Prima di portarlo in assistenza, prova così. 1. Collegalo al caricabatterie per almeno trenta minuti: forse la batteria è completamente scarica. 2. Tieni premuti insieme il tasto di accensione e il tasto del volume per quindici secondi. 3. Se lo schermo resta nero, prova con un altro cavo. 4. Se ancora non funziona, contatta il centro assistenza e porta lo scontrino per la garanzia.', 'How long should you charge the phone first, and what should you bring to the service centre?', 'At least thirty minutes; the receipt, for the warranty.'],
+  listening: ['Scusa, non posso parlare adesso: sto aggiornando il computer e si sta riavviando. Ti richiamo tra dieci minuti.', 'Listen. What is the speaker doing, and when will he call back?', 'Updating his computer, which is restarting; in ten minutes.'],
+  speaking: 'Call technical support (role-play): describe a problem with your phone or internet, say what you have tried, and follow two instructions.',
+  writing: ['Write a message to your landlord or IT help desk describing a technical problem and what you have already tried.', 'Buongiorno, da ieri sera il wi-fi dell’appartamento non funziona più. Ho già riavviato il modem tre volte e ho controllato i cavi, ma la spia resta rossa. Potete mandare un tecnico o dirmi cosa devo fare? Lavoro da casa e ne ho bisogno. Grazie, Nadia Haddad.', 'Check: the problem with non… più, since when (da…), what you have tried (ho già…), a clear request and why it is urgent.'],
+  corrections: [
+    ['Sto provare a riavviare.', 'Sto provando a riavviare.', 'Stare takes the gerund: provando.'],
+    ['Il telefono non si accende niente.', 'Il telefono non si accende più.', 'For something that stopped working, use non… più.']
+  ],
+  questions: [
+    ['Since when has the internet not worked?', ['Since this morning', 'Since yesterday', 'For a week'], 0, 'Da stamattina.'],
+    ['What colour was the modem light at first?', ['Green', 'Red', 'Orange'], 1, 'La spia del modem è rossa.'],
+    ['What was the actual problem?', ['A cable was unplugged', 'The modem was broken', 'The bill was unpaid'], 0, 'Era staccato!'],
+    ['How long should the customer wait?', ['A couple of minutes', 'An hour', 'Until tomorrow'], 0, 'Aspetti un paio di minuti.'],
+    ['How long should you hold the two buttons?', ['Five seconds', 'Fifteen seconds', 'One minute'], 1, 'Per quindici secondi.'],
+    ['Listen. Why can’t the speaker talk now?', ['He is updating his computer', 'He is driving', 'He is at a meeting'], 0, 'Sto aggiornando il computer.', 'listen'],
+    ['Gerund of scrivere:', ['scrivendo', 'scrivando', 'scritto'], 0, '-ere → -endo.'],
+    ['Complete: Il telefono ___ caricando. (stare)', ['sta', 'è', 'stanno'], 0, 'Lui / esso: sta.'],
+    ['Formal instruction: “Switch off the router.”', ['Spenga il router.', 'Spegni il router, Lei.', 'Spegnete il router tu.'], 0, 'Lei imperative: spenga.'],
+    ['What does si blocca mean for a computer?', ['It freezes', 'It is locked by a password', 'It turns off'], 0, 'Bloccarsi = to freeze, hang.']
+  ]
+});
