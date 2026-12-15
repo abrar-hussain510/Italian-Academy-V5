@@ -4,21 +4,26 @@ const addedLessons = [
   {
     level: 'A1', title: 'Find the right bus at a shared stop', emoji: '🚌',
     objectives: ['Read a bus number and destination.', 'Ask whether a bus goes to a particular stop.', 'Confirm where to get off.'],
-    explanation: ['Usa andare a con un luogo e passare per per chiedere se un autobus passa in una zona. Per chiedere dove scendere, usa Dove devo scendere?', 'Use andare a to name a destination and passare per to ask about a place on the route. With the destination of a bus, il capolinea is the end of the line.'],
+    explanation: ['Usa andare a con un luogo e passare per per chiedere se un autobus passa in una zona. Per chiedere dove scendere, usa Dove devo scendere? Gli autobus si indicano con il numero e l’articolo maschile: il sette, il nove.', 'Use andare a to name a destination and passare per to ask about a place on the route. With the destination of a bus, il capolinea is the end of the line. Buses are named by number with il: il sette, il nove.'],
+    pronunciation: ['Capolinea is stressed on li: ka-po-LEE-ne-a. Scendere has a soft sc (sh): SHEN-de-re. In bus numbers, nove has an open o: NO-ve.', 'Scusi, il nove passa per la stazione? Dove devo scendere?'],
     words: [
-      ['la fermata', 'feminine', 'le fermate', 'stop', 'La prossima fermata è il mercato.'],
-      ['il capolinea', 'masculine', 'i capolinea', 'terminus', 'Il capolinea è in piazza.'],
-      ['la linea', 'feminine', 'le linee', 'route or line', 'Prendo la linea quattro.']
+      ['la fermata', 'feminine', 'le fermate', 'stop', 'La prossima fermata è il mercato.', 'The next stop is the market.'],
+      ['il capolinea', 'masculine', 'i capolinea', 'terminus', 'Il capolinea è in piazza.', 'The terminus is in the square.'],
+      ['la linea', 'feminine', 'le linee', 'route or line', 'Prendo la linea quattro.', 'I take line four.'],
+      ['l’autista', 'masculine/feminine', 'gli autisti / le autiste', 'driver', 'L’autista è molto gentile.', 'The driver is very kind.'],
+      ['l’orario', 'masculine', 'gli orari', 'timetable', 'L’orario è sulla palina della fermata.', 'The timetable is on the bus-stop pole.'],
+      ['la corsa', 'feminine', 'le corse', 'trip, run (of a bus)', 'L’ultima corsa parte a mezzanotte.', 'The last bus leaves at midnight.']
     ],
     construction: 'Start with Scusi, then ask Questo autobus va a…? Passa per…? asks about a point the bus travels through.',
     verb: ['Andare · present', 'vado, vai, va, andiamo, andate, vanno'],
     registers: [['Formal', 'Scusi, questo autobus passa per il centro?', 'Excuse me, does this bus go through the centre?'], ['Informal', 'Sai dove devo scendere?', 'Do you know where I should get off?']],
-    dialogue: [['Viaggiatrice', 'Scusi, il sette va alla stazione?', 'Excuse me, does the number seven go to the station?'], ['Autista', 'No, per la stazione prenda il nove, sempre da questa fermata.', 'No, take number nine for the station, from this same stop.'], ['Viaggiatrice', 'Grazie. Aspetto qui.', 'Thanks. I’ll wait here.']],
-    reading: ['Linea 2: mercato, ospedale, parco. Linea 5: museo, stazione, piazza Roma. Oggi la fermata del museo è chiusa.', 'Which line goes to the hospital?', 'Line 2 goes to the hospital.'],
+    dialogue: [['Viaggiatrice', 'Scusi, il sette va alla stazione?', 'Excuse me, does the number seven go to the station?'], ['Autista', 'No, per la stazione prenda il nove, sempre da questa fermata.', 'No, take number nine for the station, from this same stop.'], ['Viaggiatrice', 'Ogni quanto passa il nove?', 'How often does the number nine come?'], ['Autista', 'Ogni dieci minuti. Il prossimo arriva tra poco.', 'Every ten minutes. The next one is coming soon.'], ['Viaggiatrice', 'E dove devo scendere per la stazione?', 'And where do I get off for the station?'], ['Autista', 'Al capolinea: è l’ultima fermata.', 'At the terminus: it’s the last stop.'], ['Viaggiatrice', 'Grazie. Aspetto qui.', 'Thanks. I’ll wait here.']],
+    reading: ['Avviso alla fermata Piazza Garibaldi. Linea 2: mercato, ospedale, parco. Linea 5: museo, stazione, piazza Roma. Oggi la fermata del museo è chiusa per lavori: scendete alla fermata precedente. Le corse della linea 5 passano ogni venti minuti.', 'Which line goes to the hospital?', 'Line 2 goes to the hospital.'],
     listening: ['Prossima fermata: teatro. Dopo il teatro, fermata piazza Verdi.', 'Listen for the stop after the theatre.', 'Piazza Verdi comes after the theatre.'],
     speaking: 'Ask a driver if the number five goes to the station, then repeat the answer you expect.',
-    writing: ['Text a friend that you are taking bus nine and getting off at the station.', 'Ciao! Prendo il nove e scendo alla stazione.'],
+    writing: ['Text a friend that you are taking bus nine and getting off at the station.', 'Ciao! Prendo il nove e scendo alla stazione. Arrivo tra venti minuti.', 'Check: prendere + il + number, scendere a / alla + stop, and a time if you can.'],
     correction: ['Il nove vanno alla stazione.', 'Il nove va alla stazione.', 'The subject is one bus, so use the third-person singular va.'],
+    corrections: [['Il nove vanno alla stazione.', 'Il nove va alla stazione.', 'The subject is one bus, so use the third-person singular va.'], ['Dove devo scendo?', 'Dove devo scendere?', 'After devo, use the infinitive scendere.']],
     questions: [
       ['Which line does the driver recommend for the station?', ['Seven', 'Nine', 'Two'], 1, 'The driver says prenda il nove.'],
       ['Do you need a different stop to catch the recommended bus?', ['Yes, across the road', 'Yes, at the market', 'No, wait at the same stop'], 2, 'Sempre da questa fermata means from this same stop.'],

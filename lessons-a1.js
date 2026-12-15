@@ -2327,3 +2327,103 @@ expandedLessons[112] = {
     ['Complete: La banca è davanti ___ posta.', ['alla', 'la', 'della'], 0, 'Davanti a + la = alla.']
   ]
 };
+
+expandedLessons[113] = {
+  level: 'A1', title: 'Size and weight', focus: 'Describe size and weight, and buy things by the kilo, gram or size.',
+  objectives: ['Describe things as grande, piccolo, lungo, corto, pesante, leggero.', 'Use molto, troppo and abbastanza with adjectives.', 'Ask and answer about weight and measurements.'],
+  explanation: [
+    'Per descrivere le dimensioni si usano grande, piccolo, alto, basso, lungo, corto, largo, stretto; per il peso pesante e leggero. Con molto si rafforza (molto pesante), con troppo si dice che è più del necessario (troppo grande), con abbastanza che è sufficiente (abbastanza leggero). Per il peso: Quanto pesa? Pesa due chili. Il chilo, il grammo, l’etto (100 grammi).',
+    'Size adjectives agree with the noun: una valigia pesante, due borse leggere. Molto = very, troppo = too, abbastanza = enough / quite, poco = not very. Ask Quanto pesa? (How much does it weigh?) and Quanto è lungo / alto? Italians often buy food by the etto (100 g): due etti di prosciutto. Measurements: È lungo due metri. Misura 30 centimetri.'
+  ],
+  pronunciation: ['Etto has a long tt: ET-to. Pesante has an open e: pe-SAN-te. Leggero has a long gg: led-JE-ro.', 'Questa valigia è troppo pesante: pesa venticinque chili!'],
+  words: [
+    ['pesante', 'adjective', 'pesanti', 'heavy', 'Lo zaino è molto pesante.', 'The backpack is very heavy.'],
+    ['leggero', 'adjective', 'leggeri', 'light', 'Questa giacca è leggera e calda.', 'This jacket is light and warm.'],
+    ['il chilo', 'masculine', 'i chili', 'kilo', 'Un chilo di mele, per favore.', 'A kilo of apples, please.'],
+    ['l’etto', 'masculine', 'gli etti', '100 grams', 'Vorrei due etti di formaggio.', 'I’d like 200 grams of cheese.'],
+    ['la valigia', 'feminine', 'le valigie', 'suitcase', 'La valigia non può superare 23 chili.', 'The suitcase can’t exceed 23 kilos.'],
+    ['largo', 'adjective', 'larghi', 'wide; loose', 'Questi pantaloni sono troppo larghi.', 'These trousers are too loose.']
+  ],
+  construction: 'molto / troppo / abbastanza / poco + adjective (agreeing with the noun). Quanto pesa / pesano? Pesa + number + chili / grammi. È lungo / largo / alto + measurement. Food: un etto / due etti di + noun.',
+  patterns: [['Il pacco pesa tre chili e mezzo.', 'The parcel weighs three and a half kilos.'], ['Questo tavolo è troppo grande per la cucina.', 'This table is too big for the kitchen.'], ['Mi dà tre etti di prosciutto cotto?', 'Can I have 300 grams of cooked ham?']],
+  verb: ['Pesare · present', 'peso, pesi, pesa, pesiamo, pesate, pesano · Quanto pesa la valigia?'],
+  registers: [['Formal', 'Scusi, quanto pesa questo pacco?', 'Excuse me, how much does this parcel weigh?'], ['Informal', 'Ti sta troppo largo, prova la taglia più piccola.', 'It’s too loose on you, try the smaller size.']],
+  dialogue: [
+    ['Impiegato', 'Buongiorno. Mette la valigia sulla bilancia, per favore?', 'Good morning. Could you put the suitcase on the scales, please?'],
+    ['Passeggera', 'Ecco. Quanto pesa?', 'There. How much does it weigh?'],
+    ['Impiegato', 'Venticinque chili. È troppo pesante: il massimo è ventitré.', 'Twenty-five kilos. It’s too heavy: the maximum is twenty-three.'],
+    ['Passeggera', 'Allora tolgo questi libri e li metto nello zaino.', 'Then I’ll take out these books and put them in my backpack.'],
+    ['Impiegato', 'Adesso pesa ventidue chili. Va bene.', 'Now it weighs twenty-two kilos. That’s fine.'],
+    ['Passeggera', 'Perfetto. Lo zaino però è abbastanza pesante adesso!', 'Perfect. But the backpack is quite heavy now!']
+  ],
+  reading: ['Al banco della gastronomia: “Buongiorno, vorrei due etti di prosciutto crudo, un etto e mezzo di mortadella e mezzo chilo di mozzarella. Il pane è a fette? Sì? Allora una pagnotta piccola, grazie.” Il commesso pesa tutto e dice: “Sono quindici euro e quaranta.”', 'How much mortadella does the customer ask for, and how much is the total?', '150 grams (un etto e mezzo); €15.40.'],
+  listening: ['Il divano è lungo due metri, ma la parete del soggiorno è lunga solo un metro e ottanta. È troppo grande!', 'Listen. Why can’t the sofa go in the living room?', 'It is two metres long but the wall is only 1.80 m: it’s too big.'],
+  speaking: 'Describe three objects near you by size and weight, using molto, troppo and abbastanza, and order three foods by weight at a deli counter.',
+  writing: ['Write a message selling a bike online, with its size, weight and condition.', 'Vendo bicicletta da città, colore grigio. È leggera: pesa solo dodici chili. Il telaio è medio, va bene per persone alte da 1,65 a 1,80. È in buono stato. Prezzo: 150 euro.', 'Check: adjectives agreeing with the noun, pesa + number, and measurements with metri / centimetri.'],
+  corrections: [
+    ['La valigia è troppa pesante.', 'La valigia è troppo pesante.', 'Before an adjective, troppo is an adverb and does not change.'],
+    ['Vorrei due etto di formaggio.', 'Vorrei due etti di formaggio.', 'Plural of etto is etti.']
+  ],
+  questions: [
+    ['How much does the suitcase weigh at first?', ['22 kilos', '23 kilos', '25 kilos'], 2, 'Venticinque chili.'],
+    ['What is the maximum weight?', ['20 kilos', '23 kilos', '25 kilos'], 1, 'Il massimo è ventitré.'],
+    ['What does the passenger take out of the suitcase?', ['Shoes', 'Books', 'Clothes'], 1, 'Tolgo questi libri.'],
+    ['How much prosciutto crudo does the customer order?', ['100 g', '200 g', '500 g'], 1, 'Due etti di prosciutto crudo.'],
+    ['Listen. How long is the sofa?', ['1.80 metres', '2 metres', '2.80 metres'], 1, 'Il divano è lungo due metri.', 'listen'],
+    ['How many grams are in un etto?', ['10', '100', '1000'], 1, 'Un etto = 100 grammi.'],
+    ['Complete: Queste scarpe sono troppo ___. (tight)', ['strette', 'stretti', 'stretta'], 0, 'Feminine plural: strette.'],
+    ['Opposite of pesante:', ['leggero', 'largo', 'lungo'], 0, 'Pesante / leggero.'],
+    ['Ask how much the parcel weighs.', ['Quanto pesa il pacco?', 'Quanto costa il pacco?', 'Quanto è il pacco grande?'], 0, 'Pesare = to weigh.'],
+    ['Complete: Lo zaino è ___ leggero per il viaggio. (quite)', ['abbastanza', 'troppa', 'molti'], 0, 'Abbastanza = quite, enough.']
+  ]
+};
+
+expandedLessons[114] = {
+  level: 'A1', title: 'Directions', focus: 'Follow and give step-by-step route instructions.',
+  objectives: ['Understand route instructions with vai dritto, gira, prendi, attraversa.', 'Use ordinal numbers for streets: la prima, la seconda a destra.', 'Give simple directions to your home or a landmark.'],
+  explanation: [
+    'Per dare indicazioni si usa l’imperativo: vai / vada dritto, gira / giri a destra o a sinistra, prendi / prenda la seconda strada, attraversa / attraversi la piazza, continua fino al semaforo. I numeri ordinali indicano la strada: la prima a destra, la terza a sinistra. Le parole utili sono semaforo, incrocio, rotonda, ponte, fino a, dopo, alla fine di.',
+    'Route instructions use the imperative: informal vai dritto, gira, prendi, attraversa; formal vada dritto, giri, prenda, attraversi. Streets are counted with ordinals: prendi la seconda a sinistra (the second street on the left). Landmarks: il semaforo (traffic lights), l’incrocio (crossroads), la rotonda (roundabout), il ponte (bridge). Fino a = as far as; dopo = after; alla fine della strada = at the end of the road.'
+  ],
+  pronunciation: ['Dritto has a long tt: DRIT-to. Semaforo is stressed on the second syllable: se-MA-fo-ro. Attraversa: at-tra-VER-sa.', 'Vai dritto fino al semaforo, poi gira a sinistra.'],
+  words: [
+    ['dritto', 'adverb', '—', 'straight on', 'Vada sempre dritto.', 'Keep going straight on.'],
+    ['il semaforo', 'masculine', 'i semafori', 'traffic lights', 'Al semaforo gira a destra.', 'At the traffic lights turn right.'],
+    ['l’incrocio', 'masculine', 'gli incroci', 'crossroads, junction', 'Dopo l’incrocio c’è la scuola.', 'After the crossroads there’s the school.'],
+    ['la rotonda', 'feminine', 'le rotonde', 'roundabout', 'Alla rotonda prendi la seconda uscita.', 'At the roundabout take the second exit.'],
+    ['il ponte', 'masculine', 'i ponti', 'bridge', 'Attraversa il ponte e continua.', 'Cross the bridge and continue.'],
+    ['attraversare', 'verb', '—', 'to cross', 'Attraversiamo la strada qui.', 'Let’s cross the road here.']
+  ],
+  construction: 'Vai / Vada + dritto (fino a + place). Gira / Giri + a destra / a sinistra (al semaforo). Prendi / Prenda + la prima / seconda / terza + a destra / a sinistra. Attraversa / Attraversi + il ponte / la piazza. È + sulla destra / sulla sinistra.',
+  patterns: [['Prenda la terza a destra.', 'Take the third street on the right.'], ['Alla fine della strada gira a sinistra.', 'At the end of the road turn left.'], ['Il museo è sulla sinistra, dopo il ponte.', 'The museum is on the left, after the bridge.']],
+  verb: ['Girare · imperative', 'tu: gira! · Lei: giri! · voi: girate! · non girare!'],
+  registers: [['Formal', 'Vada dritto e prenda la seconda a sinistra.', 'Go straight on and take the second on the left.'], ['Informal', 'Vai dritto e prendi la seconda a sinistra.', 'Go straight on and take the second on the left.']],
+  dialogue: [
+    ['Ospite', 'Ciao Rosa, sono alla stazione. Come arrivo a casa tua?', 'Hi Rosa, I’m at the station. How do I get to your place?'],
+    ['Rosa', 'Esci dalla stazione e vai dritto fino al semaforo.', 'Leave the station and go straight on as far as the traffic lights.'],
+    ['Ospite', 'Ok, al semaforo giro a destra?', 'OK, do I turn right at the lights?'],
+    ['Rosa', 'No, a sinistra. Poi attraversa il ponte e prendi la seconda a destra.', 'No, left. Then cross the bridge and take the second on the right.'],
+    ['Ospite', 'La seconda a destra dopo il ponte. E poi?', 'The second on the right after the bridge. And then?'],
+    ['Rosa', 'La mia casa è sulla sinistra, numero 12, con il portone blu.', 'My house is on the left, number 12, with the blue door.']
+  ],
+  reading: ['Percorso a piedi per il castello: dalla piazza del mercato vai dritto per via Roma. Al primo incrocio gira a destra e continua fino alla rotonda. Alla rotonda prendi la terza uscita e sali la strada fino al parco. Attraversa il parco: il castello è alla fine del sentiero, sulla destra. Ci vogliono circa venti minuti.', 'What should you do at the roundabout, and where is the castle?', 'Take the third exit; at the end of the path, on the right.'],
+  listening: ['Giri a sinistra dopo la farmacia, poi vada dritto per duecento metri. L’ufficio postale è sulla destra.', 'Listen. Where do you turn, and which side is the post office on?', 'Turn left after the pharmacy; the post office is on the right.'],
+  speaking: 'Give step-by-step directions from a station or bus stop to your home, using at least four instructions and one landmark.',
+  writing: ['Write directions for a friend from the main square of your town to your favourite café.', 'Dalla piazza principale vai dritto per via Mazzini. Al secondo semaforo gira a destra. Attraversa il ponte e prendi la prima a sinistra. Il bar è sulla destra, accanto alla libreria.', 'Check: tu imperative forms (vai, gira, prendi, attraversa), ordinals with a destra / a sinistra, and a final landmark.'],
+  corrections: [
+    ['Gira alla destra al semaforo.', 'Gira a destra al semaforo.', 'The fixed expression is a destra / a sinistra.'],
+    ['Prenda la due strada a sinistra.', 'Prenda la seconda strada a sinistra.', 'Use ordinal numbers for streets: seconda.']
+  ],
+  questions: [
+    ['Where should the guest go first?', ['Straight on to the traffic lights', 'Over the bridge', 'Left after the station'], 0, 'Vai dritto fino al semaforo.'],
+    ['Which way at the traffic lights?', ['Right', 'Left', 'Straight on'], 1, 'No, a sinistra.'],
+    ['What colour is Rosa’s door?', ['Green', 'Blue', 'Red'], 1, 'Con il portone blu.'],
+    ['How long does the walk to the castle take?', ['About 10 minutes', 'About 20 minutes', 'About an hour'], 1, 'Circa venti minuti.'],
+    ['Listen. After what do you turn left?', ['The pharmacy', 'The bank', 'The post office'], 0, 'Giri a sinistra dopo la farmacia.', 'listen'],
+    ['Formal: “Turn right.”', ['Gira a destra.', 'Giri a destra.', 'Girate a destra.'], 1, 'Lei imperative: giri.'],
+    ['Informal: “Take the first on the left.”', ['Prendi la prima a sinistra.', 'Prenda la prima a sinistra.', 'Prendi la uno a sinistra.'], 0, 'Tu imperative + ordinal.'],
+    ['What is il semaforo?', ['Traffic lights', 'A roundabout', 'A bridge'], 0, 'Semaforo = traffic lights.'],
+    ['Complete: Vai dritto ___ alla chiesa. (as far as)', ['fino', 'dopo', 'tra'], 0, 'Fino a = as far as.'],
+    ['Where is something that is sulla destra?', ['On the right', 'Straight ahead', 'Behind you'], 0, 'Sulla destra = on the right.']
+  ]
+};
