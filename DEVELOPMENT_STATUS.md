@@ -1,8 +1,8 @@
 # Italian Academy V6 — development status
 
 Last updated: 15 December 2026 · Milestone 2 (A1 complete)
-Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (still serving `18b6eac`, 119 units)
-Status: **in development — not complete.** Milestones 1 and 2 are on the review branch `dev/v6-milestone-1`. Nothing is published to `main`.
+Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `185b3dc`, published 15 December 2026 with your approval: 140 units, A1 complete)
+Status: **in development — not complete.** Milestones 1 and 2, the layout polish and the apostrophe fix are published to `main`. New work (A2 onwards) continues on `dev/v6-milestone-1` until the next approved release.
 
 ## Counts (from `node tools/validate.js`)
 
@@ -121,6 +121,7 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 | Offline: server stopped, app reloads from service worker with lessons, exam bank and styles | Browser automation | Pass |
 | Global search finds new lessons | Browser automation | Pass |
 | Milestone 2: all 50 A1 lessons meet the standard; 14 sampled lessons (1, 2, 3, 7, 11, 19, 86, 92, 93, 95, 112, 113, 114, 119) step through all 11 screens with no missing or undefined text; quiz feedback; dashboard shows "50 of 330 full lessons written"; no console errors | `node tools/validate.js` plus browser automation | Pass |
+| Live site after release: 140 units, 50 complete A1 lessons, 100-task A1 final, all 31 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane refused to register the offline service worker on github.io ("unknown error fetching the script"), although the same `sw.js` is valid, is served as JavaScript and registers locally. Offline mode on the live site needs checking on iPhone. |
 | Real iPhone Safari and Home Screen app | **Not tested yet.** No iPhone is available to this session. | Pending: please test |
 
 ## Next milestones
