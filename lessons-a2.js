@@ -1994,3 +1994,208 @@ expandedLessons[35] = {
     ['“After eating” in Italian:', ['dopo aver mangiato', 'dopo di mangiare', 'dopo mangiando'], 0, 'Dopo + aver + participle.']
   ]
 };
+
+expandedLessons[36] = {
+  level: 'A2', title: 'Travel', focus: 'Delays, connections, strikes and platform changes on a train journey.',
+  objectives: ['Understand station announcements about delays, cancellations and platforms.', 'Ask about connections and alternatives politely.', 'Explain a travel problem and ask for a refund or change.'],
+  explanation: [
+    'In viaggio possono esserci problemi: il treno è in ritardo, è stato soppresso (cancellato), c’è uno sciopero, il binario è cambiato. Per chiedere: Da quale binario parte il regionale per Verona? Ho perso la coincidenza: cosa posso fare? Posso cambiare il biglietto? Gli annunci usano il futuro e il passivo: Il treno partirà dal binario 6, Il treno è stato soppresso.',
+    'Key travel problems: il ritardo (delay), la soppressione (cancellation), lo sciopero (strike), la coincidenza (connection), il cambio binario (platform change). Useful requests: Posso prendere il treno successivo con questo biglietto? Ho diritto a un rimborso? Announcements: Il treno… è in arrivo al binario…, viaggia con un ritardo previsto di… minuti, partirà dal binario… invece che dal binario…'
+  ],
+  pronunciation: ['Binario: bi-NA-ryo. Coincidenza: ko-in-chi-DEN-tsa. Sciopero: SHO-pe-ro, stress on the first syllable.', 'Scusi, il regionale per Verona parte dal binario sei o dal sette?'],
+  words: [
+    ['il binario', 'masculine', 'i binari', 'platform, track', 'Il treno parte dal binario 3.', 'The train leaves from platform 3.'],
+    ['la coincidenza', 'feminine', 'le coincidenze', 'connection', 'A Bologna ho una coincidenza per Rimini.', 'In Bologna I have a connection to Rimini.'],
+    ['il ritardo', 'masculine', 'i ritardi', 'delay', 'Il treno ha venti minuti di ritardo.', 'The train is twenty minutes late.'],
+    ['lo sciopero', 'masculine', 'gli scioperi', 'strike', 'Venerdì c’è sciopero dei treni.', 'There’s a train strike on Friday.'],
+    ['soppresso', 'adjective', 'soppressi', 'cancelled (train)', 'Il treno delle 8 è stato soppresso.', 'The 8 o’clock train has been cancelled.'],
+    ['il rimborso', 'masculine', 'i rimborsi', 'refund', 'Per ritardi di un’ora si ha diritto a un rimborso.', 'For delays of an hour you are entitled to a refund.']
+  ],
+  construction: 'Asking: Da quale binario parte…? A che ora arriva…? Problems: Ho perso la coincidenza / Il mio treno è stato soppresso. Requests: Posso prendere il prossimo treno? Ho diritto al rimborso? Announcements: future (partirà) and passive (è stato soppresso).',
+  patterns: [['Il treno per Napoli viaggia con un ritardo di 15 minuti.', 'The train to Naples is running 15 minutes late.'], ['A causa dello sciopero, alcuni treni potranno subire variazioni.', 'Because of the strike, some trains may be changed.'], ['Con questo biglietto posso prendere il treno successivo?', 'Can I take the next train with this ticket?']],
+  verb: ['Partire · present, future and passato prossimo', 'parto, parti, parte… · partirò, partirai, partirà… · sono partito/a'],
+  registers: [['Formal', 'Mi scusi, il mio treno è stato soppresso. Che alternative ci sono?', 'Excuse me, my train has been cancelled. What alternatives are there?'], ['Informal', 'Il treno è in ritardo: arrivo mezz’ora dopo, scusa!', 'The train’s late: I’ll arrive half an hour later, sorry!']],
+  dialogue: [
+    ['Viaggiatrice', 'Buongiorno. Avevo il Frecciarossa delle 9:10 per Roma, ma è in ritardo di un’ora.', 'Good morning. I had the 9:10 Frecciarossa to Rome, but it’s an hour late.'],
+    ['Impiegato', 'Sì, c’è stato un guasto sulla linea. Ha una coincidenza a Roma?', 'Yes, there was a fault on the line. Do you have a connection in Rome?'],
+    ['Viaggiatrice', 'Sì, alle 13 per Lecce. Così la perdo!', 'Yes, at 1 p.m. to Lecce. This way I’ll miss it!'],
+    ['Impiegato', 'Non si preoccupi. Le cambio il biglietto sul treno successivo, alle 14:05, senza costi.', 'Don’t worry. I’ll change your ticket to the next train, at 14:05, at no cost.'],
+    ['Viaggiatrice', 'Grazie. E per il ritardo ho diritto a un rimborso?', 'Thank you. And am I entitled to a refund for the delay?'],
+    ['Impiegato', 'Sì, al 25% del prezzo. Compili il modulo online dopo il viaggio.', 'Yes, 25% of the price. Fill in the form online after the journey.'],
+    ['Viaggiatrice', 'Perfetto, molto gentile.', 'Perfect, very kind of you.']
+  ],
+  reading: ['Avviso ai viaggiatori. Venerdì 7 marzo, dalle 21 di giovedì alle 21 di venerdì, è previsto uno sciopero nazionale del personale ferroviario. Sono garantiti i treni regionali nelle fasce orarie 6–9 e 18–21. Le Frecce circoleranno regolarmente. Chi ha già acquistato un biglietto per un treno cancellato può chiedere il rimborso completo o cambiare il viaggio senza costi.', 'Which regional trains are guaranteed during the strike, and what can people with a cancelled train do?', 'Those between 6–9 and 18–21; get a full refund or change the journey free of charge.'],
+  listening: ['Attenzione: il treno regionale 2104 per Venezia partirà dal binario 9 invece che dal binario 4.', 'Listen. What has changed for the train to Venice?', 'The platform: it will leave from platform 9 instead of 4.'],
+  speaking: 'At the ticket office (role-play): your train is cancelled and you have a connection. Explain the problem, ask for alternatives and ask about a refund.',
+  writing: ['Write a message to a friend who is waiting for you, explaining a train problem and your new arrival time.', 'Ciao Elisa, brutte notizie: il mio treno è stato soppresso per un guasto. Ho già cambiato il biglietto e prendo il regionale delle 16:20, che arriva a Firenze alle 18:05, binario 7. Mi dispiace tanto per il ritardo! Se non puoi venire in stazione, prendo un taxi. A dopo!', 'Check: the problem (soppresso / ritardo), the solution, the new times and platform, and an apology.'],
+  corrections: [
+    ['Il treno è cancellato da sciopero.', 'Il treno è stato soppresso a causa dello sciopero.', 'Use a causa di for the reason; soppresso is the usual railway word.'],
+    ['Ho perso la connessione a Bologna.', 'Ho perso la coincidenza a Bologna.', 'A connecting train is la coincidenza; connessione is for the internet.']
+  ],
+  questions: [
+    ['How late is the Frecciarossa?', ['One hour', 'Twenty minutes', 'Two hours'], 0, 'È in ritardo di un’ora.'],
+    ['What caused the delay?', ['A fault on the line', 'A strike', 'Bad weather'], 0, 'C’è stato un guasto sulla linea.'],
+    ['What time is the new train to Lecce?', ['14:05', '13:00', '15:10'], 0, 'Sul treno successivo, alle 14:05.'],
+    ['How much refund can she get?', ['25% of the price', 'The full price', 'Nothing'], 0, 'Al 25% del prezzo.'],
+    ['Which trains will run normally during the strike?', ['The Frecce', 'All regional trains', 'None'], 0, 'Le Frecce circoleranno regolarmente.'],
+    ['Listen. Which platform will the Venice train leave from now?', ['Platform 9', 'Platform 4', 'Platform 2'], 0, 'Partirà dal binario 9 invece che dal binario 4.', 'listen'],
+    ['What is la coincidenza?', ['A connecting train', 'A coincidence fee', 'A seat reservation'], 0, 'Coincidenza = connection.'],
+    ['What does soppresso mean for a train?', ['Cancelled', 'Full', 'Delayed'], 0, 'Soppresso = cancelled.'],
+    ['Ask politely: “Can I take the next train?”', ['Posso prendere il treno successivo?', 'Prendo il treno dopo, va?', 'Voglio il prossimo treno subito.'], 0, 'Posso + infinitive.'],
+    ['Complete: Il treno ___ dal binario 2. (partire, future)', ['partirà', 'partiva', 'parta'], 0, 'Announcements often use the future.']
+  ]
+};
+
+expandedLessons[37] = {
+  level: 'A2', title: 'Recruiter calls', focus: 'A first phone call with a recruiter: availability, experience and arranging an interview.',
+  objectives: ['Answer a recruiter’s call formally with Lei.', 'Talk about your availability, experience and notice period.', 'Arrange or move an interview and confirm details.'],
+  explanation: [
+    'Quando un selezionatore (recruiter) ti chiama, usa il Lei: Sì, sono io. Mi dica. Ti chiederà se sei ancora interessato alla posizione, la tua disponibilità (Quando può iniziare? È disponibile per un colloquio?) e la tua esperienza. Rispondi con frasi chiare: Sono disponibile da lunedì, Ho un preavviso di un mese, Lavoro nel settore da tre anni. Alla fine conferma data, ora e luogo del colloquio.',
+    'Typical recruiter questions: È ancora interessato/a alla posizione? Attualmente lavora? Qual è la sua disponibilità? Ha un periodo di preavviso? Quali sono le sue aspettative economiche? Useful answers: Sì, sono molto interessato/a; Posso iniziare subito / dal 1° del mese; Preferirei un colloquio di mattina; Potremmo spostarlo a giovedì? Always repeat back the date, time and address, and ask for the interviewer’s name.'
+  ],
+  pronunciation: ['Colloquio: kol-LO-kwyo, long ll. Disponibile: di-spo-NI-bi-le. Preavviso: pre-av-VI-zo.', 'Sono disponibile per un colloquio giovedì mattina, dalle nove in poi.'],
+  words: [
+    ['il colloquio', 'masculine', 'i colloqui', 'job interview', 'Ho un colloquio martedì alle dieci.', 'I have an interview on Tuesday at ten.'],
+    ['la posizione', 'feminine', 'le posizioni', 'position, job', 'La posizione è a tempo pieno.', 'The position is full-time.'],
+    ['disponibile', 'adjective', 'disponibili', 'available', 'Sono disponibile anche il sabato.', 'I’m also available on Saturdays.'],
+    ['il preavviso', 'masculine', 'i preavvisi', 'notice period', 'Ho un mese di preavviso.', 'I have a month’s notice.'],
+    ['il selezionatore', 'masculine', 'i selezionatori', 'recruiter', 'Il selezionatore mi richiama domani.', 'The recruiter is calling me back tomorrow.'],
+    ['il contratto a tempo determinato', 'masculine', 'i contratti…', 'fixed-term contract', 'Offrono un contratto a tempo determinato di un anno.', 'They’re offering a one-year fixed-term contract.']
+  ],
+  construction: 'Opening: Sì, sono io. Mi dica. / La ringrazio per la chiamata. Availability: Sono disponibile + day / time; Posso iniziare + date. Experience: Lavoro come… da…; Ho lavorato per… Moving: Sarebbe possibile spostare il colloquio a…? Confirming: Allora ci vediamo giovedì alle 10 in via… Con chi devo parlare?',
+  patterns: [['Sì, sono ancora molto interessata alla posizione.', 'Yes, I’m still very interested in the position.'], ['Potrei iniziare dal primo ottobre.', 'I could start from 1 October.'], ['Mi può mandare l’indirizzo per email?', 'Could you send me the address by email?']],
+  verb: ['Potere · present and conditional', 'posso, può (Lei) · potrei, potrebbe (Lei) — Potrebbe ripetere l’indirizzo?'],
+  registers: [['Formal', 'La ringrazio, a giovedì. Buona giornata.', 'Thank you, see you on Thursday. Have a good day.'], ['Informal', 'Mi hanno chiamato per un colloquio, incrocia le dita!', 'They called me for an interview, cross your fingers!']],
+  dialogue: [
+    ['Selezionatrice', 'Buongiorno, parlo con il signor Adeyemi? Sono Laura Pini di Logistica Nord.', 'Good morning, am I speaking to Mr Adeyemi? This is Laura Pini from Logistica Nord.'],
+    ['Tunde', 'Sì, sono io. Buongiorno, mi dica.', 'Yes, speaking. Good morning, how can I help?'],
+    ['Selezionatrice', 'Ha inviato la candidatura per magazziniere. È ancora interessato?', 'You applied for the warehouse worker position. Are you still interested?'],
+    ['Tunde', 'Sì, molto. Lavoro in un magazzino da due anni, con il muletto.', 'Yes, very. I’ve worked in a warehouse for two years, with a forklift.'],
+    ['Selezionatrice', 'Ottimo. Sarebbe disponibile per un colloquio mercoledì alle 15?', 'Excellent. Would you be available for an interview on Wednesday at 3 p.m.?'],
+    ['Tunde', 'Mercoledì lavoro fino alle 16. Sarebbe possibile giovedì mattina?', 'On Wednesday I work until 4. Would Thursday morning be possible?'],
+    ['Selezionatrice', 'Sì, giovedì alle 9:30, in via dell’Industria 12. Le mando una mail di conferma.', 'Yes, Thursday at 9:30, at Via dell’Industria 12. I’ll send you a confirmation email.']
+  ],
+  reading: ['Gentile signor Adeyemi, come concordato telefonicamente, Le confermo il colloquio per la posizione di magazziniere giovedì 18 aprile alle ore 9:30 presso la nostra sede di via dell’Industria 12, Brescia. Porti con sé un documento d’identità e il patentino per il muletto. Il colloquio durerà circa 45 minuti. Per qualsiasi imprevisto, mi contatti al 030 456 7788. Cordiali saluti, Laura Pini.', 'What must Tunde bring, and how long will the interview last?', 'An ID document and his forklift licence; about 45 minutes.'],
+  listening: ['Buongiorno, sono Marco Ricci dell’agenzia Lavoro Più. La chiamo per il posto di cassiera. Mi richiami al 347 123 4567, grazie.', 'Listen. Who is calling and about which job?', 'Marco Ricci from the Lavoro Più agency; the cashier job.'],
+  speaking: 'Role-play a recruiter call: confirm interest, describe your experience in two sentences, give your availability and move the interview to another day.',
+  writing: ['Write a short email to confirm an interview and ask one practical question.', 'Gentile dottoressa Pini, La ringrazio per la telefonata di oggi. Le confermo la mia presenza al colloquio di giovedì 18 aprile alle 9:30 in via dell’Industria 12. Posso parcheggiare nel cortile dell’azienda? Cordiali saluti, Tunde Adeyemi.', 'Check: formal greeting, a thank-you, the exact date, time and place, one polite question and a formal closing.'],
+  corrections: [
+    ['Sì, è io.', 'Sì, sono io.', 'With io, the verb is sono: sono io.'],
+    ['Posso venire per il colloquio giovedì, va bene per te?', 'Posso venire al colloquio giovedì. Le va bene?', 'Use Lei with a recruiter; and venire al colloquio.']
+  ],
+  questions: [
+    ['Which company does Laura Pini work for?', ['Logistica Nord', 'Lavoro Più', 'Trasporti Sud'], 0, 'Sono Laura Pini di Logistica Nord.'],
+    ['What job did Tunde apply for?', ['Warehouse worker', 'Driver', 'Cashier'], 0, 'La candidatura per magazziniere.'],
+    ['How long has Tunde worked in a warehouse?', ['Two years', 'Six months', 'Five years'], 0, 'Lavoro in un magazzino da due anni.'],
+    ['Why can’t he come on Wednesday?', ['He works until 4', 'He has a doctor’s appointment', 'He is on holiday'], 0, 'Mercoledì lavoro fino alle 16.'],
+    ['What time is the interview on Thursday?', ['9:30', '15:00', '10:30'], 0, 'Giovedì alle 9:30.'],
+    ['Listen. What does Marco Ricci ask?', ['To be called back', 'To send a CV', 'To come tomorrow'], 0, 'Mi richiami al 347…', 'listen'],
+    ['What is il preavviso?', ['Notice period', 'Salary', 'Probation'], 0, 'Preavviso = notice period.'],
+    ['Polite way to move an interview:', ['Sarebbe possibile spostarlo a venerdì?', 'Lo sposto a venerdì.', 'Venerdì e basta.'], 0, 'Conditional for a polite request.'],
+    ['Answer the phone formally when they ask for you:', ['Sì, sono io. Mi dica.', 'Chi sei?', 'Sì, dimmi tutto.'], 0, 'Formal: mi dica.'],
+    ['Which document must he bring besides ID?', ['Forklift licence', 'Passport photos', 'Bank details'], 0, 'Il patentino per il muletto.']
+  ]
+};
+
+expandedLessons[38] = {
+  level: 'A2', title: 'Workplace', focus: 'Describing your job, duties, colleagues and deadlines.',
+  objectives: ['Describe your duties with occuparsi di, essere responsabile di, dovere.', 'Talk about deadlines, shifts and tasks.', 'Ask a colleague for help and report progress.'],
+  explanation: [
+    'Per descrivere il tuo lavoro: Mi occupo di (+ nome / infinito), Sono responsabile di, Lavoro nel reparto…, Faccio i turni. Per le scadenze: La scadenza è venerdì, Devo consegnare il report entro le cinque. Per chiedere aiuto a un collega: Mi daresti una mano con…? Per aggiornare il capo: Ho finito la prima parte, sto lavorando alla seconda, mi manca solo…',
+    'Duties: mi occupo dei clienti / di rispondere al telefono; sono responsabile del magazzino. Workplace words: il reparto (department), il turno (shift), la scadenza (deadline), il capo / il responsabile (manager), le ferie (paid holiday), lo straordinario (overtime). Progress: ho già…, non ho ancora…, sto…, mi manca / mi mancano… Deadlines: entro (by) + time.'
+  ],
+  pronunciation: ['Scadenza: ska-DEN-tsa. Responsabile: re-spon-SA-bi-le. Straordinario: stra-or-di-NA-ryo.', 'Mi occupo degli ordini e sono responsabile del magazzino.'],
+  words: [
+    ['occuparsi di', 'reflexive verb', '—', 'to deal with, be in charge of', 'Mi occupo della contabilità.', 'I deal with the accounts.'],
+    ['la scadenza', 'feminine', 'le scadenze', 'deadline', 'La scadenza è domani a mezzogiorno.', 'The deadline is tomorrow at midday.'],
+    ['il turno', 'masculine', 'i turni', 'shift', 'Questa settimana faccio il turno di notte.', 'This week I’m on the night shift.'],
+    ['il reparto', 'masculine', 'i reparti', 'department', 'Lavoro nel reparto vendite.', 'I work in the sales department.'],
+    ['le ferie', 'feminine plural', 'le ferie', 'paid holiday', 'Ad agosto vado in ferie.', 'I’m going on holiday in August.'],
+    ['lo straordinario', 'masculine', 'gli straordinari', 'overtime', 'Ieri ho fatto due ore di straordinario.', 'Yesterday I did two hours of overtime.']
+  ],
+  construction: 'Duties: Mi occupo di + noun / infinitive; Sono responsabile di + noun. Obligations: Devo + infinitive + entro + time. Progress: Ho già finito / Non ho ancora… / Sto + gerund / Mi manca + singular, mi mancano + plural. Help: Mi daresti / Mi potresti dare una mano con…?',
+  patterns: [['Devo consegnare il progetto entro venerdì.', 'I have to hand in the project by Friday.'], ['Mi mancano solo due pagine.', 'I’ve only got two pages left.'], ['Mi potresti dare una mano con questa tabella?', 'Could you give me a hand with this table?']],
+  verb: ['Occuparsi · present', 'mi occupo, ti occupi, si occupa, ci occupiamo, vi occupate, si occupano'],
+  registers: [['Formal', 'Dottor Neri, Le comunico che il report sarà pronto entro le 17.', 'Dr Neri, I’d like to let you know the report will be ready by 5 p.m.'], ['Informal', 'Mi copri il turno sabato? Ti faccio io il tuo martedì.', 'Will you cover my shift on Saturday? I’ll do yours on Tuesday.']],
+  dialogue: [
+    ['Responsabile', 'Ciao Priya, a che punto sei con l’inventario?', 'Hi Priya, how far have you got with the stocktake?'],
+    ['Priya', 'Ho già contato tutti i prodotti del primo piano. Sto facendo il secondo.', 'I’ve already counted all the products on the first floor. I’m doing the second.'],
+    ['Responsabile', 'Ricorda che la scadenza è giovedì.', 'Remember the deadline is Thursday.'],
+    ['Priya', 'Lo so. Mi mancano solo gli scaffali del reparto bevande.', 'I know. I’ve only got the shelves in the drinks department left.'],
+    ['Responsabile', 'Ce la fai da sola?', 'Can you manage on your own?'],
+    ['Priya', 'Se Marco mi dà una mano domani, finisco entro mercoledì.', 'If Marco gives me a hand tomorrow, I’ll finish by Wednesday.'],
+    ['Responsabile', 'Perfetto, glielo dico io. E grazie per gli straordinari di ieri!', 'Perfect, I’ll tell him. And thanks for yesterday’s overtime!']
+  ],
+  reading: ['Mi chiamo Ana e lavoro in un hotel a quattro stelle a Rimini. Sono responsabile della reception e mi occupo dei turni dei miei sei colleghi. D’estate lavoriamo tantissimo: spesso faccio straordinari e prendo le ferie solo a novembre. Il lavoro è stancante, però mi piace perché parlo con persone di tutto il mondo e uso quattro lingue ogni giorno.', 'What is Ana responsible for, and when does she take her holidays?', 'The reception and her six colleagues’ shifts; only in November.'],
+  listening: ['Ho finito le fatture di marzo, ma non ho ancora mandato quelle di aprile. Le mando entro stasera.', 'Listen. What has the speaker finished, and what is still to do?', 'The March invoices; sending the April ones, by tonight.'],
+  speaking: 'Describe your job (or a job you would like): your department, three duties, your hours or shifts, and one thing you like and one you don’t.',
+  writing: ['Write a short progress update (50–70 words) to your manager.', 'Gentile dottoressa Rossi, Le scrivo per aggiornarLa sul progetto. Ho già finito l’analisi dei dati e sto preparando la presentazione. Mi mancano solo le slide sui costi. Penso di consegnare tutto entro venerdì alle 12. Se ha bisogno di qualcosa prima, mi faccia sapere. Cordiali saluti, Javier.', 'Check: ho già / sto + gerund / mi mancano, a clear deadline with entro, and formal Lei.'],
+  corrections: [
+    ['Mi occupo per i clienti.', 'Mi occupo dei clienti.', 'Occuparsi takes di (+ article).'],
+    ['Mi manca due capitoli.', 'Mi mancano due capitoli.', 'Mancare agrees with what is missing: plural → mancano.']
+  ],
+  questions: [
+    ['What is Priya working on?', ['The stocktake', 'A presentation', 'Invoices'], 0, 'A che punto sei con l’inventario?'],
+    ['When is the stocktake deadline?', ['Thursday', 'Wednesday', 'Friday'], 0, 'La scadenza è giovedì.'],
+    ['What has Priya still got left?', ['The drinks department shelves', 'The first floor', 'Nothing'], 0, 'Mi mancano solo gli scaffali del reparto bevande.'],
+    ['What does the manager thank Priya for?', ['Yesterday’s overtime', 'Her report', 'Covering a shift'], 0, 'Grazie per gli straordinari di ieri!'],
+    ['How many languages does Ana use every day?', ['Four', 'Two', 'Six'], 0, 'Uso quattro lingue ogni giorno.'],
+    ['Listen. By when will the April invoices be sent?', ['By tonight', 'Tomorrow', 'Next week'], 0, 'Le mando entro stasera.', 'listen'],
+    ['What is la scadenza?', ['Deadline', 'Salary', 'Shift'], 0, 'Scadenza = deadline.'],
+    ['Complete: Mi occupo ___ ordini.', ['degli', 'per gli', 'agli'], 0, 'Occuparsi di + gli = degli.'],
+    ['Complete: Devo finire ___ le cinque.', ['entro', 'per', 'fra'], 0, 'Entro = by (a deadline).'],
+    ['Ask a colleague for help politely:', ['Mi daresti una mano?', 'Dammi la mano subito.', 'Tu aiuti me?'], 0, 'Conditional + dare una mano.']
+  ]
+};
+
+expandedLessons[39] = {
+  level: 'A2', title: 'Writing emails', focus: 'Structure and set phrases for formal and semi-formal emails.',
+  objectives: ['Open and close a formal email correctly.', 'State the purpose and make a request with set phrases.', 'Attach documents and ask for confirmation.'],
+  explanation: [
+    'Una email formale ha: oggetto chiaro, saluto (Gentile signora Bassi, / Gentile dottor Ricci, / Spettabile Ditta…), motivo (Le scrivo per…), richiesta (Vorrei sapere se…, Le chiedo cortesemente di…), allegati (In allegato trova…), chiusura (Resto in attesa di una Sua risposta, Cordiali saluti) e firma. Con persone che conosci poco ma in modo meno rigido: Buongiorno Marco, … Un saluto, Anna.',
+    'Formal email kit: Oggetto: (subject) · Gentile + title + surname, · Le scrivo per + infinitive / in merito a + noun (regarding) · Vorrei chiedere / sapere… · La ringrazio in anticipo · In allegato invio / trova… · Resto a disposizione per qualsiasi chiarimento · Cordiali saluti. Use Lei and capitalised Le / La / Sua in very formal style. Avoid Ciao and exclamation marks with people you don’t know.'
+  ],
+  pronunciation: ['Gentile: jen-TI-le (soft g). Cordiali: kor-DYA-li. Allegato: al-le-GA-to, long ll.', 'Gentile signora Bassi, Le scrivo in merito all’annuncio di ieri.'],
+  words: [
+    ['l’oggetto', 'masculine', 'gli oggetti', 'subject (of an email); object', 'Scrivi sempre l’oggetto della mail.', 'Always write the email subject.'],
+    ['in allegato', 'expression', '—', 'attached', 'In allegato trova il mio curriculum.', 'Please find my CV attached.'],
+    ['in merito a', 'expression', '—', 'regarding', 'Le scrivo in merito alla fattura n. 32.', 'I’m writing regarding invoice no. 32.'],
+    ['cortesemente', 'adverb', '—', 'kindly', 'Le chiedo cortesemente di rispondere entro lunedì.', 'I kindly ask you to reply by Monday.'],
+    ['la risposta', 'feminine', 'le risposte', 'reply, answer', 'Resto in attesa di una Sua risposta.', 'I look forward to your reply.'],
+    ['cordiali saluti', 'expression', '—', 'kind regards', 'Cordiali saluti, Elena Moretti.', 'Kind regards, Elena Moretti.']
+  ],
+  construction: 'Oggetto → Gentile + title + surname, → Le scrivo per / in merito a… → request with vorrei / potrebbe / Le chiedo → In allegato… → La ringrazio / Resto in attesa… → Cordiali saluti, + name. Semi-formal: Buongiorno + name, … Un cordiale saluto.',
+  patterns: [['Le scrivo per chiedere informazioni sul corso serale.', 'I’m writing to ask for information about the evening course.'], ['Potrebbe confermarmi la data entro venerdì?', 'Could you confirm the date by Friday?'], ['La ringrazio in anticipo per la disponibilità.', 'Thank you in advance for your help.']],
+  verb: ['Scrivere · formal phrases', 'Le scrivo per… · Le ho scritto ieri… · Le scriverò appena possibile · Mi scriva pure a questo indirizzo.'],
+  registers: [['Formal', 'Gentile dottoressa Lodi, Le scrivo in merito al colloquio di martedì.', 'Dear Dr Lodi, I am writing regarding Tuesday’s interview.'], ['Informal', 'Ciao Giulia! Ti mando le foto della gita. Un abbraccio!', 'Hi Giulia! I’m sending you the photos from the trip. Hugs!']],
+  dialogue: [
+    ['Kemal', 'Carla, mi aiuti con questa mail? Devo scrivere alla segreteria dell’università.', 'Carla, will you help me with this email? I have to write to the university office.'],
+    ['Carla', 'Certo. Come cominci?', 'Of course. How are you starting?'],
+    ['Kemal', 'Ho scritto: “Ciao, voglio sapere quando c’è l’esame.”', 'I wrote: “Hi, I want to know when the exam is.”'],
+    ['Carla', 'Troppo informale! Scrivi: “Gentile segreteria, Le scrivo per chiedere la data dell’esame di storia.”', 'Too informal! Write: “Dear office, I’m writing to ask the date of the history exam.”'],
+    ['Kemal', 'E alla fine? “Ciao, grazie”?', 'And at the end? “Bye, thanks”?'],
+    ['Carla', 'No: “La ringrazio e resto in attesa di una Sua risposta. Cordiali saluti.” E metti il tuo numero di matricola.', 'No: “Thank you, I look forward to your reply. Kind regards.” And add your student number.'],
+    ['Kemal', 'Perfetto. E l’oggetto?', 'Perfect. And the subject line?'],
+    ['Carla', '“Richiesta data esame di storia – matricola 45 678.” Chiaro e breve.', '“Request for history exam date – student no. 45 678.” Clear and short.']
+  ],
+  reading: ['Oggetto: Richiesta di rimborso – ordine n. 7731. Gentile servizio clienti, Le scrivo in merito all’ordine n. 7731 del 2 febbraio. Il prodotto è arrivato danneggiato, come può vedere dalle foto in allegato. Vorrei quindi chiedere il rimborso completo. Potrebbe indicarmi come restituire l’articolo? La ringrazio in anticipo per la disponibilità. Resto in attesa di una Sua risposta. Cordiali saluti, Hiroshi Tanaka.', 'Why is Hiroshi writing, and what has he attached?', 'To ask for a full refund because the product arrived damaged; photos.'],
+  listening: ['Ricordati: nelle mail formali non si scrive “Ciao”. Si comincia con “Gentile” e si finisce con “Cordiali saluti”.', 'Listen. How should a formal email begin and end?', 'Begin with “Gentile”, end with “Cordiali saluti”.'],
+  speaking: 'Explain to a classmate the five parts of a formal Italian email, with one set phrase for each part.',
+  writing: ['Write a formal email (70–90 words) to a language school asking about a course.', 'Oggetto: Informazioni corso di italiano B1. Gentile segreteria, Le scrivo per chiedere informazioni sul corso di italiano B1 che inizia a ottobre. Vorrei sapere quanti giorni alla settimana sono le lezioni e quanto costa il corso. È possibile pagare in due rate? In allegato invio il certificato del mio livello A2. La ringrazio in anticipo. Cordiali saluti, Nour Haddad.', 'Check: subject line, Gentile…, Le scrivo per…, polite questions, in allegato, a thank-you and Cordiali saluti.'],
+  corrections: [
+    ['Caro signor Rossi, voglio un appuntamento.', 'Gentile signor Rossi, vorrei fissare un appuntamento.', 'Gentile is the standard formal opening; vorrei is more polite than voglio.'],
+    ['Ti mando in allegato il contratto, dottore.', 'Le invio in allegato il contratto, dottore.', 'Use Lei (Le) when you address someone as dottore.']
+  ],
+  questions: [
+    ['Who is Kemal writing to?', ['The university office', 'A professor', 'A friend'], 0, 'Alla segreteria dell’università.'],
+    ['What was wrong with Kemal’s first version?', ['It was too informal', 'It was too long', 'It was in English'], 0, 'Troppo informale!'],
+    ['What number should Kemal add?', ['His student number', 'His phone number', 'His exam mark'], 0, 'Metti il tuo numero di matricola.'],
+    ['What is wrong with Hiroshi’s product?', ['It arrived damaged', 'It never arrived', 'Wrong colour'], 0, 'Il prodotto è arrivato danneggiato.'],
+    ['What does Hiroshi ask for?', ['A full refund', 'A replacement', 'A discount'], 0, 'Vorrei chiedere il rimborso completo.'],
+    ['Listen. What should you not write in formal emails?', ['Ciao', 'Gentile', 'Cordiali saluti'], 0, 'Nelle mail formali non si scrive “Ciao”.', 'listen'],
+    ['What does in allegato mean?', ['Attached', 'In the subject line', 'Urgently'], 0, 'In allegato = attached.'],
+    ['A formal opening:', ['Gentile dottoressa Fabbri,', 'Ciao dottoressa!', 'Ehi Fabbri,'], 0, 'Gentile + title + surname.'],
+    ['Complete: Le scrivo ___ merito alla Sua offerta.', ['in', 'per', 'di'], 0, 'In merito a = regarding.'],
+    ['A formal closing:', ['Cordiali saluti', 'Baci', 'A dopo!'], 0, 'Cordiali saluti = kind regards.']
+  ]
+};
