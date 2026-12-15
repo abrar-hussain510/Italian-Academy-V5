@@ -1,8 +1,8 @@
 # Italian Academy V6 — development status
 
 Last updated: 15 December 2026 · Milestone 3 in progress (A2 lessons and speaking practice)
-Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `0de89d9`, published 15 December 2026 with your approval: 163 units, A1 complete, A2 52 of 55 complete, speaking practice, English under corrections)
-Status: **in development — not complete.** Everything up to `0de89d9` is published to `main`. New work (A2 units 116–118, the A2 final, then B1) continues on `dev/v6-milestone-1` until the next approved release.
+Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `fd78c6e`, published 15 December 2026 with your approval: the `0de89d9` release plus the iPhone microphone fix)
+Status: **in development — not complete.** Everything up to `fd78c6e` is published to `main`. New work (A2 units 116–118, the A2 final, then B1) continues on `dev/v6-milestone-1` until the next approved release.
 
 ## Counts (from `node tools/validate.js`)
 
@@ -139,6 +139,7 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 | Live site after release: 140 units, 50 complete A1 lessons, 100-task A1 final, all 31 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane refused to register the offline service worker on github.io ("unknown error fetching the script"), although the same `sw.js` is valid, is served as JavaScript and registers locally. Offline mode on the live site needs checking on iPhone. |
 | Speaking (milestone 3): answer matching (Italian and English answers, ordinal words, whole sentences, unclear input), language detection on all 1,060 questions, own-sentence checks with lesson mistakes, coach false-positive fixes, repeat scoring, layout at 375 px, no console errors | Browser automation with simulated transcripts | Pass. **The microphone itself was not tested:** the desktop browser pane has no microphone. Please try 🎤 on your iPhone in Safari and in the Home Screen app. |
 | Live site after the `0de89d9` release: 163 units (A2 55), speaking buttons in the quiz and Speaking step, English under corrections, coach fix, all 32 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane again refused to register the service worker on github.io (same as the previous release). |
+| Live site after the `fd78c6e` microphone fix: three quiz answers in a row by voice with a simulated iPhone recogniser, mic released each time, all 32 offline files return 200 | Browser automation against GitHub Pages | Pass. The real iPhone microphone is still untested. |
 | Real iPhone Safari and Home Screen app | **Not tested yet.** No iPhone is available to this session. | Pending: please test |
 
 ## Next milestones
