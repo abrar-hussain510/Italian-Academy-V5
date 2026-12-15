@@ -194,6 +194,7 @@ html{scroll-padding-bottom:85px}
 </main>
 
 <script src="./progress.js"></script>
+<script src="./cefr-lessons.js"></script>
 <script>
 /* ===== 0. UTILS ===== */
 const $=id=>document.getElementById(id);
@@ -394,6 +395,15 @@ A2|Comparing qualities|Use più or meno plus an adjective; use di before a noun 
 A2|Indefinite quantities|Use qualcosa for something and non plus niente for nothing after the verb.|Non vedo niente.|I see nothing.|🔎|qualcosa=something~niente=nothing~tutto=everything~qualcuno=someone
 `;
 const LESSONS=LESSONS_RAW.trim().split('\n').filter(Boolean).map((line,i)=>{const[level,title,rule,it,en,emoji,vocab]=line.split('|');return{id:i,level,title,rule,it,en,emoji,vocab:(vocab||'').split('~').filter(Boolean).map(v=>{const[a,b]=v.split('=');return{it:a,en:b};})};});
+const addedWorkshops = new Map();
+for (const lesson of addedLessons) {
+  const id = LESSONS.length;
+  const [, it, en] = lesson.registers[0];
+  const {level, title, emoji} = lesson;
+  const vocab = lesson.words.map(([it, , , en]) => ({it, en}));
+  LESSONS.push({id, level, title, emoji, rule: lesson.explanation[1], it, en, vocab});
+  addedWorkshops.set(id, lesson);
+}
 const LEVELS=['A1','A2','B1','B2','C1','C2'];
 const LEVEL_COLOR={A1:'#0a7a49',A2:'#087e70',B1:'#3b7dd8',B2:'#8a5cf6',C1:'#c98a00',C2:'#d1477f'};
 

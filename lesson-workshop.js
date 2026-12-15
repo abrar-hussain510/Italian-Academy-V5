@@ -1,22 +1,26 @@
 'use strict';
 
+const lessonWorkshops = new Map(Object.entries(expandedA1).map(([id, lesson]) => [Number(id), lesson]));
+for (const [id, lesson] of addedWorkshops) lessonWorkshops.set(id, lesson);
+
 const courseWithLegacyPractice = VIEWS.course5;
 VIEWS.course5 = () => {
   const page = courseWithLegacyPractice();
-  const lesson = state.level === 'A1' && expandedA1[courseId];
+  const lesson = LESSONS[courseId]?.level === state.level && lessonWorkshops.get(courseId);
   if (!lesson) return page;
   const [italian, english] = lesson.explanation;
+  const heading = addedWorkshops.has(courseId) ? 'Guided practice' : lesson.title;
   const [verbTitle, forms] = lesson.verb;
   const [reading, readingPrompt, readingAnswer] = lesson.reading;
   const [audio, listeningPrompt, listeningAnswer] = lesson.listening;
   const [writingPrompt, writingModel] = lesson.writing;
   const [mistake, correction, reason] = lesson.correction;
-  const levelLessons = LESSONS.filter(item => item.level === 'A1');
+  const levelLessons = LESSONS.filter(item => item.level === state.level);
   const index = levelLessons.findIndex(item => item.id === courseId);
   const previous = levelLessons[index - 1];
   const next = levelLessons[index + 1];
   return page + `<section class="card lesson-workshop" aria-labelledby="workshopTitle">
-    <h2 id="workshopTitle">${esc(lesson.title)}</h2>
+    <h2 id="workshopTitle">${esc(heading)}</h2>
     <ul>${lesson.objectives.map(objective => `<li>${esc(objective)}</li>`).join('')}</ul>
     <h3>Rule and sentence pattern</h3><p lang="it">${esc(italian)}</p><p>${esc(english)}</p><p>${esc(lesson.construction)}</p>
     <p><b>${esc(verbTitle)}</b><br><span lang="it">${esc(forms)}</span> ${audioBtn(forms)}</p>
@@ -45,8 +49,8 @@ VIEWS.course5 = () => {
     <button class="primary" type="submit">Check lesson assessment</button>
     <p id="workshopScore" role="status">${Number.isInteger(state.workshopScores?.[courseId]) ? `Last score: ${state.workshopScores[courseId]} of ${lesson.questions.length}` : ''}</p>
     </form>
-    <div class="row"><button onclick="courseOpen5(${previous.id})">Previous lesson</button>
-    <button onclick="courseOpen5(${next.id})">Next lesson</button></div></section>`;
+    <div class="row">${previous ? `<button onclick="courseOpen5(${previous.id})">Previous lesson</button>` : ''}
+    ${next ? `<button onclick="courseOpen5(${next.id})">Next lesson</button>` : `<button onclick="go('course5')">All lessons</button>`}</div></section>`;
 };
 
 document.addEventListener('change', event => {
@@ -58,7 +62,8 @@ document.addEventListener('change', event => {
 document.addEventListener('submit', event => {
   if (event.target.id !== 'workshopAssessment') return;
   event.preventDefault();
-  const lesson = expandedA1[courseId];
+  const lesson = lessonWorkshops.get(courseId);
+  if (!lesson) return;
   const answers = new FormData(event.target);
   const score = $('workshopScore');
   if (lesson.questions.some((_, index) => !answers.has(`workshop-${index}`))) {

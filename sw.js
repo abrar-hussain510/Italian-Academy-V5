@@ -1,8 +1,8 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-2';
+const CACHE = PREFIX + 'studio-3';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
-  './apple-touch-icon.png', './progress.js', './academy.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg'];
+  './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg'];
 const assets = new Set(SHELL.map(file => new URL(file, scope).pathname));
 
 self.addEventListener('install', event => {
