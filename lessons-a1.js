@@ -1,0 +1,806 @@
+'use strict';
+
+/* A1 lessons. expandedLessons holds full lessons for existing unit ids (0-118); addedLessons gets new units with fixed ids. */
+const expandedLessons = {};
+
+/* ---------- Existing unit 0, upgraded to the full standard ---------- */
+expandedLessons[0] = {
+  level: 'A1', title: 'Greetings', focus: 'Greet friends and strangers, introduce yourself and say goodbye.',
+  objectives: ['Choose a greeting that suits the time of day and the person.', 'Ask how someone is with tu and with formal Lei.', 'Introduce yourself and close a short conversation politely.'],
+  explanation: [
+    'Usa ciao con amici e familiari, sia quando arrivi sia quando vai via. Con una persona che non conosci usa buongiorno (di giorno) o buonasera (dal tardo pomeriggio). Per chiedere come sta un amico dici Come stai?; con il Lei formale dici Come sta?',
+    'Use ciao with friends and family, both to say hello and goodbye. With someone you do not know, say buongiorno in the daytime and buonasera from late afternoon. Ask a friend Come stai? and use the formal Lei form Come sta? with strangers, older people and staff.'
+  ],
+  pronunciation: ['In ciao the letters ci make a soft ch sound and the i is not a separate syllable: say chow. In buongiorno the gi is a soft j sound and the double r is not needed: there is one r.', 'Ciao, buongiorno, buonasera, arrivederci.'],
+  words: [
+    ['il saluto', 'masculine', 'i saluti', 'greeting', 'Il saluto dipende dall’ora.', 'The greeting depends on the time of day.'],
+    ['la collega', 'feminine', 'le colleghe', 'colleague (female)', 'La collega arriva alle nove.', 'The colleague arrives at nine.'],
+    ['il negozio', 'masculine', 'i negozi', 'shop', 'Nel negozio dico buongiorno.', 'In the shop I say good morning.'],
+    ['la sera', 'feminine', 'le sere', 'evening', 'La sera dico buonasera.', 'In the evening I say good evening.'],
+    ['il nome', 'masculine', 'i nomi', 'first name', 'Il mio nome è Sara.', 'My name is Sara.'],
+    ['piacere', 'expression', '—', 'pleased to meet you', 'Piacere, io sono Luca.', 'Pleased to meet you, I am Luca.']
+  ],
+  construction: 'Greeting + name: Buongiorno, mi chiamo Sara. Question: Come + stai (tu) or sta (Lei). Answer with the verb first: Sto bene, grazie. E tu? / E Lei?',
+  patterns: [['Ciao, Nina! Come stai?', 'Hi Nina! How are you?'], ['Buonasera, signora. Come sta?', 'Good evening, madam. How are you?'], ['Mi chiamo Sara. E Lei?', 'My name is Sara. And you?']],
+  verb: ['Stare · present', 'io sto, tu stai, lui/lei/Lei sta, noi stiamo, voi state, loro stanno'],
+  registers: [['Formal', 'Buongiorno, signor Bassi. Come sta?', 'Good morning, Mr Bassi. How are you?'], ['Informal', 'Ciao Marco, come stai?', 'Hi Marco, how are you?']],
+  dialogue: [
+    ['Sara', 'Buongiorno, mi chiamo Sara Conti. La signora Bassi è qui?', 'Good morning, my name is Sara Conti. Is Mrs Bassi here?'],
+    ['Receptionist', 'Buongiorno, signora Conti. La collega arriva alle nove.', 'Good morning, Ms Conti. Your colleague arrives at nine.'],
+    ['Sara', 'Grazie, aspetto qui.', 'Thank you, I’ll wait here.'],
+    ['Receptionist', 'Va bene. Si accomodi.', 'All right. Please take a seat.'],
+    ['Nina', 'Ciao Sara! Come stai?', 'Hi Sara! How are you?'],
+    ['Sara', 'Abbastanza bene, grazie. E tu? Ci vediamo domani?', 'Fairly well, thanks. And you? See you tomorrow?']
+  ],
+  reading: ['Messaggio di Nina: Ciao Sara! Domani sera c’è la festa di Paolo. Arrivo alle otto. Porto la mia collega Giulia: è simpatica. A domani!', 'Who is Nina bringing to the party, and at what time does she arrive?', 'She is bringing her colleague Giulia and arrives at eight (alle otto).'],
+  listening: ['Buonasera, signor Rossi. Come sta? Bene, grazie, e Lei? Anch’io bene. Arrivederci, buona serata!', 'Listen. Is the conversation formal or informal, and how does it end?', 'It is formal (Come sta? and Lei). It ends with Arrivederci, buona serata.'],
+  speaking: 'Greet a friend and ask how they are. Then greet a hotel receptionist in the evening, say your name and close politely.',
+  writing: ['Write a three-line formal exchange with your name and a polite farewell.', 'Buonasera, mi chiamo Elisa Ferri.\nBuonasera, signora Ferri. Piacere!\nPiacere mio. Arrivederci!', 'Check: a greeting that fits the time of day, mi chiamo + your name, formal forms (Lei, sta), and a polite closing such as arrivederci.'],
+  corrections: [
+    ['Come stai, signora?', 'Come sta, signora?', 'Signora calls for formal Lei, which uses the third-person form sta.'],
+    ['Buongiorno! (at 9 p.m.)', 'Buonasera!', 'Use buonasera from late afternoon onwards; buongiorno is for the morning and early afternoon.']
+  ],
+  questions: [
+    ['You enter a bakery at 9 a.m. Which greeting suits a shopkeeper you have never met?', ['Buongiorno', 'Ciao Marco', 'Buonanotte'], 0, 'Buongiorno is appropriate in daytime service encounters.'],
+    ['Complete the question to a friend. Come ___?', ['sta', 'stai', 'stanno'], 1, 'Stai is the second-person singular of stare.'],
+    ['Complete the question to an unfamiliar adult. Come ___, signora?', ['sto', 'stai', 'sta'], 2, 'Formal Lei takes the third-person singular form sta.'],
+    ['What does Anche a Lei mean after Buona giornata?', ['You too', 'See you tomorrow', 'I am well'], 0, 'Anche means also. A Lei refers politely to the other person.'],
+    ['The receptionist says Buongiorno. Which reply politely introduces you?', ['Mi chiami Sara.', 'Buongiorno, mi chiamo Sara.', 'Ciao, si chiama Sara.'], 1, 'Mi chiamo means my name is. The greeting matches the receptionist’s register.'],
+    ['Which expression politely closes a daytime conversation at a counter?', ['Arrivederci, buona giornata.', 'Come stai?', 'Piacere di conoscerti.'], 0, 'Arrivederci closes the encounter. Buona giornata wishes someone a good day.'],
+    ['The receptionist says La collega arriva alle nove. When will the colleague arrive?', ['At eight', 'At nine', 'At ten'], 1, 'Alle nove means at nine.'],
+    ['A friend asks Come va? Choose the answer that says you are doing fairly well.', ['Mi chiamo Nina.', 'A domani.', 'Abbastanza bene, grazie.'], 2, 'Abbastanza bene means fairly well.'],
+    ['Listen to the recording. Which farewell closes the conversation?', ['Ciao, a presto!', 'Arrivederci, buona serata!', 'Buonanotte!'], 1, 'The speaker says Arrivederci, buona serata.', 'listen'],
+    ['Two friends plan to meet tomorrow. Which farewell refers specifically to that plan?', ['A domani!', 'Buongiorno!', 'Piacere!'], 0, 'A domani means see you tomorrow.']
+  ]
+};
+
+/* ---------- New A1 units (fixed ids from 125) ---------- */
+addedLessons.push({
+  id: 125, level: 'A1', title: 'Order at a café counter', emoji: '☕',
+  objectives: ['Order a drink and a snack with vorrei and per me.', 'Ask how much something costs and understand the price.', 'Pay and say whether you are staying or taking it away.'],
+  explanation: [
+    'Al bar ordini con Vorrei un caffè o, più semplicemente, Un cappuccino, per favore. Per chiedere il prezzo usi Quanto costa? per una cosa e Quanto costano? per più cose. Alla fine chiedi Quant’è? per sapere il totale.',
+    'At an Italian bar you order with Vorrei (I would like) or just name the item and add per favore. Ask Quanto costa? for one item and Quanto costano? for several. Quant’è? asks for the total. In many bars you pay first at the till (la cassa) and then show the receipt at the counter.'
+  ],
+  pronunciation: ['Double consonants are held longer: caffè has a long ff, cappuccino has long pp and long cc. Compare the short p in capo with the long pp in cappuccino.', 'Un caffè e un cappuccino, per favore.'],
+  words: [
+    ['il caffè', 'masculine', 'i caffè', 'espresso coffee', 'Prendo un caffè al banco.', 'I’ll have an espresso at the counter.'],
+    ['il cornetto', 'masculine', 'i cornetti', 'croissant', 'Vorrei un cornetto alla crema.', 'I’d like a custard croissant.'],
+    ['la spremuta', 'feminine', 'le spremute', 'fresh-squeezed juice', 'Una spremuta d’arancia, per favore.', 'A fresh orange juice, please.'],
+    ['lo scontrino', 'masculine', 'gli scontrini', 'receipt', 'Pago alla cassa e prendo lo scontrino.', 'I pay at the till and take the receipt.'],
+    ['la cassa', 'feminine', 'le casse', 'till, cash desk', 'La cassa è vicino alla porta.', 'The till is near the door.'],
+    ['il tavolino', 'masculine', 'i tavolini', 'small café table', 'Ci sediamo al tavolino fuori.', 'We sit at the little table outside.']
+  ],
+  construction: 'Order: Vorrei + un/una + item (+ per favore). Price: Quanto costa + singular? / Quanto costano + plural? Total: Quant’è? Where: al banco (standing at the counter) or al tavolo (seated, often more expensive).',
+  patterns: [['Vorrei un caffè e un cornetto.', 'I’d like an espresso and a croissant.'], ['Quanto costano due spremute?', 'How much are two fresh juices?'], ['Per me un cappuccino, grazie.', 'A cappuccino for me, thanks.']],
+  verb: ['Prendere · present', 'io prendo, tu prendi, lui/lei/Lei prende, noi prendiamo, voi prendete, loro prendono'],
+  registers: [['Formal', 'Buongiorno, vorrei un caffè macchiato, per favore. Quant’è?', 'Good morning, I would like a macchiato, please. How much is it?'], ['Informal', 'Cosa prendi? Io prendo un cappuccino.', 'What are you having? I’m having a cappuccino.']],
+  dialogue: [
+    ['Barista', 'Buongiorno! Cosa prende?', 'Good morning! What will you have?'],
+    ['Cliente', 'Vorrei un cappuccino e un cornetto alla marmellata.', 'I’d like a cappuccino and a jam croissant.'],
+    ['Barista', 'Al banco o al tavolo?', 'At the counter or at a table?'],
+    ['Cliente', 'Al banco, grazie. Quant’è?', 'At the counter, thanks. How much is it?'],
+    ['Barista', 'Sono tre euro e venti. Paga alla cassa, per favore.', 'That’s three euros twenty. Please pay at the till.'],
+    ['Cliente', 'Ecco lo scontrino. Grazie mille!', 'Here’s the receipt. Thanks a lot!']
+  ],
+  reading: ['Listino del Bar Centrale\nCaffè al banco: 1,20 €. Caffè al tavolo: 2,00 €.\nCappuccino: 1,80 €. Cornetto: 1,40 €.\nSpremuta d’arancia: 3,50 €.\nLa mattina, dalle 7 alle 10, cappuccino e cornetto insieme costano 2,80 €.', 'How much do a cappuccino and a croissant cost together at 8 a.m.?', '2,80 € – the morning offer runs from 7 to 10.'],
+  listening: ['Allora, due caffè al banco e una spremuta. Sono sei euro e dieci. Paga alla cassa, grazie.', 'Listen to the barista. What is the total?', 'Six euros ten (sei euro e dieci).'],
+  speaking: 'Order a drink and a croissant at the counter, ask the total, and say thank you. Then ask a friend what they are having.',
+  writing: ['Write a short note to a colleague offering to bring coffee: ask what they want and say what you are having.', 'Ciao Marta! Vado al bar. Cosa prendi? Io prendo un caffè e un cornetto. A dopo!', 'Check: an informal greeting, a question with prendi, your own order with prendo, and a closing such as a dopo.'],
+  corrections: [
+    ['Quanto costa due caffè?', 'Quanto costano due caffè?', 'Two coffees are plural, so use costano.'],
+    ['Vorrei una caffè.', 'Vorrei un caffè.', 'Caffè is masculine, so the article is un.']
+  ],
+  questions: [
+    ['What does the customer order in the conversation?', ['A coffee and a juice', 'A cappuccino and a jam croissant', 'Two cappuccinos'], 1, 'Vorrei un cappuccino e un cornetto alla marmellata.'],
+    ['Where does the customer drink?', ['At the counter', 'At a table outside', 'At home'], 0, 'Al banco, grazie means at the counter.'],
+    ['How much does the customer pay?', ['€2.30', '€3.20', '€3.50'], 1, 'Tre euro e venti is three euros twenty.'],
+    ['According to the price list, how much is a coffee at a table?', ['€1.20', '€1.80', '€2.00'], 2, 'Caffè al tavolo costs 2,00 €.'],
+    ['Listen to the barista. How many coffees are ordered?', ['One', 'Two', 'Three'], 1, 'Due caffè means two coffees.', 'listen'],
+    ['Choose the question for the price of several items.', ['Quanto costa i cornetti?', 'Quanto costano i cornetti?', 'Quanti costa i cornetti?'], 1, 'Plural subject i cornetti takes costano.'],
+    ['Complete: Io ___ un caffè.', ['prendo', 'prende', 'prendi'], 0, 'Io takes prendo.'],
+    ['Which phrase asks for the total?', ['Quant’è?', 'Che ore sono?', 'Dov’è?'], 0, 'Quant’è? means how much is it (in total)?'],
+    ['Which article goes with spremuta?', ['un', 'una', 'uno'], 1, 'Spremuta is feminine and starts with a consonant: una spremuta.'],
+    ['What is lo scontrino?', ['The menu', 'The receipt', 'The tip'], 1, 'Lo scontrino is the till receipt.']
+  ]
+});
+
+addedLessons.push({
+  id: 126, level: 'A1', title: 'C’è and ci sono: describe a place', emoji: '🏘️',
+  objectives: ['Say what there is in a place with c’è and ci sono.', 'Ask whether a place has something.', 'Describe a neighbourhood in three or four sentences.'],
+  explanation: [
+    'C’è (ci è) si usa con un nome singolare: C’è una farmacia. Ci sono si usa con un nome plurale: Ci sono due bar. Per la domanda basta cambiare l’intonazione: C’è un supermercato qui vicino? Per la negazione metti non prima: Non c’è un cinema.',
+    'Use c’è (there is) with a singular noun and ci sono (there are) with a plural noun. Questions keep the same word order with rising intonation. Put non in front for the negative: non c’è, non ci sono. Use the indefinite article (un, una) or a number after c’è and ci sono.'
+  ],
+  pronunciation: ['C’è sounds like the English word chair without the r. Ci sono has a soft ch sound: chee SOH-noh. Do not pronounce the apostrophe as a pause.', 'C’è una farmacia? Ci sono due bar.'],
+  words: [
+    ['la farmacia', 'feminine', 'le farmacie', 'pharmacy', 'C’è una farmacia in piazza.', 'There is a pharmacy in the square.'],
+    ['il supermercato', 'masculine', 'i supermercati', 'supermarket', 'Ci sono due supermercati in centro.', 'There are two supermarkets in the centre.'],
+    ['la piazza', 'feminine', 'le piazze', 'square', 'Nella piazza c’è una fontana.', 'In the square there is a fountain.'],
+    ['il quartiere', 'masculine', 'i quartieri', 'neighbourhood', 'Il mio quartiere è tranquillo.', 'My neighbourhood is quiet.'],
+    ['la fermata', 'feminine', 'le fermate', 'stop (bus, tram)', 'Qui vicino c’è una fermata.', 'There is a stop near here.'],
+    ['vicino', 'adverb', '—', 'near, nearby', 'C’è un parco qui vicino?', 'Is there a park nearby?']
+  ],
+  construction: 'Place phrase + c’è + singular noun, or ci sono + plural noun: In centro ci sono molti negozi. Question: C’è…? / Ci sono…? Negative: Non c’è… / Non ci sono…',
+  patterns: [['Nel mio quartiere c’è un mercato.', 'In my neighbourhood there is a market.'], ['Ci sono molti turisti in piazza.', 'There are many tourists in the square.'], ['Qui non c’è una banca.', 'There is no bank here.']],
+  verb: ['Esserci · present', 'c’è (singular), ci sono (plural) · negative: non c’è, non ci sono'],
+  registers: [['Formal', 'Scusi, c’è una farmacia qui vicino?', 'Excuse me, is there a pharmacy near here?'], ['Informal', 'Ehi, ci sono bar aperti adesso?', 'Hey, are there any bars open now?']],
+  dialogue: [
+    ['Turista', 'Scusi, c’è un supermercato qui vicino?', 'Excuse me, is there a supermarket nearby?'],
+    ['Signora', 'Sì, ce n’è uno in via Roma, dopo la piazza.', 'Yes, there is one in Via Roma, after the square.'],
+    ['Turista', 'E c’è anche una farmacia?', 'And is there a pharmacy too?'],
+    ['Signora', 'In piazza ci sono due farmacie, ma la domenica sono chiuse.', 'There are two pharmacies in the square, but on Sundays they are closed.'],
+    ['Turista', 'Oggi è domenica… C’è una farmacia di turno?', 'Today is Sunday… Is there a duty pharmacy?'],
+    ['Signora', 'Sì, vicino alla stazione. Non è lontano.', 'Yes, near the station. It isn’t far.']
+  ],
+  reading: ['Il mio quartiere si chiama San Lorenzo. È piccolo ma vivace. Ci sono tre bar, una libreria e un mercato coperto. Non c’è un cinema, ma c’è un teatro. Vicino a casa mia c’è anche una fermata del tram.', 'Name one thing that San Lorenzo does not have.', 'It does not have a cinema (non c’è un cinema).'],
+  listening: ['In questa via ci sono due ristoranti e un bar. Non c’è una banca, ma c’è un bancomat vicino alla posta.', 'Listen. Is there a bank in the street?', 'No. There is no bank, but there is a cash machine near the post office.'],
+  speaking: 'Describe your street or neighbourhood: say three things that there are and one thing that there isn’t.',
+  writing: ['Write four sentences about your neighbourhood using c’è, ci sono and one negative.', 'Nel mio quartiere ci sono due parchi e molti negozi. C’è una scuola vicino a casa mia. Non c’è una piscina. C’è anche una fermata dell’autobus.', 'Check: c’è before singular nouns, ci sono before plural nouns, non before c’è or ci sono, and an article or number after them.'],
+  corrections: [
+    ['C’è due bar.', 'Ci sono due bar.', 'Due bar is plural, so use ci sono.'],
+    ['Ci è una farmacia.', 'C’è una farmacia.', 'Ci and è contract to c’è.']
+  ],
+  questions: [
+    ['What does the tourist look for first?', ['A pharmacy', 'A supermarket', 'A station'], 1, 'Scusi, c’è un supermercato qui vicino?'],
+    ['Why can’t the tourist use the pharmacies in the square?', ['They are far away', 'They are closed on Sundays', 'They are full'], 1, 'La domenica sono chiuse.'],
+    ['Where is the duty pharmacy?', ['Near the station', 'In Via Roma', 'In the square'], 0, 'Vicino alla stazione.'],
+    ['Which place does San Lorenzo have instead of a cinema?', ['A theatre', 'A library', 'A museum'], 0, 'Non c’è un cinema, ma c’è un teatro.'],
+    ['Listen. What is near the post office?', ['A bank', 'A cash machine', 'A restaurant'], 1, 'C’è un bancomat vicino alla posta.', 'listen'],
+    ['Complete: In piazza ___ tre negozi.', ['c’è', 'ci sono', 'ci è'], 1, 'Tre negozi is plural: ci sono.'],
+    ['Complete: Qui vicino ___ una fermata.', ['c’è', 'ci sono', 'sono'], 0, 'Una fermata is singular: c’è.'],
+    ['Make it negative: C’è un parco.', ['C’è non un parco.', 'Non c’è un parco.', 'Ci non è un parco.'], 1, 'Non goes before c’è.'],
+    ['What is il quartiere?', ['The neighbourhood', 'The quarter hour', 'The square'], 0, 'Il quartiere is a district or neighbourhood.'],
+    ['Which question politely asks a stranger about a bank?', ['C’è una banca qui vicino, scusi?', 'Dove sei banca?', 'Ci sono una banca?'], 0, 'C’è + singular noun, with scusi for formal politeness.']
+  ]
+});
+
+addedLessons.push({
+  id: 127, level: 'A1', title: 'Say your age and birthday', emoji: '🎂',
+  objectives: ['Say your age with avere and anni.', 'Ask and give a birthday date.', 'Write a short birthday message.'],
+  explanation: [
+    'In italiano l’età si esprime con il verbo avere: Ho trent’anni (non “sono trenta”). Per chiedere l’età: Quanti anni hai? (informale) o Quanti anni ha? (formale). Per il compleanno: Quando è il tuo compleanno? È il 12 marzo. Con le date si usa il + numero, ma il primo del mese è il primo.',
+    'Italian uses avere (to have) for age: Ho trent’anni – literally “I have thirty years”. Never use essere for age. Dates use the article il with a cardinal number (il 12 marzo, l’8 aprile), except the first of the month: il primo maggio. Months take a small letter.'
+  ],
+  pronunciation: ['Anni has a long nn: AN-nee. Compare nonna (grandmother, long nn) with nona (ninth, short n) – the double consonant changes the word. Compleanno also has a long nn.', 'Ho ventidue anni. Il mio compleanno è il primo giugno.'],
+  words: [
+    ['l’anno', 'masculine', 'gli anni', 'year', 'Mio fratello ha dieci anni.', 'My brother is ten years old.'],
+    ['il compleanno', 'masculine', 'i compleanni', 'birthday', 'Il mio compleanno è il 3 luglio.', 'My birthday is on 3 July.'],
+    ['la data', 'feminine', 'le date', 'date', 'Qual è la data di oggi?', 'What is today’s date?'],
+    ['la festa', 'feminine', 'le feste', 'party', 'Sabato faccio una festa.', 'On Saturday I’m having a party.'],
+    ['il regalo', 'masculine', 'i regali', 'present, gift', 'Questo regalo è per te.', 'This present is for you.'],
+    ['gli auguri', 'masculine plural', 'gli auguri', 'best wishes', 'Tanti auguri per il tuo compleanno!', 'Happy birthday!']
+  ],
+  construction: 'Age: avere + number + anni (Ho 25 anni). Question: Quanti anni hai/ha? Birthday: Il mio compleanno è + il + number + month. First of the month: il primo + month.',
+  patterns: [['Quanti anni hai? Ho diciannove anni.', 'How old are you? I’m nineteen.'], ['Mia madre ha cinquantadue anni.', 'My mother is fifty-two.'], ['Il suo compleanno è l’11 novembre.', 'Her birthday is on 11 November.']],
+  verb: ['Avere · present', 'io ho, tu hai, lui/lei/Lei ha, noi abbiamo, voi avete, loro hanno'],
+  registers: [['Formal', 'Mi scusi, qual è la Sua data di nascita?', 'Excuse me, what is your date of birth?'], ['Informal', 'Quando è il tuo compleanno?', 'When is your birthday?']],
+  dialogue: [
+    ['Luca', 'Giulia, quanti anni hai?', 'Giulia, how old are you?'],
+    ['Giulia', 'Ho ventitré anni. E tu?', 'I’m twenty-three. And you?'],
+    ['Luca', 'Io ho ventisei anni. Quando è il tuo compleanno?', 'I’m twenty-six. When is your birthday?'],
+    ['Giulia', 'È il quattordici febbraio, a San Valentino!', 'It’s the fourteenth of February, on Valentine’s Day!'],
+    ['Luca', 'Davvero? Il mio è il primo marzo.', 'Really? Mine is the first of March.'],
+    ['Giulia', 'Allora facciamo una festa insieme!', 'Then let’s have a party together!']
+  ],
+  reading: ['Invito! Sabato 18 maggio Marco compie trent’anni. Festa a casa sua, in via Dante 4, alle otto di sera. Porta da bere, non un regalo: Marco vuole solo gli amici. Rispondi entro il 15 maggio.', 'What should guests bring instead of a present?', 'Something to drink (da bere). Marco only wants his friends, not presents.'],
+  listening: ['Mia nonna si chiama Rosa e ha ottantacinque anni. Il suo compleanno è il ventotto agosto.', 'Listen. How old is Rosa and when is her birthday?', 'She is 85, and her birthday is on 28 August.'],
+  speaking: 'Say your age and your birthday. Then ask a friend and a new colleague (formally) the same questions.',
+  writing: ['Write a short birthday message to a friend who turns 30, with wishes and an invitation for a coffee.', 'Tanti auguri, Paolo! Trent’anni sono importanti. Ti offro un caffè domani mattina? Un abbraccio, Anna.', 'Check: tanti auguri, the age with anni, a question with tu, and a friendly closing.'],
+  corrections: [
+    ['Sono trenta anni.', 'Ho trent’anni.', 'Italian uses avere for age, not essere.'],
+    ['Il mio compleanno è il uno maggio.', 'Il mio compleanno è il primo maggio.', 'The first day of the month uses the ordinal primo.']
+  ],
+  questions: [
+    ['How old is Giulia?', ['23', '26', '33'], 0, 'Ho ventitré anni.'],
+    ['When is Luca’s birthday?', ['14 February', '1 March', '18 May'], 1, 'Il mio è il primo marzo.'],
+    ['How old is Marco turning?', ['Thirty', 'Thirteen', 'Eighteen'], 0, 'Compie trent’anni.'],
+    ['By when should guests reply to Marco’s invitation?', ['15 May', '18 May', '4 May'], 0, 'Rispondi entro il 15 maggio.'],
+    ['Listen. How old is grandmother Rosa?', ['75', '85', '95'], 1, 'Ottantacinque anni is 85.', 'listen'],
+    ['Choose the correct sentence.', ['Ho venti anni.', 'Sono venti anni.', 'Ho venti anno.'], 0, 'Avere + number + anni (plural).'],
+    ['Ask a new colleague their age politely.', ['Quanti anni hai?', 'Quanti anni ha?', 'Quanto anni sei?'], 1, 'Formal Lei uses ha.'],
+    ['Complete: Noi ___ diciotto anni.', ['abbiamo', 'avete', 'hanno'], 0, 'Noi takes abbiamo.'],
+    ['How do you say “1 June” in a date?', ['il uno giugno', 'il primo giugno', 'la prima giugno'], 1, 'The first of the month is il primo.'],
+    ['What do you say to someone on their birthday?', ['Tanti auguri!', 'Buon appetito!', 'In bocca al lupo!'], 0, 'Tanti auguri is the usual birthday wish.']
+  ]
+});
+
+addedLessons.push({
+  id: 128, level: 'A1', title: 'Nationalities and languages', emoji: '🌍',
+  objectives: ['Say where you are from with essere di and vengo da.', 'Make nationality adjectives agree with masculine and feminine.', 'Say which languages you speak.'],
+  explanation: [
+    'Per dire la provenienza usi Sono di + città (Sono di Napoli) oppure Vengo da + paese (Vengo dalla Francia). Gli aggettivi di nazionalità in -o cambiano: italiano, italiana, italiani, italiane. Quelli in -e hanno una sola forma per maschile e femminile: inglese, francese. Si scrivono con la lettera minuscola.',
+    'Say where you are from with sono di + city, or vengo da + country (with an article for most countries: dalla Spagna, dagli Stati Uniti). Nationality adjectives ending in -o have four forms (italiano/a/i/e); those ending in -e have two (inglese, inglesi). Nationalities and languages take a small letter; the language usually takes the article: parlo l’italiano or parlo italiano.'
+  ],
+  pronunciation: ['The ending -ese is pronounced with a stressed open e: in-GLEH-ze, fran-CHEH-ze. In spagnolo, gn sounds like ny in canyon.', 'Sono inglese, ma parlo spagnolo e un po’ di italiano.'],
+  words: [
+    ['il paese', 'masculine', 'i paesi', 'country (also village)', 'Da quale paese vieni?', 'Which country are you from?'],
+    ['la lingua', 'feminine', 'le lingue', 'language', 'Parlo tre lingue.', 'I speak three languages.'],
+    ['italiano', 'adjective', 'italiani', 'Italian', 'Marta è italiana.', 'Marta is Italian.'],
+    ['inglese', 'adjective', 'inglesi', 'English', 'Tom e Kate sono inglesi.', 'Tom and Kate are English.'],
+    ['la città', 'feminine', 'le città', 'city, town', 'Sono di una piccola città.', 'I’m from a small town.'],
+    ['straniero', 'adjective', 'stranieri', 'foreign; foreigner', 'In classe ci sono molti studenti stranieri.', 'There are many foreign students in the class.']
+  ],
+  construction: 'Origin: Sono di + city / Vengo da + (article) country. Nationality: essere + adjective agreeing with the subject (Lei è tedesca). Languages: parlare + (l’)language; un po’ di + language for “a little”.',
+  patterns: [['Sono di Lione, sono francese.', 'I’m from Lyon, I’m French.'], ['Vengo dal Brasile.', 'I come from Brazil.'], ['Parli inglese? Sì, e anche un po’ di tedesco.', 'Do you speak English? Yes, and a little German too.']],
+  verb: ['Venire · present', 'io vengo, tu vieni, lui/lei/Lei viene, noi veniamo, voi venite, loro vengono'],
+  registers: [['Formal', 'Di dov’è, signora? Parla inglese?', 'Where are you from, madam? Do you speak English?'], ['Informal', 'Di dove sei? Parli spagnolo?', 'Where are you from? Do you speak Spanish?']],
+  dialogue: [
+    ['Insegnante', 'Benvenuti! Allora, di dove siete?', 'Welcome! So, where are you from?'],
+    ['Ana', 'Io sono di Lisbona, sono portoghese.', 'I’m from Lisbon, I’m Portuguese.'],
+    ['Insegnante', 'E tu, Kenji?', 'And you, Kenji?'],
+    ['Kenji', 'Vengo dal Giappone, da Osaka. Parlo giapponese e inglese.', 'I come from Japan, from Osaka. I speak Japanese and English.'],
+    ['Ana', 'Io parlo portoghese, spagnolo e un po’ di italiano.', 'I speak Portuguese, Spanish and a little Italian.'],
+    ['Insegnante', 'Benissimo! Qui parliamo solo italiano.', 'Excellent! Here we speak only Italian.']
+  ],
+  reading: ['Nella mia classe di italiano siamo otto studenti. Ci sono due ragazze tedesche, un ragazzo americano, una signora cinese e tre spagnoli. Io sono irlandese. L’insegnante, Laura, è di Bologna. Parliamo inglese solo nella pausa.', 'Where is the teacher from, and when do the students speak English?', 'Laura is from Bologna. The students speak English only during the break.'],
+  listening: ['Ciao, mi chiamo Olga. Sono ucraina ma abito a Torino. Parlo ucraino, russo e italiano.', 'Listen. Where does Olga live and how many languages does she speak?', 'She lives in Turin and speaks three languages: Ukrainian, Russian and Italian.'],
+  speaking: 'Introduce yourself: name, city, nationality and the languages you speak. Then ask a classmate the same, first with tu and then with Lei.',
+  writing: ['Write a short profile for a language-exchange website: where you are from, your nationality and the languages you speak or want to learn.', 'Ciao! Mi chiamo Hannah, sono di Monaco e sono tedesca. Parlo tedesco e inglese. Studio italiano da sei mesi e cerco un partner per fare conversazione.', 'Check: sono di + city, a nationality that agrees with you (tedesco/tedesca), parlare + languages, small letters for nationalities and languages.'],
+  corrections: [
+    ['Maria è italiano.', 'Maria è italiana.', 'Nationality adjectives in -o agree with a feminine subject: italiana.'],
+    ['Sono Italiano e parlo Inglese.', 'Sono italiano e parlo inglese.', 'Nationalities and languages take a small letter in Italian.']
+  ],
+  questions: [
+    ['Where is Ana from?', ['Lisbon', 'Osaka', 'Bologna'], 0, 'Io sono di Lisbona.'],
+    ['Which languages does Kenji speak?', ['Japanese and Italian', 'Japanese and English', 'English and Spanish'], 1, 'Parlo giapponese e inglese.'],
+    ['How many Spanish students are in the class described in the text?', ['Two', 'Three', 'Eight'], 1, 'Tre spagnoli.'],
+    ['What nationality is the writer of the text?', ['Irish', 'American', 'German'], 0, 'Io sono irlandese.'],
+    ['Listen. Where does Olga live?', ['In Kyiv', 'In Turin', 'In Rome'], 1, 'Abito a Torino.', 'listen'],
+    ['Complete: Anna e Sofia sono ___ (Italian).', ['italiani', 'italiane', 'italiana'], 1, 'Feminine plural: italiane.'],
+    ['Complete: Paul e Claire sono ___ (French).', ['francese', 'francesi', 'franceses'], 1, 'Adjectives in -e have the plural -i.'],
+    ['Complete: Io ___ dalla Spagna.', ['vengo', 'vieni', 'viene'], 0, 'Io takes vengo.'],
+    ['Ask a stranger where they are from.', ['Di dov’è?', 'Di dove sei?', 'Dove vai?'], 0, 'Formal Lei: Di dov’è?'],
+    ['How do you say “a little Italian”?', ['un po’ di italiano', 'un poco italiano', 'piccolo italiano'], 0, 'Un po’ di + language means a little of it.']
+  ]
+});
+
+addedLessons.push({
+  id: 129, level: 'A1', title: 'Describe people with adjectives', emoji: '🧑',
+  objectives: ['Describe appearance and character with essere and avere.', 'Make adjectives agree in gender and number.', 'Place adjectives after the noun in most cases.'],
+  explanation: [
+    'Gli aggettivi concordano con il nome: un ragazzo alto, una ragazza alta, due ragazzi alti, due ragazze alte. Gli aggettivi in -e hanno solo singolare e plurale: gentile, gentili. Di solito l’aggettivo va dopo il nome. Per l’aspetto usi anche avere: Ha i capelli corti e gli occhi verdi.',
+    'Adjectives agree with the noun: -o/-a/-i/-e for adjectives like alto, and -e/-i for adjectives like gentile. Most adjectives follow the noun. Use essere for qualities (È simpatica) and avere for features (Ha i capelli ricci). A mixed masculine and feminine group takes the masculine plural.'
+  ],
+  pronunciation: ['In capelli the double l is long and the stress is on pel: ca-PEL-li. In occhi, cch is a hard k sound held long: OK-kee.', 'Ha i capelli lunghi e gli occhi azzurri.'],
+  words: [
+    ['alto', 'adjective', 'alti', 'tall', 'Mio padre è alto.', 'My father is tall.'],
+    ['simpatico', 'adjective', 'simpatici', 'nice, likeable', 'La nuova collega è simpatica.', 'The new colleague is nice.'],
+    ['gentile', 'adjective', 'gentili', 'kind, polite', 'I vicini sono gentili.', 'The neighbours are kind.'],
+    ['i capelli', 'masculine plural', 'i capelli', 'hair (on the head)', 'Ha i capelli neri.', 'He has black hair.'],
+    ['l’occhio', 'masculine', 'gli occhi', 'eye', 'Ha gli occhi castani.', 'She has brown eyes.'],
+    ['la barba', 'feminine', 'le barbe', 'beard', 'Il professore ha la barba.', 'The teacher has a beard.']
+  ],
+  construction: 'Noun + adjective in agreement (una casa piccola). Qualities: essere + adjective (Luca è timido). Features: avere + article + noun + adjective (Ha gli occhi verdi). Mixed group: masculine plural (Marco e Anna sono alti).',
+  patterns: [['Mia sorella è bassa e molto simpatica.', 'My sister is short and very nice.'], ['I miei amici sono gentili.', 'My friends are kind.'], ['Ha i capelli ricci e porta gli occhiali.', 'He has curly hair and wears glasses.']],
+  verb: ['Essere · present', 'io sono, tu sei, lui/lei/Lei è, noi siamo, voi siete, loro sono'],
+  registers: [['Formal', 'Il signor Neri è alto, ha la barba e porta un cappotto grigio.', 'Mr Neri is tall, has a beard and is wearing a grey coat.'], ['Informal', 'Com’è il tuo ragazzo? È carino?', 'What’s your boyfriend like? Is he cute?']],
+  dialogue: [
+    ['Elena', 'Domani arriva mio cugino Davide. Puoi prenderlo alla stazione?', 'My cousin Davide arrives tomorrow. Can you pick him up at the station?'],
+    ['Paolo', 'Certo. Ma com’è? Non lo conosco.', 'Of course. But what does he look like? I don’t know him.'],
+    ['Elena', 'È alto e magro, ha i capelli biondi e corti.', 'He’s tall and thin, with short blond hair.'],
+    ['Paolo', 'Ha la barba?', 'Does he have a beard?'],
+    ['Elena', 'No, ma porta gli occhiali. È molto simpatico e un po’ timido.', 'No, but he wears glasses. He’s very nice and a bit shy.'],
+    ['Paolo', 'Perfetto, lo trovo subito!', 'Perfect, I’ll find him straight away!']
+  ],
+  reading: ['Cerco la mia gatta! Si chiama Luna. È piccola e nera, con gli occhi gialli. È molto dolce ma timida con le persone che non conosce. Ha un collare rosso. Se la vedete, chiamate il 333 4567 890. Grazie!', 'What colour is Luna’s collar and what is she like with strangers?', 'Her collar is red. She is shy with people she does not know.'],
+  listening: ['La mia insegnante di yoga è alta, ha i capelli lunghi e grigi ed è sempre calma e gentile.', 'Listen. Describe the yoga teacher’s hair.', 'Her hair is long and grey.'],
+  speaking: 'Describe a friend or relative: two features with avere and two qualities with essere. Then describe yourself.',
+  writing: ['Write a short message describing yourself so a new colleague can recognise you at the airport.', 'Ciao, sono Marta. Sono bassa, ho i capelli rossi e ricci e porto una giacca blu. Ho una valigia gialla. A domani!', 'Check: adjectives agree with you, avere for hair and eyes, essere for size and character, a clothing detail.'],
+  corrections: [
+    ['Ha i capelli lungo.', 'Ha i capelli lunghi.', 'Capelli is masculine plural, so the adjective is lunghi.'],
+    ['È una alta ragazza.', 'È una ragazza alta.', 'Most descriptive adjectives follow the noun.']
+  ],
+  questions: [
+    ['Who is arriving tomorrow?', ['Elena’s brother', 'Elena’s cousin', 'Paolo’s friend'], 1, 'Mio cugino Davide.'],
+    ['What colour is Davide’s hair?', ['Black', 'Blond', 'Red'], 1, 'Ha i capelli biondi e corti.'],
+    ['What helps Paolo recognise Davide?', ['A beard', 'Glasses', 'A red jacket'], 1, 'Porta gli occhiali; he has no beard.'],
+    ['How is Luna with strangers?', ['Shy', 'Aggressive', 'Playful'], 0, 'Timida con le persone che non conosce.'],
+    ['Listen. What is the yoga teacher always like?', ['Calm and kind', 'Quick and funny', 'Strict and tired'], 0, 'È sempre calma e gentile.', 'listen'],
+    ['Complete: Le mie amiche sono ___ (nice).', ['simpatici', 'simpatiche', 'simpatica'], 1, 'Feminine plural of simpatico is simpatiche.'],
+    ['Complete: Marco e Giulia sono ___ (tall).', ['alti', 'alte', 'alta'], 0, 'A mixed group takes the masculine plural.'],
+    ['Which verb describes eye colour?', ['essere', 'avere', 'stare'], 1, 'Ha gli occhi verdi uses avere.'],
+    ['Choose the natural word order.', ['una gentile signora', 'una signora gentile', 'signora una gentile'], 1, 'The adjective usually follows the noun.'],
+    ['Plural of l’occhio?', ['gli occhi', 'i occhii', 'le occhie'], 0, 'L’occhio becomes gli occhi.']
+  ]
+});
+
+addedLessons.push({
+  id: 130, level: 'A1', title: 'Free time with fare and giocare', emoji: '⚽',
+  objectives: ['Talk about hobbies with fare, giocare and suonare.', 'Say how often you do them.', 'Ask a friend about their free time.'],
+  explanation: [
+    'Per molte attività si usa fare: fare sport, fare una passeggiata, fare yoga. Giocare a si usa con giochi e sport con la palla: gioco a calcio, a tennis, a carte. Suonare si usa con gli strumenti: suono la chitarra. Nel tempo libero = in your free time.',
+    'Italian splits “play” in two: giocare a for games and ball sports (giocare a calcio), and suonare for instruments (suonare il pianoforte). Fare covers many activities (fare nuoto, fare una passeggiata). Frequency words: sempre, spesso, qualche volta, mai (with non before the verb).'
+  ],
+  pronunciation: ['Gioco has a soft g (like j) and the i is silent: JOH-koh. In giochiamo the ch is a hard k: joh-KYAH-moh.', 'Gioco a tennis e suono la chitarra.'],
+  words: [
+    ['il tempo libero', 'masculine', '—', 'free time', 'Nel tempo libero leggo molto.', 'In my free time I read a lot.'],
+    ['il calcio', 'masculine', '—', 'football (soccer)', 'Il sabato gioco a calcio.', 'On Saturdays I play football.'],
+    ['la chitarra', 'feminine', 'le chitarre', 'guitar', 'Mia figlia suona la chitarra.', 'My daughter plays the guitar.'],
+    ['la passeggiata', 'feminine', 'le passeggiate', 'walk', 'La sera facciamo una passeggiata.', 'In the evening we go for a walk.'],
+    ['la palestra', 'feminine', 'le palestre', 'gym', 'Vado in palestra due volte alla settimana.', 'I go to the gym twice a week.'],
+    ['il fine settimana', 'masculine', 'i fine settimana', 'weekend', 'Cosa fai nel fine settimana?', 'What do you do at the weekend?']
+  ],
+  construction: 'fare + activity (faccio yoga), giocare a + game (gioco a scacchi), suonare + article + instrument (suono il violino). Frequency: spesso/sempre after the verb; non + verb + mai for never.',
+  patterns: [['Faccio sport tre volte alla settimana.', 'I do sport three times a week.'], ['Non gioco mai a carte.', 'I never play cards.'], ['Suoni qualche strumento?', 'Do you play any instrument?']],
+  verb: ['Fare · present', 'io faccio, tu fai, lui/lei/Lei fa, noi facciamo, voi fate, loro fanno'],
+  registers: [['Formal', 'Che cosa fa nel tempo libero, dottoressa?', 'What do you do in your free time, doctor?'], ['Informal', 'Che fai sabato? Giochiamo a tennis?', 'What are you doing on Saturday? Shall we play tennis?']],
+  dialogue: [
+    ['Sofia', 'Ciao Matteo, cosa fai nel tempo libero?', 'Hi Matteo, what do you do in your free time?'],
+    ['Matteo', 'Gioco a basket con gli amici e suono la batteria.', 'I play basketball with friends and I play the drums.'],
+    ['Sofia', 'La batteria! Fai concerti?', 'The drums! Do you do concerts?'],
+    ['Matteo', 'Qualche volta, in un pub vicino a casa. E tu?', 'Sometimes, in a pub near my house. And you?'],
+    ['Sofia', 'Io faccio nuoto e il fine settimana faccio lunghe passeggiate in montagna.', 'I swim, and at weekends I go on long walks in the mountains.'],
+    ['Matteo', 'Che bello! Non faccio mai trekking: mi porti con te?', 'How nice! I never go hiking: will you take me with you?']
+  ],
+  reading: ['Centro sportivo Aurora – corsi per adulti. Lunedì e mercoledì: yoga (ore 18). Martedì e giovedì: nuoto (ore 19). Venerdì: tennis per principianti (ore 17). Il sabato mattina la piscina è aperta a tutti. Prima lezione gratis!', 'On which days can an adult do a swimming course, and what is free?', 'Tuesday and Thursday at 7 p.m. The first lesson is free.'],
+  listening: ['Il martedì faccio yoga, il giovedì gioco a pallavolo e la domenica suono il pianoforte con mia nonna.', 'Listen. What does the speaker do on Sundays and with whom?', 'Plays the piano with their grandmother.'],
+  speaking: 'Say three things you do in your free time and how often. Use fare, giocare a and suonare at least once each.',
+  writing: ['Reply to a new friend who asks about your hobbies. Mention two activities, how often you do them and ask a question back.', 'Ciao Luca! Nel tempo libero faccio yoga due volte alla settimana e gioco a scacchi con mio fratello. Non suono nessuno strumento. E tu, cosa fai?', 'Check: giocare a for games, suonare for instruments, fare for other activities, a frequency expression, and a question.'],
+  corrections: [
+    ['Gioco la chitarra.', 'Suono la chitarra.', 'Use suonare for musical instruments.'],
+    ['Gioco calcio.', 'Gioco a calcio.', 'Giocare takes a before the name of the game or sport.']
+  ],
+  questions: [
+    ['Which instrument does Matteo play?', ['Guitar', 'Drums', 'Piano'], 1, 'Suono la batteria.'],
+    ['Where does Matteo sometimes perform?', ['In a pub', 'At school', 'In a church'], 0, 'In un pub vicino a casa.'],
+    ['What does Sofia do at weekends?', ['Plays tennis', 'Goes for long mountain walks', 'Swims in the sea'], 1, 'Faccio lunghe passeggiate in montagna.'],
+    ['What time is the beginners’ tennis course?', ['5 p.m.', '6 p.m.', '7 p.m.'], 0, 'Venerdì: tennis per principianti (ore 17).'],
+    ['Listen. What does the speaker play on Thursdays?', ['Volleyball', 'Football', 'Piano'], 0, 'Il giovedì gioco a pallavolo.', 'listen'],
+    ['Complete: Noi ___ una passeggiata.', ['facciamo', 'fanno', 'fate'], 0, 'Noi takes facciamo.'],
+    ['Complete: Lei ___ il violino.', ['gioca', 'suona', 'fa'], 1, 'Instruments take suonare.'],
+    ['Choose the sentence meaning “I never play cards.”', ['Non gioco mai a carte.', 'Gioco mai a carte.', 'Mai non gioco carte.'], 0, 'Non + verb + mai.'],
+    ['What is la palestra?', ['The gym', 'The swimming pool', 'The pitch'], 0, 'La palestra is a gym.'],
+    ['Which frequency word means “sometimes”?', ['sempre', 'qualche volta', 'mai'], 1, 'Qualche volta means sometimes.']
+  ]
+});
+
+addedLessons.push({
+  id: 131, level: 'A1', title: 'Make a simple phone call', emoji: '📞',
+  objectives: ['Open and close a phone call politely.', 'Ask to speak to someone and leave a message.', 'Spell a name and give a phone number.'],
+  explanation: [
+    'Al telefono si risponde con Pronto? Per chiedere di una persona: Posso parlare con il signor Riva? Se la persona non c’è: Vuole lasciare un messaggio? Per dire chi sei: Sono Anna Ferri oppure Parla Anna Ferri. I numeri di telefono si dicono spesso a coppie: 33 45 67…',
+    'Answer the phone with Pronto? To ask for someone: Posso parlare con…? or C’è…? To identify yourself say Sono… (not Mi chiamo…). If the person is out, you may hear Vuole lasciare un messaggio? Close with Grazie, arrivederci or, with friends, Ciao, ci sentiamo.'
+  ],
+  pronunciation: ['Pronto has a rolled single r and stress on the first syllable: PRON-toh. When you spell, use city names: A come Ancona, B come Bologna, R come Roma.', 'Pronto? Sono Anna Ferri: F come Firenze, E come Empoli.'],
+  words: [
+    ['il telefono', 'masculine', 'i telefoni', 'telephone', 'Il telefono squilla.', 'The phone is ringing.'],
+    ['il numero', 'masculine', 'i numeri', 'number', 'Mi dai il tuo numero?', 'Can you give me your number?'],
+    ['il messaggio', 'masculine', 'i messaggi', 'message', 'Lascio un messaggio per Marco.', 'I’ll leave a message for Marco.'],
+    ['la chiamata', 'feminine', 'le chiamate', 'call', 'Ho una chiamata persa.', 'I have a missed call.'],
+    ['richiamare', 'verb', '—', 'to call back', 'Può richiamare più tardi?', 'Can you call back later?'],
+    ['la segreteria', 'feminine', 'le segreterie', 'answering machine; secretary’s office', 'Lascio un messaggio in segreteria.', 'I’ll leave a message on the voicemail.']
+  ],
+  construction: 'Open: Pronto? / Buongiorno, sono + name. Ask: Posso parlare con + person? / C’è + person? Message: Può dire a + person + che ho chiamato? Close: Grazie, arrivederci.',
+  patterns: [['Pronto, sono Luca. C’è Giulia?', 'Hello, it’s Luca. Is Giulia there?'], ['Posso parlare con la dottoressa Russo?', 'May I speak to Dr Russo?'], ['Può dirgli di richiamarmi?', 'Can you tell him to call me back?']],
+  verb: ['Potere · present', 'io posso, tu puoi, lui/lei/Lei può, noi possiamo, voi potete, loro possono'],
+  registers: [['Formal', 'Buongiorno, sono Anna Ferri. Posso parlare con il signor Riva?', 'Good morning, this is Anna Ferri. May I speak to Mr Riva?'], ['Informal', 'Pronto? Ciao, sono io! Ti chiamo dopo, va bene?', 'Hello? Hi, it’s me! I’ll call you later, OK?']],
+  dialogue: [
+    ['Segretaria', 'Studio Riva, buongiorno.', 'Riva office, good morning.'],
+    ['Anna', 'Buongiorno, sono Anna Ferri. Posso parlare con il signor Riva?', 'Good morning, this is Anna Ferri. May I speak to Mr Riva?'],
+    ['Segretaria', 'Mi dispiace, è in riunione. Vuole lasciare un messaggio?', 'I’m sorry, he’s in a meeting. Would you like to leave a message?'],
+    ['Anna', 'Sì, può dirgli di richiamarmi? Il mio numero è 347 21 58 90.', 'Yes, can you ask him to call me back? My number is 347 21 58 90.'],
+    ['Segretaria', 'Come si scrive il cognome?', 'How do you spell your surname?'],
+    ['Anna', 'F come Firenze, E, doppia R, I. Grazie, arrivederci.', 'F as in Florence, E, double R, I. Thank you, goodbye.']
+  ],
+  reading: ['Messaggio per Giorgio: ha chiamato la signora Bassi alle 11. La riunione di giovedì è spostata a venerdì alle 10. Deve richiamare entro oggi al numero 06 4455 2210. – Chiara', 'What has changed about the meeting, and what must Giorgio do today?', 'The meeting moves from Thursday to Friday at 10. He must call Mrs Bassi back today.'],
+  listening: ['Pronto, sono Davide. Sono in ritardo di venti minuti perché c’è traffico. Ci vediamo alle sette e mezza.', 'Listen to the voicemail. Why is Davide late and when will he arrive?', 'Because of traffic; he will arrive at half past seven.'],
+  speaking: 'Phone an office: introduce yourself, ask for a person, leave your number and spell your surname.',
+  writing: ['Write a phone message for a colleague: who called, when, why, and the number to call back.', 'Per Marco: ha chiamato il signor Conti alle 15. Vuole spostare l’appuntamento di lunedì. Richiamare al 339 112 2334. – Sara', 'Check: who called (ha chiamato), the time, the reason, the number, and your name.'],
+  corrections: [
+    ['Pronto, mi chiamo Anna. Posso parlare a Marco?', 'Pronto, sono Anna. Posso parlare con Marco?', 'On the phone say sono + name; parlare con means speak to someone.'],
+    ['Posso parlare con signor Riva?', 'Posso parlare con il signor Riva?', 'When you talk about someone, titles such as signor, signora and dottor take the article. Drop it only when you address the person directly: Buongiorno, signor Riva.']
+  ],
+  questions: [
+    ['Why can’t Mr Riva come to the phone?', ['He is in a meeting', 'He is on holiday', 'He is ill'], 0, 'È in riunione.'],
+    ['What does Anna ask the secretary to do?', ['Send an email', 'Ask Mr Riva to call her back', 'Book an appointment'], 1, 'Può dirgli di richiamarmi?'],
+    ['How is Ferri spelled with double letters?', ['Double F', 'Double R', 'Double I'], 1, 'Doppia R.'],
+    ['When did Mrs Bassi call?', ['At 10', 'At 11', 'At 2 p.m.'], 1, 'Ha chiamato alle 11.'],
+    ['Listen. How late is Davide?', ['Ten minutes', 'Twenty minutes', 'Half an hour'], 1, 'In ritardo di venti minuti.', 'listen'],
+    ['How do Italians usually answer the phone?', ['Ciao?', 'Pronto?', 'Prego?'], 1, 'Pronto? is the standard phone greeting.'],
+    ['How do you say who you are on the phone?', ['Sono Marco.', 'Io chiamo Marco.', 'È Marco.'], 0, 'Sono + name.'],
+    ['Complete: ___ parlare con la dottoressa Russo?', ['Posso', 'Puoi', 'Possono'], 0, 'Io form: posso.'],
+    ['What does Vuole lasciare un messaggio? mean?', ['Would you like to leave a message?', 'Did you get my message?', 'Can you send a text?'], 0, 'Lasciare un messaggio = to leave a message.'],
+    ['Choose “F as in Florence”.', ['F per Firenze', 'F come Firenze', 'F di Firenze'], 1, 'Italians spell with come + city name.']
+  ]
+});
+
+addedLessons.push({
+  id: 132, level: 'A1', title: 'Check in at a hotel', emoji: '🏨',
+  objectives: ['Say you have a booking and give your details.', 'Ask about breakfast, Wi-Fi and check-out time.', 'Report a simple problem in the room.'],
+  explanation: [
+    'Alla reception dici Buonasera, ho una prenotazione a nome Smith. Il receptionist può chiedere un documento: Mi dà un documento, per favore? Per informazioni usi A che ora…? (A che ora è la colazione?) e C’è…? (C’è il wi-fi?). Per un problema: Il riscaldamento non funziona.',
+    'At reception say Ho una prenotazione a nome… (I have a booking under the name…). Expect to show an ID: un documento or il passaporto. Ask times with A che ora…? and facilities with C’è…? Report problems with non funziona (it doesn’t work) for one thing and non funzionano for several.'
+  ],
+  pronunciation: ['Prenotazione ends in -zione: the z sounds like ts and the stress falls on -zio-: pre-no-ta-TSYOH-ne. Colazione follows the same pattern.', 'Ho una prenotazione. A che ora è la colazione?'],
+  words: [
+    ['la prenotazione', 'feminine', 'le prenotazioni', 'booking, reservation', 'Ho una prenotazione per due notti.', 'I have a booking for two nights.'],
+    ['la camera', 'feminine', 'le camere', 'room (hotel, bedroom)', 'La camera è al terzo piano.', 'The room is on the third floor.'],
+    ['la chiave', 'feminine', 'le chiavi', 'key', 'Ecco la chiave della camera.', 'Here is the room key.'],
+    ['la colazione', 'feminine', 'le colazioni', 'breakfast', 'La colazione è dalle sette alle dieci.', 'Breakfast is from seven to ten.'],
+    ['il documento', 'masculine', 'i documenti', 'ID document', 'Mi serve un documento, per favore.', 'I need an ID, please.'],
+    ['l’ascensore', 'masculine', 'gli ascensori', 'lift, elevator', 'L’ascensore è a destra.', 'The lift is on the right.']
+  ],
+  construction: 'Ho una prenotazione a nome + surname. Una camera singola/doppia per + number + notti. A che ora + è + noun? Noun + non funziona.',
+  patterns: [['Vorrei una camera doppia per tre notti.', 'I’d like a double room for three nights.'], ['A che ora devo lasciare la camera?', 'What time do I have to leave the room?'], ['L’aria condizionata non funziona.', 'The air conditioning doesn’t work.']],
+  verb: ['Dovere · present', 'io devo, tu devi, lui/lei/Lei deve, noi dobbiamo, voi dovete, loro devono'],
+  registers: [['Formal', 'Buonasera, ho una prenotazione a nome Clarke. Ecco il passaporto.', 'Good evening, I have a booking under the name Clarke. Here’s my passport.'], ['Informal', 'Che camera abbiamo? Hai tu la chiave?', 'Which room are we in? Have you got the key?']],
+  dialogue: [
+    ['Receptionist', 'Buonasera, benvenuta all’Hotel Sole.', 'Good evening, welcome to the Hotel Sole.'],
+    ['Cliente', 'Buonasera. Ho una prenotazione a nome Clarke, per due notti.', 'Good evening. I have a booking under the name Clarke, for two nights.'],
+    ['Receptionist', 'Sì, una camera singola. Mi dà un documento, per favore?', 'Yes, a single room. Could I have an ID, please?'],
+    ['Cliente', 'Ecco il passaporto. A che ora è la colazione?', 'Here’s my passport. What time is breakfast?'],
+    ['Receptionist', 'Dalle sette alle dieci, al piano terra. La camera è la 304: l’ascensore è a sinistra.', 'From seven to ten, on the ground floor. Your room is 304: the lift is on the left.'],
+    ['Cliente', 'Perfetto. E il check-out? A che ora devo lasciare la camera?', 'Perfect. And check-out? What time do I have to leave the room?']
+  ],
+  reading: ['Informazioni per gli ospiti: la colazione è servita dalle 7 alle 10. Il check-out è entro le 11. La password del wi-fi è sul retro della chiave. Il garage costa 15 euro al giorno. La reception è aperta 24 ore su 24.', 'Where is the Wi-Fi password, and how much does the garage cost?', 'On the back of the key; the garage costs 15 euros a day.'],
+  listening: ['Pronto, reception? Sono nella camera 215. La doccia non funziona e non ci sono asciugamani.', 'Listen. What two problems does the guest report?', 'The shower doesn’t work and there are no towels.'],
+  speaking: 'Check in at a hotel: give your name, the number of nights, ask about breakfast and Wi-Fi, then report that the TV doesn’t work.',
+  writing: ['Write a short email to a hotel asking if they have a double room for two nights in May and whether breakfast is included.', 'Buongiorno, avete una camera doppia libera per due notti, dal 10 al 12 maggio? La colazione è inclusa? Grazie, cordiali saluti, Emma Clarke.', 'Check: a formal greeting, avete for the hotel, dates with dal… al…, a yes/no question, and a formal closing.'],
+  corrections: [
+    ['Ho una prenotazione sotto il nome Clarke.', 'Ho una prenotazione a nome Clarke.', 'Italian says a nome + surname, not sotto il nome.'],
+    ['La doccia e la luce non funziona.', 'La doccia e la luce non funzionano.', 'Two subjects take the plural verb funzionano.']
+  ],
+  questions: [
+    ['How many nights has the guest booked?', ['One', 'Two', 'Three'], 1, 'Per due notti.'],
+    ['What does the receptionist ask for?', ['A credit card', 'An ID', 'The booking email'], 1, 'Mi dà un documento?'],
+    ['Where is the lift?', ['On the left', 'On the right', 'Opposite reception'], 0, 'L’ascensore è a sinistra.'],
+    ['By what time must guests check out?', ['10 a.m.', '11 a.m.', 'Midday'], 1, 'Il check-out è entro le 11.'],
+    ['Listen. What room is the guest in?', ['205', '215', '250'], 1, 'Duecentoquindici.', 'listen'],
+    ['Complete: A che ora ___ la colazione?', ['è', 'sono', 'ha'], 0, 'La colazione is singular: è.'],
+    ['Report that the lights don’t work.', ['Le luci non funziona.', 'Le luci non funzionano.', 'Le luci non funzionare.'], 1, 'Plural subject: funzionano.'],
+    ['Complete: Noi ___ lasciare la camera alle 11.', ['dobbiamo', 'devono', 'dovete'], 0, 'Noi takes dobbiamo.'],
+    ['What is una camera doppia?', ['A room with two beds or a double bed', 'A room for two nights', 'A room on the second floor'], 0, 'Doppia refers to two people.'],
+    ['How do you say “under the name Rossi”?', ['a nome Rossi', 'sotto Rossi', 'per nome Rossi'], 0, 'A nome + surname.']
+  ]
+});
+
+addedLessons.push({
+  id: 133, level: 'A1', title: 'Buy a train ticket', emoji: '🚆',
+  objectives: ['Buy a one-way or return ticket.', 'Ask about departure time and platform.', 'Understand a simple station announcement.'],
+  explanation: [
+    'In biglietteria dici Un biglietto per Firenze, per favore. Solo andata o andata e ritorno? Per l’orario chiedi A che ora parte il treno? e Da quale binario parte? Prima di salire su alcuni treni regionali devi convalidare il biglietto.',
+    'Ask for un biglietto per + destination. A one-way ticket is solo andata; a return is andata e ritorno. Ask A che ora parte…? (departs) and A che ora arriva…? (arrives). Il binario is the platform. On some regional trains you must validate a paper ticket before boarding (convalidare).'
+  ],
+  pronunciation: ['In biglietto, gli sounds like the lli in million: bee-LYET-toh, with a long tt. Binario has the stress on na: bi-NA-ryoh.', 'Un biglietto di andata e ritorno per Bologna.'],
+  words: [
+    ['il biglietto', 'masculine', 'i biglietti', 'ticket', 'Il biglietto costa nove euro.', 'The ticket costs nine euros.'],
+    ['il binario', 'masculine', 'i binari', 'platform, track', 'Il treno parte dal binario 5.', 'The train leaves from platform 5.'],
+    ['la partenza', 'feminine', 'le partenze', 'departure', 'Guardo il tabellone delle partenze.', 'I look at the departures board.'],
+    ['l’arrivo', 'masculine', 'gli arrivi', 'arrival', 'L’arrivo è previsto alle 12.', 'Arrival is expected at 12.'],
+    ['il ritardo', 'masculine', 'i ritardi', 'delay', 'Il treno ha dieci minuti di ritardo.', 'The train is ten minutes late.'],
+    ['la biglietteria', 'feminine', 'le biglietterie', 'ticket office', 'La biglietteria apre alle sei.', 'The ticket office opens at six.']
+  ],
+  construction: 'Un biglietto per + city, solo andata / andata e ritorno. A che ora parte/arriva + il treno (per + city)? Da quale binario parte? Il treno per + city parte dal binario + number.',
+  patterns: [['Due biglietti per Verona, andata e ritorno.', 'Two return tickets to Verona.'], ['A che ora arriva il treno a Napoli?', 'What time does the train arrive in Naples?'], ['Il treno per Pisa parte dal binario tre.', 'The Pisa train leaves from platform three.']],
+  verb: ['Partire · present', 'io parto, tu parti, lui/lei/Lei parte, noi partiamo, voi partite, loro partono'],
+  registers: [['Formal', 'Buongiorno, un biglietto per Siena, solo andata. Da quale binario parte?', 'Good morning, a one-way ticket to Siena. Which platform does it leave from?'], ['Informal', 'Hai già i biglietti? Il treno parte tra dieci minuti!', 'Have you got the tickets already? The train leaves in ten minutes!']],
+  dialogue: [
+    ['Viaggiatore', 'Buongiorno, un biglietto per Firenze, per favore.', 'Good morning, a ticket to Florence, please.'],
+    ['Impiegata', 'Solo andata o andata e ritorno?', 'One way or return?'],
+    ['Viaggiatore', 'Andata e ritorno. A che ora parte il prossimo treno?', 'Return. What time does the next train leave?'],
+    ['Impiegata', 'Alle dieci e un quarto. Arriva a Firenze alle undici e quaranta.', 'At a quarter past ten. It arrives in Florence at eleven forty.'],
+    ['Viaggiatore', 'Da quale binario parte?', 'Which platform does it leave from?'],
+    ['Impiegata', 'Dal binario sei. Sono ventotto euro. Buon viaggio!', 'From platform six. That’s twenty-eight euros. Have a good trip!']
+  ],
+  reading: ['Partenze – Regionale 4521 per Verona: ore 14:05, binario 3, in orario. Frecciarossa 9530 per Milano: ore 14:20, binario 7, ritardo 15 minuti. Regionale 4523 per Brescia: ore 14:35, binario 2, cancellato.', 'Which train is cancelled, and which one is late?', 'The 14:35 to Brescia is cancelled; the 14:20 Frecciarossa to Milan is 15 minutes late.'],
+  listening: ['Attenzione: il treno regionale per Pisa delle ore sedici e dieci partirà dal binario quattro invece che dal binario due.', 'Listen to the announcement. What has changed?', 'The 16:10 regional train to Pisa will leave from platform 4 instead of platform 2.'],
+  speaking: 'At the ticket office: buy a return ticket to a city, ask for the departure time and the platform, and thank the clerk.',
+  writing: ['Text a friend with your travel details: the train time, the platform and your arrival time.', 'Ciao! Prendo il treno delle 9:30 dal binario 8. Arrivo a Roma alle 11:15. Mi vieni a prendere?', 'Check: prendo il treno delle + time, dal binario + number, arrivo + alle + time, and a question.'],
+  corrections: [
+    ['Un biglietto a Firenze.', 'Un biglietto per Firenze.', 'Tickets and trains use per + destination.'],
+    ['Il treno parte del binario 6.', 'Il treno parte dal binario 6.', 'Parte da (from) + il = dal.']
+  ],
+  questions: [
+    ['What kind of ticket does the traveller buy?', ['One way', 'Return', 'Season ticket'], 1, 'Andata e ritorno.'],
+    ['What time does the next train leave?', ['10:15', '10:45', '11:40'], 0, 'Alle dieci e un quarto.'],
+    ['How much does the ticket cost?', ['€18', '€28', '€38'], 1, 'Ventotto euro.'],
+    ['According to the board, which train is on time?', ['The train to Verona', 'The train to Milan', 'The train to Brescia'], 0, 'Regionale per Verona: in orario.'],
+    ['Listen. Which platform will the Pisa train leave from now?', ['Two', 'Four', 'Ten'], 1, 'Dal binario quattro invece che dal binario due.', 'listen'],
+    ['What is il binario?', ['The ticket', 'The platform', 'The timetable'], 1, 'Il binario is the platform or track.'],
+    ['Complete: A che ora ___ il treno per Roma?', ['parte', 'parti', 'partono'], 0, 'Il treno is singular: parte.'],
+    ['Complete: Noi ___ alle otto.', ['partono', 'partiamo', 'partite'], 1, 'Noi takes partiamo.'],
+    ['What does in ritardo mean?', ['Early', 'Late', 'Cancelled'], 1, 'In ritardo means delayed.'],
+    ['Ask for “two one-way tickets to Bari”.', ['Due biglietti per Bari, solo andata.', 'Due biglietti a Bari, ritorno.', 'Due biglietto per Bari, andata.'], 0, 'Plural biglietti, per + city, solo andata.']
+  ]
+});
+
+addedLessons.push({
+  id: 134, level: 'A1', title: 'Order a meal and ask for the bill', emoji: '🍝',
+  objectives: ['Book a table and order courses in a restaurant.', 'Ask about a dish and state a dietary need.', 'Ask for the bill and pay.'],
+  explanation: [
+    'Al ristorante prenoti con Un tavolo per due, per favore. Il cameriere chiede Cosa prendete? Ordini per portate: per primo, per secondo, come contorno. Se hai un’allergia dici Sono allergico alle noci. Alla fine chiedi Il conto, per favore. Spesso c’è il coperto, un costo fisso per persona.',
+    'Book with Un tavolo per + number. Order by course: per primo (pasta, risotto), per secondo (meat or fish), come contorno (side dish). Say allergies with Sono allergico/allergica a… and ask C’è…? about ingredients. Ask for the bill with Il conto, per favore. The menu may list il coperto, a fixed cover charge per person.'
+  ],
+  pronunciation: ['In gnocchi, gn sounds like ny and cch is a long hard k: NYOK-kee. Conto has a clear o in both syllables: KON-toh.', 'Per primo prendo gli gnocchi. Il conto, per favore.'],
+  words: [
+    ['il cameriere', 'masculine', 'i camerieri', 'waiter', 'Il cameriere porta il menù.', 'The waiter brings the menu.'],
+    ['il primo', 'masculine', 'i primi', 'first course', 'Per primo prendo il risotto.', 'For the first course I’ll have the risotto.'],
+    ['il secondo', 'masculine', 'i secondi', 'main course', 'Come secondo c’è il pesce.', 'For the main course there is fish.'],
+    ['il contorno', 'masculine', 'i contorni', 'side dish', 'Vorrei un contorno di patate.', 'I’d like a side of potatoes.'],
+    ['il conto', 'masculine', 'i conti', 'bill', 'Possiamo avere il conto?', 'Can we have the bill?'],
+    ['la carne', 'feminine', 'le carni', 'meat', 'Non mangio carne.', 'I don’t eat meat.']
+  ],
+  construction: 'Book: Un tavolo per + number + persone. Order: Per primo/secondo + prendo + dish. Ask: C’è + ingredient + in + dish? Diet: Sono allergico/a a + noun; Non mangio + noun. Pay: Il conto, per favore. Posso pagare con la carta?',
+  patterns: [['Per secondo prendo il pollo con un contorno di insalata.', 'For the main course I’ll have the chicken with a side salad.'], ['C’è il formaggio in questo piatto?', 'Is there cheese in this dish?'], ['Possiamo pagare separatamente?', 'Can we pay separately?']],
+  verb: ['Volere · present', 'io voglio, tu vuoi, lui/lei/Lei vuole, noi vogliamo, voi volete, loro vogliono · polite: vorrei'],
+  registers: [['Formal', 'Scusi, possiamo avere il conto? Posso pagare con la carta?', 'Excuse me, may we have the bill? Can I pay by card?'], ['Informal', 'Che prendi? Io voglio la pizza.', 'What are you having? I want the pizza.']],
+  dialogue: [
+    ['Cameriere', 'Buonasera. Siete pronti per ordinare?', 'Good evening. Are you ready to order?'],
+    ['Cliente', 'Sì. Per primo prendo gli gnocchi al pomodoro. C’è il formaggio?', 'Yes. For the first course I’ll have gnocchi with tomato sauce. Is there cheese?'],
+    ['Cameriere', 'Sì, il parmigiano. Lo togliamo?', 'Yes, Parmesan. Shall we leave it out?'],
+    ['Cliente', 'Sì, grazie: sono allergica al latte. Per secondo vorrei il pesce del giorno.', 'Yes, thanks: I’m allergic to milk. For the main course I’d like the fish of the day.'],
+    ['Cameriere', 'Benissimo. Da bere?', 'Very good. Anything to drink?'],
+    ['Cliente', 'Acqua frizzante, per favore. E alla fine il conto: posso pagare con la carta?', 'Sparkling water, please. And at the end the bill: can I pay by card?']
+  ],
+  reading: ['Trattoria Da Nino – Menù del giorno: 15 euro. Primo: lasagne o minestra di verdure. Secondo: pollo arrosto o frittata. Contorno: insalata o patate. Acqua e caffè inclusi. Coperto: 2 euro. Il menù del giorno è disponibile solo a pranzo.', 'What is included in the 15-euro menu, and when can you order it?', 'A first course, a main course, a side, water and coffee; only at lunchtime. The cover charge is 2 euros extra.'],
+  listening: ['Allora, due primi, una bistecca, un’insalata e mezzo litro di vino rosso. Sono trentotto euro con il coperto.', 'Listen to the waiter. How much is the bill, and does it include the cover charge?', 'Thirty-eight euros, including the cover charge.'],
+  speaking: 'In a restaurant: order a first and second course, ask whether a dish contains meat, and ask for the bill.',
+  writing: ['Write a message to book a table: day, time, number of people and a dietary request.', 'Buonasera, vorrei prenotare un tavolo per quattro persone sabato alle otto. Una persona è vegetariana. Grazie, Luca Bianchi.', 'Check: vorrei prenotare, the number of people, day and time, a dietary note, and your name.'],
+  corrections: [
+    ['Posso avere la conta?', 'Posso avere il conto?', 'The bill is il conto (masculine).'],
+    ['Sono allergico di noci.', 'Sono allergico alle noci.', 'Allergico takes a + article: alle noci.']
+  ],
+  questions: [
+    ['What does the customer order as a first course?', ['Lasagne', 'Gnocchi with tomato sauce', 'Vegetable soup'], 1, 'Gli gnocchi al pomodoro.'],
+    ['Why does the customer want the cheese removed?', ['She is vegan', 'She is allergic to milk', 'She doesn’t like it'], 1, 'Sono allergica al latte.'],
+    ['What does she drink?', ['Red wine', 'Still water', 'Sparkling water'], 2, 'Acqua frizzante.'],
+    ['When is the menu of the day available at Da Nino?', ['Only at lunch', 'Only at dinner', 'All day'], 0, 'Solo a pranzo.'],
+    ['Listen. How much is the bill?', ['€28', '€38', '€48'], 1, 'Trentotto euro con il coperto.', 'listen'],
+    ['What is il coperto?', ['A fixed cover charge', 'A tip', 'A side dish'], 0, 'Il coperto is a cover charge per person.'],
+    ['Which course is pasta usually?', ['Il primo', 'Il secondo', 'Il contorno'], 0, 'Pasta and risotto are primi.'],
+    ['Complete: Noi ___ una pizza margherita.', ['vogliamo', 'vogliono', 'volete'], 0, 'Noi takes vogliamo.'],
+    ['Which is the most polite way to order?', ['Voglio il pesce.', 'Vorrei il pesce.', 'Dammi il pesce.'], 1, 'Vorrei is the polite conditional.'],
+    ['Ask to pay by card.', ['Posso pagare con la carta?', 'Posso pagare per carta?', 'Pago di carta?'], 0, 'Pagare con la carta.']
+  ]
+});
+
+addedLessons.push({
+  id: 135, level: 'A1', title: 'Ask about opening hours', emoji: '🕘',
+  objectives: ['Ask when a place opens and closes.', 'Understand opening-hours notices with dalle… alle…', 'Say on which days a place is closed.'],
+  explanation: [
+    'Per chiedere l’orario: A che ora apre la banca? A che ora chiude il museo? La risposta usa alle (Apre alle nove) oppure dalle… alle… (È aperto dalle 9 alle 13). Molti negozi fanno la pausa pranzo. Il giorno di chiusura: Il lunedì è chiuso. Con l’articolo (il lunedì) significa ogni lunedì.',
+    'Ask A che ora apre/chiude…? Answer with alle + time, or dalle… alle… for a range. Aperto means open and chiuso means closed. With an article, a day means every week: il lunedì = on Mondays. Without it, it means one specific day: lunedì = this coming Monday. Many shops close for lunch (orario continuato means no lunch break).'
+  ],
+  pronunciation: ['Apre and aperto have a short p and the stress on the first a: A-pre, a-PER-to. Chiude has a hard k sound: KYOO-de.', 'Il museo apre alle nove e chiude alle diciannove.'],
+  words: [
+    ['l’orario', 'masculine', 'gli orari', 'timetable, opening hours', 'Qual è l’orario della biblioteca?', 'What are the library’s opening hours?'],
+    ['aperto', 'adjective', 'aperti', 'open', 'Il supermercato è aperto anche la domenica.', 'The supermarket is open on Sundays too.'],
+    ['chiuso', 'adjective', 'chiusi', 'closed', 'Il lunedì il museo è chiuso.', 'On Mondays the museum is closed.'],
+    ['la pausa pranzo', 'feminine', 'le pause pranzo', 'lunch break', 'Durante la pausa pranzo il negozio chiude.', 'During the lunch break the shop closes.'],
+    ['il giorno festivo', 'masculine', 'i giorni festivi', 'public holiday', 'Nei giorni festivi la posta è chiusa.', 'On public holidays the post office is closed.'],
+    ['la biblioteca', 'feminine', 'le biblioteche', 'library', 'La biblioteca apre alle otto e mezza.', 'The library opens at half past eight.']
+  ],
+  construction: 'A che ora apre/chiude + il/la + place? Apre alle + time. È aperto/a dalle + time + alle + time. Il + day + è chiuso/a. Agreement: il museo è aperto, la farmacia è aperta.',
+  patterns: [['La farmacia è aperta dalle 8:30 alle 19:30.', 'The pharmacy is open from 8:30 to 7:30 p.m.'], ['Il sabato pomeriggio la banca è chiusa.', 'On Saturday afternoons the bank is closed.'], ['Fate orario continuato?', 'Do you stay open without a lunch break?']],
+  verb: ['Aprire / chiudere · present', 'apro, apri, apre, apriamo, aprite, aprono · chiudo, chiudi, chiude, chiudiamo, chiudete, chiudono'],
+  registers: [['Formal', 'Scusi, a che ora chiude l’ufficio postale oggi?', 'Excuse me, what time does the post office close today?'], ['Informal', 'Sai se il supermercato è aperto adesso?', 'Do you know if the supermarket is open now?']],
+  dialogue: [
+    ['Turista', 'Buongiorno, a che ora apre il museo?', 'Good morning, what time does the museum open?'],
+    ['Guardiano', 'Apre alle nove e chiude alle sette di sera.', 'It opens at nine and closes at seven in the evening.'],
+    ['Turista', 'È aperto anche domani? Domani è lunedì.', 'Is it open tomorrow too? Tomorrow is Monday.'],
+    ['Guardiano', 'No, il lunedì è chiuso. Però il martedì sera è aperto fino alle dieci.', 'No, it’s closed on Mondays. But on Tuesday evenings it’s open until ten.'],
+    ['Turista', 'E la biglietteria chiude prima?', 'And does the ticket office close earlier?'],
+    ['Guardiano', 'Sì, un’ora prima della chiusura del museo.', 'Yes, one hour before the museum closes.']
+  ],
+  reading: ['Panificio Rossi – Orario: dal lunedì al venerdì 7:00–13:00 e 16:30–19:30. Sabato 7:00–13:00 (chiuso il pomeriggio). Domenica chiuso. Ad agosto chiuso per ferie dal 10 al 25.', 'Can you buy bread on Saturday at 5 p.m., and when is the bakery closed in August?', 'No, it is closed on Saturday afternoons. In August it is closed from the 10th to the 25th.'],
+  listening: ['Gentili clienti, il supermercato chiude tra quindici minuti. Domenica siamo aperti dalle nove alle tredici.', 'Listen. When does the supermarket close today, and what are the Sunday hours?', 'In fifteen minutes; on Sunday it is open from 9 to 1 p.m.'],
+  speaking: 'Ask a passer-by when the pharmacy opens and closes, and whether it is open on Sunday.',
+  writing: ['Write a notice for your shop door with your opening hours and closing day.', 'Orario: dal martedì al sabato, dalle 9:30 alle 13:00 e dalle 15:30 alle 19:30. Lunedì chiuso. Grazie!', 'Check: dal… al… for days, dalle… alle… for hours, a closing day, and correct agreement of chiuso/chiusa.'],
+  corrections: [
+    ['Il museo apre a le nove.', 'Il museo apre alle nove.', 'A + le combines into alle.'],
+    ['La farmacia è chiuso.', 'La farmacia è chiusa.', 'Chiuso agrees with the feminine noun farmacia.']
+  ],
+  questions: [
+    ['What time does the museum close?', ['5 p.m.', '7 p.m.', '10 p.m.'], 1, 'Chiude alle sette di sera.'],
+    ['Why can’t the tourist visit tomorrow?', ['It’s a public holiday', 'The museum is closed on Mondays', 'The ticket office is closed'], 1, 'Il lunedì è chiuso.'],
+    ['When does the ticket office close?', ['One hour before the museum', 'At the same time', 'At midday'], 0, 'Un’ora prima della chiusura.'],
+    ['When is the bakery closed on Saturdays?', ['In the morning', 'In the afternoon', 'All day'], 1, 'Chiuso il pomeriggio.'],
+    ['Listen. When does the supermarket close today?', ['In five minutes', 'In fifteen minutes', 'In fifty minutes'], 1, 'Chiude tra quindici minuti.', 'listen'],
+    ['What does il sabato mean in La banca è chiusa il sabato?', ['This Saturday only', 'Every Saturday', 'Last Saturday'], 1, 'The article makes it habitual.'],
+    ['Complete: La biblioteca è ___ fino alle 18.', ['aperto', 'aperta', 'aperti'], 1, 'Feminine singular: aperta.'],
+    ['Complete: Il negozio è aperto ___ 9 ___ 13.', ['dalle… alle', 'alle… dalle', 'da… a…'], 0, 'Dalle… alle… marks a time range.'],
+    ['Complete: A che ora ___ le banche?', ['chiude', 'chiudono', 'chiudiamo'], 1, 'Plural subject: chiudono.'],
+    ['What is orario continuato?', ['Open without a lunch break', 'Open 24 hours', 'Closed all day'], 0, 'Continuato means without the midday break.']
+  ]
+});
+
+addedLessons.push({
+  id: 136, level: 'A1', title: 'Make and answer an invitation', emoji: '💌',
+  objectives: ['Invite someone with Vuoi…? and Ti va di…?', 'Accept or decline politely and give a reason.', 'Agree a time and place to meet.'],
+  explanation: [
+    'Per invitare un amico chiedi Vuoi venire al cinema stasera? oppure Ti va di prendere un aperitivo? Per accettare: Volentieri! / Sì, perché no? Per rifiutare con gentilezza: Mi dispiace, non posso, devo lavorare. Poi fissi l’appuntamento: Ci vediamo alle otto davanti al cinema.',
+    'Invite with Vuoi + infinitive? or the friendly Ti va di + infinitive? Accept with Volentieri (gladly) or Certo. Decline softly: Mi dispiace, non posso + a reason (devo lavorare, sono stanco). Fix the meeting with Ci vediamo + time + place. With Lei, use Vuole…? or Le va di…?'
+  ],
+  pronunciation: ['Volentieri has stress on tie: vo-len-TYEH-ree. In Ci vediamo the c is soft: chee ve-DYAH-mo. Keep the voice rising at the end of the question Ti va?', 'Ti va di venire? Volentieri! Ci vediamo alle otto.'],
+  words: [
+    ['l’invito', 'masculine', 'gli inviti', 'invitation', 'Grazie dell’invito!', 'Thanks for the invitation!'],
+    ['l’appuntamento', 'masculine', 'gli appuntamenti', 'appointment, date, meeting', 'Abbiamo un appuntamento alle sei.', 'We are meeting at six.'],
+    ['stasera', 'adverb', '—', 'this evening', 'Stasera esco con Paola.', 'This evening I’m going out with Paola.'],
+    ['volentieri', 'adverb', '—', 'gladly, with pleasure', 'Vengo volentieri alla tua festa.', 'I’ll gladly come to your party.'],
+    ['davanti a', 'preposition', '—', 'in front of', 'Ci vediamo davanti alla stazione.', 'Let’s meet in front of the station.'],
+    ['la mostra', 'feminine', 'le mostre', 'exhibition', 'C’è una mostra di fotografia.', 'There is a photography exhibition.']
+  ],
+  construction: 'Invite: Vuoi / Ti va di + infinitive (+ time)? Accept: Volentieri! / Sì, perché no? Decline: Mi dispiace, non posso + perché + reason. Arrange: Ci vediamo + alle + time + davanti a / a / da + place.',
+  patterns: [['Ti va di andare a una mostra sabato?', 'Do you fancy going to an exhibition on Saturday?'], ['Mi dispiace, non posso: ho un esame.', 'Sorry, I can’t: I have an exam.'], ['Ci vediamo alle sette da me.', 'Let’s meet at seven at my place.']],
+  verb: ['Uscire · present', 'io esco, tu esci, lui/lei/Lei esce, noi usciamo, voi uscite, loro escono'],
+  registers: [['Formal', 'Signora Neri, vuole venire alla presentazione di giovedì?', 'Mrs Neri, would you like to come to Thursday’s presentation?'], ['Informal', 'Ti va di uscire stasera?', 'Fancy going out tonight?']],
+  dialogue: [
+    ['Chiara', 'Ciao Tommaso! Ti va di andare al cinema venerdì sera?', 'Hi Tommaso! Do you fancy going to the cinema on Friday evening?'],
+    ['Tommaso', 'Mi dispiace, venerdì non posso: devo lavorare fino a tardi.', 'Sorry, I can’t on Friday: I have to work late.'],
+    ['Chiara', 'Peccato! E sabato? C’è anche una mostra in centro.', 'Shame! What about Saturday? There’s also an exhibition in the centre.'],
+    ['Tommaso', 'Sabato volentieri! Prima la mostra e poi una pizza?', 'Saturday, gladly! First the exhibition and then a pizza?'],
+    ['Chiara', 'Perfetto. Ci vediamo alle cinque davanti al museo.', 'Perfect. Let’s meet at five in front of the museum.'],
+    ['Tommaso', 'D’accordo, a sabato!', 'Agreed, see you Saturday!']
+  ],
+  reading: ['Cari amici, domenica 9 giugno festeggio la laurea! Vi aspetto a casa mia per un pranzo all’aperto, dalle 13. Portate il costume: c’è la piscina! Per favore, rispondete entro mercoledì. Un abbraccio, Federica.', 'What is Federica celebrating, and what should the guests bring?', 'Her graduation (la laurea); a swimsuit, because there is a pool.'],
+  listening: ['Ciao Marco, sono Elisa. Domani pomeriggio vado a correre al parco. Vuoi venire? Ci vediamo alle quattro al cancello principale.', 'Listen. What is Elisa inviting Marco to do, and where will they meet?', 'To go running in the park tomorrow afternoon; at four at the main gate.'],
+  speaking: 'Invite a friend to do something this weekend. Then play the friend: decline one day with a reason and accept another.',
+  writing: ['Reply to Federica’s invitation: accept, thank her, and ask if you can bring something.', 'Cara Federica, grazie dell’invito! Vengo volentieri. Posso portare un dolce? A domenica, un bacio, Giulia.', 'Check: a greeting, thanks for the invitation, volentieri or another acceptance, a question, and a friendly closing.'],
+  corrections: [
+    ['Ti va di vieni al cinema?', 'Ti va di venire al cinema?', 'Ti va di is followed by an infinitive.'],
+    ['Mi dispiace, non posso perché devo di lavorare.', 'Mi dispiace, non posso perché devo lavorare.', 'Dovere is followed directly by the infinitive, without di.']
+  ],
+  questions: [
+    ['Why can’t Tommaso go on Friday?', ['He is ill', 'He has to work late', 'He has another date'], 1, 'Devo lavorare fino a tardi.'],
+    ['What will they do first on Saturday?', ['See the exhibition', 'Eat a pizza', 'Go to the cinema'], 0, 'Prima la mostra e poi una pizza.'],
+    ['Where do they meet?', ['In front of the museum', 'At the cinema', 'At Chiara’s house'], 0, 'Davanti al museo.'],
+    ['By when should Federica’s guests reply?', ['Sunday', 'Wednesday', 'Friday'], 1, 'Rispondete entro mercoledì.'],
+    ['Listen. What time does Elisa suggest?', ['Two o’clock', 'Four o’clock', 'Five o’clock'], 1, 'Alle quattro.', 'listen'],
+    ['Which phrase accepts an invitation?', ['Volentieri!', 'Peccato!', 'Mi dispiace.'], 0, 'Volentieri means gladly.'],
+    ['Complete: Ti va di ___ un caffè?', ['prendere', 'prendi', 'prendo'], 0, 'Ti va di + infinitive.'],
+    ['Complete: Stasera noi ___ con i colleghi.', ['usciamo', 'escono', 'uscite'], 0, 'Noi takes usciamo.'],
+    ['Invite your manager politely.', ['Ti va di venire?', 'Vuole venire alla riunione?', 'Vieni o no?'], 1, 'Formal Lei: vuole.'],
+    ['What does Peccato! express?', ['Disappointment: what a shame', 'Agreement', 'Surprise at a gift'], 0, 'Peccato means what a pity.']
+  ]
+});
+
+addedLessons.push({
+  id: 137, level: 'A1', title: 'Sapere and conoscere', emoji: '🧠',
+  objectives: ['Use conoscere for people and places.', 'Use sapere for facts and for skills with an infinitive.', 'Ask Sai…? and Conosci…? questions correctly.'],
+  explanation: [
+    'Conoscere significa avere familiarità con una persona, un luogo o un’opera: Conosco Marco. Conosci Venezia? Sapere si usa con un’informazione (So dov’è la stazione, Sai che ore sono?) e con un infinito per un’abilità: So nuotare. Non si dice “conosco nuotare”.',
+    'Both verbs translate “to know”. Conoscere = be acquainted with a person, place or thing (Conosco un buon ristorante). Sapere = know a fact, often before che, dove, quando, se (So che è tardi), or know how to do something with an infinitive (Sai guidare? Can you drive?).'
+  ],
+  pronunciation: ['Conosco has a hard sc (sk) sound: ko-NOS-ko. Conosci and conosce have a soft sc (sh) before i and e: ko-NO-shee, ko-NO-she.', 'Conosco Marco. Conosci sua sorella? Sì, la conosco.'],
+  words: [
+    ['conoscere', 'verb', '—', 'to know (people, places), to meet for the first time', 'Conosci un buon dentista?', 'Do you know a good dentist?'],
+    ['sapere', 'verb', '—', 'to know (facts); to know how to', 'Non so dove abita.', 'I don’t know where she lives.'],
+    ['la strada', 'feminine', 'le strade', 'road, way', 'Sai la strada per il porto?', 'Do you know the way to the harbour?'],
+    ['la risposta', 'feminine', 'le risposte', 'answer', 'Non so la risposta.', 'I don’t know the answer.'],
+    ['guidare', 'verb', '—', 'to drive', 'Mia figlia sa guidare.', 'My daughter can drive.'],
+    ['il vicino', 'masculine', 'i vicini', 'neighbour', 'Conosco bene i miei vicini.', 'I know my neighbours well.']
+  ],
+  construction: 'conoscere + person / place / thing (Conosco Roma). sapere + che / dove / quando / se + clause (So che…). sapere + infinitive for ability (So cucinare). Short answer: Lo so / Non lo so.',
+  patterns: [['Non conosco questa città.', 'I don’t know this city.'], ['Sai se il museo è aperto?', 'Do you know if the museum is open?'], ['Sapete parlare tedesco?', 'Can you (all) speak German?']],
+  verb: ['Sapere · present', 'io so, tu sai, lui/lei/Lei sa, noi sappiamo, voi sapete, loro sanno · conoscere: conosco, conosci, conosce, conosciamo, conoscete, conoscono'],
+  registers: [['Formal', 'Scusi, sa dov’è l’ufficio anagrafe?', 'Excuse me, do you know where the registry office is?'], ['Informal', 'Conosci Luca? È il mio nuovo collega.', 'Do you know Luca? He’s my new colleague.']],
+  dialogue: [
+    ['Irene', 'Conosci un buon ristorante qui vicino?', 'Do you know a good restaurant near here?'],
+    ['Nicola', 'Sì, conosco una trattoria in via Garibaldi. Sai dov’è?', 'Yes, I know a trattoria in Via Garibaldi. Do you know where it is?'],
+    ['Irene', 'No, non conosco bene il quartiere.', 'No, I don’t know the area well.'],
+    ['Nicola', 'È dietro la chiesa. Conosco anche il proprietario, è molto simpatico.', 'It’s behind the church. I also know the owner, he’s very nice.'],
+    ['Irene', 'Sai se è aperto il lunedì?', 'Do you know if it’s open on Mondays?'],
+    ['Nicola', 'Non lo so. Chiamiamo e chiediamo!', 'I don’t know. Let’s call and ask!']
+  ],
+  reading: ['Cerchiamo una babysitter per due bambini di 4 e 7 anni. Deve sapere nuotare e guidare. È importante conoscere un po’ di inglese. Non è necessario conoscere la città: abitiamo vicino alla scuola. Scrivete a famigliaferri@esempio.it.', 'Which two skills must the babysitter have, and what is not necessary?', 'She must be able to swim and drive. Knowing the city is not necessary.'],
+  listening: ['Non conosco Napoli, ma so che la pizza lì è buonissima. E so anche fare la pizza!', 'Listen. Has the speaker been to Naples, and what can the speaker do?', 'No, the speaker doesn’t know Naples, but can make pizza.'],
+  speaking: 'Say three things you can do (So…), two places you know (Conosco…), and one fact you don’t know (Non so se…).',
+  writing: ['Answer a job ad: say which languages you know, two things you can do, and whether you know the city.', 'Buongiorno, mi chiamo Laura. So parlare inglese e spagnolo. So guidare e so usare il computer. Conosco bene Torino perché abito qui da dieci anni.', 'Check: sapere + infinitive for skills, conoscere + place, correct forms (so, conosco), and a formal greeting.'],
+  corrections: [
+    ['Conosco nuotare.', 'So nuotare.', 'Skills with an infinitive take sapere.'],
+    ['So Maria da molti anni.', 'Conosco Maria da molti anni.', 'People take conoscere.']
+  ],
+  questions: [
+    ['What does Irene ask Nicola for?', ['A good restaurant', 'A hotel', 'A pharmacy'], 0, 'Conosci un buon ristorante?'],
+    ['Where is the trattoria?', ['Behind the church', 'Next to the station', 'In the square'], 0, 'È dietro la chiesa.'],
+    ['What does Nicola not know?', ['The owner', 'Whether it’s open on Mondays', 'The street'], 1, 'Sai se è aperto il lunedì? – Non lo so.'],
+    ['Which language should the babysitter know a little?', ['French', 'English', 'German'], 1, 'Conoscere un po’ di inglese.'],
+    ['Listen. What can the speaker make?', ['Pasta', 'Pizza', 'Coffee'], 1, 'So anche fare la pizza.', 'listen'],
+    ['Complete: ___ mio fratello? (tu)', ['Sai', 'Conosci', 'Conosce'], 1, 'People take conoscere: conosci.'],
+    ['Complete: Non ___ dove abita Luca. (io)', ['conosco', 'so', 'sa'], 1, 'A fact introduced by dove takes sapere.'],
+    ['Complete: I bambini ___ nuotare.', ['sanno', 'sapono', 'conoscono'], 0, 'Loro form of sapere: sanno.'],
+    ['Choose “I don’t know” as a short answer.', ['Non lo conosco.', 'Non lo so.', 'Non so lo.'], 1, 'Non lo so is the set phrase.'],
+    ['Which sentence is correct?', ['Conosci Roma?', 'Sai Roma?', 'Sapete Roma?'], 0, 'Places take conoscere.']
+  ]
+});
+
+addedLessons.push({
+  id: 138, level: 'A1', title: 'Classroom language: ask how to say it', emoji: '🙋',
+  objectives: ['Ask how to say or write something in Italian.', 'Ask someone to repeat or speak more slowly.', 'Say that you don’t understand and ask for an example.'],
+  explanation: [
+    'In classe e fuori puoi chiedere: Come si dice “window” in italiano? Che cosa significa “finestra”? Come si scrive? Se non capisci: Non ho capito, può ripetere? Può parlare più lentamente, per favore? Con un compagno usi il tu: Puoi ripetere?',
+    'Useful survival questions: Come si dice…? (How do you say…?), Che cosa significa…? / Cosa vuol dire…? (What does … mean?), Come si scrive? (How is it spelled?). Ask for repetition with Può ripetere? (formal) or Puoi ripetere? (informal), and for slower speech with più lentamente.'
+  ],
+  pronunciation: ['Significa has stress on the second i: si-NYEE-fi-ka, with gn as ny. Ripetere has stress on pe: ri-PEH-te-re.', 'Scusi, non ho capito. Può ripetere più lentamente?'],
+  words: [
+    ['la parola', 'feminine', 'le parole', 'word', 'Non conosco questa parola.', 'I don’t know this word.'],
+    ['la frase', 'feminine', 'le frasi', 'sentence', 'Leggi la frase ad alta voce.', 'Read the sentence aloud.'],
+    ['il significato', 'masculine', 'i significati', 'meaning', 'Qual è il significato di “pigro”?', 'What is the meaning of “pigro”?'],
+    ['l’esempio', 'masculine', 'gli esempi', 'example', 'Può fare un esempio?', 'Can you give an example?'],
+    ['capire', 'verb', '—', 'to understand', 'Non capisco questa domanda.', 'I don’t understand this question.'],
+    ['il compito', 'masculine', 'i compiti', 'homework, task', 'Il compito è per lunedì.', 'The homework is for Monday.']
+  ],
+  construction: 'Come si dice + English word + in italiano? Che cosa significa + Italian word? Come si scrive? Può (formal) / Puoi (informal) + ripetere / parlare più lentamente / fare un esempio? Past for “I didn’t understand”: Non ho capito.',
+  patterns: [['Come si dice “Thank you very much”?', 'How do you say “thank you very much”?'], ['Cosa vuol dire “magari”?', 'What does “magari” mean?'], ['Puoi scriverlo alla lavagna?', 'Can you write it on the board?']],
+  verb: ['Capire · present (-isc- verb)', 'io capisco, tu capisci, lui/lei/Lei capisce, noi capiamo, voi capite, loro capiscono'],
+  registers: [['Formal', 'Professoressa, può ripetere la domanda, per favore?', 'Professor, could you repeat the question, please?'], ['Informal', 'Scusa, non ho capito. Cosa vuol dire “sbrigati”?', 'Sorry, I didn’t get it. What does “sbrigati” mean?']],
+  dialogue: [
+    ['Insegnante', 'Per domani leggete il testo a pagina dodici.', 'For tomorrow, read the text on page twelve.'],
+    ['Studente', 'Scusi, non ho capito. Può ripetere, per favore?', 'Excuse me, I didn’t understand. Could you repeat, please?'],
+    ['Insegnante', 'Certo: leggete il testo a pagina dodici, per domani.', 'Of course: read the text on page twelve, for tomorrow.'],
+    ['Studente', 'Grazie. E che cosa significa “riassunto”?', 'Thanks. And what does “riassunto” mean?'],
+    ['Insegnante', 'È un testo breve con le idee principali. Per esempio, il riassunto di un film.', 'It’s a short text with the main ideas. For example, the summary of a film.'],
+    ['Studente', 'Ah, ho capito: “summary”! Come si scrive? Con due esse?', 'Ah, I get it: “summary”! How is it spelled? With two s’s?']
+  ],
+  reading: ['Regole della classe: 1. Parliamo italiano anche quando è difficile. 2. Se non capisci una parola, chiedi “Che cosa significa?”. 3. Usiamo il dizionario solo alla fine dell’esercizio. 4. I compiti sono sul sito della scuola ogni venerdì.', 'When can students use the dictionary, and where is the homework?', 'Only at the end of the exercise; the homework is on the school website every Friday.'],
+  listening: ['Ragazzi, aprite il libro a pagina trentacinque e fate l’esercizio tre in coppia. Avete dieci minuti.', 'Listen. Which page and which exercise, and how long do students have?', 'Page 35, exercise 3, in pairs; ten minutes.'],
+  speaking: 'Practise with a partner: ask how to say three English words in Italian, ask what an Italian word means, and ask your partner to repeat more slowly.',
+  writing: ['Write a message to your teacher: you missed the lesson, ask what the homework is and what a word in the textbook means.', 'Buongiorno professoressa, oggi non sono venuto a lezione perché ero malato. Qual è il compito per lunedì? E che cosa significa “riassunto”? Grazie, Daniel.', 'Check: formal address, a reason, clear questions with qual è and che cosa significa, and a polite closing.'],
+  corrections: [
+    ['Come si dice “finestra” in inglese? (asking what an Italian word means)', 'Che cosa significa “finestra”?', 'To ask the meaning of an Italian word use significa or vuol dire; come si dice asks for the Italian word.'],
+    ['Non capiscio.', 'Non capisco.', 'The io form of capire is capisco, with -isc- and a hard sc sound.']
+  ],
+  questions: [
+    ['What is the homework in the dialogue?', ['Read the text on page twelve', 'Write a summary', 'Learn twelve words'], 0, 'Leggete il testo a pagina dodici.'],
+    ['What does the student ask about first?', ['A spelling', 'A repetition', 'The meaning of riassunto'], 1, 'Può ripetere, per favore?'],
+    ['How does the teacher explain riassunto?', ['With a translation only', 'With a definition and an example', 'With a drawing'], 1, 'She defines it and gives the example of a film.'],
+    ['According to the class rules, when is homework posted?', ['Every Friday', 'Every Monday', 'Every day'], 0, 'Ogni venerdì.'],
+    ['Listen. How long do the students have?', ['Five minutes', 'Ten minutes', 'Thirty-five minutes'], 1, 'Avete dieci minuti.', 'listen'],
+    ['Ask how to say “table” in Italian.', ['Come si dice “table” in italiano?', 'Che cosa significa “table”?', 'Come si scrive table?'], 0, 'Come si dice asks for the Italian word.'],
+    ['Ask a classmate to repeat.', ['Può ripetere?', 'Puoi ripetere?', 'Ripete?'], 1, 'Informal tu: puoi.'],
+    ['Complete: Loro non ___ la domanda.', ['capiscono', 'capono', 'capiscano'], 0, '-isc- verbs: capiscono.'],
+    ['How do you say “I didn’t understand”?', ['Non capito.', 'Non ho capito.', 'Non sono capito.'], 1, 'Passato prossimo with avere: ho capito.'],
+    ['What is il compito in a school context?', ['Homework', 'The classroom', 'The textbook'], 0, 'Il compito means homework or task.']
+  ]
+});
+
+addedLessons.push({
+  id: 139, level: 'A1', title: 'Quantities at the market', emoji: '🧺',
+  objectives: ['Ask for food by weight and by container.', 'Understand un etto, mezzo chilo and un pacco.', 'Ask the price per kilo and finish a purchase.'],
+  explanation: [
+    'Al mercato chiedi le quantità con di: un chilo di mele, mezzo chilo di pomodori, due etti di prosciutto (un etto = 100 grammi). Per i contenitori: una bottiglia d’acqua, un pacco di pasta, una scatola di biscotti. Il venditore chiede Altro? e tu rispondi Basta così, grazie.',
+    'Quantity + di + noun: un chilo di arance, un litro di latte. Un etto is 100 grams, a common unit for cheese and cold meats. Ask the price per kilo with Quanto costano al chilo? The stallholder asks Altro? (Anything else?) and you can answer Basta così, grazie (That’s all, thanks).'
+  ],
+  pronunciation: ['Chilo has a hard k sound: KEE-loh. Etto has a long tt: ET-toh. In bottiglia, gli sounds like lli in million.', 'Due etti di prosciutto e mezzo chilo di pomodori.'],
+  words: [
+    ['il chilo', 'masculine', 'i chili', 'kilo', 'Un chilo di patate, per favore.', 'A kilo of potatoes, please.'],
+    ['l’etto', 'masculine', 'gli etti', '100 grams', 'Tre etti di formaggio.', 'Three hundred grams of cheese.'],
+    ['la bottiglia', 'feminine', 'le bottiglie', 'bottle', 'Prendo due bottiglie d’acqua.', 'I’ll take two bottles of water.'],
+    ['il pacco', 'masculine', 'i pacchi', 'packet, parcel', 'Un pacco di pasta costa un euro.', 'A packet of pasta costs one euro.'],
+    ['la mela', 'feminine', 'le mele', 'apple', 'Queste mele sono dolci.', 'These apples are sweet.'],
+    ['maturo', 'adjective', 'maturi', 'ripe', 'I pomodori sono maturi?', 'Are the tomatoes ripe?']
+  ],
+  construction: 'Number/quantity + di + noun: mezzo chilo di fragole, due etti di olive. Before a vowel di becomes d’: una bottiglia d’olio. Price: Quanto costa/costano al chilo? Finish: Altro? – No, basta così, grazie.',
+  patterns: [['Vorrei un chilo e mezzo di arance.', 'I’d like one and a half kilos of oranges.'], ['Quanto costano le pesche al chilo?', 'How much are the peaches per kilo?'], ['Mi dà anche una scatola di uova?', 'Can you also give me a box of eggs?']],
+  verb: ['Dare · present', 'io do, tu dai, lui/lei/Lei dà, noi diamo, voi date, loro danno · request: Mi dà…? (formal) / Mi dai…? (informal)'],
+  registers: [['Formal', 'Buongiorno, mi dà mezzo chilo di ciliegie, per favore?', 'Good morning, could you give me half a kilo of cherries, please?'], ['Informal', 'Mi passi due bottiglie di latte dal frigo?', 'Can you pass me two bottles of milk from the fridge?']],
+  dialogue: [
+    ['Fruttivendolo', 'Buongiorno, signora! Cosa le do?', 'Good morning, madam! What can I get you?'],
+    ['Cliente', 'Vorrei un chilo di mele e mezzo chilo di pomodori. Sono maturi?', 'I’d like a kilo of apples and half a kilo of tomatoes. Are they ripe?'],
+    ['Fruttivendolo', 'Maturissimi, perfetti per l’insalata. Altro?', 'Very ripe, perfect for salad. Anything else?'],
+    ['Cliente', 'Quanto costano le fragole al chilo?', 'How much are the strawberries per kilo?'],
+    ['Fruttivendolo', 'Sei euro al chilo. Ne vuole mezzo chilo?', 'Six euros a kilo. Would you like half a kilo?'],
+    ['Cliente', 'Sì, grazie. Basta così. Quant’è?', 'Yes, thanks. That’s all. How much is it?']
+  ],
+  reading: ['Lista della spesa per la cena di sabato: 1 kg di pasta (due pacchi), 3 etti di parmigiano, 1 bottiglia di olio, mezzo chilo di funghi, 2 litri di acqua frizzante, 6 uova. Pane: lo compra Marco.', 'How many packets of pasta and how much Parmesan are on the list?', 'Two packets of pasta (1 kg) and 300 grams of Parmesan. Marco is buying the bread.'],
+  listening: ['Allora: due etti di prosciutto crudo, un etto e mezzo di mozzarella e un pacco di grissini. Sono nove euro e cinquanta.', 'Listen. How much mozzarella is bought, and what is the total?', '150 grams (un etto e mezzo); nine euros fifty.'],
+  speaking: 'At a market stall: ask for two items by weight, ask the price per kilo of a third item, and finish with basta così.',
+  writing: ['Write a shopping list for a picnic for four people with quantities.', 'Pane: 1 kg. Prosciutto: 3 etti. Formaggio: 2 etti. Pomodori: mezzo chilo. Acqua: 2 bottiglie. Frutta: 1 kg di pesche.', 'Check: realistic quantities, chilo/etto/bottiglia with di, and correct plurals (etti, bottiglie).'],
+  corrections: [
+    ['Un chilo mele.', 'Un chilo di mele.', 'Quantities need di before the noun.'],
+    ['Mezza chilo di pomodori.', 'Mezzo chilo di pomodori.', 'Chilo is masculine, so mezzo.']
+  ],
+  questions: [
+    ['How many apples does the customer ask for?', ['Half a kilo', 'One kilo', 'Two kilos'], 1, 'Un chilo di mele.'],
+    ['What are the tomatoes perfect for?', ['Sauce', 'Salad', 'Soup'], 1, 'Perfetti per l’insalata.'],
+    ['How much do the strawberries cost per kilo?', ['€4', '€6', '€8'], 1, 'Sei euro al chilo.'],
+    ['Who is buying the bread for Saturday’s dinner?', ['The writer', 'Marco', 'Nobody'], 1, 'Pane: lo compra Marco.'],
+    ['Listen. How much is the total?', ['€9.15', '€9.50', '€19.50'], 1, 'Nove euro e cinquanta.', 'listen'],
+    ['How many grams is un etto?', ['10 grams', '100 grams', '1,000 grams'], 1, 'Un etto = 100 grammi.'],
+    ['Complete: una bottiglia ___ olio.', ['di', 'd’', 'da'], 1, 'Di becomes d’ before a vowel.'],
+    ['Complete: Quanto ___ le pesche al chilo?', ['costa', 'costano', 'costate'], 1, 'Plural subject: costano.'],
+    ['What do you say when you don’t need anything else?', ['Basta così, grazie.', 'Altro, grazie.', 'Ancora, grazie.'], 0, 'Basta così means that’s enough.'],
+    ['Ask the stallholder formally for 200 g of olives.', ['Mi dà due etti di olive?', 'Mi dai due etti olive?', 'Dammi due etto di olive?'], 0, 'Formal mi dà, plural etti, di before the noun.']
+  ]
+});

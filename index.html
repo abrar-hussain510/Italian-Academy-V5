@@ -145,6 +145,7 @@ html{scroll-padding-bottom:85px}
 </style>
 <meta name="theme-color" content="#174b37"><style>@keyframes enter6{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}.hero6{animation:enter6 .16s ease-out}button{min-height:44px}textarea,input,select{font-size:16px!important}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><style>aside#sidebar{background:var(--panel);padding:16px 14px max(24px,env(safe-area-inset-bottom));overscroll-behavior:contain;box-shadow:8px 0 30px #0001}#sidebar .brand{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 4px 14px;border-bottom:1px solid var(--line)}#sidebar .brand h2{color:var(--ink);font-size:19px}#sidebar .brand small{letter-spacing:0;text-transform:none}#nav{gap:9px;margin-top:12px}#nav details,.settings6{border:1px solid var(--line);border-radius:15px;background:var(--panel);overflow:hidden}#nav summary,.settings6 summary{display:flex;align-items:center;gap:11px;padding:12px;min-height:56px;cursor:pointer;list-style:none;color:var(--ink)}summary::-webkit-details-marker{display:none}#nav summary:after,.settings6 summary:after{content:'›';margin-left:auto;font-size:23px;color:var(--muted)}#nav details[open] summary:after,.settings6[open] summary:after{transform:rotate(90deg)}.navicon6{display:grid;place-items:center;background:var(--brand-soft);width:38px;height:38px;border-radius:12px;flex:none;font-size:20px}.navtext6{flex:1;min-width:0}.navtext6 b,.navtext6 small{display:block}.navtext6 small{font-size:11px;color:var(--muted);font-weight:400}.navchildren6{padding:0 7px 7px 15px;border-top:1px solid var(--line)}#nav .navchildren6 button{font-size:13px;font-weight:550;min-height:44px;padding:8px 10px}#nav details.has-active{border-color:var(--brand)}#nav button.active{background:var(--brand-soft);color:#175b32}#nav .navhome6{border:1px solid var(--line);border-radius:15px;padding:12px}.settings6{margin-top:12px}.settings6 .side-foot{margin:0;padding:12px;border-top:1px solid var(--line)}.settings6 .side-foot button{color:var(--ink)!important;border-color:var(--line)!important}.close6{display:none}.bottom6 button.active{color:var(--brand);background:var(--brand-soft)}@media(max-width:999px){aside#sidebar{width:min(340px,88vw)}.close6{display:block;min-width:44px}.bottom6 button{min-width:0}.bottom6 span{font-size:20px}} </style><style>html{scroll-behavior:auto!important}.bottom6 button{touch-action:manipulation;transition:none!important;-webkit-tap-highlight-color:transparent}.bottom6{contain:layout paint}.bottom6 button:active{background:var(--brand-soft)}@media(max-width:999px){aside#sidebar{transition:none!important}}.familyPager6{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0}.familyPager6 button{min-width:80px}</style><style>.academyGrid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 24px}.academyTile4{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;min-height:120px;padding:15px!important;border:1px solid var(--line);border-radius:18px!important;background:var(--panel,#fff);color:var(--ink);box-shadow:none!important;white-space:normal}.academyTile4 span{font-size:29px}.academyTile4 small{color:var(--muted);font-size:12px}.master4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.master4 button{padding:10px 6px;min-width:0;white-space:normal}.master4 b{font-size:23px;display:block}.master4 small{display:block;font-size:11px}.hero4{background:#145c45;color:white;padding:22px;border-radius:22px;margin-bottom:16px}.hero4 h1,.hero4 p{color:white}.hero4 button{background:white;color:#145c45;border:0;width:100%;margin-top:8px}.stats4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.stats4 div{border:1px solid var(--line);border-radius:14px;padding:10px 4px;text-align:center}.stats4 b{display:block;font-size:20px}.stats4 small{font-size:11px}.academyGrid4 button:active{transform:none!important}.academyGrid4 button{touch-action:manipulation}.bottom6 button{touch-action:manipulation}</style><style>.return5{position:sticky;top:0;z-index:25;display:flex;align-items:center;gap:8px;padding:8px 0;background:var(--bg,#f5f7f2)}.return5[hidden]{display:none}.return5 button{min-height:44px;text-align:left}.return5 .parent5{flex:1;background:#145c45;color:white;border:0}.return5 .home5{flex:none}.return5 small{display:block;font-size:11px;opacity:.85}html[data-theme="dark"] .return5{background:#17221e}</style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="./studio.css">
+<link rel="stylesheet" href="./learn-path.css">
 </head>
 <body class="studio">
 
@@ -195,6 +196,12 @@ html{scroll-padding-bottom:85px}
 
 <script src="./progress.js"></script>
 <script src="./cefr-lessons.js"></script>
+<script src="./lessons-a1.js"></script>
+<script src="./lessons-a2.js"></script>
+<script src="./lessons-b1.js"></script>
+<script src="./lessons-b2.js"></script>
+<script src="./lessons-c1.js"></script>
+<script src="./lessons-c2.js"></script>
 <script>
 /* ===== 0. UTILS ===== */
 const $=id=>document.getElementById(id);
@@ -396,8 +403,11 @@ A2|Indefinite quantities|Use qualcosa for something and non plus niente for noth
 `;
 const LESSONS=LESSONS_RAW.trim().split('\n').filter(Boolean).map((line,i)=>{const[level,title,rule,it,en,emoji,vocab]=line.split('|');return{id:i,level,title,rule,it,en,emoji,vocab:(vocab||'').split('~').filter(Boolean).map(v=>{const[a,b]=v.split('=');return{it:a,en:b};})};});
 const addedWorkshops = new Map();
-for (const lesson of addedLessons) {
+/* New lessons carry a fixed id; the first six (119-124) are identified by position. */
+const orderedAddedLessons = addedLessons.map((lesson, index) => [lesson.id ?? 119 + index, lesson]).sort((a, b) => a[0] - b[0]);
+for (const [fixedId, lesson] of orderedAddedLessons) {
   const id = LESSONS.length;
+  if (fixedId !== id) console.error(`Lesson id ${fixedId} expected ${id}; check the curriculum files.`);
   const [, it, en] = lesson.registers[0];
   const {level, title, emoji} = lesson;
   const vocab = lesson.words.map(([it, , , en]) => ({it, en}));
@@ -2089,6 +2099,15 @@ writeHistory5(true);
 <script src="./a1-lessons.js"></script>
 <script src="./lesson-workshop.js"></script>
 <script src="./studio.js"></script>
+<script src="./lesson-standard.js"></script>
+<script src="./finals.js"></script>
+<script src="./finals-a1.js"></script>
+<script src="./finals-a2.js"></script>
+<script src="./finals-b1.js"></script>
+<script src="./finals-b2.js"></script>
+<script src="./finals-c1.js"></script>
+<script src="./finals-c2.js"></script>
+<script src="./learn-path.js"></script>
 <script>
 /* ===== 18. BOOT ===== */
 $('speed').value=String(state.speed||0.9);
