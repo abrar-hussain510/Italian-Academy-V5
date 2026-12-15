@@ -1527,3 +1527,203 @@ expandedLessons[15] = {
     ['What do you take when it rains?', ['l’ombrello', 'gli occhiali da sole', 'il costume'], 0, 'L’ombrello = umbrella.']
   ]
 };
+
+expandedLessons[12] = {
+  level: 'A1', title: 'Prepositions basics', focus: 'a, in, di, da, con, per, su, tra/fra for places, origin and company.',
+  objectives: ['Use a with cities and in with countries and regions.', 'Use di for origin and possession, da for coming from and at someone’s place.', 'Use con, per and tra/fra in everyday sentences.'],
+  explanation: [
+    'Le preposizioni semplici sono di, a, da, in, con, su, per, tra, fra. Si usa a con le città (Abito a Genova) e in con paesi e regioni (Vivo in Spagna, in Toscana). Di indica l’origine con essere (Sono di Lecce) e il possesso (il libro di Marta). Da indica la provenienza (Vengo da Parigi) e la casa di qualcuno (Vado da Luca). Tra e fra significano lo stesso: tra due ore.',
+    'Use a with cities and small islands, in with countries, regions and large islands. Di + essere for hometown (Sono di Lecce), di for possession (la macchina di Pia). Da for coming from (vengo da Roma) and for going to someone’s home or shop (vado dal medico). Con = with, per = for/through, tra/fra = between or “in” (time from now).'
+  ],
+  pronunciation: ['Simple prepositions are unstressed and link to the next word: a-Ge-NO-va, in-I-ta-lia. Da (from) has no accent, while dà (gives) does.', 'Sono di Lecce, abito a Bologna e lavoro in Emilia.'],
+  words: [
+    ['la regione', 'feminine', 'le regioni', 'region', 'La Toscana è una regione bellissima.', 'Tuscany is a beautiful region.'],
+    ['il paese', 'masculine', 'i paesi', 'country; village', 'Vivo in un piccolo paese.', 'I live in a small village.'],
+    ['l’isola', 'feminine', 'le isole', 'island', 'Andiamo in Sicilia, poi a Capri.', 'We’re going to Sicily, then to Capri.'],
+    ['l’ufficio', 'masculine', 'gli uffici', 'office', 'Lavoro in ufficio.', 'I work in an office.'],
+    ['il regalo', 'masculine', 'i regali', 'gift', 'Questo è un regalo per te.', 'This is a present for you.'],
+    ['il medico', 'masculine', 'i medici', 'doctor', 'Domani vado dal medico.', 'Tomorrow I’m going to the doctor’s.']
+  ],
+  construction: 'a + city; in + country / region / large island; di + city (origin with essere); da + place (coming from) or person (at their place); con + person; per + person or purpose; tra/fra + time = in … time.',
+  patterns: [['Vivo in Germania, a Berlino.', 'I live in Germany, in Berlin.'], ['Stasera ceniamo da mia madre.', 'Tonight we’re having dinner at my mother’s.'], ['Il treno parte tra dieci minuti.', 'The train leaves in ten minutes.']],
+  verb: ['Vivere · present', 'vivo, vivi, vive, viviamo, vivete, vivono'],
+  registers: [['Formal', 'Lei è di Roma o vive a Roma per lavoro?', 'Are you from Rome or do you live in Rome for work?'], ['Informal', 'Vieni da me stasera?', 'Are you coming to my place tonight?']],
+  dialogue: [
+    ['Anna', 'Di dove sei, Paul?', 'Where are you from, Paul?'],
+    ['Paul', 'Sono di Manchester, ma vivo in Italia da due anni.', 'I’m from Manchester, but I’ve lived in Italy for two years.'],
+    ['Anna', 'Dove abiti? A Milano?', 'Where do you live? In Milan?'],
+    ['Paul', 'No, abito a Bergamo, in Lombardia. Lavoro in una scuola di lingue.', 'No, I live in Bergamo, in Lombardy. I work in a language school.'],
+    ['Anna', 'E a Natale torni in Inghilterra?', 'And at Christmas do you go back to England?'],
+    ['Paul', 'Sì, vado dai miei genitori con la mia ragazza. Partiamo tra una settimana.', 'Yes, I go to my parents’ with my girlfriend. We leave in a week.']
+  ],
+  reading: ['Cara Elisa, sono in vacanza in Sardegna con Marco. Siamo a Cagliari da tre giorni e domani andiamo in barca a un’isola piccola. Il ristorante dell’albergo è di un signore di Napoli: la pizza è fantastica! Torniamo a Torino tra una settimana. Un bacio, Giada.', 'Who owns the hotel restaurant, and when are they going back to Turin?', 'A man from Naples; in a week.'],
+  listening: ['Il dottor Ferri non è in ufficio oggi: è a Roma per una conferenza. Torna tra due giorni.', 'Listen. Where is Dr Ferri and when will he be back?', 'In Rome for a conference; in two days.'],
+  speaking: 'Say where you are from, where you live now (city and country), and where you go at the weekend and with whom.',
+  writing: ['Write a short profile: your origin, where you live, where you work and a trip you are taking soon.', 'Sono di Valencia, ma vivo in Italia, a Padova. Lavoro in un hotel in centro. Tra un mese vado in Grecia con mia sorella.', 'Check: di for origin, a for cities, in for countries, tra for future time, con for company.'],
+  corrections: [
+    ['Abito in Roma.', 'Abito a Roma.', 'Cities take a.'],
+    ['Vado al medico.', 'Vado dal medico.', 'Going to a person’s place takes da: dal medico.']
+  ],
+  questions: [
+    ['Where is Paul from?', ['Bergamo', 'Manchester', 'Milan'], 1, 'Sono di Manchester.'],
+    ['Which region does Paul live in?', ['Lombardy', 'Tuscany', 'Sardinia'], 0, 'A Bergamo, in Lombardia.'],
+    ['When does Paul leave for England?', ['Tomorrow', 'In a week', 'In two days'], 1, 'Partiamo tra una settimana.'],
+    ['How long has Giada been in Cagliari?', ['Two days', 'Three days', 'A week'], 1, 'Siamo a Cagliari da tre giorni.'],
+    ['Listen. Why is Dr Ferri in Rome?', ['For a conference', 'On holiday', 'To see a patient'], 0, 'È a Roma per una conferenza.', 'listen'],
+    ['Complete: Lavoro ___ Francia.', ['a', 'in', 'di'], 1, 'Countries take in.'],
+    ['Complete: Sono ___ Palermo.', ['di', 'da', 'in'], 0, 'Origin with essere: di.'],
+    ['Complete: Stasera vado ___ Marco.', ['a', 'da', 'in'], 1, 'At someone’s place: da.'],
+    ['Complete: Il film comincia ___ cinque minuti.', ['tra', 'per', 'su'], 0, 'Tra + time = in … time.'],
+    ['Complete: Questo caffè è ___ te.', ['per', 'con', 'di'], 0, 'Per = for.']
+  ]
+};
+
+expandedLessons[13] = {
+  level: 'A1', title: 'Shopping', focus: 'Shopping for clothes: sizes, prices, trying things on.',
+  objectives: ['Ask for an item in your size and colour.', 'Ask the price with quanto costa / costano.', 'Use questo and quello to point at items.'],
+  explanation: [
+    'In un negozio di abbigliamento chiedi Avete questa maglia in blu? oppure Posso provare questi pantaloni? La taglia per i vestiti si chiede con Che taglia porta?, il numero per le scarpe con Che numero porta? Per il prezzo: Quanto costa questa giacca? / Quanto costano queste scarpe? Durante i saldi c’è lo sconto.',
+    'Ask Avete…? (Do you have…?) and Posso provare…? (Can I try on…?). Clothes have a taglia (size), shoes a numero. Ask the price with Quanto costa + singular or Quanto costano + plural. Questo means this (near you), quello that (far away). If it doesn’t fit: È troppo grande / piccolo. To buy: Lo prendo / La prendo.'
+  ],
+  pronunciation: ['In costano the stress is on the first syllable: KOS-ta-no. Sconto has a hard sc (sk): SKON-to. Scarpe also starts with sk.', 'Quanto costano queste scarpe? C’è lo sconto?'],
+  words: [
+    ['la taglia', 'feminine', 'le taglie', 'clothing size', 'Porto la taglia 42.', 'I wear size 42.'],
+    ['la giacca', 'feminine', 'le giacche', 'jacket', 'Questa giacca è troppo stretta.', 'This jacket is too tight.'],
+    ['i pantaloni', 'masculine plural', 'i pantaloni', 'trousers', 'Posso provare questi pantaloni?', 'Can I try on these trousers?'],
+    ['la scarpa', 'feminine', 'le scarpe', 'shoe', 'Le scarpe costano 80 euro.', 'The shoes cost 80 euros.'],
+    ['lo sconto', 'masculine', 'gli sconti', 'discount', 'C’è uno sconto del 30 per cento.', 'There is a 30 per cent discount.'],
+    ['il camerino', 'masculine', 'i camerini', 'fitting room', 'Il camerino è in fondo a destra.', 'The fitting room is at the back on the right.']
+  ],
+  construction: 'Avete + item + in + colour / size? Posso provare + item? Quanto costa / costano + questo/a/i/e + item? È troppo + adjective. Buying: Lo / la / li / le prendo.',
+  patterns: [['Avete questa camicia nella taglia M?', 'Do you have this shirt in size M?'], ['Quella borsa in vetrina quanto costa?', 'How much is that bag in the window?'], ['Sono troppo larghi. Avete una taglia più piccola?', 'They’re too big. Do you have a smaller size?']],
+  verb: ['Provare · present', 'provo, provi, prova, proviamo, provate, provano'],
+  registers: [['Formal', 'Buongiorno, posso provare quella giacca in vetrina?', 'Good morning, may I try on that jacket in the window?'], ['Informal', 'Come mi sta? Ti piace questo colore?', 'How does it look on me? Do you like this colour?']],
+  dialogue: [
+    ['Commesso', 'Buongiorno, desidera?', 'Good morning, can I help you?'],
+    ['Cliente', 'Vorrei provare questi pantaloni neri. Avete la 44?', 'I’d like to try on these black trousers. Do you have a 44?'],
+    ['Commesso', 'Sì, eccoli. Il camerino è lì a sinistra.', 'Yes, here they are. The fitting room is there on the left.'],
+    ['Cliente', 'Sono un po’ lunghi. Quanto costano?', 'They’re a bit long. How much are they?'],
+    ['Commesso', 'Costano sessanta euro, ma oggi c’è il venti per cento di sconto.', 'They cost sixty euros, but today there’s twenty per cent off.'],
+    ['Cliente', 'Allora li prendo. Posso pagare con il bancomat?', 'Then I’ll take them. Can I pay by debit card?']
+  ],
+  reading: ['SALDI! Fino al 31 gennaio tutte le giacche e i cappotti sono scontati del 40%. Le scarpe da donna costano 50 euro. Gli articoli in saldo non si cambiano. Il negozio è aperto anche la domenica pomeriggio.', 'What is the discount on coats, and can you exchange sale items?', '40% off; no, sale items cannot be exchanged.'],
+  listening: ['Questa camicia costa trentacinque euro, quella bianca ventinove. Le taglie piccole sono finite.', 'Listen. How much is the white shirt, and which sizes are sold out?', 'Twenty-nine euros; the small sizes are sold out.'],
+  speaking: 'In a clothes shop: ask for an item in your size and colour, try it on, say it is too big, and ask the price of a smaller one.',
+  writing: ['Write a short review of a clothes shop: what you bought, the price and the staff.', 'Ieri ho comprato una giacca blu in questo negozio. Costa settanta euro, ma c’era lo sconto. Il commesso è stato molto gentile e il camerino è comodo.', 'Check: costa / costano agreement, colour after the noun, and simple opinions with essere.'],
+  corrections: [
+    ['Quanto costa questi pantaloni?', 'Quanto costano questi pantaloni?', 'Pantaloni is plural: costano.'],
+    ['Che taglia porta per le scarpe?', 'Che numero porta?', 'Shoes have a numero, not a taglia.']
+  ],
+  questions: [
+    ['What size does the customer ask for?', ['42', '44', '46'], 1, 'Avete la 44?'],
+    ['What is the problem with the trousers?', ['They’re too long', 'They’re too tight', 'The colour'], 0, 'Sono un po’ lunghi.'],
+    ['How much is the discount?', ['10%', '20%', '40%'], 1, 'Il venti per cento di sconto.'],
+    ['Until when are coats on sale?', ['31 January', '1 February', '31 December'], 0, 'Fino al 31 gennaio.'],
+    ['Listen. How much is the first shirt?', ['€29', '€35', '€53'], 1, 'Trentacinque euro.', 'listen'],
+    ['Complete: Quanto ___ quella borsa?', ['costa', 'costano', 'costi'], 0, 'Singular: costa.'],
+    ['Complete: Posso ___ questa gonna?', ['provo', 'provare', 'prova'], 1, 'Posso + infinitive.'],
+    ['You like the shoes and decide to buy them. Say:', ['Le prendo.', 'Li prendo.', 'La prendo.'], 0, 'Le scarpe: le prendo.'],
+    ['Where do you try on clothes?', ['in cassa', 'in camerino', 'in vetrina'], 1, 'Il camerino is the fitting room.'],
+    ['Plural of la giacca?', ['le giacce', 'le giacche', 'le giaccie'], 1, '-ca → -che keeps the hard sound.']
+  ]
+};
+
+expandedLessons[14] = {
+  level: 'A1', title: 'Daily routine', focus: 'Reflexive verbs and the order of your day.',
+  objectives: ['Conjugate reflexive verbs like svegliarsi and alzarsi.', 'Describe a typical day in order with prima, poi, dopo.', 'Say what time you do things.'],
+  explanation: [
+    'I verbi riflessivi hanno un pronome prima del verbo: mi sveglio, ti alzi, si lava, ci vestiamo, vi riposate, si addormentano. All’infinito il pronome si attacca: svegliarsi, alzarsi. Per mettere le azioni in ordine si usano prima, poi, dopo, alla fine.',
+    'Reflexive verbs describe actions you do to yourself. Put the pronoun (mi, ti, si, ci, vi, si) before the verb: Mi alzo alle sette. With the infinitive the pronoun attaches to the end: Devo alzarmi presto. Order events with prima (first), poi (then), dopo (after), alla fine (finally).'
+  ],
+  pronunciation: ['Sveglio uses gli (lli in million): ZVEL-lyo. The s before v sounds like z. Addormento has long dd and mm sounds: ad-dor-MEN-to.', 'Mi sveglio alle sette, mi alzo e mi lavo.'],
+  words: [
+    ['svegliarsi', 'reflexive verb', '—', 'to wake up', 'Mi sveglio senza sveglia.', 'I wake up without an alarm.'],
+    ['alzarsi', 'reflexive verb', '—', 'to get up', 'Ci alziamo alle sei e mezza.', 'We get up at half past six.'],
+    ['vestirsi', 'reflexive verb', '—', 'to get dressed', 'Mio figlio si veste da solo.', 'My son gets dressed by himself.'],
+    ['la doccia', 'feminine', 'le docce', 'shower', 'Faccio la doccia la sera.', 'I shower in the evening.'],
+    ['la sveglia', 'feminine', 'le sveglie', 'alarm clock', 'La sveglia suona alle sette.', 'The alarm goes off at seven.'],
+    ['addormentarsi', 'reflexive verb', '—', 'to fall asleep', 'Mi addormento davanti alla TV.', 'I fall asleep in front of the TV.']
+  ],
+  construction: 'Reflexive pronoun + verb: mi lavo, ti vesti, si pettina. Negative: non + pronoun + verb (Non mi alzo). Time: alle + hour. Sequence: prima…, poi…, dopo…, alla fine…',
+  patterns: [['Prima mi lavo, poi mi vesto.', 'First I wash, then I get dressed.'], ['A che ora ti svegli?', 'What time do you wake up?'], ['La domenica non ci alziamo presto.', 'On Sundays we don’t get up early.']],
+  verb: ['Svegliarsi · present', 'mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano'],
+  registers: [['Formal', 'A che ora si alza di solito, signora?', 'What time do you usually get up, madam?'], ['Informal', 'A che ora ti alzi domani?', 'What time are you getting up tomorrow?']],
+  dialogue: [
+    ['Intervistatore', 'Com’è la sua giornata tipica?', 'What is your typical day like?'],
+    ['Fornaia', 'Mi sveglio alle tre di notte, perché faccio il pane.', 'I wake up at three at night, because I make bread.'],
+    ['Intervistatore', 'Alle tre! E poi?', 'At three! And then?'],
+    ['Fornaia', 'Mi lavo, mi vesto e alle tre e mezza sono in negozio.', 'I wash, get dressed and at half past three I’m in the shop.'],
+    ['Intervistatore', 'E il pomeriggio si riposa?', 'And do you rest in the afternoon?'],
+    ['Fornaia', 'Sì, dopo pranzo dormo un po’. La sera mi addormento alle nove.', 'Yes, after lunch I sleep a little. In the evening I fall asleep at nine.']
+  ],
+  reading: ['La mattina di Matteo è sempre di corsa. La sveglia suona alle sette, ma lui si alza alle sette e venti. Si fa la doccia in cinque minuti, si veste e beve un caffè in piedi. Alle otto meno un quarto prende l’autobus. La sera, però, si rilassa: cucina, legge e si addormenta tardi.', 'What time does Matteo actually get up, and how does he have his coffee?', 'At 7:20; standing up (in piedi).'],
+  listening: ['Il sabato non mi sveglio presto. Mi alzo alle dieci, faccio colazione con calma e poi esco con il cane.', 'Listen. What time does the speaker get up on Saturdays, and what does she do after breakfast?', 'At ten; she goes out with the dog.'],
+  speaking: 'Describe your morning routine in order, with times, using at least four reflexive verbs.',
+  writing: ['Write about your typical weekday in six sentences, with times and sequence words.', 'Mi sveglio alle sei e mezza. Prima mi faccio la doccia, poi mi vesto. Faccio colazione alle sette. Esco di casa alle sette e mezza. La sera mi riposo sul divano. Alla fine mi addormento verso le undici.', 'Check: reflexive pronoun before the verb, alle + time, and sequence words prima / poi / alla fine.'],
+  corrections: [
+    ['Io sveglio alle sette.', 'Io mi sveglio alle sette.', 'Waking up yourself is reflexive: mi sveglio.'],
+    ['Devo mi alzare presto.', 'Devo alzarmi presto. / Mi devo alzare presto.', 'With an infinitive, attach the pronoun to it or put it before the modal verb.']
+  ],
+  questions: [
+    ['Why does the baker wake up at three?', ['To make bread', 'To catch a train', 'To walk the dog'], 0, 'Perché faccio il pane.'],
+    ['When does the baker sleep a little?', ['After lunch', 'At midnight', 'At breakfast'], 0, 'Dopo pranzo dormo un po’.'],
+    ['What time does Matteo take the bus?', ['7:20', '7:45', '8:15'], 1, 'Alle otto meno un quarto.'],
+    ['What does Matteo do in the evening?', ['Goes to the gym', 'Cooks and reads', 'Works late'], 1, 'Cucina, legge e si addormenta tardi.'],
+    ['Listen. What time does the speaker get up on Saturdays?', ['Seven', 'Nine', 'Ten'], 2, 'Mi alzo alle dieci.', 'listen'],
+    ['Complete: Noi ___ alle sette. (alzarsi)', ['ci alziamo', 'si alziamo', 'alziamo'], 0, 'Noi: ci alziamo.'],
+    ['Complete: Loro ___ in fretta. (vestirsi)', ['si vestono', 'vi vestite', 'si veste'], 0, 'Loro: si vestono.'],
+    ['Complete: Tu a che ora ___? (svegliarsi)', ['ti svegli', 'si sveglia', 'mi sveglio'], 0, 'Tu: ti svegli.'],
+    ['Which word means “then” in a sequence?', ['poi', 'prima', 'mai'], 0, 'Poi = then.'],
+    ['Make it negative: Mi alzo presto.', ['Non mi alzo presto.', 'Mi non alzo presto.', 'Mi alzo non presto.'], 0, 'Non goes before the reflexive pronoun.']
+  ]
+};
+
+expandedLessons[15] = {
+  level: 'A1', title: 'Weather', focus: 'Describe the weather and plan around it.',
+  objectives: ['Describe the weather with fa, c’è and weather verbs.', 'Understand a simple forecast.', 'Suggest plans based on the weather.'],
+  explanation: [
+    'Per il tempo si usa fare: fa caldo, fa freddo, fa bel tempo, fa brutto tempo. Con c’è si indica un fenomeno: c’è il sole, c’è vento, c’è nebbia. Alcuni verbi non hanno soggetto: piove, nevica, tira vento. Per chiedere: Che tempo fa? Per le previsioni: Domani piove (presente con valore di futuro).',
+    'Use fa with temperature and general weather (fa caldo, fa freddo, fa bello), c’è / ci sono with things you see (c’è il sole, ci sono nuvole), and weather verbs with no subject (piove, nevica, grandina). Ask Che tempo fa? Temperatures: Ci sono 25 gradi. Note: Ho caldo (I feel hot) vs Fa caldo (it is hot).'
+  ],
+  pronunciation: ['Nevica is stressed on the first syllable: NE-vi-ka. Nebbia has a long bb: NEB-bya. Piove has two syllables: PYO-ve.', 'Che tempo fa? Piove, tira vento e fa freddo.'],
+  words: [
+    ['il tempo', 'masculine', '—', 'weather; time', 'Che tempo fa oggi?', 'What’s the weather like today?'],
+    ['il sole', 'masculine', '—', 'sun', 'Oggi c’è il sole.', 'Today it’s sunny.'],
+    ['la pioggia', 'feminine', 'le piogge', 'rain', 'Con questa pioggia resto a casa.', 'With this rain I’m staying at home.'],
+    ['la nuvola', 'feminine', 'le nuvole', 'cloud', 'Ci sono molte nuvole.', 'There are a lot of clouds.'],
+    ['il grado', 'masculine', 'i gradi', 'degree', 'Ci sono trenta gradi.', 'It’s thirty degrees.'],
+    ['l’ombrello', 'masculine', 'gli ombrelli', 'umbrella', 'Prendi l’ombrello, piove!', 'Take the umbrella, it’s raining!']
+  ],
+  construction: 'Fa + caldo / freddo / bello / brutto. C’è + il sole / vento / nebbia; ci sono + nuvole / gradi. Weather verbs alone: piove, nevica. Plans: Se piove, + present (Se piove, andiamo al cinema).',
+  patterns: [['Oggi fa bel tempo: andiamo al parco?', 'Today the weather is nice: shall we go to the park?'], ['A Milano c’è nebbia.', 'In Milan it’s foggy.'], ['Se nevica, restiamo a casa.', 'If it snows, we’ll stay at home.']],
+  verb: ['Weather verbs', 'piove (it rains), nevica (it snows), grandina (it hails), tira vento (it’s windy) · fa caldo / freddo'],
+  registers: [['Formal', 'Che tempo fa lì da voi, dottore?', 'What’s the weather like where you are, doctor?'], ['Informal', 'Che tempo fa a Londra? Piove?', 'What’s the weather like in London? Is it raining?']],
+  dialogue: [
+    ['Marco', 'Pronto, Giulia? Che tempo fa a Palermo?', 'Hello, Giulia? What’s the weather like in Palermo?'],
+    ['Giulia', 'Fa caldo! Ci sono ventotto gradi e c’è il sole.', 'It’s hot! It’s twenty-eight degrees and sunny.'],
+    ['Marco', 'Beata te! Qui a Torino piove e fa freddo.', 'Lucky you! Here in Turin it’s raining and cold.'],
+    ['Giulia', 'Davvero? E domani?', 'Really? And tomorrow?'],
+    ['Marco', 'Domani forse nevica in montagna.', 'Tomorrow it might snow in the mountains.'],
+    ['Giulia', 'Allora vieni qui! Andiamo al mare.', 'Then come here! We’ll go to the seaside.']
+  ],
+  reading: ['Previsioni per domani. Al nord: nuvoloso al mattino, pioggia nel pomeriggio; temperature tra 8 e 12 gradi. Al centro: sole e vento forte sulla costa. Al sud: bel tempo, caldo, fino a 24 gradi. Nebbia in pianura la sera.', 'Where will it rain tomorrow, and what is the highest temperature in the south?', 'In the north in the afternoon; up to 24 degrees in the south.'],
+  listening: ['Oggi a Firenze c’è il sole, ma tira vento. La temperatura massima è di quindici gradi. Stasera piove.', 'Listen. What will happen this evening, and what is the maximum temperature?', 'It will rain this evening; the maximum is fifteen degrees.'],
+  speaking: 'Describe today’s weather where you are, then suggest a plan for tomorrow if it rains and if it is sunny.',
+  writing: ['Write a message to a friend who is visiting your town: describe the weather this week and what to pack.', 'Ciao Kate! Questa settimana fa freddo: ci sono 5 gradi e piove spesso. Porta un ombrello e un cappotto pesante. Forse nel fine settimana c’è il sole!', 'Check: fa for temperature, c’è for sun or wind, weather verbs without a subject, and practical advice.'],
+  corrections: [
+    ['È freddo oggi.', 'Fa freddo oggi.', 'Weather temperature uses fare: fa freddo.'],
+    ['Ho freddo fuori, la temperatura è bassa.', 'Fa freddo fuori, la temperatura è bassa.', 'Ho freddo describes how you feel; fa freddo describes the weather.']
+  ],
+  questions: [
+    ['What’s the weather like in Palermo?', ['Hot and sunny', 'Rainy and cold', 'Windy'], 0, 'Fa caldo… c’è il sole.'],
+    ['How many degrees are there in Palermo?', ['18', '28', '38'], 1, 'Ventotto gradi.'],
+    ['What might happen tomorrow in the mountains near Turin?', ['Rain', 'Snow', 'Fog'], 1, 'Domani forse nevica in montagna.'],
+    ['In the forecast, where will it be windy?', ['On the central coast', 'In the north', 'In the south'], 0, 'Al centro: sole e vento forte sulla costa.'],
+    ['Listen. What’s the weather like in Florence today?', ['Sunny but windy', 'Foggy', 'Snowy'], 0, 'C’è il sole, ma tira vento.', 'listen'],
+    ['Complete: D’estate ___ caldo.', ['è', 'fa', 'c’è'], 1, 'Fa caldo.'],
+    ['Complete: Oggi ___ nebbia.', ['fa', 'c’è', 'è'], 1, 'C’è nebbia.'],
+    ['Which sentence means “It’s snowing”?', ['Nevica.', 'Fa neve.', 'È neve.'], 0, 'Nevicare: nevica.'],
+    ['Ask about the weather.', ['Che tempo fa?', 'Che tempo è?', 'Come tempo fa?'], 0, 'Che tempo fa? is the fixed question.'],
+    ['What do you take when it rains?', ['l’ombrello', 'gli occhiali da sole', 'il costume'], 0, 'L’ombrello = umbrella.']
+  ]
+};
