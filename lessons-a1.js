@@ -1820,7 +1820,7 @@ expandedLessons[87] = {
     ['What does Mr Kumar show?', ['His ticket', 'His ID document', 'His order'], 1, 'Ecco il mio documento.'],
     ['When can Mrs Martini collect her order?', ['Monday to Saturday, 9–19', 'Every day', 'Only on Monday'], 0, 'Da lunedì a sabato, dalle 9 alle 19.'],
     ['Listen. What subject does Professor Rossi teach?', ['Maths', 'History', 'Italian'], 1, 'Il mio professore di storia.', 'listen'],
-    ['Formal: “Where are you from?”', ['Di dove sei?', 'Di dov’è?', 'Di dove siete?'], 1, 'Lei: è.'],
+    ['Formal: “Where are you from?”', ['Di dove sei?', 'Di dov’è?', 'Di dove siete?'], 1, 'Formal Lei takes è: Di dov’è?'],
     ['Formal: “Do you speak English?”', ['Parli inglese?', 'Parla inglese?', 'Parlate inglese?'], 1, 'Lei: parla.'],
     ['Complete: Buongiorno, ___ Galli. (Dr)', ['dottore', 'dottor', 'dottora'], 1, 'Title before surname: dottor.'],
     ['Which phrase invites someone to sit down formally?', ['Siediti!', 'Si accomodi.', 'Accomodati.'], 1, 'Formal: si accomodi.'],
