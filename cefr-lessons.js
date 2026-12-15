@@ -41,16 +41,36 @@ const addedLessons = [
     level: 'A2', title: 'Ask for an exchange with a receipt', emoji: '🧾',
     objectives: ['Explain why an item does not fit.', 'Understand the conditions in a shop notice.', 'Ask what to do if another size is unavailable.'],
     explanation: ['Per spiegare il motivo usa perché: vorrei cambiarla perché è troppo stretta. Il pronome la può unirsi all’infinito: cambiare + la diventa cambiarla.', 'Use perché to give the reason and troppo with an adjective for “too.” Attach an unstressed object pronoun to an infinitive by dropping its final e. La in cambiarla can refer to la giacca.'],
-    words: [['lo scontrino', 'masculine', 'gli scontrini', 'till receipt', 'Ho conservato lo scontrino.'], ['la taglia', 'feminine', 'le taglie', 'clothing size', 'Avete la taglia successiva?'], ['il cambio', 'masculine', 'i cambi', 'exchange', 'Posso chiedere un cambio?']],
+    pronunciation: ['Scontrino: skon-TRI-no. Taglia uses gli: TAL-lya. Stretta has a long tt: STRET-ta.', 'Vorrei cambiarla perché mi sta stretta. Ecco lo scontrino.'],
+    words: [
+      ['lo scontrino', 'masculine', 'gli scontrini', 'till receipt', 'Ho conservato lo scontrino.', 'I kept the receipt.'],
+      ['la taglia', 'feminine', 'le taglie', 'clothing size', 'Avete la taglia successiva?', 'Do you have the next size up?'],
+      ['il cambio', 'masculine', 'i cambi', 'exchange', 'Posso chiedere un cambio?', 'Can I ask for an exchange?'],
+      ['l’etichetta', 'feminine', 'le etichette', 'tag, label', 'Non ho tolto l’etichetta.', 'I haven’t removed the tag.'],
+      ['il buono', 'masculine', 'i buoni', 'credit note, voucher', 'Se la taglia non c’è, le diamo un buono.', 'If the size isn’t available, we’ll give you a credit note.'],
+      ['il camerino', 'masculine', 'i camerini', 'fitting room', 'Il camerino è in fondo a destra.', 'The fitting room is at the back on the right.']
+    ],
     construction: 'Say what you want with Vorrei + infinitive. Follow with perché and the reason, then ask whether the desired size is available.',
     verb: ['Cambiare · present', 'cambio, cambi, cambia, cambiamo, cambiate, cambiano'],
     registers: [['Formal', 'Potrebbe controllare se c’è una taglia più grande?', 'Could you check whether there is a larger size?'], ['Informal', 'Puoi vedere se ce n’è una più grande?', 'Can you see if there’s a bigger one?']],
-    dialogue: [['Cliente', 'Vorrei cambiare questa giacca perché mi sta stretta.', 'I’d like to exchange this jacket because it is tight on me.'], ['Commessa', 'Ha lo scontrino? La taglia 44 è disponibile in blu.', 'Do you have the receipt? Size 44 is available in blue.'], ['Cliente', 'Sì, eccolo. Posso provarla prima?', 'Yes, here it is. Can I try it on first?']],
-    reading: ['Avviso del negozio: per gli acquisti in sede, cambio entro 14 giorni con scontrino ed etichetta. Domenica il negozio è chiuso.', 'Which two things does this shop ask customers to bring?', 'The receipt and the tag. This exercise describes this shop’s posted policy.'],
+    dialogue: [
+      ['Cliente', 'Buongiorno. Vorrei cambiare questa giacca perché mi sta stretta.', 'Good morning. I’d like to exchange this jacket because it is tight on me.'],
+      ['Commessa', 'Ha lo scontrino? La taglia 44 è disponibile in blu.', 'Do you have the receipt? Size 44 is available in blue.'],
+      ['Cliente', 'Sì, eccolo. Posso provarla prima?', 'Yes, here it is. Can I try it on first?'],
+      ['Commessa', 'Certo, il camerino è in fondo a destra.', 'Of course, the fitting room is at the back on the right.'],
+      ['Cliente', 'Mi sta bene, ma preferirei il nero. C’è anche in nero?', 'It fits, but I’d prefer black. Is it also available in black?'],
+      ['Commessa', 'In nero la 44 è esaurita. Posso darle un buono o ordinarla: arriva in tre giorni.', 'In black, size 44 is sold out. I can give you a credit note or order it: it arrives in three days.'],
+      ['Cliente', 'Allora prendo quella blu. Grazie!', 'Then I’ll take the blue one. Thank you!']
+    ],
+    reading: ['Avviso del negozio: per gli acquisti in sede, cambio entro 14 giorni con scontrino ed etichetta. I capi devono essere puliti e non usati. Se la taglia richiesta non è disponibile, il negozio offre un buono valido sei mesi. Non si fanno cambi sulla biancheria intima. Domenica il negozio è chiuso.', 'Which two things does this shop ask customers to bring?', 'The receipt and the tag. This exercise describes this shop’s posted policy.'],
     listening: ['La taglia quaranta è esaurita. La quarantadue arriva venerdì mattina.', 'Listen for the size arriving on Friday.', 'Size 42 arrives Friday morning.'],
     speaking: 'Role-play an exchange. Say that the trousers are too long, show the receipt, and ask to try the next size.',
-    writing: ['Ask the shop whether you can exchange a shirt you bought on Monday and say what size you need.', 'Buongiorno, posso cambiare la camicia che ho comprato lunedì? Mi serve una taglia 42. Grazie.'],
+    writing: ['Ask the shop whether you can exchange a shirt you bought on Monday, say why and what size you need.', 'Buongiorno, lunedì ho comprato una camicia bianca, ma mi sta larga. Posso cambiarla con una taglia 42? Ho ancora lo scontrino e l’etichetta. Se la 42 non c’è, va bene anche un buono. Grazie, Samir Haddad.', 'Check: when you bought it, the reason with perché or ma, the size you need, the receipt and tag, and a polite closing.'],
     correction: ['Vorrei la cambiare questa giacca.', 'Vorrei cambiare questa giacca. / Vorrei cambiarla.', 'Use the noun directly or replace it with la. Attach la to cambiare in this infinitive form.'],
+    corrections: [
+      ['Vorrei la cambiare questa giacca.', 'Vorrei cambiare questa giacca. / Vorrei cambiarla.', 'Use the noun directly or replace it with la attached to the infinitive.'],
+      ['La giacca mi sta stretto.', 'La giacca mi sta stretta.', 'The adjective agrees with giacca (feminine): stretta.']
+    ],
     questions: [
       ['Why does the customer want an exchange?', ['The jacket is too tight.', 'The buttons are broken.', 'The colour is wrong.'], 0, 'Mi sta stretta means it is tight on me.'],
       ['Which jacket is offered in the conversation?', ['Size 42 in red', 'Size 44 in blue', 'Size 44 in black'], 1, 'The clerk says La taglia 44 è disponibile in blu.'],
