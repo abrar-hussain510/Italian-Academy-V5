@@ -1586,3 +1586,207 @@ expandedLessons[27] = {
     ['Which is correct?', ['Devo chiamarti.', 'Devo ti chiamare.', 'Devo chiamare ti.'], 0, 'Pronoun attached to the infinitive.']
   ]
 };
+
+expandedLessons[28] = {
+  level: 'A2', title: 'Indirect pronouns', focus: 'Mi, ti, gli, le, ci, vi, gli for “to me / to him / to her…”.',
+  objectives: ['Replace a + person with an indirect pronoun.', 'Use indirect pronouns with verbs like dare, dire, scrivere, telefonare, regalare.', 'Use formal Le for “to you”.'],
+  explanation: [
+    'I pronomi indiretti sostituiscono a + persona: Scrivo a Marco → Gli scrivo. Scrivo a Giulia → Le scrivo. Le forme sono: mi, ti, gli (a lui), le (a lei), Le (a Lei, formale), ci, vi, gli (a loro). Si usano con verbi come dare, dire, chiedere, mandare, regalare, telefonare, rispondere, spiegare. Il pronome va prima del verbo coniugato o si attacca all’infinito: Devo telefonargli.',
+    'Indirect object pronouns answer “to whom?”: mi (to me), ti (to you), gli (to him), le (to her), Le (to you, formal), ci (to us), vi (to you all), gli (to them; formal writing also uses loro after the verb). Typical verbs: dare, dire, chiedere, mandare, regalare, telefonare a, rispondere a, spiegare. In the passato prossimo the participle does NOT agree with indirect pronouns: Le ho telefonato (not telefonata).'
+  ],
+  pronunciation: ['Gli is one sound, like the “lli” in “million”: GLI. Don’t confuse le (to her) and li (them): LE vs LI.', 'Gli ho scritto ieri, ma non mi ha ancora risposto.'],
+  words: [
+    ['regalare', 'verb', '—', 'to give (as a present)', 'Le regalo un libro per il compleanno.', 'I’m giving her a book for her birthday.'],
+    ['spiegare', 'verb', '—', 'to explain', 'Mi spieghi questo esercizio?', 'Will you explain this exercise to me?'],
+    ['rispondere', 'verb', '—', 'to reply, answer', 'Gli rispondo domani.', 'I’ll reply to him tomorrow.'],
+    ['prestare', 'verb', '—', 'to lend', 'Ci presti la macchina?', 'Will you lend us the car?'],
+    ['consigliare', 'verb', '—', 'to advise, recommend', 'Cosa mi consigli?', 'What do you recommend to me?'],
+    ['il regalo', 'masculine', 'i regali', 'present, gift', 'Che regalo gli facciamo?', 'What present shall we get him?']
+  ],
+  construction: 'a + person → pronoun before the verb: Telefono a mia madre → Le telefono. With modal + infinitive: Devo dirgli / Gli devo dire. Passato prossimo: no agreement (Gli ho scritto, Le ho telefonato). Formal: Le mando il preventivo (to you).',
+  patterns: [['Cosa regali a tuo padre? Gli regalo una cravatta.', 'What are you giving your father? I’m giving him a tie.'], ['Ti mando l’indirizzo per messaggio.', 'I’ll send you the address by text.'], ['Le confermo l’appuntamento per giovedì.', 'I confirm your appointment for Thursday (formal).']],
+  verb: ['Dire · present with indirect pronouns', 'gli dico, le dici, ci dice, vi diciamo, gli dite, mi dicono · passato: gli ho detto'],
+  registers: [['Formal', 'Le scrivo per chiederLe un’informazione.', 'I’m writing to ask you for some information.'], ['Informal', 'Ti chiedo un favore: mi presti cinque euro?', 'Can I ask you a favour: will you lend me five euros?']],
+  dialogue: [
+    ['Ada', 'Sabato è il compleanno di Tommaso. Cosa gli regaliamo?', 'It’s Tommaso’s birthday on Saturday. What shall we give him?'],
+    ['Bruno', 'Gli piace cucinare. Potremmo regalargli un corso di cucina.', 'He likes cooking. We could give him a cooking course.'],
+    ['Ada', 'Ottima idea! E a sua moglie, Irene, cosa diciamo?', 'Great idea! And what do we tell his wife, Irene?'],
+    ['Bruno', 'Le telefono io stasera e le spiego tutto.', 'I’ll ring her tonight and explain everything to her.'],
+    ['Ada', 'Mi mandi poi il link del corso?', 'Will you send me the course link afterwards?'],
+    ['Bruno', 'Certo, te lo mando subito. Ci dividiamo la spesa?', 'Of course, I’ll send it to you right away. Shall we split the cost?'],
+    ['Ada', 'Sì, ti do la mia parte domani.', 'Yes, I’ll give you my share tomorrow.']
+  ],
+  reading: ['Gentile signora Conti, Le scrivo per confermarLe la visita dell’appartamento di via Manzoni, martedì alle 17. Il proprietario mi ha chiesto di mostrarLe anche la cantina. Se ha domande, mi può telefonare al numero qui sotto. Ai suoi figli abbiamo già mandato le foto, come ci hanno chiesto. Cordiali saluti, Matteo Galli, Agenzia Casa Più.', 'What will be shown to Mrs Conti besides the flat, and what was sent to her children?', 'The cellar; the photos.'],
+  listening: ['Ho chiesto a Marta di aiutarmi con il trasloco, ma non mi ha ancora risposto. Le scrivo di nuovo stasera.', 'Listen. What did the speaker ask Marta, and what will he do tonight?', 'To help with the move; write to her again.'],
+  speaking: 'Talk about presents: what you gave three people last year (gli / le / ci…) and what people gave you.',
+  writing: ['Write a short message to a colleague explaining what you told the boss and what you will send to the clients.', 'Ciao Marco, ho parlato con la direttrice: le ho spiegato il problema delle consegne e le ho chiesto più tempo. Ai clienti di Torino scrivo domani: gli mando un’email per scusarci. Ti mando invece il nuovo calendario entro stasera. A presto, Ilaria.', 'Check: the right pronoun (gli / le / ti) before the verb, and no participle agreement with indirect pronouns (le ho spiegato).'],
+  corrections: [
+    ['Ho telefonato a lei e le ho telefonata ancora.', 'Le ho telefonato due volte.', 'Le already means “to her”, and the participle does not agree with an indirect pronoun.'],
+    ['Lo scrivo una lettera a Paolo.', 'Gli scrivo una lettera.', 'To him = gli, not lo (direct object).']
+  ],
+  questions: [
+    ['Whose birthday is on Saturday?', ['Tommaso’s', 'Irene’s', 'Bruno’s'], 0, 'Il compleanno di Tommaso.'],
+    ['What present do they choose?', ['A cooking course', 'A book', 'A tie'], 0, 'Un corso di cucina.'],
+    ['Who will phone Irene?', ['Bruno', 'Ada', 'Tommaso'], 0, 'Le telefono io stasera.'],
+    ['When is the flat viewing?', ['Tuesday at 5 p.m.', 'Monday at 10 a.m.', 'Thursday at 5 p.m.'], 0, 'Martedì alle 17.'],
+    ['Who has already received the photos?', ['Mrs Conti’s children', 'The owner', 'Mrs Conti'], 0, 'Ai suoi figli abbiamo già mandato le foto.'],
+    ['Listen. Why will he write to Marta again?', ['She hasn’t answered yet', 'She said no', 'She lost his number'], 0, 'Non mi ha ancora risposto.', 'listen'],
+    ['Complete: Scrivo a mio fratello → ___ scrivo.', ['Gli', 'Lo', 'Le'], 0, 'A lui = gli.'],
+    ['Complete: Telefono alla nonna → ___ telefono.', ['Le', 'La', 'Gli'], 0, 'A lei = le.'],
+    ['Complete: Le ho ___ un messaggio. (mandare)', ['mandato', 'mandata', 'mandate'], 0, 'No agreement with indirect pronouns.'],
+    ['Formal: “I’ll send you the quote.”', ['Le mando il preventivo.', 'La mando il preventivo.', 'Ti mando il preventivo, signora.'], 0, 'Formal indirect: Le.']
+  ]
+};
+
+expandedLessons[29] = {
+  level: 'A2', title: 'Piacere', focus: 'Likes and dislikes with piacere, and similar verbs (mancare, servire, interessare).',
+  objectives: ['Use piace / piacciono with the indirect pronoun.', 'Talk about likes in the past (mi è piaciuto).', 'Use verbs that work like piacere: mancare, servire, interessare.'],
+  explanation: [
+    'Con piacere la cosa che piace è il soggetto, la persona è il complemento indiretto: Mi piace il mare (singolare), Mi piacciono i gatti (plurale), Mi piace leggere (infinito → singolare). Con un nome: A Marco piace il calcio; A me piace, a te no. Funzionano allo stesso modo mancare (Mi manchi), servire (Mi serve una penna), interessare (Ti interessa l’arte?).',
+    'Think “X is pleasing to me”: the liked thing decides the verb form — piace (one thing or an infinitive) or piacciono (plural). The person is an indirect pronoun (mi, ti, gli, le, ci, vi, gli) or a + noun. For emphasis or contrast use a me, a te, a lui: A me piace, a lei no. Same pattern: mancare (to miss — Mi manca casa), servire (to need), interessare (to interest), bastare (to be enough).'
+  ],
+  pronunciation: ['Piacciono has a long cc: PYAC-cho-no, stress on the first syllable. Piace: PYA-che.', 'Mi piacciono molto i film italiani, ma mi piace di più leggere.'],
+  words: [
+    ['piacere', 'verb (essere)', '—', 'to be pleasing, to like', 'Ti piace il jazz?', 'Do you like jazz?'],
+    ['mancare', 'verb (essere)', '—', 'to be missing, to miss', 'Mi mancano i miei amici.', 'I miss my friends.'],
+    ['servire', 'verb (essere)', '—', 'to be needed', 'Ci servono due sedie.', 'We need two chairs.'],
+    ['interessare', 'verb (essere)', '—', 'to interest', 'Non mi interessa la politica.', 'Politics doesn’t interest me.'],
+    ['il genere', 'masculine', 'i generi', 'genre, kind', 'Che genere di musica ti piace?', 'What kind of music do you like?'],
+    ['da morire', 'expression', '—', 'to death, terribly', 'Mi piace da morire!', 'I absolutely love it!']
+  ],
+  construction: 'Mi / ti / gli / le / ci / vi / gli + piace + singular noun / infinitive; + piacciono + plural noun. A + name / noun + piace: A Luca piacciono le moto. Emphasis: A me sì, a te no. Past: mi è piaciuto/a, mi sono piaciuti/e. Same pattern: mancare, servire, interessare.',
+  patterns: [['A mia sorella piacciono i film horror.', 'My sister likes horror films.'], ['Mi piace cucinare, ma non mi piace lavare i piatti.', 'I like cooking, but I don’t like washing up.'], ['Ti manca il tuo paese?', 'Do you miss your country?']],
+  verb: ['Piacere · present', 'piaccio, piaci, piace, piacciamo, piacete, piacciono (usually: piace / piacciono)'],
+  registers: [['Formal', 'Le piace la cucina piemontese, signor Bianchi?', 'Do you like Piedmontese cooking, Mr Bianchi?'], ['Informal', 'Ti piacciono queste scarpe? Sono nuove!', 'Do you like these shoes? They’re new!']],
+  dialogue: [
+    ['Emma', 'Cosa ti piace fare nel tempo libero?', 'What do you like doing in your free time?'],
+    ['Karim', 'Mi piace tantissimo camminare in montagna. E mi piacciono i giochi da tavolo.', 'I really love hiking in the mountains. And I like board games.'],
+    ['Emma', 'A me la montagna non piace molto: preferisco il mare.', 'I don’t really like the mountains: I prefer the sea.'],
+    ['Karim', 'E ai tuoi figli cosa piace?', 'And what do your children like?'],
+    ['Emma', 'A Nico piace il calcio, a Lia piacciono gli animali. Vuole un cane!', 'Nico likes football, Lia likes animals. She wants a dog!'],
+    ['Karim', 'Ti manca la Francia?', 'Do you miss France?'],
+    ['Emma', 'Un po’. Mi mancano soprattutto i miei genitori.', 'A bit. I mostly miss my parents.']
+  ],
+  reading: ['Sondaggio: cosa piace agli italiani nel tempo libero? Al 60% degli intervistati piace guardare serie TV. Ai giovani piacciono soprattutto i videogiochi e la musica dal vivo, mentre agli over 60 piace di più leggere e fare giardinaggio. Lo sport interessa a tutte le età: il calcio è il più seguito, ma piacciono molto anche il ciclismo e il tennis. Al 40% degli italiani manca il tempo per gli hobby.', 'What do people over 60 prefer, and what do 40% of Italians lack?', 'Reading and gardening; time for hobbies.'],
+  listening: ['Il concerto mi è piaciuto molto, ma le canzoni nuove non mi sono piaciute per niente.', 'Listen. What did the speaker like and dislike?', 'Liked the concert; didn’t like the new songs at all.'],
+  speaking: 'Talk about likes and dislikes: three things you like, two you don’t, what a family member likes, and something you miss.',
+  writing: ['Write a short profile (50–70 words) for a language-exchange app about your likes.', 'Ciao! Sono Diego, ho 27 anni e vivo a Bologna. Mi piace molto viaggiare e mi piacciono le lingue: parlo spagnolo e inglese e sto imparando l’italiano. Mi interessano la storia e la fotografia. Non mi piace il caldo! Mi manca il mare della mia città, Valencia. Cerco qualcuno per fare conversazione.', 'Check: piace vs piacciono, the indirect pronoun, and at least one similar verb (mancare, interessare).'],
+  corrections: [
+    ['Io piaccio la pizza.', 'Mi piace la pizza.', 'The pizza is the subject; the person is an indirect pronoun.'],
+    ['Mi piace i cani.', 'Mi piacciono i cani.', 'A plural subject needs piacciono.']
+  ],
+  questions: [
+    ['What does Karim love doing?', ['Hiking in the mountains', 'Swimming', 'Cooking'], 0, 'Mi piace tantissimo camminare in montagna.'],
+    ['What does Emma prefer to the mountains?', ['The sea', 'The city', 'The lake'], 0, 'Preferisco il mare.'],
+    ['What does Lia want?', ['A dog', 'A football', 'A cat'], 0, 'A Lia piacciono gli animali. Vuole un cane!'],
+    ['Who does Emma miss most?', ['Her parents', 'Her friends', 'Her children'], 0, 'Mi mancano soprattutto i miei genitori.'],
+    ['What do 60% of people like?', ['Watching TV series', 'Playing football', 'Reading'], 0, 'Al 60% degli intervistati piace guardare serie TV.'],
+    ['Listen. How did the speaker find the new songs?', ['Didn’t like them at all', 'Loved them', 'Didn’t hear them'], 0, 'Non mi sono piaciute per niente.', 'listen'],
+    ['Complete: Mi ___ i dolci.', ['piacciono', 'piace', 'piaccio'], 0, 'Plural: piacciono.'],
+    ['Complete: A Paolo ___ ballare.', ['piace', 'piacciono', 'piaci'], 0, 'Infinitive → singular piace.'],
+    ['How do you say “I miss you” to a friend?', ['Mi manchi.', 'Ti manco.', 'Mi manco te.'], 0, 'You are missing to me: mi manchi.'],
+    ['Complete: Ci ___ due biglietti. (servire)', ['servono', 'serve', 'serviamo'], 0, 'Plural subject: servono.']
+  ]
+};
+
+expandedLessons[30] = {
+  level: 'A2', title: 'Combined prepositions', focus: 'Di, a, da, in, su + article: del, al, dal, nel, sul…',
+  objectives: ['Combine di, a, da, in, su with the definite article.', 'Use the right combined form for places, times and possession.', 'Know when no article is used (a casa, in Italia, in ufficio).'],
+  explanation: [
+    'Le preposizioni di, a, da, in, su si uniscono all’articolo determinativo: di + il = del, a + la = alla, da + i = dai, in + lo = nello, su + le = sulle. Si usano quando il nome ha l’articolo: Vado al bar, Torno dal medico, Le chiavi sono nella borsa, Il libro è sul tavolo. Con, per, tra non si uniscono (con il, per la). Senza articolo: a casa, a scuola, in banca, in Italia, a Roma.',
+    'Pattern: preposition + article → one word. a: al, allo, all’, alla, ai, agli, alle. di: del, dello, dell’, della, dei, degli, delle. da: dal, dallo… in: nel, nello, nell’, nella, nei, negli, nelle. su: sul, sullo… Common article-free expressions: a casa, a letto, in centro, in ufficio, in macchina, in banca, in farmacia, and countries (in Spagna) vs. regions with an adjective (nell’Italia del nord).'
+  ],
+  pronunciation: ['Double l in the combined forms: AL-lo, DAL-la, NEL-la, SUL-le. Make them clearly longer than single l.', 'Il gatto dorme sulla sedia nella cucina della nonna.'],
+  words: [
+    ['il cassetto', 'masculine', 'i cassetti', 'drawer', 'Le forbici sono nel cassetto.', 'The scissors are in the drawer.'],
+    ['lo scaffale', 'masculine', 'gli scaffali', 'shelf', 'Il dizionario è sullo scaffale.', 'The dictionary is on the shelf.'],
+    ['il dentista', 'masculine', 'i dentisti', 'dentist', 'Domani vado dal dentista.', 'Tomorrow I’m going to the dentist’s.'],
+    ['la stazione', 'feminine', 'le stazioni', 'station', 'L’hotel è vicino alla stazione.', 'The hotel is near the station.'],
+    ['il centro commerciale', 'masculine', 'i centri commerciali', 'shopping centre', 'Ci vediamo al centro commerciale.', 'See you at the shopping centre.'],
+    ['l’armadio', 'masculine', 'gli armadi', 'wardrobe', 'Le giacche sono nell’armadio.', 'The jackets are in the wardrobe.']
+  ],
+  construction: 'Places: vado al / alla / all’ + place; torno dal / dalla + place or person; sono nel / nella + room / container; è sul / sulla + surface. Time: alle otto, dalle nove alle cinque, nel 2020. Possession / part: la porta della cucina, il libro dei bambini.',
+  patterns: [['Lavoro dalle nove alle cinque.', 'I work from nine to five.'], ['Il telefono è sul divano, sotto il cuscino.', 'The phone is on the sofa, under the cushion.'], ['Vado dal parrucchiere e poi alla posta.', 'I’m going to the hairdresser’s and then to the post office.']],
+  verb: ['Andare · with combined prepositions', 'vado al mercato, vai alla posta, va dal medico, andiamo all’aeroporto, andate ai giardini, vanno dalla nonna'],
+  registers: [['Formal', 'Il modulo è disponibile allo sportello o sul sito del Comune.', 'The form is available at the counter or on the town hall website.'], ['Informal', 'Ci vediamo al bar sotto casa?', 'Shall we meet at the café downstairs?']],
+  dialogue: [
+    ['Nonna', 'Lorenzo, hai visto i miei occhiali?', 'Lorenzo, have you seen my glasses?'],
+    ['Lorenzo', 'Hai guardato nella borsa?', 'Have you looked in your bag?'],
+    ['Nonna', 'Sì, e anche nel cassetto della cucina.', 'Yes, and also in the kitchen drawer.'],
+    ['Lorenzo', 'Forse sono sul tavolo del salotto, vicino ai giornali.', 'Maybe they’re on the living-room table, next to the newspapers.'],
+    ['Nonna', 'No… Aspetta! Sono sulla mia testa!', 'No… Wait! They’re on my head!'],
+    ['Lorenzo', 'Ah ah! Allora andiamo? Alle dieci dobbiamo essere dal medico.', 'Ha ha! Shall we go then? At ten we have to be at the doctor’s.'],
+    ['Nonna', 'Sì, e dopo passiamo dalla farmacia.', 'Yes, and afterwards we’ll stop at the chemist’s.']
+  ],
+  reading: ['Benvenuti all’Ostello del Sole! La reception è aperta dalle sette alle ventitré. La colazione si serve nella sala al piano terra, dalle sette e mezza alle dieci. Gli asciugamani sono negli armadietti delle camere. Le biciclette si prendono in prestito dal custode. Per andare al centro storico, prendete l’autobus 12 alla fermata davanti all’ostello.', 'Where are the towels, and who lends the bikes?', 'In the lockers in the rooms; the caretaker.'],
+  listening: ['Il pacco è arrivato: l’ho messo sullo scaffale dell’ingresso, vicino agli ombrelli.', 'Listen. Where has the parcel been put?', 'On the shelf in the entrance, near the umbrellas.'],
+  speaking: 'Describe where things are in your room or kitchen with at least six combined prepositions, then say where you go during a typical week.',
+  writing: ['Write a note for a house-sitter explaining where things are.', 'Ciao Anna! Le chiavi della cantina sono nel primo cassetto della cucina. Il cibo del gatto è sullo scaffale in alto, vicino alle tazze. Le lenzuola pulite sono nell’armadio della camera piccola. Il veterinario riceve dalle nove alle dodici, il numero è sul frigorifero. Grazie mille!', 'Check: correct combined forms (nel, sullo, dell’, dalle…), gender and number of the article, and clear locations.'],
+  corrections: [
+    ['Il libro è su il tavolo.', 'Il libro è sul tavolo.', 'Su + il always combines: sul.'],
+    ['Vado alla casa alle sei.', 'Vado a casa alle sei.', '“Home” is a casa, with no article.']
+  ],
+  questions: [
+    ['What is the grandmother looking for?', ['Her glasses', 'Her keys', 'Her bag'], 0, 'Hai visto i miei occhiali?'],
+    ['Where were the glasses in the end?', ['On her head', 'In the drawer', 'On the table'], 0, 'Sono sulla mia testa!'],
+    ['Where do they have to be at ten?', ['At the doctor’s', 'At the chemist’s', 'At the bank'], 0, 'Alle dieci dobbiamo essere dal medico.'],
+    ['When is breakfast served at the hostel?', ['7:30 to 10', '7 to 11', '8 to 10:30'], 0, 'Dalle sette e mezza alle dieci.'],
+    ['Which bus goes to the old town?', ['Bus 12', 'Bus 21', 'Bus 2'], 0, 'Prendete l’autobus 12.'],
+    ['Listen. What is next to the parcel?', ['The umbrellas', 'The shoes', 'The keys'], 0, 'Vicino agli ombrelli.', 'listen'],
+    ['in + lo =', ['nello', 'nel', 'inlo'], 0, 'In + lo = nello.'],
+    ['Complete: Torno ___ università alle sei.', ['dall’', 'dal', 'dalla'], 0, 'Da + l’ before a vowel: dall’.'],
+    ['Complete: I bambini giocano ___ giardini pubblici.', ['ai', 'agli', 'alle'], 0, 'A + i = ai (giardini).'],
+    ['Which needs no article?', ['Vado in banca.', 'Vado nella banca.', 'Vado alla banca.'], 0, 'In banca: fixed expression without article.']
+  ]
+};
+
+expandedLessons[31] = {
+  level: 'A2', title: 'Comparatives', focus: 'Più / meno… di or che, and (così)… come / tanto… quanto.',
+  objectives: ['Compare people and things with più / meno + di.', 'Choose che when comparing two adjectives, verbs or quantities.', 'Express equality with come and quanto, and use migliore / peggiore.'],
+  explanation: [
+    'Per confrontare due persone o cose si usa più / meno + aggettivo + di: Roma è più grande di Firenze. Si usa che quando si confrontano due aggettivi, due verbi, due quantità o due elementi introdotti da preposizione: È più bello che utile, Mi piace più leggere che guardare la TV, In Italia fa più caldo che in Svezia. Per l’uguaglianza: (così) … come oppure (tanto) … quanto. Comparativi irregolari: migliore (più buono), peggiore (più cattivo).',
+    'Più / meno + adjective + di + noun or pronoun: Marco è più alto di me. Use che instead of di when comparing two qualities (più simpatico che bello), two verbs (meglio camminare che correre), two quantities (più tè che caffè) or two phrases with prepositions (più caldo a Napoli che a Milano). Equality: è alto come te / è tanto alto quanto te. Irregular: migliore / peggiore (adjectives), meglio / peggio (adverbs).'
+  ],
+  pronunciation: ['Più is stressed on the u: PYU. Migliore: mil-LYO-re. Peggiore: ped-JO-re.', 'Il treno è più comodo dell’autobus, ma è meno economico.'],
+  words: [
+    ['più', 'adverb', '—', 'more', 'Questo appartamento è più luminoso.', 'This flat is brighter.'],
+    ['meno', 'adverb', '—', 'less', 'Il pullman è meno caro del treno.', 'The coach is cheaper than the train.'],
+    ['migliore', 'adjective', 'migliori', 'better', 'Questa pizzeria è migliore di quella.', 'This pizzeria is better than that one.'],
+    ['peggiore', 'adjective', 'peggiori', 'worse', 'Il traffico oggi è peggiore di ieri.', 'The traffic today is worse than yesterday.'],
+    ['comodo', 'adjective', 'comodi', 'comfortable, convenient', 'La bici è più comoda in città.', 'A bike is more convenient in the city.'],
+    ['economico', 'adjective', 'economici', 'cheap, economical', 'Il mercato è più economico del supermercato.', 'The market is cheaper than the supermarket.']
+  ],
+  construction: 'più / meno + adjective + di (+ article) + noun / pronoun: più veloce dell’autobus, meno alto di me. più / meno … che + adjective / verb / quantity / preposition phrase. Equality: come / quanto. Irregular: migliore, peggiore; meglio, peggio.',
+  patterns: [['Mia sorella è più giovane di me.', 'My sister is younger than me.'], ['È più facile parlare che scrivere.', 'It’s easier to speak than to write.'], ['Il nuovo ufficio è grande come il vecchio.', 'The new office is as big as the old one.']],
+  verb: ['Essere · comparing', 'sono più alto di te, sei meno stanco di me, è grande come…, siamo migliori di…, siete peggiori di…, sono tanto bravi quanto…'],
+  registers: [['Formal', 'Questa soluzione è meno costosa di quella proposta.', 'This solution is less expensive than the one proposed.'], ['Informal', 'Dai, il tuo telefono è molto meglio del mio!', 'Come on, your phone is much better than mine!']],
+  dialogue: [
+    ['Agente', 'Ho due appartamenti per lei: uno in centro e uno in periferia.', 'I have two flats for you: one in the centre and one on the outskirts.'],
+    ['Cliente', 'Qual è più grande?', 'Which is bigger?'],
+    ['Agente', 'Quello in periferia: 80 metri quadri. È più grande e anche meno caro dell’altro.', 'The one on the outskirts: 80 square metres. It’s bigger and also cheaper than the other.'],
+    ['Cliente', 'E quello in centro?', 'And the one in the centre?'],
+    ['Agente', 'È più piccolo, ma è più comodo per i trasporti. E la zona è più vivace che tranquilla.', 'It’s smaller, but more convenient for transport. And the area is more lively than quiet.'],
+    ['Cliente', 'Per me è più importante dormire bene che uscire la sera.', 'For me it’s more important to sleep well than to go out in the evening.'],
+    ['Agente', 'Allora la periferia è la scelta migliore.', 'Then the outskirts are the best choice.']
+  ],
+  reading: ['Città a confronto. Milano è più grande di Bologna e offre più lavoro, ma la vita è più cara: un monolocale costa circa il doppio. Bologna è meno caotica di Milano e più comoda da girare in bici. Gli studenti dicono che a Bologna si vive meglio che a Milano, ma molti professionisti preferiscono Milano per la carriera. Il clima? D’inverno fa freddo a Bologna come a Milano.', 'Why is Bologna more convenient, and how is the winter climate compared?', 'It’s easier to get around by bike and less chaotic; it’s as cold in Bologna as in Milan.'],
+  listening: ['Il treno è più veloce del pullman, ma il pullman costa meno. Per me è meglio arrivare presto che risparmiare.', 'Listen. Which is faster, which is cheaper, and what does the speaker prefer?', 'The train is faster, the coach cheaper; she prefers arriving early to saving money.'],
+  speaking: 'Compare two cities you know, or two ways of travelling: use più … di, meno … di, più … che and come at least once each.',
+  writing: ['Write 60–80 words comparing your old job (or school) and your new one.', 'Il mio nuovo lavoro è più interessante del vecchio, ma è anche più stancante. L’ufficio è più vicino a casa, quindi vado a piedi invece che in macchina. I colleghi sono simpatici come quelli di prima. Lo stipendio è migliore, ma ho meno tempo libero. In generale, per me è più importante imparare che guadagnare.', 'Check: di before nouns and pronouns, che before verbs and adjectives, come for equality, and migliore / peggiore.'],
+  corrections: [
+    ['Luca è più alto che Marco.', 'Luca è più alto di Marco.', 'Comparing two people with one adjective: di.'],
+    ['Questo vino è più buono di quello.', 'Questo vino è migliore di quello.', 'Più buono exists, but migliore is the standard comparative of buono.']
+  ],
+  questions: [
+    ['How big is the flat on the outskirts?', ['80 m²', '60 m²', '100 m²'], 0, '80 metri quadri.'],
+    ['What is the advantage of the flat in the centre?', ['Better for transport', 'Bigger', 'Cheaper'], 0, 'È più comodo per i trasporti.'],
+    ['What matters most to the client?', ['Sleeping well', 'Going out', 'Being near work'], 0, 'Più importante dormire bene che uscire la sera.'],
+    ['How does the cost of a studio in Milan compare with Bologna?', ['About double', 'About half', 'The same'], 0, 'Un monolocale costa circa il doppio.'],
+    ['Why do many professionals prefer Milan?', ['For their career', 'For the climate', 'For the bikes'], 0, 'Preferiscono Milano per la carriera.'],
+    ['Listen. What does the speaker think is better?', ['Arriving early', 'Saving money', 'Travelling at night'], 0, 'È meglio arrivare presto che risparmiare.', 'listen'],
+    ['Complete: Il caffè è più forte ___ tè.', ['del', 'che il', 'come'], 0, 'Two nouns: di + article = del.'],
+    ['Complete: Mi piace più nuotare ___ correre.', ['che', 'di', 'del'], 0, 'Two verbs: che.'],
+    ['Complete: Anna è alta ___ sua madre.', ['come', 'che', 'di più'], 0, 'Equality: come.'],
+    ['Irregular comparative of cattivo:', ['peggiore', 'più cattivo di peggio', 'pessimo'], 0, 'Cattivo → peggiore (pessimo is the absolute superlative).']
+  ]
+};
