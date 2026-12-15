@@ -1927,3 +1927,203 @@ expandedLessons[89] = {
     ['Reply “Me neither”.', ['Anch’io.', 'Neanche io.', 'Io no anche.'], 1, 'Neanche io.']
   ]
 };
+
+expandedLessons[90] = {
+  level: 'A1', title: 'Modal verbs', focus: 'potere, volere, dovere + infinitive for ability, wishes and obligations.',
+  objectives: ['Conjugate potere, volere and dovere in the present.', 'Use them with an infinitive.', 'Make polite requests with posso and vorrei.'],
+  explanation: [
+    'Potere (possibilità o permesso), volere (desiderio) e dovere (obbligo) sono seguiti da un infinito: Posso entrare? Voglio imparare l’italiano. Devo lavorare domani. Sono irregolari: posso, puoi, può, possiamo, potete, possono; voglio, vuoi, vuole, vogliamo, volete, vogliono; devo, devi, deve, dobbiamo, dovete, devono. Per una richiesta gentile si usa vorrei invece di voglio.',
+    'Potere = can / may, volere = want, dovere = must / have to. All three are irregular and take a plain infinitive with no preposition: Devo partire. In shops and with strangers, voglio sounds abrupt: use vorrei (I would like) or posso avere…? Pronouns can go before the modal or attach to the infinitive: Lo posso fare / Posso farlo.'
+  ],
+  pronunciation: ['Voglio uses gli: VOL-lyo. Possiamo has a long ss: pos-SYA-mo. Dobbiamo has a long bb: dob-BYA-mo.', 'Posso pagare con la carta? Devo andare. Vorrei un tè.'],
+  words: [
+    ['potere', 'modal verb', '—', 'can, to be able', 'Puoi aprire la finestra?', 'Can you open the window?'],
+    ['volere', 'modal verb', '—', 'to want', 'Vogliamo andare al mare.', 'We want to go to the seaside.'],
+    ['dovere', 'modal verb', '—', 'must, to have to', 'Devi studiare per l’esame.', 'You have to study for the exam.'],
+    ['il permesso', 'masculine', 'i permessi', 'permission; leave', 'Chiedo il permesso al capo.', 'I ask my boss for permission.'],
+    ['la carta', 'feminine', 'le carte', 'card; paper', 'Posso pagare con la carta?', 'Can I pay by card?'],
+    ['presto', 'adverb', '—', 'early; soon', 'Domani devo alzarmi presto.', 'Tomorrow I have to get up early.']
+  ],
+  construction: 'Modal + infinitive: Posso uscire? Non voglio aspettare. Dobbiamo partire alle sei. Polite: Vorrei + noun / infinitive. Questions: Puoi + infinitive? (request to a friend) / Può + infinitive? (formal).',
+  patterns: [['Posso fare una domanda?', 'May I ask a question?'], ['Vorrei prenotare un tavolo per due.', 'I’d like to book a table for two.'], ['Non posso venire: devo lavorare.', 'I can’t come: I have to work.']],
+  verb: ['Potere · volere · dovere', 'posso, puoi, può, possiamo, potete, possono · voglio, vuoi, vuole, vogliamo, volete, vogliono · devo, devi, deve, dobbiamo, dovete, devono'],
+  registers: [['Formal', 'Scusi, può ripetere più lentamente?', 'Excuse me, could you repeat more slowly?'], ['Informal', 'Vuoi venire al cinema con me?', 'Do you want to come to the cinema with me?']],
+  dialogue: [
+    ['Elisa', 'Vuoi venire al concerto sabato?', 'Do you want to come to the concert on Saturday?'],
+    ['Nico', 'Voglio venire, ma non posso.', 'I want to come, but I can’t.'],
+    ['Elisa', 'Perché? Devi lavorare?', 'Why? Do you have to work?'],
+    ['Nico', 'Sì, devo fare il turno fino alle dieci.', 'Yes, I have to do a shift until ten.'],
+    ['Elisa', 'Peccato! Possiamo andare insieme domenica, allora?', 'Shame! Can we go together on Sunday, then?'],
+    ['Nico', 'Domenica posso, sì. Vorrei vedere la mostra al castello.', 'Sunday I can, yes. I’d like to see the exhibition at the castle.']
+  ],
+  reading: ['Regolamento della piscina: prima di entrare in acqua dovete fare la doccia. Dovete indossare la cuffia. I bambini sotto i dieci anni non possono nuotare da soli. Potete usare gli armadietti gratuitamente, ma dovete portare un lucchetto. Chi vuole un corso di nuoto può iscriversi alla reception.', 'What must you bring to use the lockers, and who cannot swim alone?', 'A padlock; children under ten.'],
+  listening: ['Scusi, posso lasciare la valigia qui? Devo andare in farmacia, ma voglio tornare tra dieci minuti.', 'Listen. What does the speaker want to do with the suitcase, and why?', 'Leave it there; he has to go to the pharmacy and will be back in ten minutes.'],
+  speaking: 'Say three things you have to do this week, two things you want to do, and ask politely if you can do something.',
+  writing: ['Write a message declining an invitation: say you want to come, explain what you must do, and suggest another day.', 'Ciao Marta, grazie per l’invito! Voglio venire, ma venerdì non posso: devo finire un progetto. Possiamo vederci sabato? Un abbraccio.', 'Check: modal + infinitive with no preposition, correct irregular forms, and a polite alternative.'],
+  corrections: [
+    ['Devo di studiare.', 'Devo studiare.', 'Modals take a plain infinitive, no di.'],
+    ['Voglio un caffè. (to a waiter)', 'Vorrei un caffè, per favore.', 'Vorrei is the polite way to order.']
+  ],
+  questions: [
+    ['Why can’t Nico go to the concert?', ['He has to work a shift', 'He is ill', 'He doesn’t like music'], 0, 'Devo fare il turno fino alle dieci.'],
+    ['When can Nico and Elisa meet?', ['Saturday', 'Sunday', 'Friday'], 1, 'Domenica posso.'],
+    ['What does Nico want to see?', ['A film', 'The exhibition at the castle', 'A concert'], 1, 'Vorrei vedere la mostra al castello.'],
+    ['What must you wear in the pool?', ['A swimming cap', 'Goggles', 'Shoes'], 0, 'Dovete indossare la cuffia.'],
+    ['Listen. Where does the speaker have to go?', ['To the pharmacy', 'To the station', 'To the bank'], 0, 'Devo andare in farmacia.', 'listen'],
+    ['Complete: Noi ___ partire alle otto. (dovere)', ['dobbiamo', 'doviamo', 'devono'], 0, 'Dovere: noi dobbiamo.'],
+    ['Complete: ___ usare il bagno? (io, potere)', ['Posso', 'Puoi', 'Può'], 0, 'Io: posso.'],
+    ['Complete: Loro ___ imparare a ballare. (volere)', ['vuole', 'vogliono', 'volono'], 1, 'Volere: loro vogliono.'],
+    ['The polite way to order a dessert:', ['Voglio un dolce.', 'Vorrei un dolce.', 'Devo un dolce.'], 1, 'Vorrei is polite.'],
+    ['Which sentence is correct?', ['Posso farlo.', 'Posso di farlo.', 'Posso a farlo.'], 0, 'Modal + bare infinitive.']
+  ]
+};
+
+expandedLessons[91] = {
+  level: 'A1', title: 'Demonstratives', focus: 'questo and quello to point at people and things.',
+  objectives: ['Use questo for things near you and quello for things far away.', 'Make quello agree like the definite article.', 'Use questo and quello as pronouns.'],
+  explanation: [
+    'Questo indica qualcosa vicino a chi parla e ha quattro forme: questo, questa, questi, queste. Quello indica qualcosa lontano e cambia come l’articolo determinativo: quel libro, quello zaino, quell’albero, quella casa, quei libri, quegli zaini, quelle case. Come pronomi si usano senza nome: Quale vuoi? Quello rosso.',
+    'Questo = this (near the speaker): questo, questa, questi, queste; before a vowel, quest’ is possible (quest’anno). Quello = that (far away) and follows the definite article pattern: quel (il), quello (lo), quell’ (l’), quella (la), quei (i), quegli (gli), quelle (le). Used alone as pronouns, they keep the full forms: Questo è mio, quello è tuo. Quelli sono i miei amici.'
+  ],
+  pronunciation: ['Questo starts with kw: KWE-sto. Quegli uses gli: KWEL-lyi. Quell’albero links: kwel-LAL-be-ro.', 'Questa borsa è mia, quella è di Anna.'],
+  words: [
+    ['questo', 'demonstrative', 'questi', 'this', 'Questo zaino è nuovo.', 'This backpack is new.'],
+    ['quello', 'demonstrative', 'quelli', 'that', 'Quella casa è di mio zio.', 'That house is my uncle’s.'],
+    ['la borsa', 'feminine', 'le borse', 'bag', 'Questa borsa è troppo cara.', 'This bag is too expensive.'],
+    ['il palazzo', 'masculine', 'i palazzi', 'building', 'Quel palazzo è del Seicento.', 'That building is from the 1600s.'],
+    ['l’albero', 'masculine', 'gli alberi', 'tree', 'Quegli alberi sono molto vecchi.', 'Those trees are very old.'],
+    ['la vetrina', 'feminine', 'le vetrine', 'shop window', 'Mi piace quella giacca in vetrina.', 'I like that jacket in the window.']
+  ],
+  construction: 'Questo / questa / questi / queste + noun (near). Quel / quello / quell’ / quella / quei / quegli / quelle + noun (far), following the article rule. As pronouns: questo, quello, quelli, quelle.',
+  patterns: [['Quanto costa quel cappello?', 'How much is that hat?'], ['Quest’anno vado in Puglia.', 'This year I’m going to Puglia.'], ['Preferisco quelli verdi.', 'I prefer the green ones.']],
+  verb: ['Costare · present', 'costa (singular), costano (plural) · Quanto costano quelle scarpe?'],
+  registers: [['Formal', 'Mi fa vedere quella borsa, per cortesia?', 'Could you show me that bag, please?'], ['Informal', 'Ti piace questo o quello?', 'Do you like this one or that one?']],
+  dialogue: [
+    ['Cliente', 'Scusi, quanto costano quelle pesche?', 'Excuse me, how much are those peaches?'],
+    ['Fruttivendolo', 'Quelle gialle? Tre euro al chilo.', 'The yellow ones? Three euros a kilo.'],
+    ['Cliente', 'E queste qui, vicino a me?', 'And these ones here, next to me?'],
+    ['Fruttivendolo', 'Queste sono bio: quattro euro.', 'These are organic: four euros.'],
+    ['Cliente', 'Allora un chilo di quelle gialle e due di quei limoni.', 'Then a kilo of the yellow ones and two of those lemons.'],
+    ['Fruttivendolo', 'Ecco qua. Questi limoni sono di Sorrento!', 'Here you are. These lemons are from Sorrento!']
+  ],
+  reading: ['Durante la visita guidata la guida dice: “Questa piazza è del Trecento. Quel palazzo a destra è il municipio e quella torre è la più alta della città. Quegli edifici bianchi sono l’università. Questo bar, invece, è il più antico: qui prendiamo un caffè!”', 'What is the building on the right, and what are the white buildings?', 'The town hall; the university.'],
+  listening: ['Questi pantaloni sono troppo stretti. Posso provare quelli neri sullo scaffale?', 'Listen. What is the problem, and what does the speaker want to try?', 'These trousers are too tight; the black ones on the shelf.'],
+  speaking: 'Point at objects around you and compare them: say what is near you with questo and what is far with quello.',
+  writing: ['Write a short caption for a photo of your town, using questo and three forms of quello.', 'Questa è la piazza principale del mio paese. Quel campanile è del Cinquecento, quella fontana è nuova e quegli alberi sono platani. Quell’edificio giallo è la scuola.', 'Check: quel / quello / quell’ / quegli following the article rule, and agreement with each noun.'],
+  corrections: [
+    ['Quello libro è interessante.', 'Quel libro è interessante.', 'Before a normal consonant, quello becomes quel (like il).'],
+    ['Quei zaini sono pesanti.', 'Quegli zaini sono pesanti.', 'Zaini takes gli, so quegli.']
+  ],
+  questions: [
+    ['How much are the yellow peaches?', ['€3 a kilo', '€4 a kilo', '€2 a kilo'], 0, 'Tre euro al chilo.'],
+    ['Why are the closer peaches more expensive?', ['They’re organic', 'They’re bigger', 'They’re imported'], 0, 'Queste sono bio.'],
+    ['Where are the lemons from?', ['Sicily', 'Sorrento', 'Spain'], 1, 'Questi limoni sono di Sorrento.'],
+    ['Which is the tallest building in the guided tour?', ['The town hall', 'The tower', 'The university'], 1, 'Quella torre è la più alta della città.'],
+    ['Listen. Which trousers does the speaker want to try?', ['The black ones', 'The tight ones', 'The blue ones'], 0, 'Quelli neri sullo scaffale.', 'listen'],
+    ['Choose: ___ studenti (those)', ['quei', 'quegli', 'quelle'], 1, 'Gli studenti → quegli.'],
+    ['Choose: ___ amica (that)', ['quell’', 'quella’', 'quello'], 0, 'L’amica → quell’amica.'],
+    ['Choose: ___ ragazzi (those)', ['quei', 'quegli', 'quelli'], 0, 'I ragazzi → quei.'],
+    ['Choose: ___ chiavi (these)', ['questi', 'queste', 'quelle'], 1, 'Feminine plural near: queste.'],
+    ['“I prefer that one” (a jacket):', ['Preferisco quella.', 'Preferisco quel.', 'Preferisco quell’.'], 0, 'As a pronoun, use the full form: quella.']
+  ]
+};
+
+expandedLessons[92] = {
+  level: 'A1', title: 'Basic past events', focus: 'The passato prossimo with avere and essere for simple past events.',
+  objectives: ['Form the passato prossimo with avere + past participle.', 'Use essere with movement verbs and make the participle agree.', 'Talk about what you did yesterday or last weekend.'],
+  explanation: [
+    'Il passato prossimo si forma con avere o essere al presente + participio passato. Participi regolari: -are → -ato (parlato), -ere → -uto (venduto), -ire → -ito (dormito). Molti verbi usano avere: Ho mangiato, Abbiamo visto. I verbi di movimento o cambiamento (andare, venire, partire, arrivare, uscire, tornare, restare, nascere) usano essere e il participio concorda: Sono andata, Siamo tornati.',
+    'Use the passato prossimo for completed actions: ieri, la settimana scorsa, sabato. Most verbs take avere and the participle does not change: Lei ha comprato. Verbs of motion and change of state take essere and the participle agrees with the subject: Marco è partito, Anna è partita, loro sono partiti. Common irregular participles: fatto, visto, preso, letto, scritto, detto, venuto, stato.'
+  ],
+  pronunciation: ['Keep the stress on the participle ending: man-GIA-to, dor-MI-to, ve-NU-to. Ho is silent-h: o man-GIA-to.', 'Ieri sono andata al mare e ho mangiato il pesce.'],
+  words: [
+    ['ieri', 'adverb', '—', 'yesterday', 'Ieri ho lavorato fino a tardi.', 'Yesterday I worked until late.'],
+    ['scorso', 'adjective', 'scorsi', 'last (week, month…)', 'La settimana scorsa sono stato a Torino.', 'Last week I was in Turin.'],
+    ['fa', 'adverb', '—', 'ago', 'Sono arrivata due anni fa.', 'I arrived two years ago.'],
+    ['la gita', 'feminine', 'le gite', 'trip, outing', 'Domenica abbiamo fatto una gita in montagna.', 'On Sunday we went on a trip to the mountains.'],
+    ['il viaggio', 'masculine', 'i viaggi', 'journey, trip', 'Il viaggio è stato lungo.', 'The journey was long.'],
+    ['tornare', 'verb (essere)', '—', 'to return', 'Siamo tornati a mezzanotte.', 'We came back at midnight.']
+  ],
+  construction: 'avere / essere (present) + participle. With avere: no agreement (Lei ha dormito). With essere: agreement (Lei è uscita, Loro sono usciti). Time words: ieri, ieri sera, sabato scorso, due giorni fa. Negative: Non ho visto.',
+  patterns: [['Che cosa hai fatto ieri?', 'What did you do yesterday?'], ['Sabato scorso siamo andati a una festa.', 'Last Saturday we went to a party.'], ['Non ho ancora mangiato.', 'I haven’t eaten yet.']],
+  verb: ['Andare and mangiare · passato prossimo', 'sono andato/a, sei andato/a, è andato/a, siamo andati/e, siete andati/e, sono andati/e · ho mangiato, hai mangiato, ha mangiato, abbiamo mangiato, avete mangiato, hanno mangiato'],
+  registers: [['Formal', 'Ha fatto buon viaggio, signora?', 'Did you have a good journey, madam?'], ['Informal', 'Cosa hai fatto nel weekend?', 'What did you do at the weekend?']],
+  dialogue: [
+    ['Carla', 'Ciao Sam! Com’è andato il fine settimana?', 'Hi Sam! How did the weekend go?'],
+    ['Sam', 'Benissimo! Sabato sono andato a Verona con mia sorella.', 'Really well! On Saturday I went to Verona with my sister.'],
+    ['Carla', 'Che bello! Cosa avete visto?', 'How lovely! What did you see?'],
+    ['Sam', 'Abbiamo visitato l’Arena e abbiamo mangiato in una trattoria.', 'We visited the Arena and ate in a trattoria.'],
+    ['Carla', 'E domenica?', 'And Sunday?'],
+    ['Sam', 'Domenica siamo rimasti a casa e abbiamo dormito tanto!', 'On Sunday we stayed at home and slept a lot!']
+  ],
+  reading: ['Caro diario, oggi è stata una giornata strana. Mi sono svegliata tardi e ho perso l’autobus. Sono arrivata in ufficio alle dieci. A pranzo ho incontrato un vecchio amico di scuola: abbiamo parlato per un’ora! La sera sono tornata a casa stanca, ma felice.', 'Why was she late, and whom did she meet at lunch?', 'She woke up late and missed the bus; an old school friend.'],
+  listening: ['Ieri sera io e Paolo siamo usciti. Abbiamo visto un film e poi abbiamo preso un gelato.', 'Listen. What did they do after the film?', 'They had an ice cream.'],
+  speaking: 'Tell someone what you did last weekend: three things with avere and two with essere.',
+  writing: ['Write a short diary entry (five sentences) about yesterday.', 'Ieri mi sono alzato alle sette. Ho fatto colazione e sono andato al lavoro in bici. A pranzo ho mangiato un’insalata. La sera ho chiamato mia madre. Sono andato a letto alle undici.', 'Check: avere or essere correctly, participle agreement with essere, and past time expressions.'],
+  corrections: [
+    ['Ho andato al cinema.', 'Sono andato al cinema.', 'Andare takes essere.'],
+    ['Maria è tornato ieri.', 'Maria è tornata ieri.', 'With essere, the participle agrees: tornata.']
+  ],
+  questions: [
+    ['Where did Sam go on Saturday?', ['Venice', 'Verona', 'Vicenza'], 1, 'Sono andato a Verona.'],
+    ['Who did Sam go with?', ['His sister', 'His friend', 'Carla'], 0, 'Con mia sorella.'],
+    ['What did Sam do on Sunday?', ['Visited the Arena', 'Stayed home and slept', 'Went to a trattoria'], 1, 'Siamo rimasti a casa e abbiamo dormito.'],
+    ['What time did the diary writer get to the office?', ['At nine', 'At ten', 'At eleven'], 1, 'Sono arrivata in ufficio alle dieci.'],
+    ['Listen. What did they watch?', ['A match', 'A film', 'A concert'], 1, 'Abbiamo visto un film.', 'listen'],
+    ['Complete: Ieri noi ___ una pizza.', ['abbiamo mangiato', 'siamo mangiati', 'abbiamo mangiati'], 0, 'Mangiare takes avere, no agreement.'],
+    ['Complete: Le ragazze ___ alle otto.', ['sono uscite', 'hanno uscito', 'sono uscito'], 0, 'Uscire takes essere; feminine plural.'],
+    ['Past participle of fare?', ['fatto', 'faciuto', 'fato'], 0, 'Irregular: fatto.'],
+    ['Past participle of prendere?', ['prenduto', 'preso', 'prendito'], 1, 'Irregular: preso.'],
+    ['“I arrived three days ago” is…', ['Sono arrivato tre giorni fa.', 'Ho arrivato tre giorni fa.', 'Sono arrivato fa tre giorni.'], 0, 'Arrivare takes essere; fa follows the time.']
+  ]
+};
+
+expandedLessons[93] = {
+  level: 'A1', title: 'Basic instructions', focus: 'The imperative for instructions, recipes and signs.',
+  objectives: ['Give instructions with the tu and voi imperative.', 'Make negative instructions with non + infinitive.', 'Understand formal instructions on signs and in recipes.'],
+  explanation: [
+    'L’imperativo serve per dare istruzioni. Per tu: -are → -a (parla, gira), -ere/-ire → -i (prendi, apri). Per voi è uguale al presente (parlate, prendete). Per tu, il negativo è non + infinito: Non toccare! Per voi: Non toccate! Sui cartelli e nelle ricette si usa spesso l’infinito: Non fumare, Mescolare bene. Alcuni imperativi irregolari: va’, fa’, da’, di’, sta’.',
+    'Imperative for tu: -are verbs end in -a (aspetta!), -ere and -ire verbs in -i (scrivi! senti!). Voi uses the present form (aspettate!). Negative tu = non + infinitive (non correre!); negative voi = non + voi form (non correte!). Signs, manuals and recipes often use the infinitive: Spingere, Tirare, Cuocere per 10 minuti. Pronouns attach to the affirmative imperative: Prendilo! Aiutami!'
+  ],
+  pronunciation: ['Stress stays where it is in the infinitive stem: GI-ra, PREN-di, A-pri. With attached pronouns, the stress doesn’t move: A-iu-ta-mi.', 'Gira a destra, prendi la seconda strada e aspettami lì.'],
+  words: [
+    ['girare', 'verb', '—', 'to turn', 'Gira a sinistra al semaforo.', 'Turn left at the traffic lights.'],
+    ['mescolare', 'verb', '—', 'to stir, mix', 'Mescola la salsa ogni tanto.', 'Stir the sauce now and then.'],
+    ['spingere', 'verb', '—', 'to push', 'Spingere la porta.', 'Push the door.'],
+    ['tirare', 'verb', '—', 'to pull', 'Tirare la maniglia.', 'Pull the handle.'],
+    ['il pulsante', 'masculine', 'i pulsanti', 'button', 'Premi il pulsante verde.', 'Press the green button.'],
+    ['la pentola', 'feminine', 'le pentole', 'pot, saucepan', 'Metti l’acqua nella pentola.', 'Put the water in the pot.']
+  ],
+  construction: 'Tu: verb stem + -a (-are) / -i (-ere, -ire). Voi: same as present. Negative tu: non + infinitive. Negative voi: non + voi form. Signs and recipes: infinitive. Pronouns attach: Chiamami! Non chiamarmi!',
+  patterns: [['Apri la finestra, per favore.', 'Open the window, please.'], ['Non preoccuparti!', 'Don’t worry!'], ['Ragazzi, fate silenzio!', 'Kids, be quiet!']],
+  verb: ['Imperative · tu / voi', 'parla! parlate! · prendi! prendete! · apri! aprite! · finisci! finite! · non parlare! non parlate!'],
+  registers: [['Formal', 'Prego, entri pure e aspetti qui.', 'Please, come in and wait here.'], ['Informal', 'Entra pure e aspetta qui!', 'Come on in and wait here!']],
+  dialogue: [
+    ['Nonna', 'Allora, oggi facciamo la pasta al pomodoro. Prendi la pentola grande.', 'So, today we’re making pasta with tomato sauce. Take the big pot.'],
+    ['Luca', 'Questa? E poi?', 'This one? And then?'],
+    ['Nonna', 'Metti l’acqua e accendi il fuoco. Non dimenticare il sale!', 'Put the water in and turn on the heat. Don’t forget the salt!'],
+    ['Luca', 'Fatto. Quando metto la pasta?', 'Done. When do I put the pasta in?'],
+    ['Nonna', 'Quando l’acqua bolle, metti la pasta. Intanto mescola il sugo.', 'When the water boils, put the pasta in. Meanwhile stir the sauce.'],
+    ['Luca', 'Va bene, nonna. Non toccare niente tu, eh, oggi cucino io!', 'OK, grandma. Don’t you touch anything, today I’m cooking!']
+  ],
+  reading: ['Istruzioni per la lavatrice: aprire lo sportello e mettere i vestiti. Non superare i sette chili. Mettere il detersivo nella vaschetta a sinistra. Scegliere il programma e premere il pulsante verde. Non aprire lo sportello durante il lavaggio. Alla fine aspettare due minuti prima di aprire.', 'What is the maximum load, and when must you not open the door?', 'Seven kilos; during the wash.'],
+  listening: ['Ragazzi, ascoltate: prendete il libro, aprite a pagina venti e non scrivete ancora niente.', 'Listen. What page should the students open, and what should they not do yet?', 'Page twenty; they should not write anything yet.'],
+  speaking: 'Give a friend instructions for a simple recipe or to get to your home: four affirmative and two negative instructions.',
+  writing: ['Write instructions for a house-sitter: four things to do and two things not to do (tu form).', 'Annaffia le piante il lunedì e il giovedì. Dai da mangiare al gatto due volte al giorno. Chiudi sempre la finestra della cucina. Prendi la posta. Non lasciare la porta aperta e non dare il latte al gatto!', 'Check: -a / -i endings for tu, non + infinitive for negatives, and irregular forms like dai.'],
+  corrections: [
+    ['Non tocca!', 'Non toccare!', 'Negative tu imperative = non + infinitive.'],
+    ['Prendi la pentola e metta l’acqua.', 'Prendi la pentola e metti l’acqua.', 'Keep the same person: tu → metti.']
+  ],
+  questions: [
+    ['Which pot should Luca take?', ['The small one', 'The big one', 'The red one'], 1, 'Prendi la pentola grande.'],
+    ['What must Luca not forget?', ['The salt', 'The pasta', 'The sauce'], 0, 'Non dimenticare il sale!'],
+    ['When should he put the pasta in?', ['Immediately', 'When the water boils', 'After the sauce'], 1, 'Quando l’acqua bolle, metti la pasta.'],
+    ['Where does the detergent go?', ['In the right compartment', 'In the left compartment', 'In the drum'], 1, 'Nella vaschetta a sinistra.'],
+    ['Listen. What page should students open to?', ['Ten', 'Twenty', 'Twelve'], 1, 'Aprite a pagina venti.', 'listen'],
+    ['Tu imperative of parlare:', ['parla', 'parli', 'parlare'], 0, '-are verbs: parla!'],
+    ['Tu imperative of aprire:', ['apra', 'apri', 'aprite'], 1, '-ire verbs: apri!'],
+    ['Negative tu of correre:', ['Non corri!', 'Non correre!', 'Non corra!'], 1, 'Non + infinitive.'],
+    ['On a door sign, Tirare means…', ['Push', 'Pull', 'Open'], 1, 'Tirare = pull.'],
+    ['Voi imperative of scrivere:', ['scrivi', 'scrivete', 'scrivere'], 1, 'Voi = present form: scrivete!']
+  ]
+};
