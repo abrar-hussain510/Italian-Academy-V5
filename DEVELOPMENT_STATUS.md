@@ -1,8 +1,8 @@
 # Italian Academy V6 — development status
 
-Last updated: 15 December 2026 · Milestone 1 (A1 foundation)
+Last updated: 15 December 2026 · Milestone 2 (A1 complete)
 Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (still serving `18b6eac`, 119 units)
-Status: **in development — not complete.** Nothing from this milestone is published to `main` on GitHub.
+Status: **in development — not complete.** Milestones 1 and 2 are on the review branch `dev/v6-milestone-1`. Nothing is published to `main`.
 
 ## Counts (from `node tools/validate.js`)
 
@@ -10,20 +10,20 @@ The validator reports these counts separately. A **catalogue entry** is any less
 
 | Level | Catalogue | Target | Complete lessons | Expanded | Lesson questions | Final exam tasks |
 |---|---|---|---|---|---|---|
-| A1 | 50 | 50 | 16 | 19 | 190 | 100 / 100 |
+| A1 | 50 | 50 | 50 | 50 | 500 | 100 / 100 |
 | A2 | 32 | 55 | 0 | 1 | 10 | 0 / 150 |
 | B1 | 17 | 60 | 0 | 1 | 10 | 0 / 200 |
 | B2 | 17 | 65 | 0 | 1 | 10 | 0 / 250 |
 | C1 | 13 | 55 | 0 | 1 | 10 | 0 / 300 |
 | C2 | 11 | 45 | 0 | 1 | 10 | 0 / 350 |
-| **Total** | **140** | **330** | **16** | **24** | **240** | **100 / 1,350** |
+| **Total** | **140** | **330** | **50** | **55** | **550** | **100 / 1,350** |
 
 Baseline before this milestone (verified): 125 catalogue entries, 9 expanded units, 90 lesson questions, 0 final exam tasks, 0 lessons meeting the full standard.
 
 Still needed:
 - **Catalogue:** 190 new units (A2 23, B1 43, B2 48, C1 42, C2 34).
-- **Complete lessons:** 314. This means writing the new units, upgrading 31 short A1 units and every short unit at A2–C2, and upgrading the 8 legacy workshops listed below.
-- **Lesson questions:** at least 3,060 more, to reach 3,300.
+- **Complete lessons:** 280. This means writing the new units, upgrading every short unit at A2–C2, and upgrading the 5 legacy workshops listed below.
+- **Lesson questions:** at least 2,750 more, to reach 3,300.
 - **Final exam tasks:** 1,250 more (A2 to C2).
 
 ## What this milestone delivered
@@ -50,7 +50,7 @@ Still needed:
    - 15 new units (125–139): café ordering, c'è and ci sono, age and birthdays, nationalities, describing people, free time, phone calls, hotel check-in, train tickets, restaurant meals, opening hours, invitations, *sapere* vs *conoscere*, classroom language, and market quantities.
    - Greetings (unit 0) upgraded to the full standard.
    - The complete A1 final exam: 100 tasks (reading 20, listening 20, vocabulary 20, grammar 30, writing 5, speaking 5).
-6. **Offline fix.** `sw.js` now installs with `cache: 'reload'`. Before, a new service worker could save a stale `index.html` from the browser's HTTP cache. That reproduced in testing and would affect GitHub Pages, which tells browsers to cache files for 10 minutes. The cache name is now `studio-4` and must be bumped on every release.
+6. **Offline fix.** `sw.js` now installs with `cache: 'reload'`. Before, a new service worker could save a stale `index.html` from the browser's HTTP cache. That reproduced in testing and would affect GitHub Pages, which tells browsers to cache files for 10 minutes. The cache name is now `studio-5` and must be bumped on every release.
 7. **Validator** (`tools/validate.js`) checks:
    - counts by level
    - sequential, unique, frozen IDs
@@ -63,6 +63,15 @@ Still needed:
    - the mastery thresholds
    - V5 → V6 progress migration and backups with the new fields
    - that every script and stylesheet is in the offline cache
+
+## What milestone 2 delivered
+
+- **A1 is complete: 50 of 50 lessons meet the full standard, with 500 lesson questions and the 100-task A1 final.**
+- 31 short units were rewritten as full lessons in `expandedLessons` (IDs 3–19, 86–95, 111–114). Their IDs and catalogue titles are unchanged, so saved progress still points to the same lessons.
+- The legacy workshops 1 and 2 were brought up to the standard. Their original 10 quiz questions were kept.
+- Unit 119 was completed in `cefr-lessons.js`: a pronunciation section, 6 translated vocabulary items, a 7-line conversation, a longer reading, writing guidance and a second common mistake. Its 10 questions are unchanged.
+- The two "Directions" units now differ: 94 covers asking the way, and 114 covers following step-by-step routes.
+- The offline cache was bumped to `studio-5`.
 
 ## Complete-lesson standard (`lesson-standard.js`)
 
@@ -86,9 +95,9 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 
 ## Known issues and decisions
 
-- **Legacy workshops below the standard:** 1, 2, 119, 120, 121, 122, 123 and 124. They work in the new lesson screen, which tells learners what is still missing. Each needs a pronunciation section, 6 vocabulary items with translated examples, a 6-line conversation, writing guidance and a second common mistake. Unit 119's reading text is also too short.
+- **Legacy workshops below the standard:** 120, 121, 122, 123 and 124 (one each at A2–C2). They work in the new lesson screen, which tells learners what is still missing. Each needs a pronunciation section, 6 vocabulary items with translated examples, a 6-line conversation, writing guidance and a second common mistake.
 - **Overlapping topics (IDs kept):**
-  - "Directions" appears twice (94 and 114). When they are expanded, 94 should cover asking for directions and 114 following directions in a route or map.
+  - "Directions" appears twice (94 and 114). Both are now full lessons with different content: 94 covers asking the way, and 114 covers following a route. The validator still prints a duplicate-title warning, because catalogue titles are frozen.
   - "Frequency" (34) and "Frequency and time" (116) overlap. When they are expanded, 34 should cover adverbs of frequency and 116 time expressions such as *da*, *fa* and *tra*.
 - **Releases:** bump `CACHE` in `sw.js` every time any file changes. Otherwise installed Home Screen apps keep the old files.
 - **Speaking:** the app does not score speech automatically. Learners speak aloud, can add notes, and a person reviews the response with the rubric.
@@ -106,11 +115,12 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 | Revision link from result opens lesson; Back returns to result | Browser automation | Pass, after fixing double history entry |
 | Offline: server stopped, app reloads from service worker with lessons, exam bank and styles | Browser automation | Pass |
 | Global search finds new lessons | Browser automation | Pass |
+| Milestone 2: all 50 A1 lessons meet the standard; 14 sampled lessons (1, 2, 3, 7, 11, 19, 86, 92, 93, 95, 112, 113, 114, 119) step through all 11 screens with no missing or undefined text; quiz feedback; dashboard shows "50 of 330 full lessons written"; no console errors | `node tools/validate.js` plus browser automation | Pass |
 | Real iPhone Safari and Home Screen app | **Not tested yet.** No iPhone is available to this session. | Pending: please test |
 
 ## Next milestones
 
-2. Upgrade the 31 short A1 units and the legacy A1 workshops (1, 2, 119) so A1 reaches 50 of 50 complete lessons.
+2. ~~A1: 50 of 50 complete lessons.~~ Done in milestone 2.
 3. A2: write 23 new units, upgrade the 33 existing ones, and build the 150-task A2 final.
 4. B1, then B2, C1 and C2, each with its own final exam bank.
 5. Final cross-level checks and a real-iPhone test round before calling the app complete.
