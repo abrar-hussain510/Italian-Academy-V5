@@ -154,3 +154,207 @@ addedLessons.push({
     ['Ask if the card is included.', ['La carta è inclusa?', 'La carta è chiusa?', 'La carta include?'], 0, 'È inclusa = is included.']
   ]
 });
+
+addedLessons.push({
+  id: 143, level: 'A2', title: 'Report a repair to the landlord', emoji: '🔧',
+  objectives: ['Describe something broken in your home.', 'Say since when there is a problem and what you have already done.', 'Agree a time for the repair.'],
+  explanation: [
+    'Per segnalare un guasto dici cosa non funziona: Il riscaldamento non funziona, Il rubinetto perde, La lavatrice si è rotta. Con il passato prossimo racconti cosa è successo e cosa hai già fatto: Ho già chiamato l’idraulico, ma non ha risposto. Con già e non… ancora indichi se un’azione è avvenuta: Non è ancora venuto nessuno.',
+    'Describe the problem with non funziona (doesn’t work), perde (leaks), si è rotto / rotta (has broken), è bloccato (is stuck). Use the passato prossimo for what has happened and già / non… ancora for what has or hasn’t been done. Rompersi takes essere, so the participle agrees: la caldaia si è rotta, i termosifoni si sono rotti.'
+  ],
+  pronunciation: ['Riscaldamento: ri-skal-da-MEN-to. Rubinetto has a long tt: ru-bi-NET-to. Idraulico is stressed on rau: i-DRAU-li-ko.', 'Il rubinetto perde e la caldaia si è rotta.'],
+  words: [
+    ['il guasto', 'masculine', 'i guasti', 'fault, breakdown', 'C’è un guasto all’impianto elettrico.', 'There’s a fault in the electrical system.'],
+    ['il riscaldamento', 'masculine', 'i riscaldamenti', 'heating', 'Il riscaldamento non funziona da ieri.', 'The heating hasn’t worked since yesterday.'],
+    ['la caldaia', 'feminine', 'le caldaie', 'boiler', 'La caldaia fa un rumore strano.', 'The boiler is making a strange noise.'],
+    ['il rubinetto', 'masculine', 'i rubinetti', 'tap', 'Il rubinetto della cucina perde.', 'The kitchen tap is leaking.'],
+    ['l’idraulico', 'masculine', 'gli idraulici', 'plumber', 'L’idraulico viene domani mattina.', 'The plumber is coming tomorrow morning.'],
+    ['il padrone di casa', 'masculine', 'i padroni di casa', 'landlord', 'Ho scritto al padrone di casa.', 'I wrote to the landlord.']
+  ],
+  construction: 'Problem: [thing] + non funziona / perde / è rotto. Since when: da + time (da ieri, da lunedì). Done or not: Ho già + participle / Non ho ancora + participle. Request: Può mandare qualcuno? Quando può venire?',
+  patterns: [['La lavatrice si è rotta stamattina.', 'The washing machine broke this morning.'], ['Ho già chiuso l’acqua.', 'I’ve already turned off the water.'], ['Non è ancora venuto nessuno.', 'Nobody has come yet.']],
+  verb: ['Rompersi · passato prossimo', 'mi sono rotto/a, ti sei rotto/a, si è rotto/a, ci siamo rotti/e, vi siete rotti/e, si sono rotti/e'],
+  registers: [['Formal', 'Signor Neri, le scrivo perché la caldaia si è rotta.', 'Mr Neri, I’m writing because the boiler has broken.'], ['Informal', 'Ciao, il frigo non funziona più. Che facciamo?', 'Hi, the fridge has stopped working. What shall we do?']],
+  dialogue: [
+    ['Inquilina', 'Buongiorno signor Neri, sono Mei dell’appartamento al secondo piano.', 'Good morning Mr Neri, it’s Mei from the second-floor flat.'],
+    ['Padrone', 'Buongiorno, Mei. Ci sono problemi?', 'Good morning, Mei. Is there a problem?'],
+    ['Inquilina', 'Sì, il riscaldamento non funziona da ieri sera e in casa fa molto freddo.', 'Yes, the heating hasn’t worked since last night and it’s very cold in the flat.'],
+    ['Padrone', 'Ha già controllato la caldaia?', 'Have you already checked the boiler?'],
+    ['Inquilina', 'Sì, l’ho spenta e riaccesa, ma non è cambiato niente.', 'Yes, I switched it off and on again, but nothing changed.'],
+    ['Padrone', 'Allora chiamo subito il tecnico. Le va bene domani alle nove?', 'Then I’ll call the technician right away. Is tomorrow at nine all right?'],
+    ['Inquilina', 'Perfetto, sarò a casa. Grazie mille.', 'Perfect, I’ll be at home. Thanks a lot.']
+  ],
+  reading: ['Avviso condominiale. Martedì dalle 9 alle 13 l’acqua sarà chiusa in tutto il palazzo per un guasto alla tubatura principale. Gli idraulici hanno già trovato il problema, ma non hanno ancora finito il lavoro. Vi consigliamo di prendere un po’ d’acqua lunedì sera. Ci scusiamo per il disagio. L’amministratore.', 'When will the water be off, and what does the notice advise?', 'Tuesday 9 a.m.–1 p.m.; to store some water on Monday evening.'],
+  listening: ['Il rubinetto del bagno perde da tre giorni. Ho già chiamato l’idraulico due volte, ma non è ancora venuto.', 'Listen. What is the problem, and has the plumber come?', 'The bathroom tap has been leaking for three days; no, the plumber hasn’t come yet.'],
+  speaking: 'Call your landlord (role-play): describe a broken appliance, say since when, what you have already tried, and agree a time for the repair.',
+  writing: ['Write a formal email to your landlord reporting a problem in the flat.', 'Gentile signora Fabbri, le scrivo perché da lunedì la lavatrice non funziona: si ferma dopo pochi minuti. Ho già controllato la spina e il filtro, ma il problema resta. Può mandare un tecnico questa settimana? Sono a casa ogni giorno dopo le 18. Cordiali saluti, Ahmed Saleh.', 'Check: the problem and since when (da + time), what you already did (ho già…), a clear request, your availability and a formal closing.'],
+  corrections: [
+    ['La caldaia si è rotto.', 'La caldaia si è rotta.', 'Rompersi takes essere, so the participle agrees with the feminine caldaia.'],
+    ['Ho ancora non chiamato.', 'Non ho ancora chiamato.', 'The pattern is non + auxiliary + ancora + participle.']
+  ],
+  questions: [
+    ['Which floor does Mei live on?', ['First', 'Second', 'Third'], 1, 'L’appartamento al secondo piano.'],
+    ['Since when has the heating not worked?', ['Since last night', 'For a week', 'Since this morning'], 0, 'Da ieri sera.'],
+    ['What has Mei already tried?', ['Switching the boiler off and on', 'Calling a plumber', 'Buying a heater'], 0, 'L’ho spenta e riaccesa.'],
+    ['When will the technician come?', ['Today at five', 'Tomorrow at nine', 'Next Monday'], 1, 'Domani alle nove.'],
+    ['In the notice, have the plumbers finished the work?', ['Yes', 'No, not yet', 'They haven’t started'], 1, 'Non hanno ancora finito il lavoro.'],
+    ['Listen. How long has the bathroom tap been leaking?', ['Since yesterday', 'For three days', 'For a week'], 1, 'Perde da tre giorni.', 'listen'],
+    ['What does il rubinetto perde mean?', ['The tap is leaking', 'The tap is lost', 'The tap is cold'], 0, 'Perdere = to leak here.'],
+    ['Complete: I termosifoni si sono ___.', ['rotto', 'rotti', 'rotte'], 1, 'Masculine plural with essere: rotti.'],
+    ['“I haven’t called the plumber yet” is…', ['Non ho ancora chiamato l’idraulico.', 'Ho già chiamato l’idraulico.', 'Non chiamo mai l’idraulico.'], 0, 'Non… ancora = not yet.'],
+    ['Who is il padrone di casa?', ['The landlord', 'The tenant', 'The caretaker'], 0, 'Padrone di casa = landlord.']
+  ]
+});
+
+addedLessons.push({
+  id: 144, level: 'A2', title: 'Talk about childhood memories', emoji: '🧸',
+  objectives: ['Describe habits and situations in the past with the imperfetto.', 'Use quando ero piccolo/a and da bambino/a.', 'Compare past and present with adesso and invece.'],
+  explanation: [
+    'Per i ricordi d’infanzia si usa l’imperfetto, che descrive abitudini e situazioni del passato: Da bambino abitavo in campagna, Ogni estate andavamo dai nonni. Le desinenze sono -avo, -evo, -ivo (giocavo, leggevo, dormivo). Essere è irregolare: ero, eri, era, eravamo, eravate, erano. Per confrontare con oggi: Adesso invece abito in città.',
+    'Use the imperfetto for how things used to be and what you used to do: Da piccola avevo un cane (When I was little I had a dog). Endings: -avo / -evo / -ivo, -avi / -evi / -ivi, -ava / -eva / -iva, -avamo… Essere is irregular (ero, eri, era…), and fare becomes facevo. Typical time words: da bambino, quando ero piccolo, sempre, ogni estate, di solito.'
+  ],
+  pronunciation: ['In imperfetto forms the stress falls on the syllable before -vo: gio-CA-vo, leg-GE-vo, dor-MI-vo. In the loro form it moves back: gio-CA-va-no.', 'Da bambina giocavo sempre in giardino con mio fratello.'],
+  words: [
+    ['l’infanzia', 'feminine', 'le infanzie', 'childhood', 'Ho avuto un’infanzia felice.', 'I had a happy childhood.'],
+    ['il ricordo', 'masculine', 'i ricordi', 'memory', 'È un bel ricordo.', 'It’s a lovely memory.'],
+    ['il giocattolo', 'masculine', 'i giocattoli', 'toy', 'Il mio giocattolo preferito era un treno.', 'My favourite toy was a train.'],
+    ['il cortile', 'masculine', 'i cortili', 'courtyard', 'Giocavamo a pallone in cortile.', 'We played football in the courtyard.'],
+    ['il compagno di classe', 'masculine', 'i compagni di classe', 'classmate', 'Vedo ancora un compagno di classe delle elementari.', 'I still see a primary-school classmate.'],
+    ['timido', 'adjective', 'timidi', 'shy', 'Da piccolo ero molto timido.', 'As a child I was very shy.']
+  ],
+  construction: 'Da bambino/a / Quando ero piccolo/a + imperfetto. Habit words: sempre, spesso, ogni + time, di solito. Description: ero / avevo / c’era. Contrast with today: Adesso invece + present.',
+  patterns: [['Quando ero piccola, abitavo vicino al mare.', 'When I was little, I lived near the sea.'], ['Ogni domenica mangiavamo dai nonni.', 'Every Sunday we ate at our grandparents’.'], ['Prima ero timido, adesso invece parlo con tutti.', 'I used to be shy, but now I talk to everyone.']],
+  verb: ['Giocare and essere · imperfetto', 'giocavo, giocavi, giocava, giocavamo, giocavate, giocavano · ero, eri, era, eravamo, eravate, erano'],
+  registers: [['Formal', 'Dove abitava da bambino, professore?', 'Where did you live as a child, professor?'], ['Informal', 'Che cosa facevi da piccolo?', 'What did you use to do when you were little?']],
+  dialogue: [
+    ['Nipote', 'Nonno, com’era la tua vita da bambino?', 'Grandad, what was your life like as a child?'],
+    ['Nonno', 'Abitavamo in un paesino di montagna. Non c’era la televisione.', 'We lived in a little mountain village. There was no television.'],
+    ['Nipote', 'E cosa facevi tutto il giorno?', 'And what did you do all day?'],
+    ['Nonno', 'La mattina andavo a scuola a piedi, il pomeriggio aiutavo mio padre con le mucche.', 'In the morning I walked to school, in the afternoon I helped my father with the cows.'],
+    ['Nipote', 'E quando giocavi?', 'And when did you play?'],
+    ['Nonno', 'La sera, in piazza, con gli altri bambini. Eravamo poveri, ma eravamo felici.', 'In the evening, in the square, with the other children. We were poor, but we were happy.'],
+    ['Nipote', 'Adesso invece i bambini giocano con il telefono!', 'Whereas now children play with their phones!']
+  ],
+  reading: ['Quando ero piccola passavo ogni estate dalla zia Rina, in Puglia. La sua casa era bianca e aveva un grande giardino con gli ulivi. La mattina andavamo al mare in bicicletta e il pomeriggio dormivamo perché faceva troppo caldo. La sera mangiavamo fuori e la zia raccontava storie divertenti. Adesso la casa non c’è più, ma il ricordo è sempre vivo.', 'What did they do in the afternoons, and why?', 'They slept, because it was too hot.'],
+  listening: ['Da bambino ero molto sportivo: giocavo a calcio tre volte alla settimana e nuotavo d’estate. Adesso invece lavoro in ufficio e non faccio più sport.', 'Listen. What sports did he play as a child, and what has changed?', 'Football three times a week and swimming in summer; now he works in an office and doesn’t do sport any more.'],
+  speaking: 'Describe your childhood: where you lived, what your home was like, one habit and one game, then compare with today.',
+  writing: ['Write a short paragraph (60–80 words) about a childhood memory, using the imperfetto for description and habits.', 'Da bambino abitavo a Rabat con i miei genitori e mia sorella. La nostra casa era piccola, ma aveva una terrazza. Ogni venerdì andavamo dalla nonna e mangiavamo il cuscus. Io ero molto curioso e facevo sempre domande. Adesso abito in Italia, ma penso spesso a quei pranzi.', 'Check: imperfetto for habits and descriptions (abitavo, era, andavamo), time words (ogni venerdì, sempre), and a contrast with now.'],
+  corrections: [
+    ['Da bambino ho giocato sempre in cortile.', 'Da bambino giocavo sempre in cortile.', 'Repeated past habits use the imperfetto.'],
+    ['Quando ero piccolo, ero un cane.', 'Quando ero piccolo, avevo un cane.', 'Possession uses avere: avevo.']
+  ],
+  questions: [
+    ['Where did the grandfather live as a child?', ['In a mountain village', 'By the sea', 'In a big city'], 0, 'In un paesino di montagna.'],
+    ['How did he go to school?', ['By bus', 'On foot', 'By bike'], 1, 'Andavo a scuola a piedi.'],
+    ['When did he play with other children?', ['In the morning', 'In the evening in the square', 'At school'], 1, 'La sera, in piazza.'],
+    ['Where did the writer spend her summers?', ['In Puglia with her aunt', 'In the mountains', 'At home'], 0, 'Dalla zia Rina, in Puglia.'],
+    ['How did they go to the sea?', ['By car', 'By bicycle', 'On foot'], 1, 'Andavamo al mare in bicicletta.'],
+    ['Listen. How often did he play football?', ['Once a week', 'Three times a week', 'Every day'], 1, 'Tre volte alla settimana.', 'listen'],
+    ['Complete: Da piccola io ___ molto timida. (essere)', ['ero', 'sono stata', 'era'], 0, 'Imperfetto io: ero.'],
+    ['Complete: Ogni estate noi ___ al mare. (andare)', ['andavamo', 'siamo andati', 'andiamo'], 0, 'Habit in the past: andavamo.'],
+    ['Imperfetto of fare, io:', ['facevo', 'farevo', 'favo'], 0, 'Irregular stem fac-: facevo.'],
+    ['Which word introduces a contrast with today?', ['invece', 'sempre', 'ogni'], 0, 'Adesso invece = whereas now.']
+  ]
+});
+
+addedLessons.push({
+  id: 145, level: 'A2', title: 'Tell what happened on a trip', emoji: '🧳',
+  objectives: ['Narrate events with the passato prossimo.', 'Set the scene with the imperfetto.', 'Order a story with prima, poi, all’improvviso, alla fine.'],
+  explanation: [
+    'In un racconto si usano due tempi: il passato prossimo per i fatti, cioè cosa è successo (siamo partiti, abbiamo perso il treno), e l’imperfetto per lo sfondo, cioè com’era la situazione (pioveva, eravamo stanchi). Mentre + imperfetto indica un’azione in corso interrotta da un fatto: Mentre aspettavamo, è arrivato un messaggio.',
+    'Stories mix two past tenses. The passato prossimo moves the story forward with completed events. The imperfetto describes the background: weather, feelings, time, what was going on. Mentre (while) + imperfetto sets up an action that another event interrupts. Sequence words help: prima, poi, dopo, all’improvviso (suddenly), per fortuna, alla fine.'
+  ],
+  pronunciation: ['All’improvviso has long ll and vv: al-lim-prov-VEE-zo. Purtroppo: pur-TROP-po. Keep participles stressed on the ending: par-TI-ti, ar-ri-VA-ti.', 'Mentre aspettavamo il treno, all’improvviso ha cominciato a piovere.'],
+  words: [
+    ['il volo', 'masculine', 'i voli', 'flight', 'Il volo è partito con due ore di ritardo.', 'The flight left two hours late.'],
+    ['il ritardo', 'masculine', 'i ritardi', 'delay', 'Il treno era in ritardo.', 'The train was late.'],
+    ['la coincidenza', 'feminine', 'le coincidenze', 'connection (transport)', 'Abbiamo perso la coincidenza a Bologna.', 'We missed the connection in Bologna.'],
+    ['all’improvviso', 'expression', '—', 'suddenly', 'All’improvviso è andata via la luce.', 'Suddenly the power went off.'],
+    ['per fortuna', 'expression', '—', 'luckily', 'Per fortuna c’era un altro autobus.', 'Luckily there was another bus.'],
+    ['il bagaglio', 'masculine', 'i bagagli', 'luggage', 'Il mio bagaglio non è arrivato.', 'My luggage didn’t arrive.']
+  ],
+  construction: 'Background (imperfetto): Era sabato, pioveva, eravamo stanchi. Events (passato prossimo): Siamo partiti, abbiamo perso, è arrivato. Interruption: Mentre + imperfetto, passato prossimo. Order: Prima… poi… all’improvviso… per fortuna… alla fine…',
+  patterns: [['Mentre dormivo, è suonato il telefono.', 'While I was sleeping, the phone rang.'], ['Faceva freddo, quindi siamo rimasti in albergo.', 'It was cold, so we stayed in the hotel.'], ['Alla fine siamo arrivati a mezzanotte.', 'In the end we arrived at midnight.']],
+  verb: ['Perdere · passato prossimo and imperfetto', 'ho perso, hai perso, ha perso… · perdevo, perdevi, perdeva…'],
+  registers: [['Formal', 'Il viaggio è andato bene? Ha avuto problemi?', 'Did the journey go well? Did you have any problems?'], ['Informal', 'Allora, com’è andato il viaggio? Racconta!', 'So, how did the trip go? Tell me!']],
+  dialogue: [
+    ['Bruno', 'Allora, com’è andato il viaggio a Napoli?', 'So, how did the trip to Naples go?'],
+    ['Alice', 'Un’avventura! Il treno era in ritardo e abbiamo perso la coincidenza a Roma.', 'An adventure! The train was late and we missed the connection in Rome.'],
+    ['Bruno', 'Oh no! E cosa avete fatto?', 'Oh no! And what did you do?'],
+    ['Alice', 'Mentre cercavamo un altro treno, ho visto un autobus per Napoli. Siamo saliti subito.', 'While we were looking for another train, I saw a bus to Naples. We got on straight away.'],
+    ['Bruno', 'Per fortuna! A che ora siete arrivati?', 'Lucky! What time did you arrive?'],
+    ['Alice', 'Alle undici di sera. Eravamo stanchissimi, ma la pizza era buonissima!', 'At eleven at night. We were exhausted, but the pizza was delicious!'],
+    ['Bruno', 'Alla fine è stato un bel viaggio, allora.', 'So in the end it was a good trip.']
+  ],
+  reading: ['L’anno scorso sono andato a Lisbona con due amici. Era agosto e faceva molto caldo. Il primo giorno abbiamo visitato il centro e abbiamo mangiato pesce alla griglia. Il secondo giorno, mentre prendevamo il tram, un signore mi ha rubato il portafoglio. Per fortuna i documenti erano in albergo. Siamo andati alla polizia e poi abbiamo continuato la vacanza.', 'What happened on the second day, and why was it not a disaster?', 'A man stole his wallet on the tram; luckily his documents were at the hotel.'],
+  listening: ['Mentre eravamo all’aeroporto, hanno annunciato che il volo era cancellato. Abbiamo dormito in un albergo vicino e siamo partiti il giorno dopo.', 'Listen. What was announced, and what did they do?', 'The flight was cancelled; they slept in a nearby hotel and left the next day.'],
+  speaking: 'Tell the story of a trip where something went wrong: set the scene with the imperfetto, then give at least four events in order.',
+  writing: ['Write a story (80–100 words) about a journey, mixing imperfetto for background and passato prossimo for events.', 'Era venerdì sera e pioveva molto. Ero alla stazione di Milano e aspettavo il treno per Torino. All’improvviso hanno annunciato uno sciopero. Ho chiamato mia sorella, ma non rispondeva. Per fortuna ho incontrato una collega che andava a Torino in macchina. Siamo partite insieme e abbiamo parlato tutto il viaggio. Alla fine sono arrivata a casa prima del previsto!', 'Check: imperfetto for weather, time and what was going on; passato prossimo for events; essere with motion verbs; sequence words.'],
+  corrections: [
+    ['Mentre ho aspettato, è arrivato Marco.', 'Mentre aspettavo, è arrivato Marco.', 'The interrupted background action takes the imperfetto.'],
+    ['Ieri pioveva e siamo stati stanchi.', 'Ieri pioveva ed eravamo stanchi.', 'Describing a feeling as background uses the imperfetto.']
+  ],
+  questions: [
+    ['Where did Alice miss her connection?', ['Naples', 'Rome', 'Florence'], 1, 'Abbiamo perso la coincidenza a Roma.'],
+    ['How did they get to Naples in the end?', ['By train', 'By bus', 'By car'], 1, 'Ho visto un autobus per Napoli.'],
+    ['What time did they arrive?', ['9 p.m.', '11 p.m.', 'Midnight'], 1, 'Alle undici di sera.'],
+    ['What was the weather like in Lisbon?', ['Very hot', 'Rainy', 'Cold'], 0, 'Faceva molto caldo.'],
+    ['Where were the documents?', ['In the wallet', 'At the hotel', 'With a friend'], 1, 'I documenti erano in albergo.'],
+    ['Listen. What happened to the flight?', ['It was cancelled', 'It was delayed by an hour', 'It left early'], 0, 'Il volo era cancellato.', 'listen'],
+    ['Choose the background description:', ['Pioveva.', 'È piovuto un’ora.', 'Ha cominciato a piovere.'], 0, 'Weather as background: imperfetto.'],
+    ['Complete: Mentre ___, è suonato il campanello. (cucinare, io)', ['cucinavo', 'ho cucinato', 'cucino'], 0, 'Mentre + imperfetto.'],
+    ['What does all’improvviso mean?', ['Suddenly', 'Finally', 'Luckily'], 0, 'All’improvviso = suddenly.'],
+    ['Complete: Ieri noi ___ il treno delle otto. (perdere)', ['abbiamo perso', 'perdevamo', 'siamo persi'], 0, 'A completed event: passato prossimo with avere.']
+  ]
+});
+
+addedLessons.push({
+  id: 146, level: 'A2', title: 'Plan a weekend trip', emoji: '🗺️',
+  objectives: ['Talk about future plans with the futuro semplice.', 'Make suggestions with perché non…? and potremmo.', 'Say what you will do depending on conditions with se + present.'],
+  explanation: [
+    'Per i progetti si usa il futuro semplice: partiremo venerdì, dormiremo in un agriturismo, visiteremo il lago. Per le proposte: Perché non andiamo…? / Potremmo… / Che ne dici di…? Con se si fa un’ipotesi reale: Se fa bello, andremo in barca. Nella lingua parlata si usa spesso anche il presente per il futuro: Sabato andiamo a Verona.',
+    'The futuro semplice has endings -ò, -ai, -à, -emo, -ete, -anno: partirò, visiteremo. -are verbs change a to e (visitare → visiterò). Common irregular futures: sarò, avrò, andrò, verrò, farò, potrò, vorrò, dovrò. Suggestions: Perché non…? (Why don’t we…?), Potremmo + infinitive (We could…), Che ne dici di + infinitive? Conditions: Se + present, future.'
+  ],
+  pronunciation: ['The future stresses the ending: par-ti-RÒ, an-dre-MO, fa-RAN-no. Keep the final ò and à short and clear.', 'Se fa bello, sabato andremo al lago e faremo un giro in barca.'],
+  words: [
+    ['l’agriturismo', 'masculine', 'gli agriturismi', 'farm stay', 'Dormiremo in un agriturismo in Toscana.', 'We’ll sleep at a farm stay in Tuscany.'],
+    ['la gita', 'feminine', 'le gite', 'day trip, outing', 'Facciamo una gita al lago?', 'Shall we take a trip to the lake?'],
+    ['il sentiero', 'masculine', 'i sentieri', 'path, trail', 'Il sentiero arriva fino al rifugio.', 'The trail goes up to the mountain hut.'],
+    ['prenotare', 'verb', '—', 'to book', 'Prenoterò la camera stasera.', 'I’ll book the room tonight.'],
+    ['le previsioni', 'feminine plural', 'le previsioni', 'forecast', 'Le previsioni dicono sole.', 'The forecast says sun.'],
+    ['il programma', 'masculine', 'i programmi', 'plan, schedule', 'Qual è il programma per domenica?', 'What’s the plan for Sunday?']
+  ],
+  construction: 'Future: verb stem + -ò / -ai / -à / -emo / -ete / -anno (-are → -er-). Suggestion: Perché non + present? / Potremmo + infinitive / Che ne dici di + infinitive? Condition: Se + present, future (Se piove, resteremo a casa).',
+  patterns: [['Che ne dici di partire venerdì sera?', 'What about leaving on Friday evening?'], ['Se c’è il sole, faremo il sentiero.', 'If it’s sunny, we’ll do the trail.'], ['Prenoterò io il ristorante.', 'I’ll book the restaurant.']],
+  verb: ['Andare and fare · futuro semplice', 'andrò, andrai, andrà, andremo, andrete, andranno · farò, farai, farà, faremo, farete, faranno'],
+  registers: [['Formal', 'Signora, verrà anche Lei alla gita di sabato?', 'Madam, will you also come on Saturday’s trip?'], ['Informal', 'Perché non andiamo al mare questo weekend?', 'Why don’t we go to the seaside this weekend?']],
+  dialogue: [
+    ['Dario', 'Che ne dici di fare qualcosa questo fine settimana?', 'How about doing something this weekend?'],
+    ['Elena', 'Buona idea! Potremmo andare sul lago di Garda.', 'Good idea! We could go to Lake Garda.'],
+    ['Dario', 'Perfetto. Partiremo sabato mattina presto e prenderemo il treno fino a Desenzano.', 'Perfect. We’ll leave early on Saturday morning and take the train to Desenzano.'],
+    ['Elena', 'E dove dormiremo?', 'And where will we sleep?'],
+    ['Dario', 'C’è un agriturismo vicino a Sirmione. Lo prenoterò stasera.', 'There’s a farm stay near Sirmione. I’ll book it tonight.'],
+    ['Elena', 'E se piove?', 'And if it rains?'],
+    ['Dario', 'Se piove, visiteremo il castello e faremo un giro dei musei.', 'If it rains, we’ll visit the castle and go round the museums.']
+  ],
+  reading: ['Programma del fine settimana del gruppo escursionisti. Sabato: partenza alle 7 dalla stazione, arrivo a Bormio alle 10. Faremo il sentiero del lago (tre ore). Pranzo al sacco. La sera ceneremo al rifugio. Domenica: se il tempo sarà bello, saliremo fino al ghiacciaio; se pioverà, visiteremo le terme. Rientro previsto alle 19.', 'What will the group do on Sunday if it rains, and when will they return?', 'Visit the thermal baths; around 7 p.m.'],
+  listening: ['Domani andremo in montagna con i bambini. Se fa freddo, porteremo le giacche pesanti e torneremo prima di cena.', 'Listen. Where are they going, and what will they do if it’s cold?', 'To the mountains; bring heavy jackets and come back before dinner.'],
+  speaking: 'Plan a weekend with a friend (role-play): make two suggestions, agree on a plan using the future, and say what you will do if the weather is bad.',
+  writing: ['Write a message to a friend proposing a weekend trip: where, how, where you will sleep, and a plan B.', 'Ciao Luca! Che ne dici di andare a Bologna sabato? Partiremo alle nove con il treno e torneremo domenica sera. Dormiremo in un B&B in centro, l’ho già trovato. Se piove, visiteremo i musei e mangeremo tortellini! Fammi sapere entro giovedì.', 'Check: a suggestion (che ne dici di…), future forms (partiremo, dormiremo), a se + present condition, and a deadline for the reply.'],
+  corrections: [
+    ['Se pioverà, resteremo a casa.', 'Se piove, resteremo a casa.', 'In everyday Italian, a real condition often uses se + present (both are grammatical; the present is more natural in speech).'],
+    ['Domani andarò al mare.', 'Domani andrò al mare.', 'Andare has a contracted future stem: andr-.']
+  ],
+  questions: [
+    ['Where do Dario and Elena decide to go?', ['Lake Garda', 'Lake Como', 'Venice'], 0, 'Potremmo andare sul lago di Garda.'],
+    ['How will they travel?', ['By car', 'By train', 'By bus'], 1, 'Prenderemo il treno fino a Desenzano.'],
+    ['What will they do if it rains?', ['Stay at the farm', 'Visit the castle and museums', 'Go home'], 1, 'Visiteremo il castello e faremo un giro dei musei.'],
+    ['How long is the lake trail in the group programme?', ['One hour', 'Three hours', 'All day'], 1, 'Il sentiero del lago (tre ore).'],
+    ['Where will the group have dinner on Saturday?', ['At a mountain hut', 'At the station', 'At the spa'], 0, 'La sera ceneremo al rifugio.'],
+    ['Listen. When will they come back?', ['Before dinner', 'After midnight', 'On Monday'], 0, 'Torneremo prima di cena.', 'listen'],
+    ['Future of visitare, noi:', ['visiteremo', 'visitaremo', 'visitiamo'], 0, '-are verbs: visit- + -eremo.'],
+    ['Future of essere, io:', ['sarò', 'essrò', 'sono'], 0, 'Irregular: sarò.'],
+    ['Which phrase makes a suggestion?', ['Che ne dici di uscire?', 'Sei uscito?', 'Esci mai?'], 0, 'Che ne dici di + infinitive?'],
+    ['Complete: Se fa bello, ___ in spiaggia. (andare, noi)', ['andremo', 'andavamo', 'siamo andati'], 0, 'Se + present, future.']
+  ]
+});
