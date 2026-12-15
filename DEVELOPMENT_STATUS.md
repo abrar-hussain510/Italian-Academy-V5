@@ -1,8 +1,8 @@
 # Italian Academy V6 — development status
 
 Last updated: 15 December 2026 · Milestone 3 in progress (A2 lessons and speaking practice)
-Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `185b3dc`, published 15 December 2026 with your approval: 140 units, A1 complete)
-Status: **in development — not complete.** Milestones 1 and 2, the layout polish and the apostrophe fix are published to `main`. New work (A2 onwards) continues on `dev/v6-milestone-1` until the next approved release.
+Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `0de89d9`, published 15 December 2026 with your approval: 163 units, A1 complete, A2 52 of 55 complete, speaking practice, English under corrections)
+Status: **in development — not complete.** Everything up to `0de89d9` is published to `main`. New work (A2 units 116–118, the A2 final, then B1) continues on `dev/v6-milestone-1` until the next approved release.
 
 ## Counts (from `node tools/validate.js`)
 
@@ -78,7 +78,7 @@ Still needed:
 - **Bug fix (apostrophes).** In three older quizzes (Articles & prepositions, the level quiz and the placement test), tapping an answer containing an apostrophe, such as *nell'* or *l'amica*, did nothing, because the apostrophe broke the button's code. A new `jsArg` helper fixes all three. Typed answers in verb drills, the course translation check and the level practice exams now also accept any apostrophe style (' ’ ‘) and a space after it ("l' amica"), as the final exams already did.
 - The offline cache was bumped to `studio-7`.
 
-## Milestone 3 (in progress, on `dev/v6-milestone-1`, not yet published)
+## Milestone 3 (in progress; the work below was published on 15 December 2026 as `0de89d9`)
 
 - **A2 catalogue complete:** 23 new units (IDs 140–162), from booking a doctor's appointment to phone and internet problems. Each meets the full standard.
 - **A2 upgrades:** existing units 20–41, 96–100, 115 and 120 now meet the full standard. Still to do: 116, 117 and 118, then the 150-task A2 final.
@@ -137,6 +137,7 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 | Milestone 2: all 50 A1 lessons meet the standard; 14 sampled lessons (1, 2, 3, 7, 11, 19, 86, 92, 93, 95, 112, 113, 114, 119) step through all 11 screens with no missing or undefined text; quiz feedback; dashboard shows "50 of 330 full lessons written"; no console errors | `node tools/validate.js` plus browser automation | Pass |
 | Live site after release: 140 units, 50 complete A1 lessons, 100-task A1 final, all 31 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane refused to register the offline service worker on github.io ("unknown error fetching the script"), although the same `sw.js` is valid, is served as JavaScript and registers locally. Offline mode on the live site needs checking on iPhone. |
 | Speaking (milestone 3): answer matching (Italian and English answers, ordinal words, whole sentences, unclear input), language detection on all 1,060 questions, own-sentence checks with lesson mistakes, coach false-positive fixes, repeat scoring, layout at 375 px, no console errors | Browser automation with simulated transcripts | Pass. **The microphone itself was not tested:** the desktop browser pane has no microphone. Please try 🎤 on your iPhone in Safari and in the Home Screen app. |
+| Live site after the `0de89d9` release: 163 units (A2 55), speaking buttons in the quiz and Speaking step, English under corrections, coach fix, all 32 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane again refused to register the service worker on github.io (same as the previous release). |
 | Real iPhone Safari and Home Screen app | **Not tested yet.** No iPhone is available to this session. | Pending: please test |
 
 ## Next milestones
