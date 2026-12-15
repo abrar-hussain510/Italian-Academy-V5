@@ -358,3 +358,208 @@ addedLessons.push({
     ['Complete: Se fa bello, ___ in spiaggia. (andare, noi)', ['andremo', 'andavamo', 'siamo andati'], 0, 'Se + present, future.']
   ]
 });
+
+addedLessons.push({
+  id: 147, level: 'A2', title: 'Ask for and give advice', emoji: '💡',
+  objectives: ['Give advice with dovresti, potresti and al tuo posto.', 'Ask for advice politely with cosa mi consigli?', 'Respond to advice by accepting or explaining a problem.'],
+  explanation: [
+    'Per dare un consiglio si usa il condizionale presente: Dovresti dormire di più, Potresti chiedere al capo, Al tuo posto parlerei con lui. Per chiedere un consiglio: Cosa mi consigli? / Secondo te, cosa dovrei fare? Con il Lei: Cosa mi consiglia? Per rispondere: Hai ragione, lo farò oppure Sì, ma il problema è che…',
+    'Advice uses the conditional: dovresti (you should), potresti (you could), al tuo posto + conditional (in your place I would…). Conditional endings are -ei, -esti, -ebbe, -emmo, -este, -ebbero on the future stem: parlerei, faresti, andrebbe. Ask Cosa mi consigli? or Secondo te, cosa dovrei fare? Use consigliare di + infinitive: Ti consiglio di riposare.'
+  ],
+  pronunciation: ['Conditional endings carry the stress: do-VRE-sti, po-TRE-sti, par-le-REI. Keep the double ss in consiglio light: kon-SIL-lyo (gli).', 'Al tuo posto parlerei con il medico. Dovresti riposare.'],
+  words: [
+    ['il consiglio', 'masculine', 'i consigli', 'piece of advice', 'Ti do un consiglio: non partire stasera.', 'Let me give you some advice: don’t leave tonight.'],
+    ['consigliare', 'verb', '—', 'to advise, recommend', 'Mi ha consigliato un buon dentista.', 'She recommended a good dentist to me.'],
+    ['lo stress', 'masculine', '—', 'stress', 'Ho troppo stress al lavoro.', 'I have too much stress at work.'],
+    ['riposarsi', 'reflexive verb', '—', 'to rest', 'Dovresti riposarti un po’.', 'You should rest a bit.'],
+    ['la soluzione', 'feminine', 'le soluzioni', 'solution', 'Non trovo una soluzione.', 'I can’t find a solution.'],
+    ['avere ragione', 'expression', '—', 'to be right', 'Hai ragione, chiamo subito.', 'You’re right, I’ll call straight away.']
+  ],
+  construction: 'Advice: Dovresti / Potresti + infinitive. Al tuo / suo posto + conditional (parlerei, andrei). Ti consiglio di + infinitive. Asking: Cosa mi consigli? / Secondo te, cosa dovrei fare? Responding: Hai ragione. / È una buona idea, ma…',
+  patterns: [['Secondo te, dovrei cambiare lavoro?', 'Do you think I should change jobs?'], ['Al tuo posto, chiederei un aumento.', 'If I were you, I’d ask for a raise.'], ['Ti consiglio di prenotare prima.', 'I advise you to book in advance.']],
+  verb: ['Dovere and potere · condizionale presente', 'dovrei, dovresti, dovrebbe, dovremmo, dovreste, dovrebbero · potrei, potresti, potrebbe, potremmo, potreste, potrebbero'],
+  registers: [['Formal', 'Dovrebbe fare più movimento, signor Riva.', 'You should get more exercise, Mr Riva.'], ['Informal', 'Dovresti uscire di più con gli amici.', 'You should go out with friends more.']],
+  dialogue: [
+    ['Sara', 'Sono stanchissima. Lavoro dieci ore al giorno e dormo male.', 'I’m exhausted. I work ten hours a day and sleep badly.'],
+    ['Luigi', 'Dovresti parlare con il tuo capo.', 'You should talk to your boss.'],
+    ['Sara', 'Hai ragione, ma ho paura. Secondo te, cosa dovrei dirgli?', 'You’re right, but I’m scared. What do you think I should tell him?'],
+    ['Luigi', 'Al tuo posto spiegherei che hai troppi progetti insieme.', 'If I were you, I’d explain that you have too many projects at once.'],
+    ['Sara', 'E per dormire meglio?', 'And to sleep better?'],
+    ['Luigi', 'Potresti spegnere il telefono un’ora prima di andare a letto.', 'You could switch your phone off an hour before going to bed.'],
+    ['Sara', 'È una buona idea. Ci provo stasera.', 'That’s a good idea. I’ll try tonight.']
+  ],
+  reading: ['Rubrica “Chiedi a Paola”. Cara Paola, mi sono trasferito a Torino da due mesi e non conosco nessuno. Cosa mi consigli? — Marco. Caro Marco, all’inizio è normale. Dovresti iscriverti a un corso o a una squadra sportiva: è il modo più facile per conoscere gente. Potresti anche fare volontariato nel fine settimana. E non chiuderti in casa la sera!', 'What is Marco’s problem, and what two things does Paola suggest?', 'He has just moved to Turin and knows nobody; joining a course or sports team, and volunteering at weekends.'],
+  listening: ['Se hai mal di schiena, dovresti fare un po’ di stretching ogni mattina. Al tuo posto non porterei borse pesanti.', 'Listen. What two pieces of advice are given for backache?', 'Do some stretching every morning, and don’t carry heavy bags.'],
+  speaking: 'A friend tells you a problem (too much work, no money, a noisy neighbour). Give three pieces of advice with dovresti, potresti and al tuo posto.',
+  writing: ['Reply to a friend who has asked for advice about learning Italian faster. Give at least three suggestions.', 'Ciao Ana! Secondo me dovresti ascoltare podcast in italiano ogni giorno, anche solo dieci minuti. Potresti anche trovare un tandem: tu insegni inglese e lui ti insegna italiano. Al tuo posto guarderei le serie con i sottotitoli italiani. In bocca al lupo!', 'Check: conditional forms (dovresti, potresti, guarderei), varied structures, and a friendly opening and closing.'],
+  corrections: [
+    ['Dovresti di riposare.', 'Dovresti riposare.', 'Dovere and potere take a plain infinitive, with no di.'],
+    ['Ti consiglio riposare.', 'Ti consiglio di riposare.', 'Consigliare takes di before the infinitive.']
+  ],
+  questions: [
+    ['Why is Sara tired?', ['She works ten hours a day and sleeps badly', 'She has a new baby', 'She is ill'], 0, 'Lavoro dieci ore al giorno e dormo male.'],
+    ['What does Luigi first suggest?', ['Talking to her boss', 'Changing jobs', 'Taking a holiday'], 0, 'Dovresti parlare con il tuo capo.'],
+    ['What tip does Luigi give for sleeping?', ['Switch off the phone an hour before bed', 'Drink milk', 'Go to bed earlier'], 0, 'Potresti spegnere il telefono un’ora prima.'],
+    ['How long has Marco lived in Turin?', ['Two weeks', 'Two months', 'Two years'], 1, 'Da due mesi.'],
+    ['What does Paola tell Marco not to do?', ['Stay shut in at home in the evening', 'Join a team', 'Volunteer'], 0, 'Non chiuderti in casa la sera.'],
+    ['Listen. When should you do stretching?', ['Every evening', 'Every morning', 'Once a week'], 1, 'Ogni mattina.', 'listen'],
+    ['Complete: Al tuo posto, io ___ con lei. (parlare)', ['parlerei', 'parlerò', 'parlavo'], 0, 'Conditional io: parlerei.'],
+    ['Complete: Lei ___ fare più sport, signora. (dovere)', ['dovrebbe', 'dovresti', 'deve stato'], 0, 'Formal Lei, conditional: dovrebbe.'],
+    ['Ask a friend for advice.', ['Cosa mi consigli?', 'Cosa ti consiglio?', 'Cosa consigli me?'], 0, 'Mi = to me.'],
+    ['Which reply accepts advice?', ['Hai ragione, lo faccio.', 'Non ho fame.', 'Sono d’accordo con nessuno.'], 0, 'Hai ragione = you’re right.']
+  ]
+});
+
+addedLessons.push({
+  id: 148, level: 'A2', title: 'Complain politely at a hotel', emoji: '🛎️',
+  objectives: ['Explain a problem with a room or service politely.', 'Use the conditional to make polite requests.', 'Ask for a solution or compensation.'],
+  explanation: [
+    'Per lamentarti in modo cortese cominci con Scusi, c’è un problema oppure Mi dispiace disturbarla, ma… Poi spieghi il problema e chiedi una soluzione con il condizionale: Vorrei cambiare camera, Potrebbe mandare qualcuno?, Sarebbe possibile avere uno sconto? Il tono rimane calmo: Capisco, ma…',
+    'Open politely (Scusi, mi dispiace disturbarla, ma… / Volevo segnalare un problema), describe the problem, then ask for a solution with the conditional: Vorrei…, Potrebbe…?, Sarebbe possibile…? If the answer isn’t enough, use Capisco, però… to insist politely. Volevo (imperfetto) also softens a request: Volevo chiedere se…'
+  ],
+  pronunciation: ['Sarebbe has a long bb: sa-REB-be. Disturbarla: di-stur-BAR-la. Keep the tone falling and calm at the end of requests.', 'Mi dispiace disturbarla, ma l’aria condizionata non funziona.'],
+  words: [
+    ['la camera', 'feminine', 'le camere', 'room (hotel)', 'La camera dà sulla strada.', 'The room faces the street.'],
+    ['il rumore', 'masculine', 'i rumori', 'noise', 'C’è troppo rumore di notte.', 'There’s too much noise at night.'],
+    ['l’aria condizionata', 'feminine', '—', 'air conditioning', 'L’aria condizionata non funziona.', 'The air conditioning isn’t working.'],
+    ['sporco', 'adjective', 'sporchi', 'dirty', 'Gli asciugamani erano sporchi.', 'The towels were dirty.'],
+    ['il rimborso', 'masculine', 'i rimborsi', 'refund', 'Vorrei un rimborso parziale.', 'I’d like a partial refund.'],
+    ['la reception', 'feminine', 'le reception', 'reception desk', 'Ho chiamato la reception due volte.', 'I called reception twice.']
+  ],
+  construction: 'Opening: Scusi, c’è un problema con… / Mi dispiace disturbarla, ma… Problem: [thing] non funziona / è sporco / c’è troppo rumore. Request: Vorrei + infinitive / Potrebbe + infinitive? / Sarebbe possibile + infinitive? Insisting: Capisco, però…',
+  patterns: [['Sarebbe possibile cambiare camera?', 'Would it be possible to change rooms?'], ['Potrebbe mandare qualcuno a controllare?', 'Could you send someone to check?'], ['Volevo segnalare un problema con la doccia.', 'I wanted to report a problem with the shower.']],
+  verb: ['Essere and potere · condizionale (Lei)', 'sarebbe (it would be) · potrebbe (could you) · vorrei (I would like)'],
+  registers: [['Formal', 'Mi scusi, ma la camera non è stata pulita oggi.', 'Excuse me, but the room hasn’t been cleaned today.'], ['Informal', 'Che rabbia, la doccia è fredda di nuovo!', 'How annoying, the shower’s cold again!']],
+  dialogue: [
+    ['Ospite', 'Buonasera. Mi dispiace disturbarla, ma c’è un problema nella camera 214.', 'Good evening. I’m sorry to bother you, but there’s a problem in room 214.'],
+    ['Receptionist', 'Mi dica, signora.', 'Go ahead, madam.'],
+    ['Ospite', 'L’aria condizionata non funziona e fa molto caldo. Inoltre la camera dà sulla strada e c’è tanto rumore.', 'The air conditioning doesn’t work and it’s very hot. Also, the room faces the street and it’s very noisy.'],
+    ['Receptionist', 'Mi scuso. Mando subito il tecnico.', 'I apologise. I’ll send the technician right away.'],
+    ['Ospite', 'Grazie, ma sarebbe possibile cambiare camera? Domani mi alzo alle cinque.', 'Thank you, but would it be possible to change rooms? Tomorrow I get up at five.'],
+    ['Receptionist', 'Vediamo… sì, ho una camera sul cortile al terzo piano.', 'Let’s see… yes, I have a room overlooking the courtyard on the third floor.'],
+    ['Ospite', 'Perfetto, la ringrazio molto.', 'Perfect, thank you very much.']
+  ],
+  reading: ['Recensione: Hotel Belvedere, tre stelle. La posizione è ottima e il personale è gentile, ma la nostra camera era piccola e la doccia perdeva. Abbiamo segnalato il problema alla reception, che ha mandato subito un tecnico. La colazione era abbondante. Purtroppo il wi-fi non funzionava quasi mai. Voto: 3 su 5.', 'What problems did the reviewers have, and how did reception react?', 'Small room, a leaking shower and wi-fi that hardly worked; reception sent a technician straight away.'],
+  listening: ['Scusi, abbiamo prenotato una camera matrimoniale, ma ci avete dato due letti singoli. Sarebbe possibile sistemare il problema?', 'Listen. What did they book, and what did they get?', 'A double room; they got two single beds.'],
+  speaking: 'At reception (role-play): report two problems with your room politely, ask for a solution, and insist calmly when the first answer isn’t enough.',
+  writing: ['Write a short, polite complaint email to a hotel after your stay, asking for a partial refund.', 'Gentile direzione, ho soggiornato nel vostro hotel dal 3 al 5 maggio. Purtroppo la camera non è stata pulita per due giorni e il riscaldamento non funzionava. Ho segnalato il problema alla reception, ma nessuno è venuto. Sarebbe possibile ricevere un rimborso parziale? Cordiali saluti, Clara Weiss.', 'Check: dates of the stay, facts in the past (passato prossimo / imperfetto), what you already did, a conditional request and a formal closing.'],
+  corrections: [
+    ['Voglio cambiare camera subito!', 'Vorrei cambiare camera, per favore.', 'Vorrei sounds polite; voglio can sound like a demand.'],
+    ['Può essere possibile cambiare?', 'Sarebbe possibile cambiare?', 'The natural polite form is sarebbe possibile + infinitive.']
+  ],
+  questions: [
+    ['What is the room number?', ['204', '214', '241'], 1, 'Camera 214.'],
+    ['What two problems does the guest report?', ['Air conditioning and street noise', 'A dirty bathroom and no towels', 'A broken TV and no wi-fi'], 0, 'L’aria condizionata non funziona… c’è tanto rumore.'],
+    ['Why does she want a quiet room?', ['She gets up at five', 'She is ill', 'She has a meeting'], 0, 'Domani mi alzo alle cinque.'],
+    ['Where is the new room?', ['On the courtyard, third floor', 'On the street, second floor', 'Near the lift'], 0, 'Una camera sul cortile al terzo piano.'],
+    ['What score did the reviewers give?', ['2 out of 5', '3 out of 5', '4 out of 5'], 1, 'Voto: 3 su 5.'],
+    ['Listen. What kind of room did they book?', ['A single room', 'A double room', 'A suite'], 1, 'Una camera matrimoniale.', 'listen'],
+    ['Which request is the most polite?', ['Sarebbe possibile avere altri asciugamani?', 'Datemi altri asciugamani.', 'Voglio asciugamani.'], 0, 'Sarebbe possibile… is very polite.'],
+    ['Complete: ___ mandare qualcuno? (Could you, formal)', ['Potrebbe', 'Potresti', 'Può stato'], 0, 'Formal conditional: potrebbe.'],
+    ['What is un rimborso?', ['A refund', 'A reservation', 'A receipt'], 0, 'Rimborso = refund.'],
+    ['Which phrase insists politely?', ['Capisco, però…', 'Basta!', 'Non mi interessa.'], 0, 'Capisco, però… acknowledges and insists.']
+  ]
+});
+
+addedLessons.push({
+  id: 149, level: 'A2', title: 'Join a gym or sports course', emoji: '🏋️',
+  objectives: ['Ask about courses, timetables and prices.', 'Talk about sports with fare, giocare and andare.', 'Describe your fitness habits and goals.'],
+  explanation: [
+    'Con gli sport si usano verbi diversi: giocare a + sport di squadra o con la palla (gioco a tennis), fare + molti sport e attività (faccio yoga, faccio nuoto), andare + luogo (vado in palestra, vado a correre). In palestra chiedi l’orario dei corsi, il prezzo dell’abbonamento e se c’è una lezione di prova gratuita. Serve spesso un certificato medico.',
+    'Giocare a for games and ball sports (giocare a calcio, a pallavolo), fare for most activities (fare nuoto, fare pilates, fare una passeggiata), andare for places and movement (andare in palestra, andare in piscina, andare a correre). At a gym ask about l’abbonamento (membership), i corsi, una lezione di prova (trial class) and the certificato medico often required in Italy.'
+  ],
+  pronunciation: ['Palestra: pa-LE-stra. Pallavolo is stressed on la: pal-la-VO-lo. Abbonamento has a long bb: ab-bo-na-MEN-to.', 'Gioco a pallavolo e vado in palestra due volte alla settimana.'],
+  words: [
+    ['la palestra', 'feminine', 'le palestre', 'gym', 'La palestra apre alle sei.', 'The gym opens at six.'],
+    ['l’iscrizione', 'feminine', 'le iscrizioni', 'enrolment, registration', 'L’iscrizione costa trenta euro.', 'Registration costs thirty euros.'],
+    ['la lezione di prova', 'feminine', 'le lezioni di prova', 'trial class', 'La lezione di prova è gratuita.', 'The trial class is free.'],
+    ['l’allenatore', 'masculine', 'gli allenatori', 'coach, trainer', 'L’allenatore è molto paziente.', 'The coach is very patient.'],
+    ['il certificato medico', 'masculine', 'i certificati medici', 'medical certificate', 'Per iscriverti serve il certificato medico.', 'To enrol you need a medical certificate.'],
+    ['allenarsi', 'reflexive verb', '—', 'to train, work out', 'Mi alleno tre volte alla settimana.', 'I train three times a week.']
+  ],
+  construction: 'giocare a + game / ball sport; fare + activity; andare in palestra / in piscina; andare a + infinitive (andare a correre). Asking: Che corsi avete? A che ora è il corso di…? Quanto costa l’abbonamento mensile? C’è una lezione di prova?',
+  patterns: [['Vorrei iscrivermi al corso di nuoto.', 'I’d like to sign up for the swimming course.'], ['Quante volte alla settimana ti alleni?', 'How many times a week do you train?'], ['Il mio obiettivo è correre dieci chilometri.', 'My goal is to run ten kilometres.']],
+  verb: ['Allenarsi · present', 'mi alleno, ti alleni, si allena, ci alleniamo, vi allenate, si allenano'],
+  registers: [['Formal', 'Buongiorno, vorrei informazioni sui corsi di pilates.', 'Good morning, I’d like some information about the pilates classes.'], ['Informal', 'Vieni a correre con me domani mattina?', 'Are you coming running with me tomorrow morning?']],
+  dialogue: [
+    ['Cliente', 'Buongiorno, vorrei informazioni sui corsi. Che cosa offrite?', 'Good morning, I’d like information about your classes. What do you offer?'],
+    ['Istruttrice', 'Abbiamo yoga, pilates, nuoto e un corso di boxe per principianti.', 'We have yoga, pilates, swimming and a beginners’ boxing class.'],
+    ['Cliente', 'Mi interessa il nuoto. A che ora sono le lezioni?', 'I’m interested in swimming. What time are the lessons?'],
+    ['Istruttrice', 'Il martedì e il giovedì alle sette di sera. L’abbonamento mensile costa quarantacinque euro.', 'Tuesdays and Thursdays at seven p.m. The monthly membership costs forty-five euros.'],
+    ['Cliente', 'C’è una lezione di prova?', 'Is there a trial class?'],
+    ['Istruttrice', 'Sì, la prima è gratuita. Per iscriversi però serve il certificato medico.', 'Yes, the first one is free. But to enrol you need a medical certificate.'],
+    ['Cliente', 'Va bene, allora vengo giovedì per la prova.', 'OK, then I’ll come on Thursday for the trial.']
+  ],
+  reading: ['Mi chiamo Tommaso e fino a un anno fa non facevo sport. Poi un collega mi ha convinto a giocare a calcetto il lunedì sera. Adesso mi alleno tre volte alla settimana: il lunedì gioco con i colleghi, il mercoledì vado in piscina e il sabato faccio una corsa al parco. Ho perso cinque chili e dormo molto meglio.', 'What does Tommaso do on Wednesdays, and what changes has he noticed?', 'He goes to the swimming pool; he has lost five kilos and sleeps much better.'],
+  listening: ['Il corso di yoga per principianti è il lunedì alle diciotto e trenta. Portate un tappetino e una bottiglia d’acqua.', 'Listen. When is the beginners’ yoga class, and what should you bring?', 'Monday at 6:30 p.m.; a mat and a bottle of water.'],
+  speaking: 'Describe your sports habits (or ones you want to start) using giocare a, fare and andare, then ask a gym three questions about a course.',
+  writing: ['Write a message to a sports centre asking for information about a course.', 'Buongiorno, vorrei informazioni sul corso di tennis per adulti. In quali giorni sono le lezioni e quanto costa l’abbonamento mensile? È possibile fare una lezione di prova? Grazie, saluti, Irene Lund.', 'Check: the activity, specific questions (giorni, prezzo, prova), polite opening and closing.'],
+  corrections: [
+    ['Faccio a calcio il sabato.', 'Gioco a calcio il sabato.', 'Team and ball sports use giocare a.'],
+    ['Vado alla palestra ogni giorno.', 'Vado in palestra ogni giorno.', 'The usual expression is andare in palestra.']
+  ],
+  questions: [
+    ['Which course interests the customer?', ['Yoga', 'Swimming', 'Boxing'], 1, 'Mi interessa il nuoto.'],
+    ['When are the swimming lessons?', ['Monday and Wednesday', 'Tuesday and Thursday at 7 p.m.', 'Every morning'], 1, 'Il martedì e il giovedì alle sette di sera.'],
+    ['How much is the monthly membership?', ['€35', '€45', '€54'], 1, 'Quarantacinque euro.'],
+    ['What is needed to enrol?', ['A medical certificate', 'A photo', 'A deposit'], 0, 'Serve il certificato medico.'],
+    ['How much weight has Tommaso lost?', ['Three kilos', 'Five kilos', 'Ten kilos'], 1, 'Ho perso cinque chili.'],
+    ['Listen. What two things should yoga students bring?', ['A mat and water', 'Shoes and a towel', 'A ball and water'], 0, 'Un tappetino e una bottiglia d’acqua.', 'listen'],
+    ['Complete: Mia figlia ___ a pallavolo.', ['gioca', 'fa', 'va'], 0, 'Ball sport: giocare a.'],
+    ['Complete: Il sabato ___ yoga.', ['faccio', 'gioco a', 'vado a'], 0, 'Fare yoga.'],
+    ['Complete: Noi ___ tre volte alla settimana. (allenarsi)', ['ci alleniamo', 'si allenano', 'alleniamo noi'], 0, 'Noi: ci alleniamo.'],
+    ['What is una lezione di prova?', ['A trial class', 'An exam', 'A private lesson'], 0, 'Prova = trial.']
+  ]
+});
+
+addedLessons.push({
+  id: 150, level: 'A2', title: 'Describe your town to a visitor', emoji: '🏘️',
+  objectives: ['Describe a town’s size, places and atmosphere.', 'Recommend places with ti consiglio and vale la pena.', 'Use relative che to add details.'],
+  explanation: [
+    'Per descrivere una città parli delle dimensioni (è una città piccola ma vivace), dei luoghi (c’è un centro storico, ci sono molti parchi) e dell’atmosfera (è tranquilla, è caotica). Per consigliare: Ti consiglio di visitare…, Vale la pena vedere…, Da non perdere è… Con che aggiungi informazioni: C’è un mercato che apre ogni sabato.',
+    'Describe size and character with adjectives (piccola, vivace, tranquilla, caotica, turistica), places with c’è / ci sono, and recommend with ti consiglio di + infinitive, vale la pena + infinitive (it’s worth…), da non perdere (not to be missed). Che (who / which / that) joins a detail to a noun: il ponte che vedi è del Seicento.'
+  ],
+  pronunciation: ['Vivace has a soft c: vi-VA-che. Vale la pena: VA-le la PE-na. Centro storico: CHEN-tro STO-ri-ko.', 'La mia città è piccola ma vivace: vale la pena visitare il centro storico.'],
+  words: [
+    ['il centro storico', 'masculine', 'i centri storici', 'old town, historic centre', 'Il centro storico è pedonale.', 'The old town is pedestrianised.'],
+    ['vivace', 'adjective', 'vivaci', 'lively', 'La sera la piazza è molto vivace.', 'In the evening the square is very lively.'],
+    ['tranquillo', 'adjective', 'tranquilli', 'quiet, calm', 'Il mio quartiere è tranquillo.', 'My neighbourhood is quiet.'],
+    ['il quartiere', 'masculine', 'i quartieri', 'neighbourhood, district', 'Abito in un quartiere popolare.', 'I live in a working-class neighbourhood.'],
+    ['il lungomare', 'masculine', 'i lungomari', 'seafront promenade', 'Facciamo una passeggiata sul lungomare.', 'Let’s go for a walk on the seafront.'],
+    ['valere la pena', 'expression', '—', 'to be worth it', 'Vale la pena salire sulla torre.', 'It’s worth climbing the tower.']
+  ],
+  construction: 'È una città + adjective. C’è + singular / Ci sono + plural. Ti consiglio di + infinitive. Vale la pena + infinitive. Noun + che + verb (Il museo che preferisco è…). Contrast: è piccola ma vivace.',
+  patterns: [['Ti consiglio di andare al mercato del sabato.', 'I recommend going to the Saturday market.'], ['Vale la pena vedere il tramonto dal porto.', 'It’s worth seeing the sunset from the harbour.'], ['C’è un bar che fa un caffè buonissimo.', 'There’s a bar that makes amazing coffee.']],
+  verb: ['Consigliare · present', 'consiglio, consigli, consiglia, consigliamo, consigliate, consigliano'],
+  registers: [['Formal', 'Le consiglio di visitare la cattedrale la mattina presto.', 'I recommend visiting the cathedral early in the morning.'], ['Informal', 'Devi assolutamente provare la focaccia!', 'You absolutely have to try the focaccia!']],
+  dialogue: [
+    ['Hana', 'Il mese prossimo vengo a trovarti a Lecce! Com’è la città?', 'Next month I’m coming to see you in Lecce! What’s the town like?'],
+    ['Giulia', 'È una città piccola ma molto bella e vivace. Il centro storico è tutto in pietra chiara.', 'It’s a small but very beautiful, lively town. The old town is all in pale stone.'],
+    ['Hana', 'Cosa mi consigli di vedere?', 'What do you recommend I see?'],
+    ['Giulia', 'Vale la pena visitare piazza del Duomo di sera, quando è illuminata.', 'It’s worth visiting Piazza del Duomo in the evening, when it’s lit up.'],
+    ['Hana', 'E il mare è lontano?', 'And is the sea far?'],
+    ['Giulia', 'No, ci sono spiagge bellissime a venti minuti in macchina.', 'No, there are beautiful beaches twenty minutes away by car.'],
+    ['Hana', 'Perfetto! E da mangiare?', 'Perfect! And to eat?'],
+    ['Giulia', 'Ti consiglio il pasticciotto, un dolce che si mangia a colazione.', 'I recommend the pasticciotto, a pastry you eat for breakfast.']
+  ],
+  reading: ['Benvenuti a Camogli! È un piccolo paese di pescatori sulla costa ligure, a mezz’ora da Genova. Le case sul porto sono alte e colorate. Il lungomare è perfetto per una passeggiata al tramonto. Vale la pena prendere il battello per San Fruttuoso, un’abbazia che si raggiunge solo dal mare o a piedi. A maggio c’è la Sagra del Pesce, una festa che attira migliaia di visitatori.', 'How can you reach San Fruttuoso, and what happens in May?', 'Only by sea or on foot; the Sagra del Pesce, a fish festival that attracts thousands of visitors.'],
+  listening: ['Il mio quartiere è tranquillo, ma non è noioso. C’è un parco grande e ci sono tanti piccoli ristoranti che sono aperti fino a tardi.', 'Listen. How does the speaker describe the neighbourhood?', 'Quiet but not boring, with a big park and many small restaurants open until late.'],
+  speaking: 'Describe your town or city to a visitor: size, atmosphere, two places to see with vale la pena, and one food to try.',
+  writing: ['Write a short guide (70–90 words) to your town for a friend who is visiting.', 'La mia città, Lione, è grande ma non caotica. Il centro storico, che si chiama Vieux Lyon, è pieno di vicoli stretti. Ti consiglio di salire sulla collina di Fourvière: la vista è magnifica. Vale la pena anche fare una passeggiata lungo il fiume la sera. Da non perdere sono i “bouchon”, ristoranti tipici che servono piatti tradizionali.', 'Check: descriptive adjectives with agreement, c’è / ci sono, ti consiglio di, vale la pena + infinitive, and at least one che clause.'],
+  corrections: [
+    ['La città è piccolo ma vivace.', 'La città è piccola ma vivace.', 'Città is feminine, so the adjective agrees: piccola.'],
+    ['Ci è un bel parco.', 'C’è un bel parco.', 'Ci + è contracts to c’è.']
+  ],
+  questions: [
+    ['How does Giulia describe Lecce?', ['Small but beautiful and lively', 'Big and chaotic', 'Quiet and boring'], 0, 'Piccola ma molto bella e vivace.'],
+    ['When should Hana visit Piazza del Duomo?', ['In the morning', 'In the evening', 'At lunchtime'], 1, 'Di sera, quando è illuminata.'],
+    ['How far are the beaches?', ['Five minutes on foot', 'Twenty minutes by car', 'An hour by train'], 1, 'A venti minuti in macchina.'],
+    ['What is a pasticciotto?', ['A breakfast pastry', 'A type of pasta', 'A local wine'], 0, 'Un dolce che si mangia a colazione.'],
+    ['How far is Camogli from Genoa?', ['Half an hour', 'One hour', 'Two hours'], 0, 'A mezz’ora da Genova.'],
+    ['Listen. Until when are the restaurants open?', ['Until late', 'Until 9 p.m.', 'Only at lunch'], 0, 'Aperti fino a tardi.', 'listen'],
+    ['Complete: Ti consiglio ___ provare la focaccia.', ['di', 'a', 'per'], 0, 'Consigliare di + infinitive.'],
+    ['Complete: C’è un mercato ___ apre il sabato.', ['che', 'chi', 'cui'], 0, 'Relative che as subject.'],
+    ['Complete: Nel centro ___ molti musei.', ['ci sono', 'c’è', 'ci è'], 0, 'Plural: ci sono.'],
+    ['What does vivace mean?', ['Lively', 'Expensive', 'Ancient'], 0, 'Vivace = lively.']
+  ]
+});
