@@ -927,3 +927,203 @@ expandedLessons[3] = {
     ['Ask a new colleague formally if they have children.', ['Hai figli?', 'Ha figli?', 'Avete figlio?'], 1, 'Formal Lei: ha.']
   ]
 };
+
+expandedLessons[4] = {
+  level: 'A1', title: 'Food', focus: 'Meals of the day, what you eat and drink, and simple preferences.',
+  objectives: ['Name common foods and the three main meals.', 'Say what you eat and drink with mangiare and bere.', 'Say what you like with mi piace and mi piacciono.'],
+  explanation: [
+    'I pasti principali sono la colazione, il pranzo e la cena. Per dire cosa mangi usi mangiare (mangio la pasta) e per le bevande bere, che è irregolare (bevo un tè). Per i gusti usi mi piace con un nome singolare o un verbo (mi piace il pesce, mi piace cucinare) e mi piacciono con un nome plurale (mi piacciono le verdure).',
+    'The main meals are la colazione (breakfast), il pranzo (lunch) and la cena (dinner). Use mangiare for food and the irregular bere (bevo, bevi, beve…) for drinks. For likes, use mi piace + singular noun or infinitive and mi piacciono + plural noun. The thing you like is the grammatical subject.'
+  ],
+  pronunciation: ['Piace has a soft c: PYAH-che. Piacciono has a long cc and stress on the first syllable: PYAT-cho-no. Formaggio has a long gg: for-MAD-jo.', 'Mi piace il formaggio, ma non mi piacciono i funghi.'],
+  words: [
+    ['la colazione', 'feminine', 'le colazioni', 'breakfast', 'A colazione bevo un caffè.', 'At breakfast I drink a coffee.'],
+    ['il pranzo', 'masculine', 'i pranzi', 'lunch', 'Il pranzo è all’una.', 'Lunch is at one.'],
+    ['la cena', 'feminine', 'le cene', 'dinner', 'La cena è pronta!', 'Dinner is ready!'],
+    ['la verdura', 'feminine', 'le verdure', 'vegetables', 'Mangio molta verdura.', 'I eat a lot of vegetables.'],
+    ['il formaggio', 'masculine', 'i formaggi', 'cheese', 'Questo formaggio è molto buono.', 'This cheese is very good.'],
+    ['il pesce', 'masculine', 'i pesci', 'fish', 'Il venerdì mangiamo pesce.', 'On Fridays we eat fish.']
+  ],
+  construction: 'A + meal + verb: A pranzo mangio un panino. Likes: mi piace + singular / infinitive, mi piacciono + plural. Dislikes: non mi piace / non mi piacciono. Ask: Ti piace…? (tu) / Le piace…? (Lei).',
+  patterns: [['A cena mangiamo la minestra.', 'For dinner we eat soup.'], ['Ti piacciono i dolci?', 'Do you like sweets?'], ['Non bevo latte.', 'I don’t drink milk.']],
+  verb: ['Bere · present', 'io bevo, tu bevi, lui/lei/Lei beve, noi beviamo, voi bevete, loro bevono'],
+  registers: [['Formal', 'Le piace la cucina italiana, signora?', 'Do you like Italian cooking, madam?'], ['Informal', 'Cosa mangi a colazione?', 'What do you eat for breakfast?']],
+  dialogue: [
+    ['Nonna', 'Cosa mangi a colazione, Leo?', 'What do you eat for breakfast, Leo?'],
+    ['Leo', 'Pane e marmellata, e bevo un succo di frutta.', 'Bread and jam, and I drink a fruit juice.'],
+    ['Nonna', 'Solo questo? E a pranzo?', 'Is that all? And at lunch?'],
+    ['Leo', 'A scuola mangio un primo e un po’ di verdura.', 'At school I eat a first course and some vegetables.'],
+    ['Nonna', 'Ti piacciono le verdure?', 'Do you like vegetables?'],
+    ['Leo', 'Mi piacciono le carote, ma non mi piacciono gli spinaci!', 'I like carrots, but I don’t like spinach!']
+  ],
+  reading: ['In Italia la colazione è spesso dolce: un caffè o un cappuccino e un cornetto o dei biscotti. Il pranzo è all’una o alle due e molte persone mangiano un primo, come la pasta. La cena è tardi, alle otto o alle nove di sera. La domenica la famiglia pranza insieme.', 'What is a typical Italian breakfast, and when is dinner?', 'Something sweet: coffee or cappuccino with a croissant or biscuits. Dinner is late, at eight or nine p.m.'],
+  listening: ['Io sono vegetariano: non mangio carne e non mangio pesce. Mi piacciono molto i legumi e il formaggio.', 'Listen. What doesn’t the speaker eat, and what does he like?', 'He doesn’t eat meat or fish; he likes legumes and cheese.'],
+  speaking: 'Say what you eat at each meal on a normal day, and name two foods you like and one you don’t.',
+  writing: ['Write a short message to an Italian host family about your eating habits: meals, likes and one thing you don’t eat.', 'Buongiorno! A colazione bevo un tè e mangio yogurt. Mi piace molto la pasta e mi piacciono le verdure. Non mangio carne di maiale. Grazie!', 'Check: a + meal, mi piace vs mi piacciono, bere forms, and a polite tone for a host family.'],
+  corrections: [
+    ['Mi piace le verdure.', 'Mi piacciono le verdure.', 'A plural subject (le verdure) needs piacciono.'],
+    ['Io piaccio la pizza.', 'Mi piace la pizza.', 'The thing liked is the subject; the person is mi (to me).']
+  ],
+  questions: [
+    ['What does Leo drink at breakfast?', ['Milk', 'Fruit juice', 'Tea'], 1, 'Bevo un succo di frutta.'],
+    ['Where does Leo have lunch?', ['At home', 'At school', 'At his grandmother’s'], 1, 'A scuola mangio un primo.'],
+    ['What vegetable doesn’t Leo like?', ['Carrots', 'Spinach', 'Potatoes'], 1, 'Non mi piacciono gli spinaci.'],
+    ['According to the text, when is dinner in Italy?', ['At six', 'At eight or nine', 'At midnight'], 1, 'Alle otto o alle nove di sera.'],
+    ['Listen. What kind of diet does the speaker follow?', ['Vegan', 'Vegetarian', 'Gluten-free'], 1, 'Sono vegetariano.', 'listen'],
+    ['Complete: Mi ___ il caffè.', ['piace', 'piacciono', 'piaccio'], 0, 'Singular subject: piace.'],
+    ['Complete: Ti ___ i biscotti?', ['piace', 'piacciono', 'piaci'], 1, 'Plural subject: piacciono.'],
+    ['Complete: Noi ___ acqua frizzante.', ['beviamo', 'bevemo', 'bevono'], 0, 'Bere: noi beviamo.'],
+    ['Which meal is il pranzo?', ['Breakfast', 'Lunch', 'Dinner'], 1, 'Il pranzo is lunch.'],
+    ['Ask your manager if she likes fish.', ['Ti piace il pesce?', 'Le piace il pesce?', 'Lei piace il pesce?'], 1, 'Formal: Le piace.']
+  ]
+};
+
+expandedLessons[5] = {
+  level: 'A1', title: 'Colors', focus: 'Colour adjectives, their agreement and the invariable colours.',
+  objectives: ['Name the main colours.', 'Make colour adjectives agree with the noun.', 'Recognise colours that never change (blu, rosa, viola, beige).'],
+  explanation: [
+    'I colori sono aggettivi e vanno dopo il nome. Quelli in -o hanno quattro forme (rosso, rossa, rossi, rosse); quelli in -e ne hanno due (verde, verdi; arancione, arancioni). Alcuni colori sono invariabili: blu, rosa, viola, beige e i colori con chiaro o scuro (una maglia verde scuro).',
+    'Colours follow the noun. Adjectives in -o have four forms, those in -e two. Blu, rosa, viola, beige and compound colours like verde chiaro never change: le scarpe blu, i fiori rosa. Ask Di che colore è…? for one thing and Di che colore sono…? for several.'
+  ],
+  pronunciation: ['Giallo has a soft gi and a long ll: JAL-lo. Arancione has a soft ci and stress on cio: a-ran-CHO-ne. Grigio sounds GREE-jo.', 'Una borsa gialla, due maglie arancioni, un cappotto grigio.'],
+  words: [
+    ['rosso', 'adjective', 'rossi', 'red', 'Ho una macchina rossa.', 'I have a red car.'],
+    ['giallo', 'adjective', 'gialli', 'yellow', 'I taxi di New York sono gialli.', 'New York taxis are yellow.'],
+    ['verde', 'adjective', 'verdi', 'green', 'Lei ha gli occhi verdi.', 'She has green eyes.'],
+    ['blu', 'adjective (invariable)', 'blu', 'blue', 'Le mie scarpe sono blu.', 'My shoes are blue.'],
+    ['la maglia', 'feminine', 'le maglie', 'jumper, top', 'Questa maglia è grigia.', 'This jumper is grey.'],
+    ['il colore', 'masculine', 'i colori', 'colour', 'Qual è il tuo colore preferito?', 'What is your favourite colour?']
+  ],
+  construction: 'Noun + colour, agreeing: una gonna nera, due gonne nere. Invariable: blu, rosa, viola, beige, and colour + chiaro/scuro. Question: Di che colore è/sono + noun?',
+  patterns: [['Di che colore è la tua bici? È bianca.', 'What colour is your bike? It’s white.'], ['Vorrei la stessa maglia in blu.', 'I’d like the same jumper in blue.'], ['I pomodori sono rossi e le banane sono gialle.', 'Tomatoes are red and bananas are yellow.']],
+  verb: ['Preferire · present (-isc-)', 'preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono'],
+  registers: [['Formal', 'Questa giacca ce l’avete anche in nero?', 'Do you have this jacket in black as well?'], ['Informal', 'Che colore preferisci, il rosso o il verde?', 'Which colour do you prefer, red or green?']],
+  dialogue: [
+    ['Commessa', 'Buongiorno, posso aiutarla?', 'Good morning, can I help you?'],
+    ['Cliente', 'Sì, cerco una maglia per mia figlia. Le piace il viola.', 'Yes, I’m looking for a jumper for my daughter. She likes purple.'],
+    ['Commessa', 'Abbiamo questa maglia viola e questa rosa.', 'We have this purple jumper and this pink one.'],
+    ['Cliente', 'Quella viola è bella. Ce l’avete anche in verde scuro?', 'The purple one is nice. Do you have it in dark green too?'],
+    ['Commessa', 'Sì, ecco. Preferisce la viola o la verde?', 'Yes, here it is. Do you prefer the purple or the green one?'],
+    ['Cliente', 'Prendo la viola: è il suo colore preferito.', 'I’ll take the purple one: it’s her favourite colour.']
+  ],
+  reading: ['La bandiera italiana ha tre colori: verde, bianco e rosso. Per questo si chiama “il Tricolore”. Le magliette della nazionale di calcio, però, sono azzurre, e i tifosi chiamano la squadra “gli Azzurri”. A Milano i taxi sono bianchi, a Roma anche.', 'What are the colours of the Italian flag, and what colour are the national football shirts?', 'Green, white and red; the football shirts are azzurre (light blue).'],
+  listening: ['Il mio gatto è nero con le zampe bianche. Il cane del vicino è marrone e ha un collare rosso.', 'Listen. Describe the speaker’s cat.', 'Black with white paws.'],
+  speaking: 'Describe what you are wearing today, with colours, and say your favourite colour.',
+  writing: ['Write four sentences describing a room or an outfit, with at least one invariable colour.', 'La mia camera è piccola. Le pareti sono bianche e il letto è blu. Ci sono due cuscini rosa e una lampada gialla. Il tappeto è verde scuro.', 'Check: colours after the noun, agreement for -o and -e adjectives, and invariable blu/rosa/viola.'],
+  corrections: [
+    ['Ho due maglie blue.', 'Ho due maglie blu.', 'Blu is invariable.'],
+    ['Una rossa macchina.', 'Una macchina rossa.', 'Colour adjectives follow the noun.']
+  ],
+  questions: [
+    ['What colour does the daughter like?', ['Pink', 'Purple', 'Green'], 1, 'Le piace il viola.'],
+    ['Which jumper does the customer buy?', ['The pink one', 'The purple one', 'The dark green one'], 1, 'Prendo la viola.'],
+    ['What is the Italian flag called?', ['Il Tricolore', 'Gli Azzurri', 'La Bandiera Rossa'], 0, 'Si chiama il Tricolore.'],
+    ['What colour are the national football shirts?', ['Green', 'Red', 'Light blue'], 2, 'Le magliette sono azzurre.'],
+    ['Listen. What colour is the neighbour’s dog’s collar?', ['Red', 'Brown', 'Black'], 0, 'Ha un collare rosso.', 'listen'],
+    ['Complete: due scarpe ___ (black)', ['nero', 'nere', 'neri'], 1, 'Feminine plural: nere.'],
+    ['Complete: tre fiori ___ (pink)', ['rosi', 'rose', 'rosa'], 2, 'Rosa is invariable.'],
+    ['Complete: gli occhi ___ (green)', ['verdi', 'verde', 'verdes'], 0, 'Adjectives in -e: plural -i.'],
+    ['Ask what colour the car is.', ['Di che colore è la macchina?', 'Che colore ha la macchina?', 'Quale colore è macchina?'], 0, 'Di che colore è…?'],
+    ['Complete: Io ___ il blu. (prefer)', ['preferisco', 'prefero', 'preferiscono'], 0, '-isc- verb: preferisco.']
+  ]
+};
+
+expandedLessons[6] = {
+  level: 'A1', title: 'Days and months', focus: 'Days, months, seasons and dates for plans.',
+  objectives: ['Say the days of the week and the months.', 'Give dates and say when something happens.', 'Distinguish lunedì (this Monday) from il lunedì (every Monday).'],
+  explanation: [
+    'Giorni e mesi si scrivono con la lettera minuscola. I giorni sono maschili, tranne la domenica. Senza articolo il giorno indica un giorno preciso (lunedì vado dal medico); con l’articolo indica un’abitudine (il lunedì vado in palestra). Per i mesi si usa a o in: a maggio, in maggio. Le stagioni: la primavera, l’estate, l’autunno, l’inverno.',
+    'Days and months are lowercase. All days are masculine except domenica. Without an article a day means a specific day; with il/la it means every week. Use a or in with months (a marzo, in marzo) and in with seasons (in estate). Ask the date with Che giorno è oggi? or Quanti ne abbiamo oggi?'
+  ],
+  pronunciation: ['Lunedì, martedì, mercoledì, giovedì and venerdì are stressed on the final ì, written with an accent. Domenica is stressed on me: do-MEH-ni-ka.', 'Lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica.'],
+  words: [
+    ['il giorno', 'masculine', 'i giorni', 'day', 'Lavoro cinque giorni alla settimana.', 'I work five days a week.'],
+    ['la settimana', 'feminine', 'le settimane', 'week', 'La prossima settimana sono in ferie.', 'Next week I’m on holiday.'],
+    ['il mese', 'masculine', 'i mesi', 'month', 'Agosto è il mese delle vacanze.', 'August is the holiday month.'],
+    ['la stagione', 'feminine', 'le stagioni', 'season', 'La mia stagione preferita è l’autunno.', 'My favourite season is autumn.'],
+    ['il fine settimana', 'masculine', 'i fine settimana', 'weekend', 'Il fine settimana dormo tanto.', 'At the weekend I sleep a lot.'],
+    ['oggi', 'adverb', '—', 'today', 'Oggi è venerdì.', 'Today is Friday.']
+  ],
+  construction: 'Specific day: lunedì + verb. Habit: il lunedì + verb. Month: a/in + month. Season: in + season. Date: Oggi è + il + number + month. Ask: Che giorno è oggi?',
+  patterns: [['Sabato vado al mare.', 'On Saturday (this one) I’m going to the seaside.'], ['Il sabato vado al mare.', 'On Saturdays I go to the seaside.'], ['In inverno fa freddo.', 'In winter it is cold.']],
+  verb: ['Andare · present', 'vado, vai, va, andiamo, andate, vanno'],
+  registers: [['Formal', 'Le va bene giovedì 12 alle dieci?', 'Is Thursday the 12th at ten all right for you?'], ['Informal', 'Che fai domenica?', 'What are you doing on Sunday?']],
+  dialogue: [
+    ['Laura', 'Che giorno è oggi?', 'What day is it today?'],
+    ['Pietro', 'È mercoledì, il 3 aprile.', 'It’s Wednesday, 3 April.'],
+    ['Laura', 'Allora venerdì è il compleanno di Anna!', 'So Friday is Anna’s birthday!'],
+    ['Pietro', 'È vero! Il venerdì però lavoro fino alle sette.', 'That’s true! But on Fridays I work until seven.'],
+    ['Laura', 'Facciamo la festa sabato, allora?', 'Shall we have the party on Saturday, then?'],
+    ['Pietro', 'Perfetto, sabato 6 aprile.', 'Perfect, Saturday 6 April.']
+  ],
+  reading: ['Calendario del corso di cucina: le lezioni sono il martedì e il giovedì sera, da ottobre a dicembre. A dicembre non c’è lezione il 24 e il 26. A gennaio il corso ricomincia giovedì 9. In primavera c’è un corso speciale sui dolci.', 'On which days are the lessons, and when does the course restart in January?', 'On Tuesday and Thursday evenings; it restarts on Thursday 9 January.'],
+  listening: ['Il museo è chiuso il lunedì. Questo mese, però, lunedì 15 è aperto per una mostra speciale.', 'Listen. Is the museum normally open on Mondays? What is different this month?', 'No, it is closed on Mondays; but on Monday the 15th it is open for a special exhibition.'],
+  speaking: 'Say today’s date, your favourite day of the week and why, and one thing you do every week on a specific day.',
+  writing: ['Write your weekly timetable in four sentences, using il + day for habits and one specific plan for next week.', 'Il lunedì e il mercoledì vado in palestra. Il martedì studio italiano. Il sabato faccio la spesa. Giovedì prossimo vado dal dentista.', 'Check: lowercase days, il + day for habits, no article for one specific day, and correct verb forms.'],
+  corrections: [
+    ['Oggi è Lunedì 5 Marzo.', 'Oggi è lunedì 5 marzo.', 'Days and months are lowercase.'],
+    ['Il domenica dormo.', 'La domenica dormo.', 'Domenica is feminine: la domenica.']
+  ],
+  questions: [
+    ['What is the date in the dialogue?', ['Wednesday 3 April', 'Friday 5 April', 'Saturday 6 April'], 0, 'È mercoledì, il 3 aprile.'],
+    ['Why can’t Pietro celebrate on Friday?', ['He works until seven', 'He is away', 'He has a lesson'], 0, 'Il venerdì lavoro fino alle sette.'],
+    ['On which days is the cooking course?', ['Monday and Wednesday', 'Tuesday and Thursday', 'Saturday and Sunday'], 1, 'Il martedì e il giovedì sera.'],
+    ['When is the special dessert course?', ['In autumn', 'In winter', 'In spring'], 2, 'In primavera c’è un corso speciale sui dolci.'],
+    ['Listen. When is the museum normally closed?', ['On Mondays', 'On Sundays', 'On the 15th'], 0, 'Il museo è chiuso il lunedì.', 'listen'],
+    ['What does Il sabato gioco a calcio mean?', ['I play football this Saturday', 'I play football on Saturdays', 'I played football on Saturday'], 1, 'Article + day = every week.'],
+    ['Which day is feminine?', ['sabato', 'domenica', 'venerdì'], 1, 'La domenica.'],
+    ['Complete: ___ estate andiamo al mare.', ['A', 'In', 'Di'], 1, 'Seasons take in.'],
+    ['Which month comes after luglio?', ['giugno', 'agosto', 'settembre'], 1, 'Luglio (July) → agosto (August).'],
+    ['Complete: Domani noi ___ a Firenze.', ['andiamo', 'vanno', 'andate'], 0, 'Andare: noi andiamo.']
+  ]
+};
+
+expandedLessons[7] = {
+  level: 'A1', title: 'Essere and avere', focus: 'The two key verbs and the expressions that use avere.',
+  objectives: ['Conjugate essere and avere in the present.', 'Use essere for identity, origin and description.', 'Use avere for possession, age and expressions like avere fame.'],
+  explanation: [
+    'Essere si usa per dire chi sei, com’è una cosa e da dove vieni: Sono Marta, sono stanca, sono di Torino. Avere indica possesso (ho una bici) e si usa in molte espressioni dove l’inglese usa “to be”: avere fame, sete, caldo, freddo, sonno, fretta, paura e avere vent’anni.',
+    'Use essere (to be) for identity, nationality, origin and description: È medico, è alto. Use avere (to have) for possession and in many expressions where English uses “to be”: ho fame (I’m hungry), ho sete (thirsty), ho freddo (cold), ho sonno (sleepy), ho fretta (in a hurry), ho paura (afraid), ho 30 anni.'
+  ],
+  pronunciation: ['The h in ho, hai, ha, hanno is silent: ho sounds like o. È (is) has an open e, while e (and) is closed. Hanno has a long nn: AN-no.', 'Ho fame, hai sete, ha sonno, hanno fretta.'],
+  words: [
+    ['la fame', 'feminine', '—', 'hunger', 'Ho fame: mangiamo?', 'I’m hungry: shall we eat?'],
+    ['la sete', 'feminine', '—', 'thirst', 'Hai sete? C’è dell’acqua.', 'Are you thirsty? There’s some water.'],
+    ['il sonno', 'masculine', '—', 'sleepiness', 'I bambini hanno sonno.', 'The children are sleepy.'],
+    ['la fretta', 'feminine', '—', 'hurry', 'Scusa, ho fretta!', 'Sorry, I’m in a hurry!'],
+    ['stanco', 'adjective', 'stanchi', 'tired', 'Sono stanco dopo il lavoro.', 'I’m tired after work.'],
+    ['la paura', 'feminine', 'le paure', 'fear', 'Mio figlio ha paura del buio.', 'My son is afraid of the dark.']
+  ],
+  construction: 'essere + noun/adjective/di + city (Sono insegnante, Sono stanca, Sono di Pisa). avere + noun (Ho una casa). avere + fame/sete/caldo/freddo/sonno/fretta/paura. Note: stanco uses essere, sonno uses avere.',
+  patterns: [['Siamo in ritardo e abbiamo fretta.', 'We are late and in a hurry.'], ['Hai freddo? Chiudo la finestra.', 'Are you cold? I’ll close the window.'], ['Lei è di Milano e ha due figli.', 'She is from Milan and has two children.']],
+  verb: ['Essere and avere · present', 'essere: sono, sei, è, siamo, siete, sono · avere: ho, hai, ha, abbiamo, avete, hanno'],
+  registers: [['Formal', 'Ha freddo, signora? Vuole una coperta?', 'Are you cold, madam? Would you like a blanket?'], ['Informal', 'Sei stanco? Hai sonno?', 'Are you tired? Are you sleepy?']],
+  dialogue: [
+    ['Mamma', 'Ragazzi, siete pronti? Siamo in ritardo!', 'Kids, are you ready? We’re late!'],
+    ['Giulio', 'Io sono pronto, ma ho fame.', 'I’m ready, but I’m hungry.'],
+    ['Mamma', 'Hai fame? Ecco una banana. E tu, Sofia?', 'You’re hungry? Here’s a banana. And you, Sofia?'],
+    ['Sofia', 'Io ho sonno e ho freddo.', 'I’m sleepy and I’m cold.'],
+    ['Mamma', 'Prendi la giacca! Abbiamo fretta.', 'Take your jacket! We’re in a hurry.'],
+    ['Sofia', 'Va bene, mamma. Ecco, sono pronta.', 'OK, mum. There, I’m ready.']
+  ],
+  reading: ['Questo è Bruno. È un cane di sei anni ed è molto buono. Ha il pelo marrone e le orecchie lunghe. Bruno ha sempre fame e ha paura dei temporali. D’estate ha caldo e dorme in cucina, dove il pavimento è fresco.', 'How old is Bruno, and what is he afraid of?', 'He is six; he is afraid of thunderstorms.'],
+  listening: ['Scusi, ho molta sete. C’è un bar qui vicino? Ho fretta perché il mio treno parte tra dieci minuti.', 'Listen. What does the speaker need, and why is he in a hurry?', 'He is very thirsty and wants a bar; his train leaves in ten minutes.'],
+  speaking: 'Say how you are right now using three expressions with avere and one with essere.',
+  writing: ['Write a short note to a flatmate saying how you feel today and what you need.', 'Ciao Marco, oggi sono stanco e ho un po’ di freddo. Ho anche fame: c’è ancora la pasta di ieri? A stasera!', 'Check: essere for stanco, avere for freddo and fame, and correct forms for io.'],
+  corrections: [
+    ['Sono fame.', 'Ho fame.', 'Hunger uses avere in Italian.'],
+    ['Ho stanco.', 'Sono stanco.', 'Stanco is an adjective, so it uses essere.']
+  ],
+  questions: [
+    ['Why does Giulio get a banana?', ['He is hungry', 'He is tired', 'He is cold'], 0, 'Ho fame.'],
+    ['How does Sofia feel?', ['Hungry and thirsty', 'Sleepy and cold', 'Hot and tired'], 1, 'Ho sonno e ho freddo.'],
+    ['What colour is Bruno’s fur?', ['Black', 'Brown', 'White'], 1, 'Ha il pelo marrone.'],
+    ['Where does Bruno sleep in summer?', ['In the garden', 'In the kitchen', 'On the sofa'], 1, 'Dorme in cucina.'],
+    ['Listen. What is the speaker looking for?', ['A station', 'A bar', 'A pharmacy'], 1, 'C’è un bar qui vicino?', 'listen'],
+    ['Complete: Noi ___ caldo.', ['siamo', 'abbiamo', 'avete'], 1, 'Avere caldo: abbiamo.'],
+    ['Complete: Voi ___ di Napoli?', ['siete', 'avete', 'sono'], 0, 'Origin uses essere: siete.'],
+    ['Complete: I bambini ___ paura del cane.', ['sono', 'hanno', 'ha'], 1, 'Avere paura: hanno.'],
+    ['Which sentence is correct?', ['Ho venticinque anni.', 'Sono venticinque anni.', 'Ho venticinque anno.'], 0, 'Age uses avere + anni.'],
+    ['Which sentence says “I am in a hurry”?', ['Ho fretta.', 'Sono fretta.', 'Ho fame.'], 0, 'Avere fretta.']
+  ]
+};
