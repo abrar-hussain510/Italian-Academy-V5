@@ -1790,3 +1790,207 @@ expandedLessons[31] = {
     ['Irregular comparative of cattivo:', ['peggiore', 'più cattivo di peggio', 'pessimo'], 0, 'Cattivo → peggiore (pessimo is the absolute superlative).']
   ]
 };
+
+expandedLessons[32] = {
+  level: 'A2', title: 'Imperative', focus: 'Informal (tu, voi) and formal (Lei) commands, positive and negative.',
+  objectives: ['Give instructions with the tu, noi and voi imperative.', 'Use the formal Lei imperative (Prenda, Scusi, Vada).', 'Make negative commands and attach pronouns correctly.'],
+  explanation: [
+    'L’imperativo serve per istruzioni, consigli e inviti. Tu: parla!, prendi!, senti!, finisci! Voi e noi sono uguali al presente: parlate!, andiamo! Il negativo del tu è non + infinito: Non parlare! Il formale (Lei) usa il congiuntivo: parli, prenda, senta, vada, venga, faccia, scusi. Con tu, noi, voi i pronomi si attaccano al verbo (Dimmi!, Prendilo!); con Lei vanno prima (Mi dica, Lo prenda).',
+    'Tu: -are → -a (aspetta), -ere / -ire → -i (prendi, senti). Short forms: va’ / vai, fa’ / fai, da’ / dai, di’, sta’ / stai — and with pronouns the consonant doubles: dimmi, fammi, dallo. Negative tu = non + infinitive (non toccare). Lei (formal): -are → -i (aspetti), -ere / -ire → -a (prenda, senta); irregular: vada, venga, faccia, dica, abbia, sia. Pronouns go before the Lei form: Si accomodi, Mi scusi.'
+  ],
+  pronunciation: ['Stress on the first syllable for the tu form: AS-pet-ta → as-PET-ta; PREN-di, SEN-ti. Doubling with pronouns: DIM-mi, FAM-mi.', 'Scusi, mi dica: per il Duomo vada sempre dritto e poi giri a destra.'],
+  words: [
+    ['girare', 'verb', '—', 'to turn', 'Giri a sinistra al semaforo.', 'Turn left at the traffic lights (formal).'],
+    ['attraversare', 'verb', '—', 'to cross', 'Attraversa sulle strisce!', 'Cross at the zebra crossing!'],
+    ['accomodarsi', 'reflexive verb', '—', 'to take a seat, come in', 'Si accomodi, prego.', 'Please come in / take a seat.'],
+    ['toccare', 'verb', '—', 'to touch', 'Non toccare, scotta!', 'Don’t touch, it’s hot!'],
+    ['il semaforo', 'masculine', 'i semafori', 'traffic lights', 'Al semaforo, vada dritto.', 'At the lights, go straight on.'],
+    ['sbagliare', 'verb', '—', 'to make a mistake', 'Non preoccuparti se sbagli.', 'Don’t worry if you make a mistake.']
+  ],
+  construction: 'Tu: aspetta / prendi / senti / finisci; negative: non + infinitive. Noi / voi: = present (andiamo, aspettate). Lei: aspetti / prenda / senta / finisca; irregular vada, venga, faccia, dica. Pronouns: attached to tu / noi / voi (aiutami, diteglielo), before Lei (mi aiuti).',
+  patterns: [['Mi dica, signora, come posso aiutarla?', 'Tell me, madam, how can I help you?'], ['Non preoccuparti, andrà tutto bene.', 'Don’t worry, everything will be fine.'], ['Ragazzi, spegnete i telefoni, per favore.', 'Guys, switch off your phones, please.']],
+  verb: ['Andare and fare · imperative', 'tu: va’ / vai, fa’ / fai · Lei: vada, faccia · noi: andiamo, facciamo · voi: andate, fate · non andare, non fare'],
+  registers: [['Formal', 'Prego, si sieda e compili questo modulo.', 'Please sit down and fill in this form.'], ['Informal', 'Dai, sbrigati, che perdiamo il treno!', 'Come on, hurry up, we’ll miss the train!']],
+  dialogue: [
+    ['Turista', 'Scusi, per andare al museo archeologico?', 'Excuse me, how do I get to the archaeological museum?'],
+    ['Signore', 'Allora, vada dritto fino al semaforo e poi giri a destra.', 'So, go straight on to the traffic lights and then turn right.'],
+    ['Turista', 'È lontano?', 'Is it far?'],
+    ['Signore', 'Dieci minuti a piedi. Attraversi la piazza e prenda la seconda strada a sinistra.', 'Ten minutes on foot. Cross the square and take the second street on the left.'],
+    ['Turista', 'Grazie mille. C’è un autobus?', 'Thanks very much. Is there a bus?'],
+    ['Signore', 'Sì, ma non lo prenda adesso: c’è troppo traffico. Faccia una passeggiata!', 'Yes, but don’t take it now: there’s too much traffic. Have a walk!'],
+    ['Turista', 'Va bene, seguo il suo consiglio.', 'OK, I’ll follow your advice.']
+  ],
+  reading: ['Regole della piscina comunale. Fate la doccia prima di entrare in acqua. Mettete sempre la cuffia. Non correte sul bordo della vasca: è scivoloso. Non mangiate negli spogliatoi. Bambini sotto i 10 anni: venite in piscina solo con un adulto. In caso di problemi, chiamate il bagnino. Buona nuotata!', 'What must you always wear, and who must children under 10 come with?', 'A swimming cap; an adult.'],
+  listening: ['Senti, prima di uscire chiudi la finestra, spegni il riscaldamento e non dimenticare le chiavi!', 'Listen. What three things must he do before going out?', 'Close the window, switch off the heating and not forget the keys.'],
+  speaking: 'Give directions from your home to a nearby place, first to a friend (tu), then to an older stranger (Lei).',
+  writing: ['Write instructions for a friend who is looking after your flat (tu), with at least two negative commands.', 'Ciao Tim! Quando arrivi, apri la porta con la chiave grande. Annaffia le piante ogni due giorni e da’ da mangiare al pesce la mattina. Non aprire la finestra del bagno: si rompe! Non usare la lavatrice dopo le dieci di sera. Se hai problemi, chiamami. Grazie!', 'Check: tu imperative endings, negative with non + infinitive, and attached pronouns (chiamami).'],
+  corrections: [
+    ['Non parla così forte! (to a friend)', 'Non parlare così forte!', 'The negative tu imperative is non + infinitive.'],
+    ['Signora, prendi pure una sedia.', 'Signora, prenda pure una sedia.', 'With Lei, use the formal form: prenda.']
+  ],
+  questions: [
+    ['Where does the tourist want to go?', ['The archaeological museum', 'The station', 'The cathedral'], 0, 'Per andare al museo archeologico?'],
+    ['Where should the tourist turn right?', ['At the traffic lights', 'At the square', 'At the church'], 0, 'Vada dritto fino al semaforo e poi giri a destra.'],
+    ['Why shouldn’t the tourist take the bus?', ['There’s too much traffic', 'It’s expensive', 'It’s on strike'], 0, 'Non lo prenda adesso: c’è troppo traffico.'],
+    ['Why mustn’t you run by the pool?', ['It’s slippery', 'It disturbs others', 'It’s forbidden on Sundays'], 0, 'È scivoloso.'],
+    ['Who should you call if there’s a problem at the pool?', ['The lifeguard', 'The manager', 'The police'], 0, 'Chiamate il bagnino.'],
+    ['Listen. What should he not forget?', ['The keys', 'His phone', 'The umbrella'], 0, 'Non dimenticare le chiavi!', 'listen'],
+    ['Tu imperative of finire:', ['finisci', 'finisca', 'finire'], 0, 'Tu: finisci!'],
+    ['Formal imperative of venire:', ['venga', 'vieni', 'veni'], 0, 'Lei: venga.'],
+    ['Negative tu: “Don’t worry!”', ['Non preoccuparti!', 'Non ti preoccupi!', 'Non preoccupati!'], 0, 'Non + infinitive with attached pronoun.'],
+    ['“Tell me!” (to a friend)', ['Dimmi!', 'Mi di’!', 'Dicami!'], 0, 'Di’ + mi → dimmi.']
+  ]
+};
+
+expandedLessons[33] = {
+  level: 'A2', title: 'Indefinite words', focus: 'Qualcuno, nessuno, ognuno, ogni, alcuni, qualche and the double negative.',
+  objectives: ['Use qualcuno / nessuno and the double negative non… nessuno.', 'Use ogni and qualche (always + singular noun).', 'Use alcuni / alcune and ognuno.'],
+  explanation: [
+    'Qualcuno = una persona non precisata (C’è qualcuno?). Nessuno = zero persone: dopo il verbo serve non (Non c’è nessuno), prima del verbo no (Nessuno è venuto). Ogni e qualche sono invariabili e vogliono il nome singolare: ogni giorno, qualche amico (= alcuni amici). Alcuni / alcune concordano e vogliono il plurale. Ognuno = ogni persona (Ognuno porta qualcosa). Nessuno come aggettivo: Non ho nessun problema.',
+    'Qualcuno (someone) vs nessuno (no one): Non ho visto nessuno — Italian keeps both negatives when nessuno follows the verb. Ogni (every) and qualche (some, a few) never change and always take a singular noun: ogni settimana, qualche volta. Alcuni / alcune (some) take a plural noun. Ognuno / ognuna = each one. As an adjective nessuno shortens like un: nessun dubbio, nessuna idea.'
+  ],
+  pronunciation: ['Qualcuno: kwal-KU-no. Ognuno: on-NYU-no, with the gn sound of “canyon”. Qualche: KWAL-ke.', 'Non c’è nessuno in ufficio: ognuno è in ferie!'],
+  words: [
+    ['qualcuno', 'pronoun', '—', 'someone, anyone', 'Qualcuno ha chiamato per te.', 'Someone called for you.'],
+    ['nessuno', 'pronoun / adjective', '—', 'no one; no, not any', 'Nessuno parla inglese qui.', 'No one speaks English here.'],
+    ['ognuno', 'pronoun', '—', 'each one, everyone', 'Ognuno paga il suo.', 'Everyone pays for their own.'],
+    ['ogni', 'adjective (invariable)', '—', 'every, each', 'Ogni mattina corro nel parco.', 'Every morning I run in the park.'],
+    ['qualche', 'adjective (invariable)', '—', 'some, a few', 'Ho qualche domanda.', 'I have a few questions.'],
+    ['alcuni / alcune', 'adjective / pronoun', '—', 'some, a few', 'Alcune amiche vivono all’estero.', 'Some friends live abroad.']
+  ],
+  construction: 'Non + verb + nessuno / nessun + noun (double negative). Nessuno + verb (no non). Ogni / qualche + singular noun. Alcuni / alcune + plural noun. Ognuno + singular verb. C’è qualcuno? / Non c’è nessuno.',
+  patterns: [['C’è qualcuno che parla spagnolo?', 'Is there anyone who speaks Spanish?'], ['Non ho nessuna voglia di uscire.', 'I have no desire at all to go out.'], ['Ogni studente riceve un attestato.', 'Every student receives a certificate.']],
+  verb: ['Conoscere · with indefinites', 'conosco qualcuno, non conosco nessuno, ognuno conosce…, conosciamo alcuni vicini, conoscete qualche ristorante?'],
+  registers: [['Formal', 'C’è qualcuno che può aiutarmi con questo modulo?', 'Is there someone who can help me with this form?'], ['Informal', 'Nessuno mi ha detto niente!', 'Nobody told me anything!']],
+  dialogue: [
+    ['Nuova collega', 'Scusa, c’è qualcuno in sala riunioni?', 'Sorry, is there anyone in the meeting room?'],
+    ['Davide', 'No, non c’è nessuno. È libera.', 'No, there’s no one. It’s free.'],
+    ['Nuova collega', 'Perfetto. Ogni lunedì facciamo la riunione lì, vero?', 'Perfect. Every Monday we have the meeting there, right?'],
+    ['Davide', 'Sì. Ognuno porta il suo computer e presenta il suo progetto.', 'Yes. Everyone brings their own computer and presents their project.'],
+    ['Nuova collega', 'Ho qualche dubbio sulla presentazione…', 'I have a few doubts about the presentation…'],
+    ['Davide', 'Nessun problema: alcuni colleghi ti possono aiutare. Chiedi a Rita!', 'No problem: some colleagues can help you. Ask Rita!'],
+    ['Nuova collega', 'Grazie, sei gentilissimo.', 'Thanks, you’re very kind.']
+  ],
+  reading: ['Festa di quartiere – sabato 14 giugno. Ognuno può portare qualcosa da mangiare o da bere. Alcuni volontari prepareranno la griglia, altri si occuperanno dei giochi per bambini. Non serve nessuna prenotazione e l’ingresso è gratuito per tutti. Se qualcuno ha delle sedie pieghevoli, le porti in piazza venerdì sera. Ogni contributo è benvenuto!', 'Do you need to book, and when should folding chairs be brought?', 'No booking is needed; on Friday evening.'],
+  listening: ['Ho bussato alla porta, ma non ha risposto nessuno. Forse qualcuno è in giardino.', 'Listen. What happened when the speaker knocked?', 'Nobody answered.'],
+  speaking: 'Describe your building or class: is there anyone who…? Does everyone…? Use qualcuno, nessuno, ogni, qualche and alcuni.',
+  writing: ['Write a short notice for your building about a meeting, using at least four indefinite words.', 'Cari vicini, giovedì alle 20 c’è la riunione di condominio nell’atrio. Ognuno può proporre qualche idea per il giardino. Alcuni di noi vorrebbero mettere delle panchine. Se qualcuno non può venire, mi lasci un messaggio. Non ci sono spese: nessuno deve pagare niente. Grazie, Fatima (interno 6).', 'Check: non… nessuno, ogni / qualche + singular, alcuni + plural, ognuno + singular verb.'],
+  corrections: [
+    ['Ho visto nessuno.', 'Non ho visto nessuno.', 'When nessuno follows the verb, add non before the verb.'],
+    ['Ho comprato qualche libri.', 'Ho comprato qualche libro. / Ho comprato alcuni libri.', 'Qualche always takes a singular noun.']
+  ],
+  questions: [
+    ['Is anyone in the meeting room?', ['No, nobody', 'Yes, Rita', 'Yes, the boss'], 0, 'Non c’è nessuno.'],
+    ['When is the team meeting?', ['Every Monday', 'Every Friday', 'Once a month'], 0, 'Ogni lunedì.'],
+    ['What does everyone bring to the meeting?', ['Their own computer', 'Coffee', 'A report'], 0, 'Ognuno porta il suo computer.'],
+    ['Who can help with the presentation?', ['Some colleagues, like Rita', 'Nobody', 'Only the boss'], 0, 'Alcuni colleghi ti possono aiutare. Chiedi a Rita!'],
+    ['How much is entry to the street party?', ['Free', '€5', '€10'], 0, 'L’ingresso è gratuito per tutti.'],
+    ['Listen. Where might someone be?', ['In the garden', 'At work', 'Upstairs'], 0, 'Forse qualcuno è in giardino.', 'listen'],
+    ['Complete: Non conosco ___ in questa città.', ['nessuno', 'qualcuno', 'ognuno'], 0, 'Non… nessuno.'],
+    ['Complete: Ci vediamo ___ settimana.', ['ogni', 'ognuna', 'alcune'], 0, 'Ogni + singular.'],
+    ['Same meaning as “qualche giorno”:', ['alcuni giorni', 'ogni giorno', 'nessun giorno'], 0, 'Qualche + singular = alcuni + plural.'],
+    ['Complete: Non ho ___ idea.', ['nessuna', 'nessun', 'nessuno'], 0, 'Idea is feminine: nessuna.']
+  ]
+};
+
+expandedLessons[34] = {
+  level: 'A2', title: 'Frequency', focus: 'Adverbs and expressions of frequency, and where to put them.',
+  objectives: ['Say how often you do things with sempre, spesso, a volte, raramente, mai.', 'Use expressions like una volta alla settimana, ogni tanto, tutti i giorni.', 'Place frequency words correctly, including with the passato prossimo.'],
+  explanation: [
+    'Gli avverbi di frequenza dicono quanto spesso facciamo qualcosa: sempre, quasi sempre, di solito, spesso, a volte / qualche volta, ogni tanto, raramente, quasi mai, mai. Di solito vanno dopo il verbo (Vado spesso al cinema); con il passato prossimo sempre, spesso e mai vanno tra ausiliare e participio (Sono sempre arrivato puntuale). Di solito e a volte possono stare all’inizio della frase. Altre espressioni: una volta al giorno, due volte alla settimana, tutti i giorni, ogni mese.',
+    'Scale: sempre > quasi sempre > di solito > spesso > a volte / qualche volta / ogni tanto > raramente > quasi mai > (non…) mai. Position: after the conjugated verb (mangio spesso fuori), between auxiliary and participle (ho sempre lavorato), or at the start for di solito, a volte, ogni tanto. Number of times: una volta / due volte + al giorno, alla settimana, al mese, all’anno.'
+  ],
+  pronunciation: ['Raramente: ra-ra-MEN-te. Settimana: set-ti-MA-na, with a long tt. Ogni tanto: ON-nyi TAN-to.', 'Di solito vado in palestra tre volte alla settimana.'],
+  words: [
+    ['di solito', 'expression', '—', 'usually', 'Di solito ceno alle otto.', 'I usually have dinner at eight.'],
+    ['ogni tanto', 'expression', '—', 'every now and then', 'Ogni tanto mangio sushi.', 'Every now and then I eat sushi.'],
+    ['raramente', 'adverb', '—', 'rarely', 'Raramente guardo la TV.', 'I rarely watch TV.'],
+    ['la volta', 'feminine', 'le volte', 'time (occasion)', 'Lo vedo due volte al mese.', 'I see him twice a month.'],
+    ['quasi', 'adverb', '—', 'almost', 'Non bevo quasi mai alcol.', 'I almost never drink alcohol.'],
+    ['l’abitudine', 'feminine', 'le abitudini', 'habit', 'È una buona abitudine.', 'It’s a good habit.']
+  ],
+  construction: 'Verb + sempre / spesso / raramente: Leggo spesso. Auxiliary + sempre / spesso / mai + participle: Non ho mai visto… Start of the sentence: Di solito / A volte / Ogni tanto… Times: una volta + al giorno / alla settimana / al mese / all’anno. Question: Quante volte…? Ogni quanto…?',
+  patterns: [['Quante volte alla settimana fai sport?', 'How many times a week do you do sport?'], ['Non sono mai stato in Sardegna.', 'I’ve never been to Sardinia.'], ['Ogni quanto passa l’autobus? Ogni venti minuti.', 'How often does the bus come? Every twenty minutes.']],
+  verb: ['Andare · with frequency words', 'vado sempre, vai spesso, va raramente, non andiamo mai · sono sempre andato/a, non sono mai andato/a'],
+  registers: [['Formal', 'Con quale frequenza prende questo farmaco?', 'How often do you take this medicine?'], ['Informal', 'Vai spesso in discoteca?', 'Do you often go clubbing?']],
+  dialogue: [
+    ['Ricercatrice', 'Posso farle qualche domanda sulle sue abitudini? Quante volte alla settimana cucina?', 'May I ask you a few questions about your habits? How many times a week do you cook?'],
+    ['Signor Ferri', 'Cucino quasi tutti i giorni. Solo il sabato mangiamo fuori.', 'I cook almost every day. Only on Saturdays do we eat out.'],
+    ['Ricercatrice', 'E fa sport?', 'And do you do any sport?'],
+    ['Signor Ferri', 'Vado in bici due volte alla settimana e ogni tanto nuoto.', 'I cycle twice a week and swim every now and then.'],
+    ['Ricercatrice', 'Guarda spesso la TV?', 'Do you watch TV often?'],
+    ['Signor Ferri', 'Raramente. Preferisco leggere. Non ho mai avuto la TV in camera.', 'Rarely. I prefer reading. I’ve never had a TV in the bedroom.'],
+    ['Ricercatrice', 'Ottimo. Grazie mille per il suo tempo!', 'Excellent. Thank you very much for your time!']
+  ],
+  reading: ['Le abitudini degli italiani con il caffè. Quasi tutti bevono il caffè ogni giorno, di solito al mattino a colazione e dopo pranzo. Molti lo prendono al bar almeno una volta al giorno, in piedi al bancone. Il cappuccino si beve raramente dopo le undici e quasi mai dopo i pasti. Il caffè americano? Lo ordinano soprattutto i turisti.', 'When do Italians usually drink coffee, and when do they almost never drink cappuccino?', 'At breakfast and after lunch; after meals.'],
+  listening: ['L’autobus 7 passa ogni quindici minuti, ma la domenica passa solo una volta all’ora.', 'Listen. How often does the number 7 bus run on weekdays and on Sundays?', 'Every fifteen minutes; once an hour on Sundays.'],
+  speaking: 'Interview a partner about their habits: food, sport, screens, family visits. Use quante volte…? and answer with at least six different frequency expressions.',
+  writing: ['Write 60–80 words about your weekly routine and habits.', 'Di solito mi alzo alle sette e faccio colazione a casa. Vado al lavoro in bici quasi tutti i giorni, ma quando piove prendo l’autobus. Due volte alla settimana vado a lezione di italiano. Ogni tanto esco con i colleghi il venerdì sera. Non mangio quasi mai carne e raramente bevo alcol. La domenica telefono sempre ai miei genitori.', 'Check: a range of frequency words, correct position (vado spesso; non ho mai…), and volte + al / alla.'],
+  corrections: [
+    ['Mai vado al cinema.', 'Non vado mai al cinema.', 'Mai after the verb needs non before it.'],
+    ['Faccio sport due volte in settimana.', 'Faccio sport due volte alla settimana.', 'The usual pattern is volte + alla settimana / al mese.']
+  ],
+  questions: [
+    ['How often does Mr Ferri cook?', ['Almost every day', 'Twice a week', 'Rarely'], 0, 'Cucino quasi tutti i giorni.'],
+    ['When does his family eat out?', ['On Saturdays', 'On Sundays', 'Every Friday'], 0, 'Solo il sabato mangiamo fuori.'],
+    ['How often does he cycle?', ['Twice a week', 'Every day', 'Once a month'], 0, 'Vado in bici due volte alla settimana.'],
+    ['What does Mr Ferri prefer to watching TV?', ['Reading', 'Cycling', 'Cooking'], 0, 'Preferisco leggere.'],
+    ['When is cappuccino rarely drunk?', ['After eleven', 'At breakfast', 'On holiday'], 0, 'Si beve raramente dopo le undici.'],
+    ['Listen. How often does the bus run on Sundays?', ['Once an hour', 'Every fifteen minutes', 'Every half hour'], 0, 'La domenica passa solo una volta all’ora.', 'listen'],
+    ['Put in order: ho / mai / non / visto / Venezia', ['Non ho mai visto Venezia.', 'Non mai ho visto Venezia.', 'Mai non ho visto Venezia.'], 0, 'Non + auxiliary + mai + participle.'],
+    ['Which is the most frequent?', ['quasi sempre', 'spesso', 'ogni tanto'], 0, 'Quasi sempre is near the top of the scale.'],
+    ['Ask “How often?”', ['Ogni quanto?', 'Quanto tempo fa?', 'Da quando?'], 0, 'Ogni quanto = how often.'],
+    ['Complete: Vado dal dentista una volta ___ anno.', ['all’', 'al', 'per'], 0, 'Una volta all’anno.']
+  ]
+};
+
+expandedLessons[35] = {
+  level: 'A2', title: 'Connectors', focus: 'Linking ideas with perché, quindi, però, mentre, se, quando, anche se, invece.',
+  objectives: ['Give reasons and consequences with perché, siccome, quindi, allora.', 'Contrast ideas with ma, però, invece, anche se.', 'Link time and conditions with quando, mentre, se, prima di, dopo.'],
+  explanation: [
+    'I connettivi collegano le frasi. Causa: perché (dopo la frase principale), siccome (all’inizio): Siccome piove, resto a casa. Conseguenza: quindi, allora, per questo. Contrasto: ma, però, invece, anche se (= although). Tempo: quando, mentre, prima di + infinito, dopo + infinito passato o dopo che. Condizione: se + presente (Se hai tempo, chiamami).',
+    'Reason: perché (because) normally follows the main clause; siccome (since / as) starts the sentence. Result: quindi, allora, per questo (so, therefore). Contrast: ma / però (but), invece (instead, whereas), anche se (even though). Time: quando, mentre, prima di + infinitive (prima di uscire), dopo aver + participle (dopo aver mangiato). Condition: se + present / future. Connectors make A2 speaking and writing sound much more natural.'
+  ],
+  pronunciation: ['Perché ends with a closed é: per-KÉ. Siccome: sik-KO-me. Però is stressed at the end: pe-RÒ.', 'Siccome era tardi, abbiamo preso un taxi, anche se costava molto.'],
+  words: [
+    ['perché', 'conjunction', '—', 'because; why', 'Resto a casa perché sono stanco.', 'I’m staying home because I’m tired.'],
+    ['siccome', 'conjunction', '—', 'since, as', 'Siccome non c’è latte, prendo un tè.', 'Since there’s no milk, I’ll have tea.'],
+    ['quindi', 'conjunction', '—', 'so, therefore', 'Ho perso il treno, quindi arrivo tardi.', 'I missed the train, so I’ll be late.'],
+    ['però', 'conjunction', '—', 'but, however', 'È caro, però è bellissimo.', 'It’s expensive, but it’s beautiful.'],
+    ['invece', 'adverb', '—', 'instead, whereas', 'Io bevo tè, mio marito invece beve caffè.', 'I drink tea, whereas my husband drinks coffee.'],
+    ['anche se', 'conjunction', '—', 'even though, although', 'Esco anche se piove.', 'I’m going out even though it’s raining.']
+  ],
+  construction: 'Main clause + perché + reason. Siccome + reason, main clause. Fact, quindi / allora + result. Idea, ma / però + contrast; A…, B invece… Anche se + indicative. Prima di + infinitive; dopo aver / essere + participle. Se + present, present / future / imperative.',
+  patterns: [['Siccome lavoro domani, stasera non esco.', 'Since I’m working tomorrow, I’m not going out tonight.'], ['Prima di partire, controlla il passaporto.', 'Before leaving, check your passport.'], ['Dopo aver cenato, abbiamo fatto una passeggiata.', 'After having dinner, we went for a walk.']],
+  verb: ['Fare · in linked sentences', 'Se fa bel tempo, facciamo un picnic. · Siccome faceva freddo, abbiamo fatto il fuoco. · Dopo aver fatto la spesa, torno a casa.'],
+  registers: [['Formal', 'La riunione è rinviata, quindi La preghiamo di non venire in ufficio.', 'The meeting is postponed, so we ask you not to come to the office.'], ['Informal', 'Volevo venire, però mi è venuto il mal di testa.', 'I wanted to come, but I got a headache.']],
+  dialogue: [
+    ['Giada', 'Vieni alla festa di Simone sabato?', 'Are you coming to Simone’s party on Saturday?'],
+    ['Paolo', 'Vorrei, ma non so se ce la faccio, perché lavoro fino alle nove.', 'I’d like to, but I don’t know if I’ll make it, because I work until nine.'],
+    ['Giada', 'Non importa. Anche se arrivi tardi, la festa dura fino all’una.', 'It doesn’t matter. Even if you arrive late, the party goes on until one.'],
+    ['Paolo', 'Allora vengo! Siccome è lontano, però, prendo la macchina.', 'Then I’m coming! Since it’s far, though, I’ll take the car.'],
+    ['Giada', 'Se prendi la macchina, puoi passare a prendermi?', 'If you take the car, can you pick me up?'],
+    ['Paolo', 'Certo. Prima di venire ti scrivo un messaggio.', 'Of course. Before I come I’ll text you.'],
+    ['Giada', 'Perfetto, così non ti aspetto in strada.', 'Perfect, so I won’t wait for you in the street.']
+  ],
+  reading: ['Ho studiato in Italia per un anno. All’inizio è stato difficile perché non capivo quasi niente. Siccome vivevo con tre ragazze italiane, però, parlavo italiano tutti i giorni, quindi ho fatto progressi velocemente. Le lezioni erano interessanti, anche se alcuni professori parlavano molto in fretta. I miei amici stranieri, invece, vivevano insieme e parlavano sempre inglese. Vorrei tanto tornarci!', 'Why did the writer improve quickly, and how were her foreign friends different?', 'She lived with Italian flatmates and spoke Italian every day; they lived together and always spoke English.'],
+  listening: ['Siccome il volo era in ritardo, abbiamo perso la coincidenza, quindi abbiamo dormito in albergo a Francoforte.', 'Listen. Why did they miss the connection, and what happened next?', 'The flight was late; they slept in a hotel in Frankfurt.'],
+  speaking: 'Talk about a decision you made (moving, a job, a course): why, what the problems were, and what happened, using at least six connectors.',
+  writing: ['Write a short paragraph (70–90 words) about the advantages and disadvantages of living in a big city.', 'Vivere in una grande città ha molti vantaggi. Per esempio, ci sono tanti servizi e quindi è facile trovare lavoro. Siccome i mezzi pubblici funzionano bene, non serve la macchina. Però la vita è cara e c’è molto rumore. In campagna, invece, si vive con calma, anche se è difficile spostarsi. Secondo me, se sei giovane, la città è la scelta migliore.', 'Check: at least one connector each for reason, result, contrast and condition, and correct position of perché / siccome.'],
+  corrections: [
+    ['Perché piove, resto a casa.', 'Siccome piove, resto a casa. / Resto a casa perché piove.', 'At the start of the sentence, use siccome for the reason.'],
+    ['Prima di uscire, ho chiuso la porta e dopo di mangiare ho dormito.', 'Prima di uscire ho chiuso la porta, e dopo aver mangiato ho dormito.', 'Dopo takes aver / essere + participle, not di + infinitive.']
+  ],
+  questions: [
+    ['Why might Paolo not make it to the party?', ['He works until nine', 'He is ill', 'He has no car'], 0, 'Perché lavoro fino alle nove.'],
+    ['Until what time does the party go on?', ['One a.m.', 'Midnight', 'Two a.m.'], 0, 'La festa dura fino all’una.'],
+    ['Why will Paolo take the car?', ['Because it’s far', 'Because it will rain', 'To bring drinks'], 0, 'Siccome è lontano, prendo la macchina.'],
+    ['Why was the start difficult for the student?', ['She understood almost nothing', 'She had no friends', 'The lessons were boring'], 0, 'Perché non capivo quasi niente.'],
+    ['What was the problem with some professors?', ['They spoke very fast', 'They were absent', 'They spoke English'], 0, 'Alcuni professori parlavano molto in fretta.'],
+    ['Listen. Where did they sleep?', ['In a hotel in Frankfurt', 'At the airport', 'On the plane'], 0, 'Abbiamo dormito in albergo a Francoforte.', 'listen'],
+    ['Complete: ___ non avevo fame, non ho cenato.', ['Siccome', 'Quindi', 'Anche se'], 0, 'Reason at the start: siccome.'],
+    ['Complete: Ho studiato tanto, ___ ho passato l’esame.', ['quindi', 'anche se', 'mentre'], 0, 'Result: quindi.'],
+    ['Complete: Esco ___ fa freddo.', ['anche se', 'siccome', 'quindi'], 0, 'Contrast: even though = anche se.'],
+    ['“After eating” in Italian:', ['dopo aver mangiato', 'dopo di mangiare', 'dopo mangiando'], 0, 'Dopo + aver + participle.']
+  ]
+};
