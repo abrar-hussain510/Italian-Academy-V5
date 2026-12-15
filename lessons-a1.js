@@ -1528,202 +1528,202 @@ expandedLessons[15] = {
   ]
 };
 
-expandedLessons[12] = {
-  level: 'A1', title: 'Prepositions basics', focus: 'a, in, di, da, con, per, su, tra/fra for places, origin and company.',
-  objectives: ['Use a with cities and in with countries and regions.', 'Use di for origin and possession, da for coming from and at someone’s place.', 'Use con, per and tra/fra in everyday sentences.'],
+expandedLessons[16] = {
+  level: 'A1', title: 'Health', focus: 'Body parts, saying what hurts, and visiting the doctor or pharmacy.',
+  objectives: ['Name common body parts.', 'Say what hurts with ho mal di and mi fa male.', 'Ask for help at a pharmacy.'],
   explanation: [
-    'Le preposizioni semplici sono di, a, da, in, con, su, per, tra, fra. Si usa a con le città (Abito a Genova) e in con paesi e regioni (Vivo in Spagna, in Toscana). Di indica l’origine con essere (Sono di Lecce) e il possesso (il libro di Marta). Da indica la provenienza (Vengo da Parigi) e la casa di qualcuno (Vado da Luca). Tra e fra significano lo stesso: tra due ore.',
-    'Use a with cities and small islands, in with countries, regions and large islands. Di + essere for hometown (Sono di Lecce), di for possession (la macchina di Pia). Da for coming from (vengo da Roma) and for going to someone’s home or shop (vado dal medico). Con = with, per = for/through, tra/fra = between or “in” (time from now).'
+    'Per dire che una parte del corpo fa male usi ho mal di + nome senza articolo (ho mal di testa, ho mal di denti) oppure mi fa male + singolare e mi fanno male + plurale (mi fa male la gamba, mi fanno male i piedi). Per i sintomi: ho la febbre, ho la tosse, ho il raffreddore. Per dire come stai: sto bene, sto male, sto meglio.',
+    'Use ho mal di + body part (no article) for common pains: mal di testa, mal di gola, mal di schiena. Or use mi fa male + singular / mi fanno male + plural, with the article. Symptoms take avere + article: ho la febbre, ho la tosse. Some body parts have irregular plurals: la mano → le mani, il braccio → le braccia, il ginocchio → le ginocchia.'
   ],
-  pronunciation: ['Simple prepositions are unstressed and link to the next word: a-Ge-NO-va, in-I-ta-lia. Da (from) has no accent, while dà (gives) does.', 'Sono di Lecce, abito a Bologna e lavoro in Emilia.'],
+  pronunciation: ['Gola has an open o; schiena starts with sk: SKYE-na. Ginocchio has a long cch: ji-NOK-kyo. Tosse has a long ss.', 'Ho mal di gola, la tosse e mi fa male la schiena.'],
   words: [
-    ['la regione', 'feminine', 'le regioni', 'region', 'La Toscana è una regione bellissima.', 'Tuscany is a beautiful region.'],
-    ['il paese', 'masculine', 'i paesi', 'country; village', 'Vivo in un piccolo paese.', 'I live in a small village.'],
-    ['l’isola', 'feminine', 'le isole', 'island', 'Andiamo in Sicilia, poi a Capri.', 'We’re going to Sicily, then to Capri.'],
-    ['l’ufficio', 'masculine', 'gli uffici', 'office', 'Lavoro in ufficio.', 'I work in an office.'],
-    ['il regalo', 'masculine', 'i regali', 'gift', 'Questo è un regalo per te.', 'This is a present for you.'],
-    ['il medico', 'masculine', 'i medici', 'doctor', 'Domani vado dal medico.', 'Tomorrow I’m going to the doctor’s.']
+    ['la testa', 'feminine', 'le teste', 'head', 'Ho mal di testa da stamattina.', 'I’ve had a headache since this morning.'],
+    ['la gola', 'feminine', 'le gole', 'throat', 'Mi fa male la gola.', 'My throat hurts.'],
+    ['la schiena', 'feminine', 'le schiene', 'back', 'Ho mal di schiena dopo la palestra.', 'I have backache after the gym.'],
+    ['la mano', 'feminine', 'le mani', 'hand', 'Lavati le mani!', 'Wash your hands!'],
+    ['la febbre', 'feminine', 'le febbri', 'fever, temperature', 'Il bambino ha la febbre alta.', 'The child has a high temperature.'],
+    ['la farmacia', 'feminine', 'le farmacie', 'pharmacy', 'La farmacia di turno è in piazza.', 'The duty pharmacy is in the square.']
   ],
-  construction: 'a + city; in + country / region / large island; di + city (origin with essere); da + place (coming from) or person (at their place); con + person; per + person or purpose; tra/fra + time = in … time.',
-  patterns: [['Vivo in Germania, a Berlino.', 'I live in Germany, in Berlin.'], ['Stasera ceniamo da mia madre.', 'Tonight we’re having dinner at my mother’s.'], ['Il treno parte tra dieci minuti.', 'The train leaves in ten minutes.']],
-  verb: ['Vivere · present', 'vivo, vivi, vive, viviamo, vivete, vivono'],
-  registers: [['Formal', 'Lei è di Roma o vive a Roma per lavoro?', 'Are you from Rome or do you live in Rome for work?'], ['Informal', 'Vieni da me stasera?', 'Are you coming to my place tonight?']],
+  construction: 'Ho mal di + body part (no article). Mi fa male + la/il + singular; mi fanno male + i/le + plural. Ho + la febbre / la tosse / il raffreddore. Ask: Che cosa ha? / Cosa ti fa male? Request: Ha qualcosa per + il mal di gola?',
+  patterns: [['Ha qualcosa per il mal di testa?', 'Do you have something for a headache?'], ['Mi fanno male gli occhi.', 'My eyes hurt.'], ['Da quanto tempo ha la febbre?', 'How long have you had a temperature?']],
+  verb: ['Stare · present (health)', 'sto, stai, sta, stiamo, state, stanno · Come stai? Sto meglio, grazie.'],
+  registers: [['Formal', 'Che cosa si sente, signora? Dove le fa male?', 'How are you feeling, madam? Where does it hurt?'], ['Informal', 'Come stai? Ti fa ancora male la testa?', 'How are you? Does your head still hurt?']],
   dialogue: [
-    ['Anna', 'Di dove sei, Paul?', 'Where are you from, Paul?'],
-    ['Paul', 'Sono di Manchester, ma vivo in Italia da due anni.', 'I’m from Manchester, but I’ve lived in Italy for two years.'],
-    ['Anna', 'Dove abiti? A Milano?', 'Where do you live? In Milan?'],
-    ['Paul', 'No, abito a Bergamo, in Lombardia. Lavoro in una scuola di lingue.', 'No, I live in Bergamo, in Lombardy. I work in a language school.'],
-    ['Anna', 'E a Natale torni in Inghilterra?', 'And at Christmas do you go back to England?'],
-    ['Paul', 'Sì, vado dai miei genitori con la mia ragazza. Partiamo tra una settimana.', 'Yes, I go to my parents’ with my girlfriend. We leave in a week.']
+    ['Farmacista', 'Buongiorno, mi dica.', 'Good morning, how can I help?'],
+    ['Cliente', 'Buongiorno. Ho mal di gola e un po’ di tosse.', 'Good morning. I have a sore throat and a bit of a cough.'],
+    ['Farmacista', 'Ha anche la febbre?', 'Do you have a temperature as well?'],
+    ['Cliente', 'No, la febbre no. Ma mi fa male la testa.', 'No, no temperature. But my head hurts.'],
+    ['Farmacista', 'Allora prenda queste pastiglie tre volte al giorno. Se non sta meglio fra tre giorni, vada dal medico.', 'Then take these lozenges three times a day. If you don’t feel better in three days, go to the doctor.'],
+    ['Cliente', 'Grazie mille. Quanto le devo?', 'Thank you very much. How much do I owe you?']
   ],
-  reading: ['Cara Elisa, sono in vacanza in Sardegna con Marco. Siamo a Cagliari da tre giorni e domani andiamo in barca a un’isola piccola. Il ristorante dell’albergo è di un signore di Napoli: la pizza è fantastica! Torniamo a Torino tra una settimana. Un bacio, Giada.', 'Who owns the hotel restaurant, and when are they going back to Turin?', 'A man from Naples; in a week.'],
-  listening: ['Il dottor Ferri non è in ufficio oggi: è a Roma per una conferenza. Torna tra due giorni.', 'Listen. Where is Dr Ferri and when will he be back?', 'In Rome for a conference; in two days.'],
-  speaking: 'Say where you are from, where you live now (city and country), and where you go at the weekend and with whom.',
-  writing: ['Write a short profile: your origin, where you live, where you work and a trip you are taking soon.', 'Sono di Valencia, ma vivo in Italia, a Padova. Lavoro in un hotel in centro. Tra un mese vado in Grecia con mia sorella.', 'Check: di for origin, a for cities, in for countries, tra for future time, con for company.'],
+  reading: ['Avviso dello studio medico. Il dottor Bassi riceve dal lunedì al venerdì, dalle 9 alle 12. Per le visite è necessario prendere appuntamento per telefono. Se hai la febbre alta, non venire in studio: chiama e il medico viene a casa. Il sabato e la domenica chiama la guardia medica.', 'What should you do if you have a high temperature, and whom do you call at the weekend?', 'Don’t go to the surgery: phone and the doctor comes to your home. At weekends call the guardia medica (out-of-hours service).'],
+  listening: ['Mi sono fatto male giocando a calcio. Mi fa male il ginocchio e non posso camminare bene.', 'Listen. What hurts, and how did it happen?', 'His knee; he hurt it playing football.'],
+  speaking: 'Role-play a pharmacy visit: describe two symptoms, answer a question about fever, and ask the price.',
+  writing: ['Write a message to your teacher or manager saying you are ill today and can’t come.', 'Buongiorno, oggi sto male: ho la febbre e mal di gola. Purtroppo non posso venire. Spero di stare meglio domani. Cordiali saluti, Ana.', 'Check: sto male, ho + symptom, ho mal di without article, and a polite opening and closing.'],
   corrections: [
-    ['Abito in Roma.', 'Abito a Roma.', 'Cities take a.'],
-    ['Vado al medico.', 'Vado dal medico.', 'Going to a person’s place takes da: dal medico.']
+    ['Ho male alla testa di.', 'Ho mal di testa. / Mi fa male la testa.', 'Use the fixed pattern ho mal di + body part, or mi fa male.'],
+    ['Mi fa male i piedi.', 'Mi fanno male i piedi.', 'Plural subject: fanno.']
   ],
   questions: [
-    ['Where is Paul from?', ['Bergamo', 'Manchester', 'Milan'], 1, 'Sono di Manchester.'],
-    ['Which region does Paul live in?', ['Lombardy', 'Tuscany', 'Sardinia'], 0, 'A Bergamo, in Lombardia.'],
-    ['When does Paul leave for England?', ['Tomorrow', 'In a week', 'In two days'], 1, 'Partiamo tra una settimana.'],
-    ['How long has Giada been in Cagliari?', ['Two days', 'Three days', 'A week'], 1, 'Siamo a Cagliari da tre giorni.'],
-    ['Listen. Why is Dr Ferri in Rome?', ['For a conference', 'On holiday', 'To see a patient'], 0, 'È a Roma per una conferenza.', 'listen'],
-    ['Complete: Lavoro ___ Francia.', ['a', 'in', 'di'], 1, 'Countries take in.'],
-    ['Complete: Sono ___ Palermo.', ['di', 'da', 'in'], 0, 'Origin with essere: di.'],
-    ['Complete: Stasera vado ___ Marco.', ['a', 'da', 'in'], 1, 'At someone’s place: da.'],
-    ['Complete: Il film comincia ___ cinque minuti.', ['tra', 'per', 'su'], 0, 'Tra + time = in … time.'],
-    ['Complete: Questo caffè è ___ te.', ['per', 'con', 'di'], 0, 'Per = for.']
+    ['What symptoms does the customer have?', ['Sore throat and cough', 'Fever and backache', 'Stomach ache'], 0, 'Mal di gola e un po’ di tosse.'],
+    ['How often should he take the lozenges?', ['Once a day', 'Twice a day', 'Three times a day'], 2, 'Tre volte al giorno.'],
+    ['When should he see the doctor?', ['Immediately', 'If he isn’t better in three days', 'Next week'], 1, 'Se non sta meglio fra tre giorni.'],
+    ['When does Dr Bassi see patients?', ['Monday to Friday mornings', 'Every afternoon', 'Weekends only'], 0, 'Dal lunedì al venerdì, dalle 9 alle 12.'],
+    ['Listen. What part of the body hurts?', ['The ankle', 'The knee', 'The back'], 1, 'Mi fa male il ginocchio.', 'listen'],
+    ['Complete: Ho mal ___ denti.', ['di', 'ai', 'il'], 0, 'Fixed pattern: mal di denti.'],
+    ['Complete: Mi ___ male le gambe.', ['fa', 'fanno', 'fai'], 1, 'Plural: fanno.'],
+    ['Plural of la mano?', ['le mane', 'le mani', 'i mani'], 1, 'Irregular: le mani (still feminine).'],
+    ['Plural of il braccio?', ['i bracci', 'le braccia', 'le braccie'], 1, 'Body part with irregular plural: le braccia.'],
+    ['Ask a friend how they are feeling.', ['Come sta?', 'Come stai?', 'Che cosa ha?'], 1, 'Informal: Come stai?']
   ]
 };
 
-expandedLessons[13] = {
-  level: 'A1', title: 'Shopping', focus: 'Shopping for clothes: sizes, prices, trying things on.',
-  objectives: ['Ask for an item in your size and colour.', 'Ask the price with quanto costa / costano.', 'Use questo and quello to point at items.'],
+expandedLessons[17] = {
+  level: 'A1', title: 'Home', focus: 'Rooms, furniture and describing where you live.',
+  objectives: ['Name rooms and common furniture.', 'Describe a flat with numbers, size and position.', 'Ask about a flat to rent.'],
   explanation: [
-    'In un negozio di abbigliamento chiedi Avete questa maglia in blu? oppure Posso provare questi pantaloni? La taglia per i vestiti si chiede con Che taglia porta?, il numero per le scarpe con Che numero porta? Per il prezzo: Quanto costa questa giacca? / Quanto costano queste scarpe? Durante i saldi c’è lo sconto.',
-    'Ask Avete…? (Do you have…?) and Posso provare…? (Can I try on…?). Clothes have a taglia (size), shoes a numero. Ask the price with Quanto costa + singular or Quanto costano + plural. Questo means this (near you), quello that (far away). If it doesn’t fit: È troppo grande / piccolo. To buy: Lo prendo / La prendo.'
+    'Per descrivere la casa usi i nomi delle stanze (la cucina, il soggiorno, la camera da letto, il bagno) e dici quante stanze ci sono: è un trilocale, ha due camere. Per la posizione dei mobili usi accanto a, davanti a, dietro, sopra, sotto, in fondo a. Il piano si dice con il numero ordinale: abito al secondo piano.',
+    'Describe a home with the names of rooms and furniture. Italians count rooms: un monolocale (studio), un bilocale (two rooms), un trilocale (three rooms). Floors use ordinal numbers: al pianterreno (ground floor), al primo piano. Position: accanto al divano (next to), davanti alla finestra (in front of), sopra il tavolo (on/above), sotto il letto (under), in fondo al corridoio (at the end of).'
   ],
-  pronunciation: ['In costano the stress is on the first syllable: KOS-ta-no. Sconto has a hard sc (sk): SKON-to. Scarpe also starts with sk.', 'Quanto costano queste scarpe? C’è lo sconto?'],
+  pronunciation: ['Soggiorno has a long gg: sod-JOR-no. Armadio is stressed on ma: ar-MA-dyo. Scrivania starts with sk and is stressed on ni: skri-va-NEE-a.', 'In soggiorno c’è un divano, in camera c’è un armadio.'],
   words: [
-    ['la taglia', 'feminine', 'le taglie', 'clothing size', 'Porto la taglia 42.', 'I wear size 42.'],
-    ['la giacca', 'feminine', 'le giacche', 'jacket', 'Questa giacca è troppo stretta.', 'This jacket is too tight.'],
-    ['i pantaloni', 'masculine plural', 'i pantaloni', 'trousers', 'Posso provare questi pantaloni?', 'Can I try on these trousers?'],
-    ['la scarpa', 'feminine', 'le scarpe', 'shoe', 'Le scarpe costano 80 euro.', 'The shoes cost 80 euros.'],
-    ['lo sconto', 'masculine', 'gli sconti', 'discount', 'C’è uno sconto del 30 per cento.', 'There is a 30 per cent discount.'],
-    ['il camerino', 'masculine', 'i camerini', 'fitting room', 'Il camerino è in fondo a destra.', 'The fitting room is at the back on the right.']
+    ['il soggiorno', 'masculine', 'i soggiorni', 'living room', 'Guardiamo la TV in soggiorno.', 'We watch TV in the living room.'],
+    ['la camera da letto', 'feminine', 'le camere da letto', 'bedroom', 'La camera da letto è luminosa.', 'The bedroom is bright.'],
+    ['il divano', 'masculine', 'i divani', 'sofa', 'Il gatto dorme sul divano.', 'The cat sleeps on the sofa.'],
+    ['l’armadio', 'masculine', 'gli armadi', 'wardrobe', 'L’armadio è troppo piccolo.', 'The wardrobe is too small.'],
+    ['il piano', 'masculine', 'i piani', 'floor, storey', 'Abito al quarto piano senza ascensore.', 'I live on the fourth floor without a lift.'],
+    ['l’affitto', 'masculine', 'gli affitti', 'rent', 'L’affitto è di 700 euro al mese.', 'The rent is 700 euros a month.']
   ],
-  construction: 'Avete + item + in + colour / size? Posso provare + item? Quanto costa / costano + questo/a/i/e + item? È troppo + adjective. Buying: Lo / la / li / le prendo.',
-  patterns: [['Avete questa camicia nella taglia M?', 'Do you have this shirt in size M?'], ['Quella borsa in vetrina quanto costa?', 'How much is that bag in the window?'], ['Sono troppo larghi. Avete una taglia più piccola?', 'They’re too big. Do you have a smaller size?']],
-  verb: ['Provare · present', 'provo, provi, prova, proviamo, provate, provano'],
-  registers: [['Formal', 'Buongiorno, posso provare quella giacca in vetrina?', 'Good morning, may I try on that jacket in the window?'], ['Informal', 'Come mi sta? Ti piace questo colore?', 'How does it look on me? Do you like this colour?']],
+  construction: 'La casa ha + number + stanze / camere. Abito al + ordinal + piano. Position: accanto a, davanti a, in fondo a + article (accanto al letto). Questions about renting: Quant’è l’affitto? Le spese sono incluse? È arredato?',
+  patterns: [['È un bilocale al terzo piano.', 'It’s a two-room flat on the third floor.'], ['La scrivania è davanti alla finestra.', 'The desk is in front of the window.'], ['L’appartamento è arredato?', 'Is the flat furnished?']],
+  verb: ['Affittare · present', 'affitto, affitti, affitta, affittiamo, affittate, affittano'],
+  registers: [['Formal', 'Buongiorno, chiamo per l’appartamento in affitto. È ancora libero?', 'Good morning, I’m calling about the flat for rent. Is it still available?'], ['Informal', 'Com’è la tua nuova casa?', 'What’s your new home like?']],
   dialogue: [
-    ['Commesso', 'Buongiorno, desidera?', 'Good morning, can I help you?'],
-    ['Cliente', 'Vorrei provare questi pantaloni neri. Avete la 44?', 'I’d like to try on these black trousers. Do you have a 44?'],
-    ['Commesso', 'Sì, eccoli. Il camerino è lì a sinistra.', 'Yes, here they are. The fitting room is there on the left.'],
-    ['Cliente', 'Sono un po’ lunghi. Quanto costano?', 'They’re a bit long. How much are they?'],
-    ['Commesso', 'Costano sessanta euro, ma oggi c’è il venti per cento di sconto.', 'They cost sixty euros, but today there’s twenty per cent off.'],
-    ['Cliente', 'Allora li prendo. Posso pagare con il bancomat?', 'Then I’ll take them. Can I pay by debit card?']
+    ['Agente', 'Ecco il soggiorno. È molto luminoso, vero?', 'Here’s the living room. It’s very bright, isn’t it?'],
+    ['Kim', 'Sì, è bello. Quante camere da letto ci sono?', 'Yes, it’s nice. How many bedrooms are there?'],
+    ['Agente', 'Due: una grande con l’armadio a muro e una piccola.', 'Two: a big one with a built-in wardrobe and a small one.'],
+    ['Kim', 'E il bagno?', 'And the bathroom?'],
+    ['Agente', 'È in fondo al corridoio, con la doccia e la lavatrice.', 'It’s at the end of the corridor, with a shower and a washing machine.'],
+    ['Kim', 'Quant’è l’affitto? Le spese sono incluse?', 'How much is the rent? Are the bills included?']
   ],
-  reading: ['SALDI! Fino al 31 gennaio tutte le giacche e i cappotti sono scontati del 40%. Le scarpe da donna costano 50 euro. Gli articoli in saldo non si cambiano. Il negozio è aperto anche la domenica pomeriggio.', 'What is the discount on coats, and can you exchange sale items?', '40% off; no, sale items cannot be exchanged.'],
-  listening: ['Questa camicia costa trentacinque euro, quella bianca ventinove. Le taglie piccole sono finite.', 'Listen. How much is the white shirt, and which sizes are sold out?', 'Twenty-nine euros; the small sizes are sold out.'],
-  speaking: 'In a clothes shop: ask for an item in your size and colour, try it on, say it is too big, and ask the price of a smaller one.',
-  writing: ['Write a short review of a clothes shop: what you bought, the price and the staff.', 'Ieri ho comprato una giacca blu in questo negozio. Costa settanta euro, ma c’era lo sconto. Il commesso è stato molto gentile e il camerino è comodo.', 'Check: costa / costano agreement, colour after the noun, and simple opinions with essere.'],
+  reading: ['Affittasi trilocale arredato in zona universitaria, al secondo piano con ascensore. Cucina abitabile, soggiorno, due camere da letto e un bagno con vasca. Balcone sul cortile. Affitto: 850 euro al mese, spese escluse. Libero da settembre. No animali.', 'Is the flat furnished, and are pets allowed?', 'Yes, it is furnished (arredato); no, pets are not allowed.'],
+  listening: ['La mia camera è piccola ma comoda. Il letto è accanto alla finestra e la scrivania è davanti all’armadio.', 'Listen. Where is the bed, and where is the desk?', 'The bed is next to the window; the desk is in front of the wardrobe.'],
+  speaking: 'Describe your home: what kind of flat or house, which floor, the rooms and where two pieces of furniture are.',
+  writing: ['Write a short ad to rent your room or flat to a student.', 'Affitto camera singola in appartamento con due studentesse, al primo piano. La camera ha un letto, una scrivania e un armadio. Cucina e bagno in comune. 400 euro al mese, spese incluse.', 'Check: room and furniture vocabulary, al + ordinal + piano, the rent with al mese, and what is included.'],
   corrections: [
-    ['Quanto costa questi pantaloni?', 'Quanto costano questi pantaloni?', 'Pantaloni is plural: costano.'],
-    ['Che taglia porta per le scarpe?', 'Che numero porta?', 'Shoes have a numero, not a taglia.']
+    ['Abito in secondo piano.', 'Abito al secondo piano.', 'Floors take al.'],
+    ['La lampada è accanto il letto.', 'La lampada è accanto al letto.', 'Accanto needs a: accanto al letto.']
   ],
   questions: [
-    ['What size does the customer ask for?', ['42', '44', '46'], 1, 'Avete la 44?'],
-    ['What is the problem with the trousers?', ['They’re too long', 'They’re too tight', 'The colour'], 0, 'Sono un po’ lunghi.'],
-    ['How much is the discount?', ['10%', '20%', '40%'], 1, 'Il venti per cento di sconto.'],
-    ['Until when are coats on sale?', ['31 January', '1 February', '31 December'], 0, 'Fino al 31 gennaio.'],
-    ['Listen. How much is the first shirt?', ['€29', '€35', '€53'], 1, 'Trentacinque euro.', 'listen'],
-    ['Complete: Quanto ___ quella borsa?', ['costa', 'costano', 'costi'], 0, 'Singular: costa.'],
-    ['Complete: Posso ___ questa gonna?', ['provo', 'provare', 'prova'], 1, 'Posso + infinitive.'],
-    ['You like the shoes and decide to buy them. Say:', ['Le prendo.', 'Li prendo.', 'La prendo.'], 0, 'Le scarpe: le prendo.'],
-    ['Where do you try on clothes?', ['in cassa', 'in camerino', 'in vetrina'], 1, 'Il camerino is the fitting room.'],
-    ['Plural of la giacca?', ['le giacce', 'le giacche', 'le giaccie'], 1, '-ca → -che keeps the hard sound.']
+    ['How many bedrooms does the flat in the dialogue have?', ['One', 'Two', 'Three'], 1, 'Due: una grande e una piccola.'],
+    ['Where is the bathroom?', ['Next to the kitchen', 'At the end of the corridor', 'On the first floor'], 1, 'In fondo al corridoio.'],
+    ['Which floor is the flat in the ad on?', ['Ground', 'First', 'Second'], 2, 'Al secondo piano.'],
+    ['How much is the rent in the ad?', ['€700', '€850', '€400'], 1, '850 euro al mese, spese escluse.'],
+    ['Listen. Where is the speaker’s bed?', ['Next to the window', 'Next to the door', 'Under the window'], 0, 'Il letto è accanto alla finestra.', 'listen'],
+    ['Complete: Il tappeto è ___ tavolo. (under)', ['sotto il', 'sopra il', 'davanti'], 0, 'Sotto = under.'],
+    ['What is un bilocale?', ['A two-room flat', 'A two-floor house', 'A shared room'], 0, 'Bi- = two rooms.'],
+    ['Ask if the flat is furnished.', ['È arredato?', 'È affittato?', 'È luminoso?'], 0, 'Arredato = furnished.'],
+    ['Plural of l’armadio?', ['gli armadi', 'le armadie', 'gli armadii'], 0, '-io → -i: gli armadi.'],
+    ['Complete: Noi ___ un appartamento in centro. (affittare)', ['affittiamo', 'affittano', 'affittamo'], 0, 'Noi: affittiamo.']
   ]
 };
 
-expandedLessons[14] = {
-  level: 'A1', title: 'Daily routine', focus: 'Reflexive verbs and the order of your day.',
-  objectives: ['Conjugate reflexive verbs like svegliarsi and alzarsi.', 'Describe a typical day in order with prima, poi, dopo.', 'Say what time you do things.'],
+expandedLessons[18] = {
+  level: 'A1', title: 'Work', focus: 'Jobs, workplaces and talking about what you do.',
+  objectives: ['Say your job with faccio il/la… and sono….', 'Describe where and when you work.', 'Ask others about their work formally and informally.'],
   explanation: [
-    'I verbi riflessivi hanno un pronome prima del verbo: mi sveglio, ti alzi, si lava, ci vestiamo, vi riposate, si addormentano. All’infinito il pronome si attacca: svegliarsi, alzarsi. Per mettere le azioni in ordine si usano prima, poi, dopo, alla fine.',
-    'Reflexive verbs describe actions you do to yourself. Put the pronoun (mi, ti, si, ci, vi, si) before the verb: Mi alzo alle sette. With the infinitive the pronoun attaches to the end: Devo alzarmi presto. Order events with prima (first), poi (then), dopo (after), alla fine (finally).'
+    'Per la professione si dice faccio il / la + mestiere (faccio l’infermiera) oppure sono + mestiere senza articolo (sono infermiera). Per il posto di lavoro: lavoro in un ufficio, in banca, in ospedale, da casa, per un’azienda. Molti nomi di professione hanno forma maschile e femminile: il cameriere / la cameriera, l’infermiere / l’infermiera.',
+    'State your job with sono + job (no article) or faccio il/la + job. Ask Che lavoro fai? / Che lavoro fa? Say where: lavoro in ufficio, in un negozio, da casa, per una ditta. Many job nouns change for gender: il commesso / la commessa, il cuoco / la cuoca. Some end in -ista for both: il / la giornalista.'
   ],
-  pronunciation: ['Sveglio uses gli (lli in million): ZVEL-lyo. The s before v sounds like z. Addormento has long dd and mm sounds: ad-dor-MEN-to.', 'Mi sveglio alle sette, mi alzo e mi lavo.'],
+  pronunciation: ['Ingegnere uses gn (like ny in canyon): in-je-NYE-re. Cameriere is stressed on rie: ka-me-RYE-re. Azienda has a voiced z: a-DZYEN-da.', 'Sono ingegnere e lavoro per un’azienda di Torino.'],
   words: [
-    ['svegliarsi', 'reflexive verb', '—', 'to wake up', 'Mi sveglio senza sveglia.', 'I wake up without an alarm.'],
-    ['alzarsi', 'reflexive verb', '—', 'to get up', 'Ci alziamo alle sei e mezza.', 'We get up at half past six.'],
-    ['vestirsi', 'reflexive verb', '—', 'to get dressed', 'Mio figlio si veste da solo.', 'My son gets dressed by himself.'],
-    ['la doccia', 'feminine', 'le docce', 'shower', 'Faccio la doccia la sera.', 'I shower in the evening.'],
-    ['la sveglia', 'feminine', 'le sveglie', 'alarm clock', 'La sveglia suona alle sette.', 'The alarm goes off at seven.'],
-    ['addormentarsi', 'reflexive verb', '—', 'to fall asleep', 'Mi addormento davanti alla TV.', 'I fall asleep in front of the TV.']
+    ['il lavoro', 'masculine', 'i lavori', 'work, job', 'Il mio lavoro è interessante.', 'My job is interesting.'],
+    ['l’azienda', 'feminine', 'le aziende', 'company', 'Lavoro per un’azienda tedesca.', 'I work for a German company.'],
+    ['il collega', 'masculine', 'i colleghi', 'colleague (male)', 'I miei colleghi sono simpatici.', 'My colleagues are nice.'],
+    ['l’infermiera', 'feminine', 'le infermiere', 'nurse (female)', 'Mia sorella fa l’infermiera.', 'My sister is a nurse.'],
+    ['lo stipendio', 'masculine', 'gli stipendi', 'salary', 'Lo stipendio arriva il 27.', 'The salary arrives on the 27th.'],
+    ['il turno', 'masculine', 'i turni', 'shift', 'Questa settimana faccio il turno di notte.', 'This week I’m on the night shift.']
   ],
-  construction: 'Reflexive pronoun + verb: mi lavo, ti vesti, si pettina. Negative: non + pronoun + verb (Non mi alzo). Time: alle + hour. Sequence: prima…, poi…, dopo…, alla fine…',
-  patterns: [['Prima mi lavo, poi mi vesto.', 'First I wash, then I get dressed.'], ['A che ora ti svegli?', 'What time do you wake up?'], ['La domenica non ci alziamo presto.', 'On Sundays we don’t get up early.']],
-  verb: ['Svegliarsi · present', 'mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano'],
-  registers: [['Formal', 'A che ora si alza di solito, signora?', 'What time do you usually get up, madam?'], ['Informal', 'A che ora ti alzi domani?', 'What time are you getting up tomorrow?']],
+  construction: 'Sono + job (Sono cuoco). Faccio il / la / l’ + job (Faccio il cuoco). Lavoro in + place / per + company / da + time (Lavoro qui da tre anni). Question: Che lavoro fai? Dove lavori? Ti piace il tuo lavoro?',
+  patterns: [['Faccio il commesso in un negozio di scarpe.', 'I’m a shop assistant in a shoe shop.'], ['Lavoro da casa due giorni alla settimana.', 'I work from home two days a week.'], ['Lavoro qui da cinque anni.', 'I’ve worked here for five years.']],
+  verb: ['Lavorare · present', 'lavoro, lavori, lavora, lavoriamo, lavorate, lavorano'],
+  registers: [['Formal', 'Che lavoro fa, se posso chiedere?', 'What do you do for a living, if I may ask?'], ['Informal', 'Che lavoro fai? Ti piace?', 'What do you do? Do you like it?']],
   dialogue: [
-    ['Intervistatore', 'Com’è la sua giornata tipica?', 'What is your typical day like?'],
-    ['Fornaia', 'Mi sveglio alle tre di notte, perché faccio il pane.', 'I wake up at three at night, because I make bread.'],
-    ['Intervistatore', 'Alle tre! E poi?', 'At three! And then?'],
-    ['Fornaia', 'Mi lavo, mi vesto e alle tre e mezza sono in negozio.', 'I wash, get dressed and at half past three I’m in the shop.'],
-    ['Intervistatore', 'E il pomeriggio si riposa?', 'And do you rest in the afternoon?'],
-    ['Fornaia', 'Sì, dopo pranzo dormo un po’. La sera mi addormento alle nove.', 'Yes, after lunch I sleep a little. In the evening I fall asleep at nine.']
+    ['Ugo', 'Allora, Rita, che lavoro fai?', 'So, Rita, what do you do?'],
+    ['Rita', 'Sono infermiera all’ospedale San Paolo.', 'I’m a nurse at San Paolo hospital.'],
+    ['Ugo', 'Fai anche i turni di notte?', 'Do you do night shifts too?'],
+    ['Rita', 'Sì, una settimana al mese. E tu?', 'Yes, one week a month. And you?'],
+    ['Ugo', 'Io faccio il programmatore per un’azienda di Bologna, ma lavoro da casa.', 'I’m a programmer for a company in Bologna, but I work from home.'],
+    ['Rita', 'Che fortuna! Niente traffico la mattina.', 'Lucky you! No traffic in the morning.']
   ],
-  reading: ['La mattina di Matteo è sempre di corsa. La sveglia suona alle sette, ma lui si alza alle sette e venti. Si fa la doccia in cinque minuti, si veste e beve un caffè in piedi. Alle otto meno un quarto prende l’autobus. La sera, però, si rilassa: cucina, legge e si addormenta tardi.', 'What time does Matteo actually get up, and how does he have his coffee?', 'At 7:20; standing up (in piedi).'],
-  listening: ['Il sabato non mi sveglio presto. Mi alzo alle dieci, faccio colazione con calma e poi esco con il cane.', 'Listen. What time does the speaker get up on Saturdays, and what does she do after breakfast?', 'At ten; she goes out with the dog.'],
-  speaking: 'Describe your morning routine in order, with times, using at least four reflexive verbs.',
-  writing: ['Write about your typical weekday in six sentences, with times and sequence words.', 'Mi sveglio alle sei e mezza. Prima mi faccio la doccia, poi mi vesto. Faccio colazione alle sette. Esco di casa alle sette e mezza. La sera mi riposo sul divano. Alla fine mi addormento verso le undici.', 'Check: reflexive pronoun before the verb, alle + time, and sequence words prima / poi / alla fine.'],
+  reading: ['Cercasi cameriere o cameriera per ristorante in centro. Orario: dal martedì alla domenica, dalle 18 alle 23. È necessario parlare italiano e inglese. Esperienza minima di un anno. Stipendio: 1.300 euro al mese. Inviare il curriculum via email al ristorante.', 'What are the working hours, and which languages are required?', 'Tuesday to Sunday, 6 p.m. to 11 p.m.; Italian and English.'],
+  listening: ['Faccio la giornalista da dieci anni. Lavoro in redazione la mattina e il pomeriggio faccio le interviste in città.', 'Listen. How long has she been a journalist, and what does she do in the afternoon?', 'Ten years; she does interviews around the city.'],
+  speaking: 'Say what you do (or want to do), where, your hours, and one thing you like and one you don’t like about it.',
+  writing: ['Write a short introduction for a work networking site: job, company type, years of experience and languages.', 'Mi chiamo Nadia e sono contabile. Lavoro per un’azienda di trasporti a Verona da quattro anni. Parlo italiano, inglese e arabo. Mi piace lavorare in squadra.', 'Check: sono + job without article, lavoro per/in, da + time for duration, and correct gender of the job noun.'],
   corrections: [
-    ['Io sveglio alle sette.', 'Io mi sveglio alle sette.', 'Waking up yourself is reflexive: mi sveglio.'],
-    ['Devo mi alzare presto.', 'Devo alzarmi presto. / Mi devo alzare presto.', 'With an infinitive, attach the pronoun to it or put it before the modal verb.']
+    ['Sono un infermiere.', 'Sono infermiere.', 'After sono, the job usually has no article.'],
+    ['Lavoro qui per tre anni.', 'Lavoro qui da tre anni.', 'Use da + time for something still going on.']
   ],
   questions: [
-    ['Why does the baker wake up at three?', ['To make bread', 'To catch a train', 'To walk the dog'], 0, 'Perché faccio il pane.'],
-    ['When does the baker sleep a little?', ['After lunch', 'At midnight', 'At breakfast'], 0, 'Dopo pranzo dormo un po’.'],
-    ['What time does Matteo take the bus?', ['7:20', '7:45', '8:15'], 1, 'Alle otto meno un quarto.'],
-    ['What does Matteo do in the evening?', ['Goes to the gym', 'Cooks and reads', 'Works late'], 1, 'Cucina, legge e si addormenta tardi.'],
-    ['Listen. What time does the speaker get up on Saturdays?', ['Seven', 'Nine', 'Ten'], 2, 'Mi alzo alle dieci.', 'listen'],
-    ['Complete: Noi ___ alle sette. (alzarsi)', ['ci alziamo', 'si alziamo', 'alziamo'], 0, 'Noi: ci alziamo.'],
-    ['Complete: Loro ___ in fretta. (vestirsi)', ['si vestono', 'vi vestite', 'si veste'], 0, 'Loro: si vestono.'],
-    ['Complete: Tu a che ora ___? (svegliarsi)', ['ti svegli', 'si sveglia', 'mi sveglio'], 0, 'Tu: ti svegli.'],
-    ['Which word means “then” in a sequence?', ['poi', 'prima', 'mai'], 0, 'Poi = then.'],
-    ['Make it negative: Mi alzo presto.', ['Non mi alzo presto.', 'Mi non alzo presto.', 'Mi alzo non presto.'], 0, 'Non goes before the reflexive pronoun.']
+    ['Where does Rita work?', ['In a school', 'In a hospital', 'In a restaurant'], 1, 'All’ospedale San Paolo.'],
+    ['How often does Rita work nights?', ['Every week', 'One week a month', 'Never'], 1, 'Una settimana al mese.'],
+    ['Where does Ugo work?', ['In Bologna', 'From home', 'In an office downtown'], 1, 'Lavoro da casa.'],
+    ['How much experience does the restaurant require?', ['None', 'At least one year', 'Five years'], 1, 'Esperienza minima di un anno.'],
+    ['Listen. What does the journalist do in the morning?', ['Interviews', 'Works in the newsroom', 'Travels'], 1, 'Lavoro in redazione la mattina.', 'listen'],
+    ['Complete: Mio padre ___ il medico.', ['fa', 'è', 'lavora'], 0, 'Fare il + job.'],
+    ['Complete: Mia madre è ___. (cook)', ['cuoco', 'cuoca', 'la cuoca'], 1, 'Feminine, no article after è.'],
+    ['Plural of il collega?', ['i collegi', 'i colleghi', 'le colleghe'], 1, '-ga → -ghi in the masculine plural.'],
+    ['Ask a customer politely what their job is.', ['Che lavoro fai?', 'Che lavoro fa?', 'Cosa lavori?'], 1, 'Formal: fa.'],
+    ['Complete: Loro ___ in una fabbrica.', ['lavorano', 'lavorono', 'lavoriamo'], 0, '-are verb: lavorano.']
   ]
 };
 
-expandedLessons[15] = {
-  level: 'A1', title: 'Weather', focus: 'Describe the weather and plan around it.',
-  objectives: ['Describe the weather with fa, c’è and weather verbs.', 'Understand a simple forecast.', 'Suggest plans based on the weather.'],
+expandedLessons[19] = {
+  level: 'A1', title: 'Transport', focus: 'Means of transport, buying a bus ticket and getting around a city.',
+  objectives: ['Say how you travel with in and a.', 'Ask about buses, stops and tickets.', 'Understand simple transport information.'],
   explanation: [
-    'Per il tempo si usa fare: fa caldo, fa freddo, fa bel tempo, fa brutto tempo. Con c’è si indica un fenomeno: c’è il sole, c’è vento, c’è nebbia. Alcuni verbi non hanno soggetto: piove, nevica, tira vento. Per chiedere: Che tempo fa? Per le previsioni: Domani piove (presente con valore di futuro).',
-    'Use fa with temperature and general weather (fa caldo, fa freddo, fa bello), c’è / ci sono with things you see (c’è il sole, ci sono nuvole), and weather verbs with no subject (piove, nevica, grandina). Ask Che tempo fa? Temperatures: Ci sono 25 gradi. Note: Ho caldo (I feel hot) vs Fa caldo (it is hot).'
+    'Con i mezzi di trasporto si usa in senza articolo: in autobus, in treno, in macchina, in bici, in metro, in aereo. Si dice però a piedi e a cavallo. Il biglietto dell’autobus si compra spesso in tabaccheria o con l’app e si deve convalidare (timbrare) quando sali. Per chiedere: Quale autobus va in centro? Dov’è la fermata?',
+    'Use in + vehicle without the article: in autobus, in tram, in macchina. Exceptions: a piedi (on foot), a cavallo. In many Italian cities you buy bus tickets at a tabaccheria or with an app, then validate (convalidare / timbrare) them on board. Ask: Quale autobus va a…? Dove devo scendere? Ogni quanto passa?'
   ],
-  pronunciation: ['Nevica is stressed on the first syllable: NE-vi-ka. Nebbia has a long bb: NEB-bya. Piove has two syllables: PYO-ve.', 'Che tempo fa? Piove, tira vento e fa freddo.'],
+  pronunciation: ['Fermata is stressed on ma: fer-MA-ta. Tabaccheria has a hard ch and stress on ri: ta-bak-ke-REE-a. Metropolitana: me-tro-po-li-TA-na.', 'Scusi, dov’è la fermata dell’autobus?'],
   words: [
-    ['il tempo', 'masculine', '—', 'weather; time', 'Che tempo fa oggi?', 'What’s the weather like today?'],
-    ['il sole', 'masculine', '—', 'sun', 'Oggi c’è il sole.', 'Today it’s sunny.'],
-    ['la pioggia', 'feminine', 'le piogge', 'rain', 'Con questa pioggia resto a casa.', 'With this rain I’m staying at home.'],
-    ['la nuvola', 'feminine', 'le nuvole', 'cloud', 'Ci sono molte nuvole.', 'There are a lot of clouds.'],
-    ['il grado', 'masculine', 'i gradi', 'degree', 'Ci sono trenta gradi.', 'It’s thirty degrees.'],
-    ['l’ombrello', 'masculine', 'gli ombrelli', 'umbrella', 'Prendi l’ombrello, piove!', 'Take the umbrella, it’s raining!']
+    ['l’autobus', 'masculine', 'gli autobus', 'bus', 'L’autobus passa ogni dieci minuti.', 'The bus comes every ten minutes.'],
+    ['la fermata', 'feminine', 'le fermate', 'stop', 'Scendo alla prossima fermata.', 'I’m getting off at the next stop.'],
+    ['la metro', 'feminine', 'le metro', 'underground, metro', 'Vado al lavoro in metro.', 'I go to work by metro.'],
+    ['la bici', 'feminine', 'le bici', 'bike', 'In bici ci metto un quarto d’ora.', 'By bike it takes me a quarter of an hour.'],
+    ['l’abbonamento', 'masculine', 'gli abbonamenti', 'season ticket, pass', 'Ho l’abbonamento mensile.', 'I have a monthly pass.'],
+    ['scendere', 'verb', '—', 'to get off', 'Dove devo scendere per il museo?', 'Where do I get off for the museum?']
   ],
-  construction: 'Fa + caldo / freddo / bello / brutto. C’è + il sole / vento / nebbia; ci sono + nuvole / gradi. Weather verbs alone: piove, nevica. Plans: Se piove, + present (Se piove, andiamo al cinema).',
-  patterns: [['Oggi fa bel tempo: andiamo al parco?', 'Today the weather is nice: shall we go to the park?'], ['A Milano c’è nebbia.', 'In Milan it’s foggy.'], ['Se nevica, restiamo a casa.', 'If it snows, we’ll stay at home.']],
-  verb: ['Weather verbs', 'piove (it rains), nevica (it snows), grandina (it hails), tira vento (it’s windy) · fa caldo / freddo'],
-  registers: [['Formal', 'Che tempo fa lì da voi, dottore?', 'What’s the weather like where you are, doctor?'], ['Informal', 'Che tempo fa a Londra? Piove?', 'What’s the weather like in London? Is it raining?']],
+  construction: 'Vado + in + vehicle (in autobus) / a piedi. Ci metto + time (Ci metto venti minuti). Quale autobus va a / in + place? Ogni quanto passa? Dove devo scendere? Devo cambiare?',
+  patterns: [['Quale autobus va alla stazione?', 'Which bus goes to the station?'], ['Ci metto mezz’ora in macchina.', 'It takes me half an hour by car.'], ['Deve scendere alla terza fermata.', 'You need to get off at the third stop.']],
+  verb: ['Prendere · present', 'prendo, prendi, prende, prendiamo, prendete, prendono · Prendo il 12.'],
+  registers: [['Formal', 'Scusi, per piazza Dante devo cambiare?', 'Excuse me, do I need to change for Piazza Dante?'], ['Informal', 'Come vai a scuola? In bici?', 'How do you go to school? By bike?']],
   dialogue: [
-    ['Marco', 'Pronto, Giulia? Che tempo fa a Palermo?', 'Hello, Giulia? What’s the weather like in Palermo?'],
-    ['Giulia', 'Fa caldo! Ci sono ventotto gradi e c’è il sole.', 'It’s hot! It’s twenty-eight degrees and sunny.'],
-    ['Marco', 'Beata te! Qui a Torino piove e fa freddo.', 'Lucky you! Here in Turin it’s raining and cold.'],
-    ['Giulia', 'Davvero? E domani?', 'Really? And tomorrow?'],
-    ['Marco', 'Domani forse nevica in montagna.', 'Tomorrow it might snow in the mountains.'],
-    ['Giulia', 'Allora vieni qui! Andiamo al mare.', 'Then come here! We’ll go to the seaside.']
+    ['Turista', 'Scusi, quale autobus va al museo?', 'Excuse me, which bus goes to the museum?'],
+    ['Signore', 'Il 64. La fermata è lì, davanti alla farmacia.', 'The 64. The stop is there, in front of the pharmacy.'],
+    ['Turista', 'Dove compro il biglietto?', 'Where do I buy the ticket?'],
+    ['Signore', 'In tabaccheria o con l’app. Poi lo convalida sull’autobus.', 'At the tobacconist’s or with the app. Then you validate it on the bus.'],
+    ['Turista', 'Ogni quanto passa?', 'How often does it come?'],
+    ['Signore', 'Ogni quindici minuti. Scenda alla quinta fermata.', 'Every fifteen minutes. Get off at the fifth stop.']
   ],
-  reading: ['Previsioni per domani. Al nord: nuvoloso al mattino, pioggia nel pomeriggio; temperature tra 8 e 12 gradi. Al centro: sole e vento forte sulla costa. Al sud: bel tempo, caldo, fino a 24 gradi. Nebbia in pianura la sera.', 'Where will it rain tomorrow, and what is the highest temperature in the south?', 'In the north in the afternoon; up to 24 degrees in the south.'],
-  listening: ['Oggi a Firenze c’è il sole, ma tira vento. La temperatura massima è di quindici gradi. Stasera piove.', 'Listen. What will happen this evening, and what is the maximum temperature?', 'It will rain this evening; the maximum is fifteen degrees.'],
-  speaking: 'Describe today’s weather where you are, then suggest a plan for tomorrow if it rains and if it is sunny.',
-  writing: ['Write a message to a friend who is visiting your town: describe the weather this week and what to pack.', 'Ciao Kate! Questa settimana fa freddo: ci sono 5 gradi e piove spesso. Porta un ombrello e un cappotto pesante. Forse nel fine settimana c’è il sole!', 'Check: fa for temperature, c’è for sun or wind, weather verbs without a subject, and practical advice.'],
+  reading: ['Informazioni per i passeggeri. Il biglietto ordinario costa 1,50 euro e vale 90 minuti su autobus, tram e metro. Il biglietto deve essere convalidato all’inizio del viaggio. Chi viaggia senza biglietto paga una multa di 60 euro. L’abbonamento mensile per studenti costa 22 euro.', 'How long is a ticket valid, and what happens if you travel without one?', '90 minutes; you pay a 60-euro fine.'],
+  listening: ['Io vado al lavoro in metro, ci metto venti minuti. Il fine settimana invece vado in centro a piedi.', 'Listen. How does the speaker get to work and how long does it take?', 'By metro; twenty minutes.'],
+  speaking: 'Explain how you get to work or school: means of transport, how long it takes, and whether you need to change.',
+  writing: ['Write directions by public transport for a friend coming from the station to your home.', 'Dalla stazione prendi la metro, linea A, e scendi a Flaminio. Poi prendi il tram 2 e scendi alla quarta fermata. Ci metti circa trenta minuti. Il biglietto costa 1,50 euro.', 'Check: prendere + line, scendere a + stop, ci metti + time, and in + vehicle where used.'],
   corrections: [
-    ['È freddo oggi.', 'Fa freddo oggi.', 'Weather temperature uses fare: fa freddo.'],
-    ['Ho freddo fuori, la temperatura è bassa.', 'Fa freddo fuori, la temperatura è bassa.', 'Ho freddo describes how you feel; fa freddo describes the weather.']
+    ['Vado al lavoro con la bici ogni giorno, in piedi la domenica.', 'Vado al lavoro in bici ogni giorno, a piedi la domenica.', 'Routine travel uses in + vehicle; on foot is always a piedi.'],
+    ['Prendo il treno a Firenze e scendo in Pisa.', 'Prendo il treno a Firenze e scendo a Pisa.', 'Scendere a + city or stop.']
   ],
   questions: [
-    ['What’s the weather like in Palermo?', ['Hot and sunny', 'Rainy and cold', 'Windy'], 0, 'Fa caldo… c’è il sole.'],
-    ['How many degrees are there in Palermo?', ['18', '28', '38'], 1, 'Ventotto gradi.'],
-    ['What might happen tomorrow in the mountains near Turin?', ['Rain', 'Snow', 'Fog'], 1, 'Domani forse nevica in montagna.'],
-    ['In the forecast, where will it be windy?', ['On the central coast', 'In the north', 'In the south'], 0, 'Al centro: sole e vento forte sulla costa.'],
-    ['Listen. What’s the weather like in Florence today?', ['Sunny but windy', 'Foggy', 'Snowy'], 0, 'C’è il sole, ma tira vento.', 'listen'],
-    ['Complete: D’estate ___ caldo.', ['è', 'fa', 'c’è'], 1, 'Fa caldo.'],
-    ['Complete: Oggi ___ nebbia.', ['fa', 'c’è', 'è'], 1, 'C’è nebbia.'],
-    ['Which sentence means “It’s snowing”?', ['Nevica.', 'Fa neve.', 'È neve.'], 0, 'Nevicare: nevica.'],
-    ['Ask about the weather.', ['Che tempo fa?', 'Che tempo è?', 'Come tempo fa?'], 0, 'Che tempo fa? is the fixed question.'],
-    ['What do you take when it rains?', ['l’ombrello', 'gli occhiali da sole', 'il costume'], 0, 'L’ombrello = umbrella.']
+    ['Which bus goes to the museum?', ['The 46', 'The 64', 'The 14'], 1, 'The man says: Il 64.'],
+    ['Where is the bus stop?', ['In front of the pharmacy', 'Next to the museum', 'At the station'], 0, 'Davanti alla farmacia.'],
+    ['How often does the bus come?', ['Every 5 minutes', 'Every 15 minutes', 'Every hour'], 1, 'Ogni quindici minuti.'],
+    ['How much is the student monthly pass?', ['€1.50', '€22', '€60'], 1, 'L’abbonamento mensile per studenti costa 22 euro.'],
+    ['Listen. How does the speaker go to the centre at weekends?', ['By metro', 'By bus', 'On foot'], 2, 'Vado in centro a piedi.', 'listen'],
+    ['Complete: Vado a Roma ___ treno.', ['in', 'con il', 'a'], 0, 'In + vehicle.'],
+    ['Complete: Ci ___ dieci minuti. (I take)', ['metto', 'prendo', 'faccio'], 0, 'Metterci = take (time).'],
+    ['What do you do to a ticket on board?', ['Convalidarlo', 'Venderlo', 'Scriverlo'], 0, 'You validate it.'],
+    ['Ask politely where to get off for the station.', ['Dove devo scendere per la stazione?', 'Dove scendi tu?', 'Quando parte la stazione?'], 0, 'Dove devo scendere per…?'],
+    ['Complete: Noi ___ l’autobus delle otto. (prendere)', ['prendiamo', 'prendono', 'prendete'], 0, 'Noi: prendiamo.']
   ]
 };
