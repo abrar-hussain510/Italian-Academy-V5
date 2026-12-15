@@ -1176,3 +1176,209 @@ addedLessons.push({
     ['What does si blocca mean for a computer?', ['It freezes', 'It is locked by a password', 'It turns off'], 0, 'Bloccarsi = to freeze, hang.']
   ]
 });
+
+/* ---------- A2: existing units upgraded to the full standard (ids unchanged) ---------- */
+expandedLessons[20] = {
+  level: 'A2', title: 'Passato prossimo', focus: 'Choose avere or essere and form the past participle correctly.',
+  objectives: ['Form the passato prossimo with avere and essere.', 'Recognise common irregular participles.', 'Talk about what you did last week.'],
+  explanation: [
+    'Il passato prossimo = presente di avere o essere + participio passato. La maggior parte dei verbi usa avere (ho studiato, abbiamo letto). Usano essere i verbi di movimento e cambiamento (andare, arrivare, partire, uscire, diventare, nascere, morire), stare, restare e tutti i verbi riflessivi. Con essere il participio concorda con il soggetto: Giulia è partita, i ragazzi sono usciti.',
+    'Most verbs take avere, and the participle stays in -o: Anna ha mangiato. Verbs of motion or change of state, plus essere, stare, restare and all reflexive verbs, take essere, and the participle agrees: Anna è arrivata, loro si sono alzati. Learn the common irregular participles: fatto, detto, scritto, letto, preso, messo, visto, aperto, chiuso, venuto, stato, nato, morto, rimasto.'
+  ],
+  pronunciation: ['Stress the participle ending: stu-DIA-to, CHIU-so, ri-MA-sto. Don’t drop the auxiliary: sono and ho are short and unstressed.', 'Ieri ho scritto una mail e sono uscita presto.'],
+  words: [
+    ['ieri', 'adverb', '—', 'yesterday', 'Ieri ho lavorato fino alle sette.', 'Yesterday I worked until seven.'],
+    ['il fine settimana', 'masculine', 'i fine settimana', 'weekend', 'Il fine settimana scorso sono stato al mare.', 'Last weekend I was at the seaside.'],
+    ['l’altro ieri', 'expression', '—', 'the day before yesterday', 'L’altro ieri abbiamo visto un film.', 'The day before yesterday we watched a film.'],
+    ['finalmente', 'adverb', '—', 'finally, at last', 'Finalmente ho trovato casa!', 'At last I’ve found a flat!'],
+    ['succedere', 'verb (essere)', '—', 'to happen', 'Che cosa è successo?', 'What happened?'],
+    ['rimanere', 'verb (essere)', '—', 'to stay, remain', 'Siamo rimasti a casa tutto il giorno.', 'We stayed at home all day.']
+  ],
+  construction: 'avere + participle (no agreement): ho / hai / ha… + -ato / -uto / -ito. essere + participle (agrees): sono andato/a, siamo andati/e. Negative: non + auxiliary + participle. Time words: ieri, la settimana scorsa, due giorni fa, stamattina.',
+  patterns: [['Che cosa hai fatto ieri sera?', 'What did you do last night?'], ['Le mie amiche sono arrivate in ritardo.', 'My friends arrived late.'], ['Non ho ancora letto quel libro.', 'I haven’t read that book yet.']],
+  verb: ['Fare and venire · passato prossimo', 'ho fatto, hai fatto, ha fatto, abbiamo fatto, avete fatto, hanno fatto · sono venuto/a, sei venuto/a, è venuto/a, siamo venuti/e, siete venuti/e, sono venuti/e'],
+  registers: [['Formal', 'Ha ricevuto la mia mail, dottoressa?', 'Did you receive my email, doctor?'], ['Informal', 'Sei andato alla festa sabato?', 'Did you go to the party on Saturday?']],
+  dialogue: [
+    ['Lucia', 'Ciao Omar! Cosa hai fatto nel fine settimana?', 'Hi Omar! What did you do at the weekend?'],
+    ['Omar', 'Sabato sono andato a Bergamo con mio cugino.', 'On Saturday I went to Bergamo with my cousin.'],
+    ['Lucia', 'Bello! Cosa avete visto?', 'Nice! What did you see?'],
+    ['Omar', 'Abbiamo preso la funicolare e abbiamo visitato la Città Alta.', 'We took the funicular and visited the Upper Town.'],
+    ['Lucia', 'E domenica?', 'And Sunday?'],
+    ['Omar', 'Domenica sono rimasto a casa: ho studiato e ho scritto un tema per il corso.', 'On Sunday I stayed at home: I studied and wrote an essay for my course.'],
+    ['Lucia', 'Bravo! Io invece non ho fatto niente.', 'Well done! I, on the other hand, did nothing.']
+  ],
+  reading: ['Sabato scorso Marta ha compiuto trent’anni. Gli amici hanno organizzato una festa a sorpresa. Lei è arrivata a casa alle otto, ha aperto la porta e tutti hanno gridato “Auguri!”. Marta è rimasta senza parole. Hanno mangiato, hanno ballato e sono andati a dormire alle tre. Il giorno dopo Marta ha detto: “È stata la festa più bella della mia vita.”', 'What did the friends organise, and what time did they go to bed?', 'A surprise party; at three in the morning.'],
+  listening: ['Stamattina mi sono svegliata tardi, ho perso l’autobus e sono arrivata in ufficio alle dieci.', 'Listen. What went wrong this morning?', 'She woke up late, missed the bus and arrived at the office at ten.'],
+  speaking: 'Tell a partner five things you did last week: at least two with essere and two irregular participles.',
+  writing: ['Write a short message (50–70 words) telling a friend about your weekend.', 'Ciao Pia! Sabato sono andata al mercato e ho comprato un vestito nuovo. La sera ho visto un film con Luca. Domenica siamo andati in bici al lago e abbiamo fatto un picnic. Siamo tornati a casa stanchissimi ma contenti. E tu, cosa hai fatto?', 'Check: the right auxiliary, participle agreement with essere, irregular participles, and a question at the end.'],
+  corrections: [
+    ['Ho andato al mare.', 'Sono andato al mare.', 'Andare is a verb of motion: it takes essere.'],
+    ['Abbiamo leggiuto il libro.', 'Abbiamo letto il libro.', 'Leggere has the irregular participle letto.']
+  ],
+  questions: [
+    ['Where did Omar go on Saturday?', ['Bergamo', 'Brescia', 'Como'], 0, 'Sabato sono andato a Bergamo.'],
+    ['How did they get up to the Upper Town?', ['By funicular', 'On foot', 'By bus'], 0, 'Abbiamo preso la funicolare.'],
+    ['What did Omar do on Sunday?', ['He studied and wrote an essay', 'He went to the cinema', 'He worked'], 0, 'Ho studiato e ho scritto un tema.'],
+    ['How old did Marta turn?', ['Twenty', 'Thirty', 'Forty'], 1, 'Ha compiuto trent’anni.'],
+    ['How did Marta react to the surprise?', ['She was speechless', 'She cried', 'She left'], 0, 'È rimasta senza parole.'],
+    ['Listen. What time did she arrive at the office?', ['At nine', 'At ten', 'At eleven'], 1, 'Sono arrivata in ufficio alle dieci.', 'listen'],
+    ['Which verb takes essere in the passato prossimo?', ['partire', 'mangiare', 'leggere'], 0, 'Partire is a verb of motion: sono partito.'],
+    ['Participle of mettere:', ['messo', 'mettuto', 'mettito'], 0, 'Irregular: messo.'],
+    ['Complete: Le ragazze ___ alle sei. (uscire)', ['sono uscite', 'hanno uscito', 'sono usciti'], 0, 'Essere; feminine plural.'],
+    ['Complete: Che cosa ___? (succedere)', ['è successo', 'ha successo', 'ha succeduto'], 0, 'Succedere takes essere; participle successo.']
+  ]
+};
+
+expandedLessons[21] = {
+  level: 'A2', title: 'Imperfect', focus: 'Describe how people, places and situations used to be.',
+  objectives: ['Conjugate the imperfetto, including essere, fare, bere and dire.', 'Describe people, places and situations in the past.', 'Compare “then” and “now” with prima and adesso.'],
+  explanation: [
+    'L’imperfetto descrive com’erano le cose nel passato: persone (Mia nonna era alta e aveva i capelli bianchi), luoghi (La piazza era piena di negozi), situazioni (Non c’era internet). Si forma dalla radice dell’infinito + -avo, -evo, -ivo. Irregolari: essere (ero), fare (facevo), bere (bevevo), dire (dicevo).',
+    'Use the imperfetto to describe how things were: appearance, age, weather, time, feelings and situations (era, aveva, c’era, faceva freddo, erano le otto). Endings: -avo, -avi, -ava, -avamo, -avate, -avano (and -evo / -ivo). Irregular stems: ero (essere), facevo (fare), bevevo (bere), dicevo (dire). Contrast: Prima il quartiere era tranquillo, adesso è pieno di traffico.'
+  ],
+  pronunciation: ['In the loro form the stress moves back: a-BI-ta-va-no, a-VE-va-no. Eravamo: e-ra-VA-mo.', 'Prima il paese era piccolo e c’erano solo due negozi.'],
+  words: [
+    ['prima', 'adverb', '—', 'before, previously', 'Prima abitavo in un monolocale.', 'Previously I lived in a studio flat.'],
+    ['una volta', 'expression', '—', 'once; in the old days', 'Una volta qui c’era un cinema.', 'There used to be a cinema here.'],
+    ['il paese', 'masculine', 'i paesi', 'village; country', 'Il mio paese era molto tranquillo.', 'My village was very quiet.'],
+    ['i capelli', 'masculine plural', 'i capelli', 'hair', 'Da giovane aveva i capelli lunghi.', 'When she was young she had long hair.'],
+    ['il negozio', 'masculine', 'i negozi', 'shop', 'In via Roma c’erano tanti negozi.', 'There were lots of shops in Via Roma.'],
+    ['cambiare', 'verb', '—', 'to change', 'La città è cambiata molto.', 'The city has changed a lot.']
+  ],
+  construction: 'Description in the past: era / erano + adjective; aveva + feature; c’era / c’erano + noun. Weather and time: faceva caldo, erano le dieci. Contrast: Prima / Una volta + imperfetto, adesso + presente.',
+  patterns: [['Una volta in questa strada c’era un mercato.', 'There used to be a market in this street.'], ['Mio nonno era un uomo serio, ma molto gentile.', 'My grandfather was a serious man, but very kind.'], ['Prima la vita costava meno.', 'Life used to cost less.']],
+  verb: ['Essere and avere · imperfetto', 'ero, eri, era, eravamo, eravate, erano · avevo, avevi, aveva, avevamo, avevate, avevano'],
+  registers: [['Formal', 'Com’era la città quando Lei era giovane?', 'What was the city like when you were young?'], ['Informal', 'Com’era la tua prima casa?', 'What was your first home like?']],
+  dialogue: [
+    ['Giornalista', 'Signora Elsa, lei abita in questo quartiere da sessant’anni. Com’era una volta?', 'Mrs Elsa, you have lived in this neighbourhood for sixty years. What was it like in the old days?'],
+    ['Elsa', 'Era molto diverso. Le strade erano strette e non c’erano tante macchine.', 'It was very different. The streets were narrow and there weren’t many cars.'],
+    ['Giornalista', 'E i negozi?', 'And the shops?'],
+    ['Elsa', 'C’era un fornaio, un macellaio e un piccolo bar dove tutti si conoscevano.', 'There was a baker, a butcher and a little bar where everyone knew each other.'],
+    ['Giornalista', 'Le persone com’erano?', 'What were the people like?'],
+    ['Elsa', 'Erano più povere, ma più tranquille. La sera si parlava in cortile.', 'They were poorer, but calmer. In the evenings people chatted in the courtyard.'],
+    ['Giornalista', 'E adesso?', 'And now?'],
+    ['Elsa', 'Adesso c’è un supermercato e nessuno ha tempo!', 'Now there’s a supermarket and nobody has time!']
+  ],
+  reading: ['Nel 1990 la mia scuola era in un vecchio palazzo del centro. Le aule erano grandi e fredde e d’inverno portavamo il cappotto anche in classe. Non c’erano computer: scrivevamo tutto a mano. La mia maestra si chiamava Rosa; era bassa, portava gli occhiali e aveva una voce dolcissima. Oggi al posto della scuola c’è un albergo di lusso.', 'What was the classroom like in winter, and what is there now instead of the school?', 'Cold, so they wore coats in class; a luxury hotel.'],
+  listening: ['Quando abitavo a Napoli, la mia casa era vicino al porto. Dalla finestra vedevo le navi e sentivo sempre il rumore del mare.', 'Listen. Where was the speaker’s home in Naples, and what could he see?', 'Near the harbour; the ships.'],
+  speaking: 'Describe a place you knew well in the past (a school, a house, a street): what it was like, who was there, and how it has changed.',
+  writing: ['Write 60–80 words describing a person you remember from your childhood.', 'Il mio vicino di casa si chiamava signor Bruno. Era un uomo anziano, alto e magro, con una barba bianca. Abitava da solo con un gatto nero. Ogni mattina leggeva il giornale sul balcone e salutava tutti i bambini. Aveva sempre caramelle in tasca. Adesso la sua casa è vuota, ma io penso spesso a lui.', 'Check: imperfetto for appearance, habits and situations; c’era / aveva; and one adesso sentence for contrast.'],
+  corrections: [
+    ['Quando ero piccolo, la casa è stata grande.', 'Quando ero piccolo, la casa era grande.', 'Descriptions in the past use the imperfetto.'],
+    ['Prima ci erano due cinema.', 'Prima c’erano due cinema.', 'Ci + erano becomes c’erano.']
+  ],
+  questions: [
+    ['How long has Elsa lived in the neighbourhood?', ['Thirty years', 'Sixty years', 'Ten years'], 1, 'Da sessant’anni.'],
+    ['How were the streets in the past?', ['Narrow, with few cars', 'Wide and busy', 'Dirty'], 0, 'Le strade erano strette e non c’erano tante macchine.'],
+    ['Where did people chat in the evening?', ['In the courtyard', 'At the bar only', 'At church'], 0, 'La sera si parlava in cortile.'],
+    ['What do people lack today, according to Elsa?', ['Time', 'Money', 'Shops'], 0, 'Nessuno ha tempo!'],
+    ['What did the students wear in class in winter?', ['Their coats', 'Uniforms', 'Hats'], 0, 'Portavamo il cappotto anche in classe.'],
+    ['Listen. What did the speaker always hear?', ['The sea', 'Traffic', 'Music'], 0, 'Sentivo sempre il rumore del mare.', 'listen'],
+    ['Imperfetto of bere, io:', ['bevevo', 'berevo', 'bevo'], 0, 'Irregular stem bev-: bevevo.'],
+    ['Complete: Da giovane mia madre ___ i capelli rossi. (avere)', ['aveva', 'ha avuto', 'avevo'], 0, 'Description: aveva.'],
+    ['Complete: Una volta qui ___ un cinema.', ['c’era', 'c’è stato un’ora', 'ci sono'], 0, 'C’era = there used to be.'],
+    ['Imperfetto of dire, noi:', ['dicevamo', 'dirvamo', 'dicemmo'], 0, 'Irregular stem dic-: dicevamo.']
+  ]
+};
+
+expandedLessons[22] = {
+  level: 'A2', title: 'Past contrast', focus: 'Passato prossimo vs imperfetto with mentre, quando and all’improvviso.',
+  objectives: ['Decide between passato prossimo and imperfetto.', 'Use mentre and quando to connect a background and an event.', 'Explain an unexpected event at home or work.'],
+  explanation: [
+    'Il passato prossimo racconta fatti conclusi in un momento preciso (ha telefonato, è caduto). L’imperfetto descrive lo sfondo o un’azione in corso (studiavo, pioveva). Mentre + imperfetto introduce un’azione in corso; quando + passato prossimo introduce il fatto che la interrompe: Mentre cucinavo, è suonato il campanello. Due azioni contemporanee e lunghe: Mentre io lavavo i piatti, lui guardava la TV.',
+    'Ask yourself: is it an event that happened (passato prossimo) or the scene / an action in progress (imperfetto)? Mentre + imperfetto sets up an ongoing action; another action in the passato prossimo interrupts it. Two ongoing actions both take the imperfetto. Signal words: all’improvviso, a un certo punto, quando → event; mentre, di solito, sempre → background or habit.'
+  ],
+  pronunciation: ['Contrast the rhythms: stu-DIA-vo (imperfetto, three syllables before the end) and ho stu-DIA-to. A un certo punto: a un CHER-to PUN-to.', 'Mentre studiavo, all’improvviso è andata via la luce.'],
+  words: [
+    ['mentre', 'conjunction', '—', 'while', 'Mentre parlavo, è entrato il capo.', 'While I was talking, the boss came in.'],
+    ['a un certo punto', 'expression', '—', 'at a certain point', 'A un certo punto ho sentito un rumore.', 'At a certain point I heard a noise.'],
+    ['cadere', 'verb (essere)', '—', 'to fall', 'Il bicchiere è caduto per terra.', 'The glass fell on the floor.'],
+    ['suonare', 'verb', '—', 'to ring; to play', 'È suonato il telefono.', 'The phone rang.'],
+    ['la luce', 'feminine', 'le luci', 'light; power', 'È andata via la luce.', 'The power went off.'],
+    ['il vicino', 'masculine', 'i vicini', 'neighbour', 'Il vicino ha bussato alla porta.', 'The neighbour knocked on the door.']
+  ],
+  construction: 'Mentre + imperfetto, passato prossimo (interruption). Mentre + imperfetto, imperfetto (two ongoing actions). Quando + passato prossimo, imperfetto (state found): Quando sono arrivato, pioveva. Event markers: all’improvviso, a un certo punto, poi.',
+  patterns: [['Mentre facevo la doccia, è finita l’acqua calda.', 'While I was having a shower, the hot water ran out.'], ['Quando sono uscita, nevicava.', 'When I went out, it was snowing.'], ['Mentre lui cucinava, io apparecchiavo.', 'While he was cooking, I was laying the table.']],
+  verb: ['Telefonare · two pasts', 'imperfetto: telefonavo, telefonavi, telefonava… · passato prossimo: ho telefonato, hai telefonato, ha telefonato…'],
+  registers: [['Formal', 'Mentre compilavo il modulo, il sistema si è bloccato.', 'While I was filling in the form, the system crashed.'], ['Informal', 'Indovina! Mentre ero in fila, ho incontrato Paolo!', 'Guess what! While I was in the queue, I bumped into Paolo!']],
+  dialogue: [
+    ['Capo', 'Fabio, perché non ha finito il report ieri?', 'Fabio, why didn’t you finish the report yesterday?'],
+    ['Fabio', 'Mi dispiace. Mentre lavoravo al report, è andata via la luce in tutto l’ufficio.', 'I’m sorry. While I was working on the report, the power went off in the whole office.'],
+    ['Capo', 'Non l’aveva salvato?', 'Hadn’t you saved it?'],
+    ['Fabio', 'Purtroppo no. Quando la luce è tornata, il file era vuoto.', 'Unfortunately not. When the power came back, the file was empty.'],
+    ['Capo', 'Capisco. E poi?', 'I see. And then?'],
+    ['Fabio', 'Ho ricominciato, ma alle sette l’ufficio chiudeva e sono dovuto uscire.', 'I started again, but the office was closing at seven and I had to leave.'],
+    ['Capo', 'Va bene. Lo finisca entro mezzogiorno, per favore.', 'All right. Please finish it by midday.']
+  ],
+  reading: ['Domenica pomeriggio ero sul divano e leggevo un libro. Fuori pioveva e la casa era silenziosa. A un certo punto ho sentito un rumore in cucina. Mi sono alzata e sono andata a vedere: il gatto era sul tavolo e mangiava il mio pollo arrosto! Quando mi ha visto, è saltato giù ed è scappato sotto il letto.', 'What was the writer doing, and what had the cat done?', 'She was reading on the sofa; the cat was on the table eating her roast chicken.'],
+  listening: ['Mentre aspettavo l’autobus, ha cominciato a piovere. Non avevo l’ombrello, quindi sono entrata in un bar.', 'Listen. What happened while she was waiting, and what did she do?', 'It started to rain; she had no umbrella, so she went into a bar.'],
+  speaking: 'Tell a short anecdote about an unexpected event: set the scene with two imperfetto verbs, then say what happened with three passato prossimo verbs.',
+  writing: ['Write an explanation (60–80 words) to your teacher about why you were late, mixing the two past tenses.', 'Gentile professoressa, mi scusi per il ritardo di stamattina. Ero alla fermata alle otto, come sempre. Mentre aspettavo, è arrivato un messaggio: l’autobus era guasto. Allora ho chiamato un taxi, ma c’era molto traffico e sono arrivata alle nove e mezza. Mi dispiace molto. Cordiali saluti, Mei.', 'Check: imperfetto for the scene and waiting, passato prossimo for events, mentre / quando used correctly, and a polite tone.'],
+  corrections: [
+    ['Mentre ho cucinato, è suonato il telefono.', 'Mentre cucinavo, è suonato il telefono.', 'The ongoing action after mentre takes the imperfetto.'],
+    ['Ieri pioveva tutto il giorno e poi è smesso.', 'Ieri ha piovuto tutto il giorno e poi ha smesso.', 'A bounded period (tutto il giorno) and an ending are events: passato prossimo.']
+  ],
+  questions: [
+    ['Why didn’t Fabio finish the report?', ['The power went off', 'He was ill', 'He forgot'], 0, 'È andata via la luce.'],
+    ['What had happened to the file?', ['It was empty', 'It was deleted by the boss', 'It was sent'], 0, 'Il file era vuoto.'],
+    ['By when must Fabio finish the report?', ['By midday', 'By tonight', 'By Friday'], 0, 'Entro mezzogiorno.'],
+    ['What was the weather like on Sunday afternoon?', ['It was raining', 'It was sunny', 'It was snowing'], 0, 'Fuori pioveva.'],
+    ['Where did the cat run?', ['Under the bed', 'Out of the window', 'Into the garden'], 0, 'È scappato sotto il letto.'],
+    ['Listen. Why did she go into a bar?', ['She had no umbrella', 'She was hungry', 'She met a friend'], 0, 'Non avevo l’ombrello.', 'listen'],
+    ['Complete: Mentre io ___, lui ha telefonato. (dormire)', ['dormivo', 'ho dormito', 'dormo'], 0, 'Ongoing action after mentre: imperfetto.'],
+    ['Complete: Quando sono arrivato, ___ già buio. (essere)', ['era', 'è stato', 'sarà'], 0, 'A state found on arrival: imperfetto.'],
+    ['Which word usually introduces a sudden event?', ['all’improvviso', 'di solito', 'mentre'], 0, 'All’improvviso signals an event.'],
+    ['Complete: Mentre Anna leggeva, Marco ___ la cena. (preparare)', ['preparava', 'ha preparato un attimo', 'prepara'], 0, 'Two simultaneous ongoing actions: imperfetto.']
+  ]
+};
+
+expandedLessons[23] = {
+  level: 'A2', title: 'Future', focus: 'Predictions, promises and guesses with the futuro semplice.',
+  objectives: ['Form the future, including irregular stems.', 'Make predictions and promises.', 'Use the future to guess about the present (Sarà a casa).'],
+  explanation: [
+    'Il futuro semplice serve per previsioni (Domani pioverà), promesse (Ti chiamerò stasera) e progetti. Si forma con l’infinito senza -e + -ò, -ai, -à, -emo, -ete, -anno; nei verbi in -are la a diventa e (parlerò). Molti verbi hanno una radice corta: avrò, sarò, andrò, potrò, dovrò, vedrò, vivrò, verrò, vorrò, berrò, rimarrò. Il futuro esprime anche una supposizione sul presente: Che ore sono? Saranno le tre.',
+    'Use the future for forecasts, promises and plans. Stems: parlare → parler-, scrivere → scriver-, finire → finir-. Contracted stems: andr-, avr-, dovr-, potr-, sapr-, vedr-, vivr- ; double r: verr-, vorr-, berr-, rimarr-. Verbs in -care / -gare add h: cercherò, pagherò. The future also expresses a guess about now: Dov’è Luca? Sarà in ufficio (He’s probably at the office). After quando and se about the future, Italian often uses the future too: Quando arriverò, ti chiamerò.'
+  ],
+  pronunciation: ['The future stress falls on the ending: pio-VE-rà, chia-me-RÒ, sa-RAN-no. Keep the double r in verrò and vorrò long.', 'Domani pioverà, ma sabato farà bel tempo.'],
+  words: [
+    ['domani', 'adverb', '—', 'tomorrow', 'Domani sarà una giornata lunga.', 'Tomorrow will be a long day.'],
+    ['la settimana prossima', 'feminine', '—', 'next week', 'La settimana prossima comincerò il corso.', 'Next week I’ll start the course.'],
+    ['fra / tra', 'preposition', '—', 'in (time from now)', 'Fra due anni finirò l’università.', 'In two years I’ll finish university.'],
+    ['probabilmente', 'adverb', '—', 'probably', 'Probabilmente arriveremo tardi.', 'We’ll probably arrive late.'],
+    ['promettere', 'verb', '—', 'to promise', 'Ti prometto che non lo farò più.', 'I promise I won’t do it again.'],
+    ['il futuro', 'masculine', 'i futuri', 'future', 'Nel futuro vivrò in campagna.', 'In the future I’ll live in the countryside.']
+  ],
+  construction: 'Regular: infinitive minus final -e (-are → -er-) + ò / ai / à / emo / ete / anno. Contracted and irregular stems: sar-, avr-, andr-, potr-, dovr-, vedr-, verr-, vorr-, farò, darò, starò. Guess: future of essere / avere about the present (Avrà trent’anni). Time: domani, fra / tra + time, il prossimo / la prossima…',
+  patterns: [['Ti prometto che ti scriverò ogni settimana.', 'I promise I’ll write to you every week.'], ['Fra dieci anni le macchine guideranno da sole.', 'In ten years cars will drive themselves.'], ['Non risponde: sarà in riunione.', 'He isn’t answering: he must be in a meeting.']],
+  verb: ['Essere and avere · futuro semplice', 'sarò, sarai, sarà, saremo, sarete, saranno · avrò, avrai, avrà, avremo, avrete, avranno'],
+  registers: [['Formal', 'Le manderemo la conferma entro domani.', 'We will send you confirmation by tomorrow.'], ['Informal', 'Vedrai, andrà tutto bene!', 'You’ll see, everything will be fine!']],
+  dialogue: [
+    ['Mamma', 'Allora, sei pronta per il trasferimento a Londra?', 'So, are you ready for the move to London?'],
+    ['Nina', 'Quasi. Partirò lunedì e lavorerò in un ospedale.', 'Almost. I’ll leave on Monday and I’ll work in a hospital.'],
+    ['Mamma', 'Avrai una casa tutta tua?', 'Will you have a place of your own?'],
+    ['Nina', 'All’inizio dormirò da un’amica. Poi cercherò un appartamento.', 'At first I’ll stay with a friend. Then I’ll look for a flat.'],
+    ['Mamma', 'Mi chiamerai ogni settimana?', 'Will you call me every week?'],
+    ['Nina', 'Te lo prometto. E a Natale verrò a casa.', 'I promise. And at Christmas I’ll come home.'],
+    ['Mamma', 'Vedrai, sarà un’esperienza bellissima.', 'You’ll see, it will be a wonderful experience.']
+  ],
+  reading: ['Previsioni per la settimana. Lunedì e martedì il tempo sarà instabile al nord, con piogge e temporali. Al centro ci saranno nuvole, ma non pioverà. Da mercoledì arriverà un anticiclone e farà più caldo in tutta Italia: le temperature saliranno fino a 30 gradi al sud. Il fine settimana sarà soleggiato quasi ovunque.', 'What will the weather be like in the north on Monday and Tuesday, and what will happen from Wednesday?', 'Unsettled, with rain and storms; a high-pressure system will arrive and it will get warmer everywhere.'],
+  listening: ['Il treno arriverà con venti minuti di ritardo. Ci scusiamo per il disagio.', 'Listen. How late will the train be?', 'Twenty minutes.'],
+  speaking: 'Make three predictions about your life in five years, one promise to someone, and one guess about where a friend is right now.',
+  writing: ['Write a message (50–70 words) to a friend with your plans and promises for next month.', 'Ciao Sara! Il mese prossimo comincerò un nuovo lavoro in una libreria. Lavorerò dal martedì al sabato, quindi la domenica sarò libera. Ti prometto che verrò a trovarti a Torino! Prenderò il treno e porterò i dolci di mia nonna. Ti farò sapere la data.', 'Check: future forms (including irregular verrò, sarò), time expressions, and at least one promise.'],
+  corrections: [
+    ['Domani andarò in banca.', 'Domani andrò in banca.', 'Andare has the contracted stem andr-.'],
+    ['Pagerò con la carta.', 'Pagherò con la carta.', 'Verbs in -gare add h to keep the hard g: pagherò.']
+  ],
+  questions: [
+    ['When will Nina leave?', ['On Monday', 'On Friday', 'At Christmas'], 0, 'Partirò lunedì.'],
+    ['Where will she work?', ['In a hospital', 'In a school', 'In a bank'], 0, 'Lavorerò in un ospedale.'],
+    ['Where will she sleep at first?', ['At a friend’s', 'In a hotel', 'In her own flat'], 0, 'Dormirò da un’amica.'],
+    ['When will she come home?', ['At Christmas', 'In summer', 'Next month'], 0, 'A Natale verrò a casa.'],
+    ['How high will temperatures go in the south?', ['25 degrees', '30 degrees', '35 degrees'], 1, 'Fino a 30 gradi al sud.'],
+    ['Listen. Why does the announcement apologise?', ['The train will be late', 'The train is cancelled', 'The platform changed'], 0, 'Arriverà con venti minuti di ritardo.', 'listen'],
+    ['Future of venire, io:', ['verrò', 'venirò', 'vengherò'], 0, 'Irregular stem verr-.'],
+    ['Future of cercare, noi:', ['cercheremo', 'cerceremo', 'cercaremo'], 0, '-care verbs add h.'],
+    ['What does Sarà a casa express here: “Luca non risponde. Sarà a casa.”?', ['A guess about the present', 'A plan', 'A command'], 0, 'Future of probability.'],
+    ['Complete: Fra due anni io ___ in Canada. (vivere)', ['vivrò', 'viverò', 'vivo stato'], 0, 'Contracted stem vivr-.']
+  ]
+};
