@@ -342,7 +342,7 @@ addedLessons.push({
   speaking: 'Plan a weekend with a friend (role-play): make two suggestions, agree on a plan using the future, and say what you will do if the weather is bad.',
   writing: ['Write a message to a friend proposing a weekend trip: where, how, where you will sleep, and a plan B.', 'Ciao Luca! Che ne dici di andare a Bologna sabato? Partiremo alle nove con il treno e torneremo domenica sera. Dormiremo in un B&B in centro, l’ho già trovato. Se piove, visiteremo i musei e mangeremo tortellini! Fammi sapere entro giovedì.', 'Check: a suggestion (che ne dici di…), future forms (partiremo, dormiremo), a se + present condition, and a deadline for the reply.'],
   corrections: [
-    ['Se pioverà, resteremo a casa.', 'Se piove, resteremo a casa.', 'In everyday Italian, a real condition often uses se + present (both are grammatical; the present is more natural in speech).'],
+    ['Domani visitarò il museo.', 'Domani visiterò il museo.', 'In the future, -are verbs change a to e: visiterò.'],
     ['Domani andarò al mare.', 'Domani andrò al mare.', 'Andare has a contracted future stem: andr-.']
   ],
   questions: [
