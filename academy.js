@@ -106,8 +106,12 @@ const drawContext = drawReturn5;
 drawReturn5 = function () {
   drawContext();
   if ($('return5').hidden) return;
-  const path = [...trail5.map(view => view.id), current]
-    .filter((id, index, list) => index === 0 || id !== list[index - 1]);
+  /* Drop loops: if a page appears again (Home › Learn › Home › Learn), keep only the first visit. */
+  const path = [];
+  for (const id of [...trail5.map(view => view.id), current]) {
+    const seen = path.indexOf(id);
+    if (seen >= 0) path.length = seen + 1; else path.push(id);
+  }
   const crumb = document.createElement('span');
   crumb.className = 'academy-breadcrumb';
   crumb.textContent = [...path.map(label5), ...(current === 'course5' && LESSONS[courseId] ? [LESSONS[courseId].title] : [])].join(' › ');

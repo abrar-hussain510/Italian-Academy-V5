@@ -23,6 +23,17 @@ function curriculumCounts() {
 
 /* ---------- Path ---------- */
 const pathOffsets = [0, 34, 52, 34, 0, -34, -52, -34];
+/* Short topic names for path units, keyed by the first lesson ID in the unit.
+   Units without a name fall back to their first two lesson titles. */
+const unitThemes = {
+  A1: {0: 'First steps: greetings, sounds, numbers, family', 6: 'Core grammar: essere, avere and the present', 12: 'Everyday life: shopping, routine, weather, home',
+    18: 'Work, travel and sentence basics', 90: 'Getting things done: modals, past, instructions', 111: 'Around town: position, size, routes and buses',
+    126: 'Meeting people: places, age, nationality, free time', 132: 'Travel and services: hotel, train, restaurant', 138: 'Class and market'}
+};
+function unitTheme(level, unit) {
+  return unitThemes[level]?.[unit[0].id] || unit.map(item => item.title).slice(0, 2).join(' · ') + (unit.length > 2 ? ' …' : '');
+}
+
 function pathView() {
   const level = LEVELS.includes(state.level) ? state.level : 'A1';
   const lessons = LESSONS.filter(lesson => lesson.level === level);
@@ -47,7 +58,7 @@ function pathView() {
     </section>
     ${next ? `<button class="lp-continue" onclick="courseOpen5(${next.id})"><span>Continue</span><b>${esc(next.title)}</b></button>` : ''}
     ${units.map((unit, unitIndex) => `<section class="lp-unit" aria-labelledby="lpUnit${unitIndex}">
-      <div class="lp-unit-banner lp-tint-${unitIndex % 4}"><small>${level} · Unit ${unitIndex + 1} · lessons ${unitIndex * 6 + 1}–${unitIndex * 6 + unit.length}</small><h2 id="lpUnit${unitIndex}">${esc(unit.map(item => item.title).slice(0, 2).join(' · '))}${unit.length > 2 ? ' …' : ''}</h2></div>
+      <div class="lp-unit-banner lp-tint-${unitIndex % 4}"><small>${level} · Unit ${unitIndex + 1} · lessons ${unitIndex * 6 + 1}–${unitIndex * 6 + unit.length}</small><h2 id="lpUnit${unitIndex}">${esc(unitTheme(level, unit))}</h2></div>
       <ol class="lp-nodes">${unit.map((lesson, index) => {
         const finished = lessonIsDone(lesson.id);
         const full = lessonIsComplete(lesson.id);

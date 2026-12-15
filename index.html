@@ -1199,9 +1199,9 @@ PLACEMENT.push(
 /* ===== 15. NAV ===== */
 const PAGES=[
 {id:'dashboard',label:'Dashboard',icon:'🏠'},
-{id:'course5',label:'Percorso / Course',icon:'🎓'},
-{id:'everyday6',label:'Everyday words / Parole utili',icon:'⚡'},
-{id:'voice5',label:'Voce / Voice lab',icon:'🎙️'},
+{id:'course5',label:'Learn',icon:'🎓'},
+{id:'everyday6',label:'Everyday words',icon:'⚡'},
+{id:'voice5',label:'Voice lab',icon:'🎙️'},
 {id:'levels',label:'Levels',icon:'🎚️'},
 {id:'lessons',label:'Lessons',icon:'📚'},
 {id:'grammar',label:'Grammar',icon:'🧩'},
@@ -1215,7 +1215,7 @@ const PAGES=[
 {id:'translation',label:'Translation practice',icon:'🔄'},
 {id:'chat',label:'AI chat partner',icon:'🤖'},
 {id:'patterns',label:'Small phrases',icon:'💬'},
-{id:'modals',label:'Can, must & want / Verbi modali',icon:'🗣️'},
+{id:'modals',label:'Modal verbs',icon:'🗣️'},
 {id:'native',label:'Native speaking',icon:'🇮🇹'},
 {id:'quiz',label:'Quiz',icon:'🎲'},
 {id:'placement',label:'Placement test',icon:'📝'},
@@ -2044,14 +2044,14 @@ VIEWS.exam6=()=>{let r=v6run||state.v6.run;if(!r)return `<div class="card"><h1>L
 const drive6=[['La precedenza','Right of way','Chi ha la precedenza?','Who has right of way?'],['La carreggiata','Carriageway','La carreggiata è divisa in corsie.','The carriageway is divided into lanes.'],['La corsia','Lane','Mantieni la corsia.','Stay in your lane.'],['Il sorpasso','Overtaking','Il sorpasso è vietato.','Overtaking is prohibited.'],['La frenata','Braking','La distanza di frenata aumenta.','Braking distance increases.'],['Il pedone','Pedestrian','Attenzione ai pedoni.','Watch out for pedestrians.'],['Il semaforo','Traffic light','Il semaforo è rosso.','The traffic light is red.'],['La cintura di sicurezza','Seat belt','Allaccia la cintura.','Fasten your seat belt.'],['La sosta','Parking','La sosta è vietata.','Parking is prohibited.'],['La fermata','Temporary stop','La fermata è consentita.','Stopping is permitted.'],['Il conducente','Driver','Il conducente deve essere prudente.','The driver must be careful.'],['Il limite di velocità','Speed limit','Rispetta il limite di velocità.','Respect the speed limit.']];
 VIEWS.drive6=()=>`<section class="hero6"><h1>🚘 Patente B</h1><p>Driving theory language starter · not an official question bank</p></section><div class="card"><p>Study the official rules and question bank separately. This section teaches driving vocabulary.</p><a href="https://www.ilportaledellautomobilista.it/web/portale-automobilista/listati-quiz-patenti" target="_blank" rel="noopener">Official quiz lists</a></div>${drive6.map(x=>`<div class="card"><h2>${esc(x[0])} ${audioBtn(x[0])}</h2><p>${esc(x[1])}</p><b>${esc(x[2])}</b> ${audioBtn(x[2])}<p>${esc(x[3])}</p></div>`).join('')}`;
 VIEWS.home6=()=>`<section class="hero6"><h1>Ciao Abrar! 🇮🇹</h1><p>30-day intensive challenge · study every day</p><button onclick="go('course5')">Continue learning</button></section><div class="card"><h2>Your available curriculum</h2>${LEVELS.map(l=>{let a=LESSONS.filter(x=>x.level===l),n=a.filter(x=>state.course5[x.id]).length;return `<p>${l} · ${n}/${a.length} practised</p><div class="progress"><i style="width:${100*n/a.length}%"></i></div>`}).join('')}<p>${LESSONS.length} existing lessons · ${v6bank.length} generated practice prompts</p></div><div class="card"><h2>Daily plan</h2><p>Core lessons · 90 min<br>Vocabulary · 54 min<br>Grammar · 54 min<br>Speaking · 54 min<br>Listening and reading · 54 min<br>Revision · 54 min</p><p>B2 in 30 days is an ambitious goal, not a guarantee.</p></div><div class="card"><button onclick="go('families')">🧠 Word families</button> <button onclick="go('drive6')">🚘 Patente B</button> <button onclick="go('exam6')">🏆 Exams</button></div>`;
-PAGES.unshift({id:'home6',label:'Home & intensive plan',icon:'🏠'},{id:'exam6',label:'Level practice exams',icon:'🏆'},{id:'drive6',label:'Patente B vocabulary',icon:'🚘'});$('nav').innerHTML=PAGES.map(p=>`<button data-id="${p.id}">${p.icon} <span>${p.label}</span></button>`).join('');
+PAGES.unshift({id:'home6',label:'Home',icon:'🏠'},{id:'exam6',label:'Level practice exams',icon:'🏆'},{id:'drive6',label:'Patente B vocabulary',icon:'🚘'});$('nav').innerHTML=PAGES.map(p=>`<button data-id="${p.id}">${p.icon} <span>${p.label}</span></button>`).join('');
 const v6course=VIEWS.course5;VIEWS.course5=()=>v6course()+(courseId!==null&&LESSONS[courseId]?.level===state.level?`<div class="card"><button onclick="v6start('${state.level}',${courseId})">Lesson assessment</button></div>`:'');
 document.querySelector('.bottom6').innerHTML=`<button onclick="go('home6')"><span>🏠</span>Home</button><button onclick="go('course5')"><span>📚</span>Learn</button><button onclick="go('families')"><span>🧠</span>Words</button><button onclick="go('exam6')"><span>🏆</span>Exams</button><button onclick="go('drive6')"><span>🚘</span>Drive</button>`;current='home6';
 
 
 
 const navGroups6=[["🎓", "Learn", "Courses and grammar", ["course5", "levels", "lessons", "grammar", "articoli", "modals"]], ["🧠", "Vocabulary", "Words and verbs", ["everyday6", "visual", "families", "cards", "verbs", "drills", "fav"]], ["💬", "Communication", "Speaking and daily life", ["voice5", "coach", "translation", "chat", "patterns", "native", "hr"]], ["🏆", "Assessment", "Practice and exams", ["quiz", "placement", "exam6"]], ["🚘", "Driving academy", "Patente B", ["drive6"]], ["📊", "Progress", "Learning statistics", ["dashboard"]]];
-const navLabels6={"home6": "Home & 30-day plan", "course5": "Guided course", "levels": "CEFR levels", "lessons": "Lesson library", "grammar": "Grammar", "articoli": "Articles & prepositions", "modals": "Modal verbs", "everyday6": "Everyday words", "visual": "Visual dictionary", "families": "Word families", "cards": "Flashcards", "verbs": "Verb explorer", "drills": "Verb drills", "fav": "Favourites", "voice5": "Voice lab", "coach": "Sentence coach", "translation": "Translation practice", "chat": "Chat partner", "patterns": "Useful phrases", "native": "Native speaking", "hr": "HR & workplace", "quiz": "Practice quiz", "placement": "Placement test", "exam6": "Level practice exams", "drive6": "Patente B vocabulary", "dashboard": "Learning dashboard"};
+const navLabels6={"home6": "Home", "course5": "Learn", "levels": "CEFR levels", "lessons": "Lesson library", "grammar": "Grammar", "articoli": "Articles & prepositions", "modals": "Modal verbs", "everyday6": "Everyday words", "visual": "Visual dictionary", "families": "Word families", "cards": "Flashcards", "verbs": "Verb explorer", "drills": "Verb drills", "fav": "Favourites", "voice5": "Voice lab", "coach": "Sentence coach", "translation": "Translation practice", "chat": "Chat partner", "patterns": "Useful phrases", "native": "Native speaking", "hr": "HR & workplace", "quiz": "Practice quiz", "placement": "Placement test", "exam6": "Level practice exams", "drive6": "Patente B vocabulary", "dashboard": "Learning dashboard"};
 function navButton6(id){const p=PAGES.find(x=>x.id===id);return `<button data-id="${id}">${p.icon} <span>${esc(navLabels6[id]||p.label)}</span></button>`;}
 $('nav').innerHTML=`<div class="navhome6">${navButton6('home6')}</div>`+navGroups6.map(([icon,title,sub,ids])=>`<details><summary><span class="navicon6">${icon}</span><span class="navtext6"><b>${title}</b><small>${sub}</small></span></summary><div class="navchildren6">${ids.map(navButton6).join('')}</div></details>`).join('');
 const baseRenderNav6=render;
