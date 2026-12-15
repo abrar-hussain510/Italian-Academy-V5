@@ -91,6 +91,7 @@ Still needed:
 - **Line endings:** some files had been committed with Windows (CRLF) line endings. All text files are back to LF.
 - **English under each correction:** the Common mistakes step now shows the English meaning of every corrected sentence in small italic text. The 206 translations live in `corrections-en.js`. A lesson can also give its own as a fourth item, and `tools/validate.js` fails if a correction has no translation.
 - `sw.js` cache bumped to `studio-9`.
+- **Microphone fix (after the `0de89d9` release):** on iPhone the microphone stayed on after one answer and would not start again. Every 🎤 button (lesson quiz, Say it, own sentences, Coach, Talk, Voice lab) now uses one shared listener. It stops by itself 1.4 s after you stop talking (7 s if nothing is said, 20 s at most), always releases the microphone, works again on the next tap, and stops when the app goes to the background. A second tap stops it at once, and the button pulses red while listening. This was tested with a simulated iPhone recogniser that never sends "end"; it has not yet been tried on a real iPhone. `sw.js` cache is `studio-10`.
 
 ## Complete-lesson standard (`lesson-standard.js`)
 

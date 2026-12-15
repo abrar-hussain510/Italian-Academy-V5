@@ -292,36 +292,84 @@ openChallengeLesson = function (id) {
 const lpNorm = text => String(text || '').normalize('NFC').toLowerCase().replace(/[’‘ʼ`´]/g, "'")
   .replace(/[.,!?;:«»"“”()¿¡…—–€%-]/g, ' ').replace(/\s*'\s*/g, "' ").replace(/\s+/g, ' ').trim();
 const lpTokens = text => lpNorm(text).split(' ').filter(Boolean);
-let lpMic = null, lpMicTimer = null;
 
-/* One recogniser at a time. Falls back to keyboard dictation when the browser has none (common in iPhone Home Screen apps). */
-function lpListen(lang, statusId, onText) {
-  const status = document.getElementById(statusId);
-  const say = message => { if (status) status.textContent = message; };
-  if (lpMic) { try { lpMic.stop(); } catch (e) {} return; }
+/* One shared recogniser for every microphone button. iPhone Safari often never fires "end" and keeps the
+   microphone open, and refuses a new start while an old one is alive. So: interim results, stop by itself
+   after a short silence, deliver the text without waiting for "end", and always abort to release the mic. */
+let lpVoice = null;
+function lpVoiceRelease(session, deliver) {
+  if (!session || session.done) return;
+  session.done = true;
+  clearTimeout(session.silence); clearTimeout(session.noSpeech); clearTimeout(session.limit);
+  const rec = session.rec;
+  rec.onresult = rec.onerror = rec.onstart = rec.onspeechend = null;
+  try { rec.stop(); } catch (e) {}
+  setTimeout(() => { try { rec.abort(); } catch (e) {} }, 250);
+  if (lpVoice === session) lpVoice = null;
+  session.onStop && session.onStop();
+  if (deliver) session.finish();
+}
+function lpVoiceStopAll() { if (lpVoice) lpVoiceRelease(lpVoice, true); }
+['pagehide', 'blur'].forEach(name => window.addEventListener(name, lpVoiceStopAll));
+document.addEventListener('visibilitychange', () => { if (document.hidden) lpVoiceStopAll(); });
+
+/* options: {lang, say(message), onInterim(text), onFinal(text, alternatives), onStart(), onStop()} */
+function lpVoiceListen(options) {
+  const say = options.say || (() => {});
+  if (lpVoice) { lpVoiceRelease(lpVoice, true); return; }            /* second tap = stop now */
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!Recognition) { say('Voice input is not available here. Tap the text box and use the microphone key on your keyboard.'); return; }
   try { stopSpeak(); } catch (e) {}
-  const rec = new Recognition();
-  lpMic = rec; rec.lang = lang; rec.interimResults = false; rec.continuous = false; rec.maxAlternatives = 3;
-  let heard = false, problem = '';
-  const finish = () => { if (lpMic === rec) { lpMic = null; clearTimeout(lpMicTimer); } };
-  rec.onstart = () => say('Listening… speak now.');
-  rec.onresult = event => {
-    const result = event.results[0];
-    const options = Array.from(result).map(alt => alt.transcript.trim()).filter(Boolean);
-    if (options.length) { heard = true; onText(options[0], options); }
+  const start = () => {
+    const rec = new Recognition();
+    const session = {rec, done: false, text: '', alternatives: [], problem: '', onStop: options.onStop};
+    session.finish = () => {
+      const p = session.problem;
+      if (session.text) options.onFinal(session.text, session.alternatives.length ? session.alternatives : [session.text]);
+      else if (p === 'not-allowed' || p === 'service-not-allowed') say('Microphone blocked. Allow it in Settings › Safari › Microphone, or use the keyboard microphone in the text box.');
+      else if (p && p !== 'aborted' && p !== 'no-speech') say('Could not hear clearly (' + p + '). Tap 🎤 to try again.');
+      else say('No words heard. Tap 🎤 and speak a little closer to the phone.');
+    };
+    lpVoice = session;
+    rec.lang = options.lang || 'it-IT'; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 3;
+    const quietAfter = ms => { clearTimeout(session.silence); session.silence = setTimeout(() => lpVoiceRelease(session, true), ms); };
+    rec.onstart = () => { say('Listening… speak now. It stops by itself.'); options.onStart && options.onStart(); };
+    rec.onresult = event => {
+      clearTimeout(session.noSpeech);
+      const results = Array.from(event.results);
+      session.text = results.map(result => result[0].transcript).join(' ').replace(/\s+/g, ' ').trim();
+      const last = results[results.length - 1];
+      if (results.length === 1) session.alternatives = Array.from(last).map(alt => alt.transcript.trim()).filter(Boolean);
+      if (session.text) { say('Heard: ' + session.text); options.onInterim && options.onInterim(session.text); }
+      if (last.isFinal) lpVoiceRelease(session, true); else quietAfter(1400);
+    };
+    rec.onspeechend = () => quietAfter(500);
+    rec.onerror = event => { session.problem = event.error; lpVoiceRelease(session, true); };
+    rec.onend = () => lpVoiceRelease(session, true);
+    session.noSpeech = setTimeout(() => lpVoiceRelease(session, true), 7000);
+    session.limit = setTimeout(() => lpVoiceRelease(session, true), 20000);
+    try { rec.start(); } catch (e) { session.problem = e.name === 'InvalidStateError' ? 'busy' : e.message; lpVoiceRelease(session, true); }
   };
-  rec.onerror = event => { problem = event.error; };
-  rec.onend = () => {
-    finish();
-    if (problem === 'not-allowed' || problem === 'service-not-allowed') say('Microphone blocked. Allow it in Settings, or use the keyboard microphone in the text box.');
-    else if (problem && problem !== 'aborted') say('Could not hear clearly (' + problem + '). Try again or use keyboard dictation.');
-    else if (!heard) say('No words heard. Try again a little closer to the phone.');
-  };
-  lpMicTimer = setTimeout(() => { if (lpMic === rec) { try { rec.abort(); } catch (e) {} finish(); say('Timed out. Try again or use keyboard dictation.'); } }, 15000);
-  try { rec.start(); } catch (e) { finish(); say(e.message); }
+  start();
 }
+
+function lpListen(lang, statusId, onText) {
+  const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
+  const tapped = window.event && window.event.target;
+  const button = tapped && tapped.closest ? tapped.closest('button') : null;
+  lpVoiceListen({lang, say, onFinal: (text, alternatives) => onText(text, alternatives),
+    onStart: () => button && button.classList.add('lp-listening'), onStop: () => button && button.classList.remove('lp-listening')});
+}
+
+/* The Coach, Talk and Voice lab text boxes use the same listener. */
+micStart5 = function (inputId, statusId) {
+  const input = document.getElementById(inputId);
+  if (!input) return;
+  const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
+  const fill = text => { input.value = text; input.dispatchEvent(new Event('input', {bubbles: true})); };
+  lpVoiceListen({lang: 'it-IT', say, onInterim: fill, onFinal: text => { fill(text); say('Done: ' + text); }});
+};
+stopMic = lpVoiceStopAll;
 
 /* Answers in English need an English recogniser; Italian answers an Italian one. */
 function lpChoiceLang(choices) {

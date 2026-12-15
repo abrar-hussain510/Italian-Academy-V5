@@ -142,3 +142,5 @@
 #lpOwn { width: 100%; font-size: 16px; margin-top: 6px; }
 .lp-own-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .lp-mistake .lp-meaning { font-size: 13px; font-style: italic; margin: -2px 0 6px 22px; }
+.lp-listening { background: #c0392b !important; color: #fff !important; animation: lpPulse 1s ease-in-out infinite; }
+@keyframes lpPulse { 50% { opacity: .65; } }
