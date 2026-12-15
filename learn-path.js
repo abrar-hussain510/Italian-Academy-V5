@@ -119,9 +119,7 @@ function stepBody(lesson, key, run, id) {
     case 'listen': return `<h2>Listening</h2><p>${esc(lesson.listening[1])}</p>
       <div class="lp-say">${audioBtn(lesson.listening[0], 'lp-big-audio')}<span class="lp-hint">Tap to listen. Replay as often as you need.</span></div>
       <details><summary>Reveal the transcript and answer</summary><p lang="it">${esc(lesson.listening[0])}</p><p>${esc(lesson.listening[2])}</p></details>`;
-    case 'speak': return `<h2>Speaking</h2><p>${esc(lesson.speaking)}</p>
-      ${lesson.registers.map(([register, it]) => `<div class="lp-say"><span class="lp-hint">${esc(register)} model</span><p lang="it">${esc(it)}</p>${audioBtn(it)}</div>`).join('')}
-      <p class="lp-hint">Say your answer aloud, then compare it with the models. Use the Voice lab to record yourself.</p>`;
+    case 'speak': return speakStepBody(lesson, id);
     case 'write': {
       const [prompt, model, guidance] = lesson.writing;
       return `<h2>Writing</h2><label for="workshopWriting">${esc(prompt)}</label>
@@ -159,6 +157,7 @@ function quizBody(lesson, run, id) {
     ${kind === 'listen' ? `<div class="lp-say">${audioBtn(lesson.listening[0], 'lp-big-audio')}<span class="lp-hint">Listen first</span></div>` : ''}
     <div class="lp-choices" role="group" aria-label="Answers">${choices.map((choice, option) => `<button class="lp-choice ${answered && option === key ? 'is-right' : ''} ${answered && option === picked && picked !== key ? 'is-wrong' : ''}"
       ${answered ? 'disabled' : ''} onclick="lessonPick(${id}, ${option})">${esc(choice)}</button>`).join('')}</div>
+    ${quizSpeakBlock(id, questions[run.qi], answered, run)}
     ${answered ? `<div class="lp-feedback ${picked === key ? 'is-right' : 'is-wrong'}" role="status"><b>${picked === key ? 'Correct!' : `Correct answer: ${esc(choices[key])}`}</b><p>${esc(explanation)}</p></div>` : ''}`;
 }
 
@@ -285,3 +284,213 @@ openChallengeLesson = function (id) {
   window.scrollTo(0, 0);
   writeHistory5();
 };
+
+/* ---------- Speaking: spoken quiz answers, repeat-after-me and own-sentence checks ---------- */
+const lpNorm = text => String(text || '').normalize('NFC').toLowerCase().replace(/[’‘ʼ`´]/g, "'")
+  .replace(/[.,!?;:«»"“”()¿¡…—–€%-]/g, ' ').replace(/\s*'\s*/g, "' ").replace(/\s+/g, ' ').trim();
+const lpTokens = text => lpNorm(text).split(' ').filter(Boolean);
+let lpMic = null, lpMicTimer = null;
+
+/* One recogniser at a time. Falls back to keyboard dictation when the browser has none (common in iPhone Home Screen apps). */
+function lpListen(lang, statusId, onText) {
+  const status = document.getElementById(statusId);
+  const say = message => { if (status) status.textContent = message; };
+  if (lpMic) { try { lpMic.stop(); } catch (e) {} return; }
+  const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Recognition) { say('Voice input is not available here. Tap the text box and use the microphone key on your keyboard.'); return; }
+  try { stopSpeak(); } catch (e) {}
+  const rec = new Recognition();
+  lpMic = rec; rec.lang = lang; rec.interimResults = false; rec.continuous = false; rec.maxAlternatives = 3;
+  let heard = false, problem = '';
+  const finish = () => { if (lpMic === rec) { lpMic = null; clearTimeout(lpMicTimer); } };
+  rec.onstart = () => say('Listening… speak now.');
+  rec.onresult = event => {
+    const result = event.results[0];
+    const options = Array.from(result).map(alt => alt.transcript.trim()).filter(Boolean);
+    if (options.length) { heard = true; onText(options[0], options); }
+  };
+  rec.onerror = event => { problem = event.error; };
+  rec.onend = () => {
+    finish();
+    if (problem === 'not-allowed' || problem === 'service-not-allowed') say('Microphone blocked. Allow it in Settings, or use the keyboard microphone in the text box.');
+    else if (problem && problem !== 'aborted') say('Could not hear clearly (' + problem + '). Try again or use keyboard dictation.');
+    else if (!heard) say('No words heard. Try again a little closer to the phone.');
+  };
+  lpMicTimer = setTimeout(() => { if (lpMic === rec) { try { rec.abort(); } catch (e) {} finish(); say('Timed out. Try again or use keyboard dictation.'); } }, 15000);
+  try { rec.start(); } catch (e) { finish(); say(e.message); }
+}
+
+/* Answers in English need an English recogniser; Italian answers an Italian one. */
+function lpChoiceLang(choices) {
+  const words = lpTokens(choices.join(' ')).filter(word => /[a-zàèéìòù]/.test(word));
+  if (!words.length) return 'it-IT';
+  const italianish = words.filter(word => /[aeiouàèéìòù']$/.test(word) || ['non', 'per', 'con', 'in', 'un', 'il', 'del', 'al', 'dal', 'nel', 'sul', 'che'].includes(word)).length;
+  const english = words.filter(word => ['the', 'of', 'is', 'are', 'and', 'he', 'she', 'they', 'his', 'her', 'was', 'with', 'from', 'it', 'an', 'at', 'by', 'too', 'very', 'every', 'for', 'to', 'you', 'on', 'my', 'your', 'their', 'them'].includes(word)).length;
+  return italianish / words.length >= 0.6 && english * 4 < words.length ? 'it-IT' : 'en-GB';
+}
+const lpNumberWords = [['1', 'one', 'first', 'uno', 'una', 'prima', 'primo', 'a'], ['2', 'two', 'second', 'due', 'seconda', 'secondo', 'b'], ['3', 'three', 'third', 'tre', 'terza', 'terzo', 'c'], ['4', 'four', 'fourth', 'quattro', 'quarta', 'd']];
+
+/* Score each choice against what was heard; returns the best option or -1 when unclear. */
+function lpMatchChoice(heardList, choices) {
+  let best = -1, bestScore = 0, second = 0;
+  choices.forEach((choice, option) => {
+    const target = lpTokens(choice);
+    let score = 0;
+    for (const heard of heardList) {
+      const words = lpTokens(heard);
+      if (!words.length || !target.length) continue;
+      const set = new Set(words);
+      const hits = target.filter(word => set.has(word)).length;
+      const dice = 2 * hits / (target.length + words.length);
+      const contained = hits === target.length ? 0.85 + Math.min(target.length, 10) / 100 : 0;
+      let picked = words.filter(word => !['the', 'number', 'answer', 'option', 'choice', 'numero', 'risposta', 'il', 'la', 'is', 'è'].includes(word));
+      if (picked.length === 2 && picked[1] === 'one') picked = [picked[0]];
+      const number = picked.length === 1 && lpNumberWords[option]?.includes(picked[0]) && !choices.some(c => lpNorm(c) === words.join(' ')) ? 0.95 : 0;
+      score = Math.max(score, dice, contained, number, lpNorm(heard) === lpNorm(choice) ? 1 : 0);
+    }
+    if (score > bestScore) { second = bestScore; bestScore = score; best = option; } else if (score > second) second = score;
+  });
+  return bestScore >= 0.6 && bestScore - second >= 0.1 ? best : -1;
+}
+
+function lessonSayAnswer(id) {
+  const lesson = lessonWorkshops.get(id);
+  const run = lessonRun(id);
+  const question = lesson.questions[run.qi];
+  if (!question || Number.isInteger(run.picks[run.qi])) return;
+  const choices = question[1];
+  lpListen(lpChoiceLang(choices), 'lpQuizMic', (heard, alternatives) => lessonUseSpoken(id, heard, alternatives));
+}
+function lessonUseSpoken(id, heard, alternatives = [heard]) {
+  const lesson = lessonWorkshops.get(id);
+  const run = lessonRun(id);
+  const question = lesson.questions[run.qi];
+  if (!question || Number.isInteger(run.picks[run.qi])) return;
+  const option = lpMatchChoice(alternatives, question[1]);
+  const status = document.getElementById('lpQuizMic');
+  if (option < 0) {
+    if (status) status.textContent = `I heard “${heard}”, but it doesn’t clearly match one answer. Say the whole answer, or tap it.`;
+    return;
+  }
+  run.spoken = {...(run.spoken || {}), [run.qi]: heard};
+  lessonPick(id, option);
+}
+function lessonTypedAnswer(id) {
+  const field = document.getElementById('lpQuizSay');
+  if (field && field.value.trim()) lessonUseSpoken(id, field.value.trim());
+}
+
+function quizSpeakBlock(id, question, answered, run) {
+  if (answered) return run.spoken?.[run.qi] ? `<p class="lp-hint">You said: “${esc(run.spoken[run.qi])}”</p>` : '';
+  const lang = lpChoiceLang(question[1]);
+  return `<div class="lp-speakbox"><button class="lp-mic" onclick="lessonSayAnswer(${id})">🎤 Say the answer</button>
+    <span class="lp-hint">${lang === 'it-IT' ? 'Say it in Italian' : 'Say it in English'} · you can also tap an answer</span>
+    <div class="lp-dictate"><input id="lpQuizSay" lang="${lang.slice(0, 2)}" placeholder="…or use the keyboard mic" onkeydown="if(event.key==='Enter')lessonTypedAnswer(${id})" autocomplete="off"><button onclick="lessonTypedAnswer(${id})">Check</button></div>
+    <p id="lpQuizMic" class="lp-hint" aria-live="polite"></p></div>`;
+}
+
+/* Repeat after me: compare what was heard with the model sentence word by word. */
+function lpRepeatScore(target, heard) {
+  const want = lpTokens(target), got = lpTokens(heard);
+  const pool = [...got];
+  const missed = [];
+  want.forEach(word => { const at = pool.indexOf(word); if (at >= 0) pool.splice(at, 1); else missed.push(word); });
+  return {percent: want.length ? Math.round((want.length - missed.length) / want.length * 100) : 0, missed};
+}
+function speakModels(lesson) {
+  const models = [...(lesson.registers || []).map(row => row[1]), ...(lesson.patterns || []).map(row => row[0])];
+  return [...new Set(models)].slice(0, 4);
+}
+function lessonRepeat(id, index) {
+  const target = speakModels(lessonWorkshops.get(id))[index];
+  lpListen('it-IT', 'lpRep' + index, (heard, alternatives) => {
+    const best = alternatives.map(alt => lpRepeatScore(target, alt)).sort((a, b) => b.percent - a.percent)[0];
+    const box = document.getElementById('lpRep' + index);
+    if (!box) return;
+    const verdict = best.percent >= 90 ? '🎉 Excellent' : best.percent >= 70 ? '👍 Good' : '🔁 Try again';
+    box.innerHTML = `<b>${verdict} · ${best.percent}%</b> — heard “${esc(heard)}”${best.missed.length ? `<br>Listen again for: <b lang="it">${esc(best.missed.join(', '))}</b>` : ''}`;
+    if (best.percent >= 70) { state.speakingReps = (state.speakingReps || 0) + 1; save(); }
+  });
+}
+
+/* Own sentences: general rule checker plus this lesson's own common mistakes and vocabulary. */
+function lessonMistakeSpans(lesson) {
+  return corrections(lesson).map(([wrong, right, why]) => {
+    const w = lpTokens(wrong.split(/\s\/\s|\(/)[0]), r = lpTokens(right.split(/\s\/\s|\(/)[0]);
+    let start = 0; while (start < w.length && start < r.length && w[start] === r[start]) start++;
+    let end = 0; while (end < w.length - start && end < r.length - start && w[w.length - 1 - end] === r[r.length - 1 - end]) end++;
+    const from = Math.max(0, start - 1), to = Math.min(w.length, w.length - end + 1);
+    const span = w.slice(from, to);
+    const fix = r.slice(Math.max(0, start - 1), Math.min(r.length, r.length - end + 1));
+    return span.length >= 2 ? {span: span.join(' '), fix: fix.join(' '), why, right} : null;
+  }).filter(Boolean);
+}
+function lessonKeyWords(lesson) {
+  const stem = word => {
+    const longest = lpTokens(word).filter(token => !["il", "lo", "la", "l'", "i", "gli", "le", "un", "uno", "una", "un'", "di", "a", "da", "in", "per"].includes(token))
+      .sort((x, y) => y.length - x.length)[0] || '';
+    return /(arsi|ersi|irsi|are|ere|ire)$/.test(longest) ? longest.replace(/(arsi|ersi|irsi|are|ere|ire)$/, '') : longest.replace(/[aeiouàèéìòù]$/, '');
+  };
+  const words = (lesson.words || []).map(row => ({show: row[0], stem: stem(row[0])})).filter(item => item.stem.length >= 3);
+  const forms = String(lesson.verb?.[1] || '').split(/[,·;:/()]/).map(form => lpNorm(form)).filter(form => form && form.length > 2 && !/…|\.\.\./.test(form) && /[aeiouàèéìòù]$/.test(form)).slice(0, 18);
+  return {words, forms};
+}
+function lessonCheckOwn(id) {
+  const lesson = lessonWorkshops.get(id);
+  const field = document.getElementById('lpOwn');
+  const out = document.getElementById('lpOwnOut');
+  if (!field || !out) return;
+  const text = field.value.trim();
+  speakDrafts[id] = text;
+  if (!text) { out.innerHTML = '<p class="lp-hint">Say or type a sentence first.</p>'; return; }
+  const said = ' ' + lpNorm(text) + ' ';
+  const issues = [];
+  try { (analyze(text).issues || []).filter(issue => lpNorm(issue.wrong) !== lpNorm(issue.right)).forEach(issue => issues.push({wrong: issue.wrong, right: issue.right, why: issue.explanation})); } catch (e) {}
+  lessonMistakeSpans(lesson).forEach(item => { if (said.includes(' ' + item.span + ' ')) issues.push({wrong: item.span, right: item.fix, why: item.why}); });
+  const {words, forms} = lessonKeyWords(lesson);
+  const tokens = lpTokens(text);
+  const usedWords = words.filter(item => tokens.some(token => token.startsWith(item.stem))).map(item => item.show);
+  const usedForms = forms.filter(form => said.includes(' ' + form + ' '));
+  const used = [...new Set([...usedWords, ...usedForms])];
+  const sentences = text.split(/[.!?]+/).filter(part => part.trim()).length;
+  state.attempts = (state.attempts || 0) + 1;
+  let html;
+  if (issues.length) {
+    html = `<div class="lp-feedback is-wrong"><b>✗ ${issues.length === 1 ? 'One thing to fix' : issues.length + ' things to fix'}</b>
+      ${issues.map(issue => `<p><del lang="it">${esc(issue.wrong)}</del> → <b lang="it">${esc(issue.right)}</b><br>${esc(issue.why)}</p>`).join('')}</div>`;
+  } else {
+    state.correct = (state.correct || 0) + 1;
+    addXP(2);
+    html = `<div class="lp-feedback is-right"><b>✓ No mistakes found</b>
+      <p>${used.length ? `You used this lesson: <b lang="it">${esc(used.join(', '))}</b>. Well done!` : `Correct as far as the checker can tell, but try to use this lesson’s words or structure: <b lang="it">${esc(words.slice(0, 4).map(item => item.show).join(', '))}</b>.`}</p></div>`;
+  }
+  if (issues.length && used.length) html += `<p class="lp-hint">Good: you used <b lang="it">${esc(used.join(', '))}</b> from this lesson.</p>`;
+  if (sentences < 2) html += '<p class="lp-hint">Next step: add a second sentence (a reason with perché, or a time with quando).</p>';
+  html += `<p class="lp-hint">${audioBtn(text)} Hear your sentence. The checker catches common mistakes and this lesson’s typical errors; it is not a teacher, so also compare with the models above.</p>`;
+  out.innerHTML = html;
+  save();
+}
+const speakDrafts = {};
+function lessonSpeakOwn(id) {
+  lpListen('it-IT', 'lpOwnMic', heard => {
+    const field = document.getElementById('lpOwn');
+    if (!field) return;
+    field.value = (field.value.trim() ? field.value.trim() + ' ' : '') + heard.charAt(0).toUpperCase() + heard.slice(1) + (/[.!?]$/.test(heard) ? '' : '.');
+    document.getElementById('lpOwnMic').textContent = 'Heard. Checking…';
+    lessonCheckOwn(id);
+  });
+}
+function speakStepBody(lesson, id) {
+  const models = speakModels(lesson);
+  const {words} = lessonKeyWords(lesson);
+  return `<h2>Speaking</h2><p>${esc(lesson.speaking)}</p>
+    <h3>1 · Repeat after me</h3><p class="lp-hint">Listen, then tap 🎤 and say the sentence. You get a score and the words to practise.</p>
+    ${models.map((it, index) => `<div class="lp-say"><p lang="it">${esc(it)}</p>${audioBtn(it)}<button class="lp-mic" onclick="lessonRepeat(${id}, ${index})" >🎤 Say it</button>
+      <span id="lpRep${index}" class="lp-rep" aria-live="polite"></span></div>`).join('')}
+    <h3>2 · Make your own sentences</h3>
+    <p class="lp-hint">Use this lesson: <b lang="it">${esc(words.slice(0, 6).map(item => item.show).join(' · '))}</b></p>
+    <textarea id="lpOwn" lang="it" rows="3" placeholder="Tap 🎤 Speak, or tap here and use the keyboard microphone">${esc(speakDrafts[id] || '')}</textarea>
+    <div class="lp-own-actions"><button class="lp-mic primary" onclick="lessonSpeakOwn(${id})">🎤 Speak</button><button onclick="lessonCheckOwn(${id})">Check my sentence</button>
+      <button onclick="document.getElementById('lpOwn').value='';document.getElementById('lpOwnOut').innerHTML=''">Clear</button></div>
+    <p id="lpOwnMic" class="lp-hint" aria-live="polite"></p><div id="lpOwnOut" aria-live="polite"></div>`;
+}

@@ -832,10 +832,10 @@ function analyze(text){
   const artAgr=/\b(il|lo|la)\s+(\w+)/gi;let m;
   while((m=artAgr.exec(corrected))!==null){const[full,art,noun]=m;const nl=noun.toLowerCase();if(femNouns.has(nl)&&(art==='il'||art==='lo'))push(full,'la '+noun,`"${noun}" is feminine, so the article must be "la" (or "l'" before a vowel), not "${art}".`,'article');else if(mascNouns.has(nl)&&art==='la')push(full,'il '+noun,`"${noun}" is masculine, so the article must be "il" or "lo", not "la".`,'article');}
   const sva=[
-    [/\b(io)\s+(è|e|sei|siamo|siete|sono)\b/gi,'io sono','With the subject "io", the verb essere is "sono".'],
-    [/\b(tu)\s+(è|e|sono|siamo|siete)\b/gi,'tu sei','With the subject "tu", the verb essere is "sei".'],
-    [/\b(noi)\s+(è|e|sei|siete|sono)\b/gi,'noi siamo','With the subject "noi", the verb essere is "siamo".'],
-    [/\b(loro)\s+(è|e|sei|siamo|siete)\b/gi,'loro sono','With the subject "loro", the verb essere is "sono".'],
+    [/\b(io)\s+(è|sei|siamo|siete)\b/gi,'io sono','With the subject "io", the verb essere is "sono".'],
+    [/\b(tu)\s+(è|sono|siamo|siete)\b/gi,'tu sei','With the subject "tu", the verb essere is "sei".'],
+    [/\b(noi)\s+(è|sei|siete|sono)\b/gi,'noi siamo','With the subject "noi", the verb essere is "siamo".'],
+    [/\b(loro)\s+(è|sei|siamo|siete)\b/gi,'loro sono','With the subject "loro", the verb essere is "sono".'],
     [/\b(io)\s+(ha|hai|abbiamo|avete|hanno)\b/gi,'io ho','With the subject "io", the verb avere is "ho".'],
     [/\b(tu)\s+(ho|ha|abbiamo|avete|hanno)\b/gi,'tu hai','With the subject "tu", the verb avere is "hai".'],
     [/\b(noi)\s+(ho|hai|ha|avete|hanno)\b/gi,'noi abbiamo','With the subject "noi", the verb avere is "abbiamo".'],
@@ -843,7 +843,7 @@ function analyze(text){
   ];
   sva.forEach(([re,good,why])=>{if(re.test(corrected)){const ma=corrected.match(re);corrected=corrected.replace(re,good);push(ma?ma[0]:'',good,why,'agreement');}});
   const capDays=/\b(Lunedì|Martedì|Mercoledì|Giovedì|Venerdì|Sabato|Domenica|Gennaio|Febbraio|Marzo|Aprile|Maggio|Giugno|Luglio|Agosto|Settembre|Ottobre|Novembre|Dicembre)\b/g;
-  if(capDays.test(corrected)){const m2=corrected.match(capDays);corrected=corrected.replace(capDays,x=>x.toLowerCase());push(m2?m2.join(', '):'',(m2?m2.join(', '):'').toLowerCase(),'In Italian, days of the week and months are lowercase (unlike English).','capitalization');}
+  {const capHits=[];corrected=corrected.replace(capDays,(x,_d,off,str)=>{const before=str.slice(0,off).trim();if(!before||/[.!?]$/.test(before))return x;capHits.push(x);return x.toLowerCase();});if(capHits.length)push(capHits.join(', '),capHits.join(', ').toLowerCase(),'In Italian, days of the week and months are lowercase (unlike English).','capitalization');}
   corrected=corrected.replace(/\bun\s+(amica|amiche|idea|idee)\b/gi,(m3,w)=>{push(m3,"un'"+w,`"${w}" is feminine, so use "un'" (with apostrophe), not "un".`,'article');return "un'"+w;});
   corrected=corrected.replace(/\bun'\s+(uomo|uomini|amico|amici|libro|libri|tavolo|tavoli|ragazzo|ragazzi|figlio|figli|fratello|fratelli|padre|padri|nonno|nonni|gatto|gatti|cane|cani)\b/gi,(m4,w)=>{push(m4,"un "+w,`"${w}" is masculine, so use "un" without apostrophe, not "un'".`,'article');return "un "+w;});
   const seen=new Set();const clean=issues.filter(i=>{const k=i.type+'|'+i.wrong;if(seen.has(k))return false;seen.add(k);return true;});

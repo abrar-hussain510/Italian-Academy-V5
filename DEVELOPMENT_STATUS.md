@@ -1,6 +1,6 @@
 # Italian Academy V6 — development status
 
-Last updated: 15 December 2026 · Milestone 2 (A1 complete)
+Last updated: 15 December 2026 · Milestone 3 in progress (A2 lessons and speaking practice)
 Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `185b3dc`, published 15 December 2026 with your approval: 140 units, A1 complete)
 Status: **in development — not complete.** Milestones 1 and 2, the layout polish and the apostrophe fix are published to `main`. New work (A2 onwards) continues on `dev/v6-milestone-1` until the next approved release.
 
@@ -11,19 +11,19 @@ The validator reports these counts separately. A **catalogue entry** is any less
 | Level | Catalogue | Target | Complete lessons | Expanded | Lesson questions | Final exam tasks |
 |---|---|---|---|---|---|---|
 | A1 | 50 | 50 | 50 | 50 | 500 | 100 / 100 |
-| A2 | 32 | 55 | 0 | 1 | 10 | 0 / 150 |
+| A2 | 55 | 55 | 52 | 52 | 520 | 0 / 150 |
 | B1 | 17 | 60 | 0 | 1 | 10 | 0 / 200 |
 | B2 | 17 | 65 | 0 | 1 | 10 | 0 / 250 |
 | C1 | 13 | 55 | 0 | 1 | 10 | 0 / 300 |
 | C2 | 11 | 45 | 0 | 1 | 10 | 0 / 350 |
-| **Total** | **140** | **330** | **50** | **55** | **550** | **100 / 1,350** |
+| **Total** | **163** | **330** | **102** | **106** | **1,060** | **100 / 1,350** |
 
 Baseline before this milestone (verified): 125 catalogue entries, 9 expanded units, 90 lesson questions, 0 final exam tasks, 0 lessons meeting the full standard.
 
 Still needed:
-- **Catalogue:** 190 new units (A2 23, B1 43, B2 48, C1 42, C2 34).
-- **Complete lessons:** 280. This means writing the new units, upgrading every short unit at A2–C2, and upgrading the 5 legacy workshops listed below.
-- **Lesson questions:** at least 2,750 more, to reach 3,300.
+- **Catalogue:** 167 new units (B1 43, B2 48, C1 42, C2 34). A2 is now at 55 of 55.
+- **Complete lessons:** 228. This means finishing A2 (units 116, 117, 118), writing the new B1–C2 units, upgrading every short unit at B1–C2, and upgrading the 4 legacy workshops listed below.
+- **Lesson questions:** at least 2,240 more, to reach 3,300.
 - **Final exam tasks:** 1,250 more (A2 to C2).
 
 ## What this milestone delivered
@@ -78,6 +78,19 @@ Still needed:
 - **Bug fix (apostrophes).** In three older quizzes (Articles & prepositions, the level quiz and the placement test), tapping an answer containing an apostrophe, such as *nell'* or *l'amica*, did nothing, because the apostrophe broke the button's code. A new `jsArg` helper fixes all three. Typed answers in verb drills, the course translation check and the level practice exams now also accept any apostrophe style (' ’ ‘) and a space after it ("l' amica"), as the final exams already did.
 - The offline cache was bumped to `studio-7`.
 
+## Milestone 3 (in progress, on `dev/v6-milestone-1`, not yet published)
+
+- **A2 catalogue complete:** 23 new units (IDs 140–162), from booking a doctor's appointment to phone and internet problems. Each meets the full standard.
+- **A2 upgrades:** existing units 20–41, 96–100, 115 and 120 now meet the full standard. Still to do: 116, 117 and 118, then the 150-task A2 final.
+- **Speaking practice in every lesson (requested by you):**
+  - *Quiz:* every question has **🎤 Say the answer**. The app listens (Italian or English, chosen from the answers), matches what it heard to one answer and marks it. "The second one", "number three" and saying the whole sentence also work. If the match is unclear, it says what it heard and asks again. A text box beside it accepts the iPhone keyboard microphone as a fallback.
+  - *Speaking step, part 1 (repeat after me):* up to four model sentences from the lesson, each with 🔊 and **🎤 Say it**. You get a score (percentage of words heard) and the words to practise again.
+  - *Speaking step, part 2 (your own sentences):* speak or dictate your own sentences. The check runs the app's sentence coach (auxiliaries, prepositions, articles, agreement, spelling) and looks for **this lesson's own common mistakes**. It also says which of the lesson's words and verb forms you used, or suggests some if you used none.
+  - *Limits, stated in the app:* the checker is rule-based and is not a teacher. Speech recognition tends to write what it expects, so it can hide small grammar slips. It is best at catching the lesson's typical errors.
+- **Sentence-coach fixes:** it no longer flags correct "io sono", "io e Marco" (e = and) or a capital day or month at the start of a sentence.
+- **Line endings:** some files had been committed with Windows (CRLF) line endings. All text files are back to LF.
+- `sw.js` cache bumped to `studio-8`.
+
 ## Complete-lesson standard (`lesson-standard.js`)
 
 A lesson counts as complete only when it has all of the following:
@@ -100,12 +113,12 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 
 ## Known issues and decisions
 
-- **Legacy workshops below the standard:** 120, 121, 122, 123 and 124 (one each at A2–C2). They work in the new lesson screen, which tells learners what is still missing. Each needs a pronunciation section, 6 vocabulary items with translated examples, a 6-line conversation, writing guidance and a second common mistake.
+- **Legacy workshops below the standard:** 121, 122, 123 and 124 (one each at B1–C2; 120 is done). They work in the new lesson screen, which tells learners what is still missing. Each needs a pronunciation section, 6 vocabulary items with translated examples, a 6-line conversation, writing guidance and a second common mistake.
 - **Overlapping topics (IDs kept):**
   - "Directions" appears twice (94 and 114). Both are now full lessons with different content: 94 covers asking the way, and 114 covers following a route. The validator still prints a duplicate-title warning, because catalogue titles are frozen.
   - "Frequency" (34) and "Frequency and time" (116) overlap. When they are expanded, 34 should cover adverbs of frequency and 116 time expressions such as *da*, *fa* and *tra*.
 - **Releases:** bump `CACHE` in `sw.js` every time any file changes. Otherwise installed Home Screen apps keep the old files.
-- **Speaking:** the app does not score speech automatically. Learners speak aloud, can add notes, and a person reviews the response with the rubric.
+- **Speaking:** lessons now listen to answers and check own sentences with rules (see milestone 3). Final-exam speaking tasks are still reviewed by a person with the rubric. On iPhone, Safari supports voice input; inside the Home Screen app it may not, in which case the app points to the keyboard microphone.
 - **The 30-day B2 challenge** keeps its targets (A1 50 / A2 55 / B1 60 / B2 65 = 230) and will use the expanded curriculum automatically as units are added.
 
 ## Testing record
@@ -122,11 +135,12 @@ Audio uses the device's Italian voice (`speechSynthesis`).
 | Global search finds new lessons | Browser automation | Pass |
 | Milestone 2: all 50 A1 lessons meet the standard; 14 sampled lessons (1, 2, 3, 7, 11, 19, 86, 92, 93, 95, 112, 113, 114, 119) step through all 11 screens with no missing or undefined text; quiz feedback; dashboard shows "50 of 330 full lessons written"; no console errors | `node tools/validate.js` plus browser automation | Pass |
 | Live site after release: 140 units, 50 complete A1 lessons, 100-task A1 final, all 31 offline files return 200 | Browser automation against GitHub Pages | Pass. The desktop browser pane refused to register the offline service worker on github.io ("unknown error fetching the script"), although the same `sw.js` is valid, is served as JavaScript and registers locally. Offline mode on the live site needs checking on iPhone. |
+| Speaking (milestone 3): answer matching (Italian and English answers, ordinal words, whole sentences, unclear input), language detection on all 1,060 questions, own-sentence checks with lesson mistakes, coach false-positive fixes, repeat scoring, layout at 375 px, no console errors | Browser automation with simulated transcripts | Pass. **The microphone itself was not tested:** the desktop browser pane has no microphone. Please try 🎤 on your iPhone in Safari and in the Home Screen app. |
 | Real iPhone Safari and Home Screen app | **Not tested yet.** No iPhone is available to this session. | Pending: please test |
 
 ## Next milestones
 
 2. ~~A1: 50 of 50 complete lessons.~~ Done in milestone 2.
-3. A2: write 23 new units, upgrade the 33 existing ones, and build the 150-task A2 final.
+3. A2: ~~23 new units~~ done; upgrades done except 116, 117, 118; then the 150-task A2 final.
 4. B1, then B2, C1 and C2, each with its own final exam bank.
 5. Final cross-level checks and a real-iPhone test round before calling the app complete.
