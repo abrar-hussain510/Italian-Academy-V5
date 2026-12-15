@@ -1382,3 +1382,207 @@ expandedLessons[23] = {
     ['Complete: Fra due anni io ___ in Canada. (vivere)', ['vivrò', 'viverò', 'vivo stato'], 0, 'Contracted stem vivr-.']
   ]
 };
+
+expandedLessons[24] = {
+  level: 'A2', title: 'Conditional', focus: 'Polite requests, wishes and preferences with the condizionale presente.',
+  objectives: ['Form the present conditional, including irregular stems.', 'Make polite requests and offers (Potrebbe…? Vorrebbe…?).', 'Express wishes and preferences (Mi piacerebbe…, Preferirei…).'],
+  explanation: [
+    'Il condizionale presente rende più gentili richieste e desideri: Vorrei un caffè, Potrebbe ripetere?, Mi piacerebbe vivere al mare. Si forma con la stessa radice del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero. Quindi: parlerei, prenderei, finirei; e con le radici irregolari: sarei, avrei, andrei, potrei, dovrei, verrei, vorrei, berrei, farei, starei.',
+    'Use the conditional to soften requests (Potrebbe aiutarmi?), to express wishes (Mi piacerebbe imparare il cinese) and preferences (Preferirei il treno). It uses the future stem + -ei, -esti, -ebbe, -emmo, -este, -ebbero. The noi form has a double m (parleremmo), which distinguishes it from the future (parleremo). Avoid “Voglio” in shops and offices: “Vorrei” is the polite norm.'
+  ],
+  pronunciation: ['Stress the ending: vor-REI, po-TRE-sti, sa-REB-be. Keep the double m in andremmo and the double b in vorrebbe.', 'Mi piacerebbe tanto andare in Sicilia quest’estate.'],
+  words: [
+    ['vorrei', 'conditional of volere', '—', 'I would like', 'Vorrei prenotare un tavolo per due.', 'I’d like to book a table for two.'],
+    ['potrebbe', 'conditional of potere', '—', 'could you (formal)', 'Potrebbe parlare più lentamente?', 'Could you speak more slowly?'],
+    ['mi piacerebbe', 'conditional of piacere', '—', 'I would like / love to', 'Mi piacerebbe vedere l’aurora boreale.', 'I’d love to see the northern lights.'],
+    ['preferire', 'verb', '—', 'to prefer', 'Preferirei un posto vicino al finestrino.', 'I’d prefer a window seat.'],
+    ['il favore', 'masculine', 'i favori', 'favour', 'Mi faresti un favore?', 'Would you do me a favour?'],
+    ['il sogno', 'masculine', 'i sogni', 'dream', 'Il mio sogno sarebbe aprire un bar.', 'My dream would be to open a café.']
+  ],
+  construction: 'Future stem + -ei / -esti / -ebbe / -emmo / -este / -ebbero. Requests: Potrebbe / Potresti + infinitive? Mi daresti…? Wishes: Vorrei / Mi piacerebbe + infinitive. Preferences: Preferirei + noun / infinitive. Offers: Le andrebbe un caffè? Ti andrebbe di uscire?',
+  patterns: [['Potresti chiudere la finestra, per favore?', 'Could you close the window, please?'], ['Ti andrebbe di venire al cinema stasera?', 'Would you fancy coming to the cinema tonight?'], ['Al posto tuo, prenderei il treno delle otto.', 'In your place, I’d take the eight o’clock train.']],
+  verb: ['Volere and potere · condizionale presente', 'vorrei, vorresti, vorrebbe, vorremmo, vorreste, vorrebbero · potrei, potresti, potrebbe, potremmo, potreste, potrebbero'],
+  registers: [['Formal', 'Scusi, potrebbe dirmi dov’è l’uscita?', 'Excuse me, could you tell me where the exit is?'], ['Informal', 'Mi presteresti la bici domani?', 'Would you lend me your bike tomorrow?']],
+  dialogue: [
+    ['Cameriere', 'Buonasera, desiderate?', 'Good evening, what would you like?'],
+    ['Hana', 'Vorrei un risotto ai funghi, per favore.', 'I’d like a mushroom risotto, please.'],
+    ['Jonas', 'Per me… preferirei qualcosa di leggero. Cosa mi consiglierebbe?', 'For me… I’d prefer something light. What would you recommend?'],
+    ['Cameriere', 'Le piacerebbe il pesce? Oggi abbiamo un’orata alla griglia.', 'Would you like fish? Today we have grilled sea bream.'],
+    ['Jonas', 'Perfetto. Potrebbe portarci anche dell’acqua frizzante?', 'Perfect. Could you also bring us some sparkling water?'],
+    ['Cameriere', 'Certo. Vorreste anche del vino?', 'Of course. Would you also like some wine?'],
+    ['Hana', 'No, grazie. Domani dovremmo alzarci presto.', 'No, thanks. Tomorrow we should get up early.']
+  ],
+  reading: ['Cosa faresti con un anno libero? Abbiamo chiesto a tre persone. Giorgio, 35 anni: “Farei il giro del mondo in barca a vela.” Amira, 28 anni: “Imparerei a suonare il pianoforte e scriverei un libro.” Franco, 62 anni: “Starei con i miei nipoti e coltiverei l’orto. Non mi servirebbe altro.”', 'What would Amira do, and what would Franco not need?', 'Learn the piano and write a book; anything else.'],
+  listening: ['Scusi, sarebbe possibile cambiare camera? Questa dà sulla strada e preferirei una stanza più tranquilla.', 'Listen. What does the guest ask, and why?', 'To change room, because it faces the street and she’d prefer a quieter one.'],
+  speaking: 'Answer: Cosa faresti con un anno libero? Give four sentences in the conditional, then make two polite requests to a hotel receptionist.',
+  writing: ['Write a short, polite message to a neighbour asking for a favour.', 'Gentile signora Rossi, la settimana prossima sarò via per lavoro. Potrebbe annaffiare le mie piante mercoledì e venerdì? Le lascerei le chiavi domenica sera. Mi farebbe un grande favore! Al mio ritorno le porterei un dolce. Grazie mille, Leila (interno 4).', 'Check: conditional verbs for requests and offers, Lei form, clear days and a thank-you.'],
+  corrections: [
+    ['Voglio un cappuccino.', 'Vorrei un cappuccino.', 'In a bar or shop, vorrei is the polite form.'],
+    ['Noi andremo volentieri, ma non possiamo.', 'Noi andremmo volentieri, ma non possiamo.', 'The conditional noi form has a double m; andremo is the future.']
+  ],
+  questions: [
+    ['What does Hana order?', ['A mushroom risotto', 'Grilled fish', 'A salad'], 0, 'Vorrei un risotto ai funghi.'],
+    ['What kind of food would Jonas prefer?', ['Something light', 'Something spicy', 'Meat'], 0, 'Preferirei qualcosa di leggero.'],
+    ['Why don’t Hana and Jonas want wine?', ['They should get up early', 'They don’t drink', 'It’s too expensive'], 0, 'Domani dovremmo alzarci presto.'],
+    ['What would Giorgio do with a free year?', ['Sail around the world', 'Write a book', 'Grow vegetables'], 0, 'Farei il giro del mondo in barca a vela.'],
+    ['Who would spend time with grandchildren?', ['Franco', 'Amira', 'Giorgio'], 0, 'Starei con i miei nipoti.'],
+    ['Listen. What is the problem with the room?', ['It faces the street', 'It is too small', 'It is dirty'], 0, 'Questa dà sulla strada.', 'listen'],
+    ['Conditional of essere, lui:', ['sarebbe', 'essrebbe', 'sarà'], 0, 'Stem sar- + -ebbe.'],
+    ['Which is the conditional (not the future)?', ['parleremmo', 'parleremo', 'parlavamo'], 0, 'Conditional noi has double m.'],
+    ['Polite: “Could you repeat, please?” (formal)', ['Potrebbe ripetere, per favore?', 'Ripeti!', 'Può ripeterà?'], 0, 'Potrebbe + infinitive.'],
+    ['Complete: Ti ___ di fare una passeggiata? (andare)', ['andrebbe', 'andresti', 'andrei'], 0, 'Ti andrebbe di… = would you like to…']
+  ]
+};
+
+expandedLessons[25] = {
+  level: 'A2', title: 'Continuous', focus: 'Stare + gerundio in the present and past, and stare per + infinitive.',
+  objectives: ['Use stare + gerund for actions in progress now.', 'Use stavo + gerund for actions in progress in the past.', 'Say something is about to happen with stare per.'],
+  explanation: [
+    'Stare + gerundio indica un’azione in corso: Sto cucinando (adesso, in questo momento). Al passato si usa l’imperfetto di stare: Stavo uscendo quando hai chiamato. Il gerundio: -are → -ando, -ere e -ire → -endo; irregolari: facendo, dicendo, bevendo. Stare per + infinito indica un’azione imminente: Il treno sta per partire.',
+    'Italian uses stare + gerund only for actions really in progress at that moment, much less than English uses -ing: for plans and habits use the simple present (Domani parto, not sto partendo). Past continuous: stavo / stavi / stava… + gerund, often interrupted by a passato prossimo. Stare per + infinitive = to be about to. Pronouns go before stare or attach to the gerund: Lo sto leggendo / Sto leggendolo.'
+  ],
+  pronunciation: ['The gerund is stressed on -an- or -en-: man-JAN-do, scri-VEN-do, dor-MEN-do. Sta per: “stap-per”, linked together.', 'Aspetta, sto per uscire: ti richiamo tra un’ora.'],
+  words: [
+    ['adesso', 'adverb', '—', 'now', 'Adesso sto lavorando, ti chiamo dopo.', 'I’m working now, I’ll call you later.'],
+    ['in questo momento', 'expression', '—', 'at the moment', 'In questo momento il dottore sta visitando.', 'The doctor is seeing a patient at the moment.'],
+    ['stare per', 'expression', '—', 'to be about to', 'Il film sta per cominciare.', 'The film is about to start.'],
+    ['cercare', 'verb', '—', 'to look for', 'Sto cercando le chiavi.', 'I’m looking for my keys.'],
+    ['piovere', 'verb', '—', 'to rain', 'Sta piovendo forte.', 'It’s raining hard.'],
+    ['la riunione', 'feminine', 'le riunioni', 'meeting', 'Stavo andando alla riunione.', 'I was going to the meeting.']
+  ],
+  construction: 'Present: sto / stai / sta / stiamo / state / stanno + gerund. Past: stavo / stavi / stava… + gerund (+ quando + passato prossimo). Imminent: stare per + infinitive. Pronouns: lo sto facendo = sto facendolo.',
+  patterns: [['Cosa stai facendo? Sto preparando la cena.', 'What are you doing? I’m making dinner.'], ['Stavamo dormendo quando è suonato l’allarme.', 'We were sleeping when the alarm went off.'], ['Sbrigati, il treno sta per partire!', 'Hurry up, the train is about to leave!']],
+  verb: ['Fare · stare + gerundio', 'sto facendo, stai facendo, sta facendo, stiamo facendo, state facendo, stanno facendo · stavo facendo…'],
+  registers: [['Formal', 'La dottoressa sta parlando con un paziente. Può attendere?', 'The doctor is speaking with a patient. Can you wait?'], ['Informal', 'Che stai combinando? Ti sento affannato!', 'What are you up to? You sound out of breath!']],
+  dialogue: [
+    ['Papà', 'Pronto, Sofia? Cosa state facendo?', 'Hello, Sofia? What are you all doing?'],
+    ['Sofia', 'Io sto studiando per l’esame e Luca sta giocando in giardino.', 'I’m studying for the exam and Luca is playing in the garden.'],
+    ['Papà', 'E la mamma?', 'And Mum?'],
+    ['Sofia', 'Sta facendo la spesa. Ha scritto che sta per tornare.', 'She’s doing the shopping. She texted that she’s about to come back.'],
+    ['Papà', 'Bene. Io stavo uscendo dall’ufficio, ma c’è un temporale.', 'Good. I was leaving the office, but there’s a storm.'],
+    ['Sofia', 'Anche qui sta cominciando a piovere. Luca, dentro!', 'It’s starting to rain here too. Luca, inside!'],
+    ['Papà', 'Arrivo tra mezz’ora. A dopo!', 'I’ll be there in half an hour. See you later!']
+  ],
+  reading: ['Sabato, ore 10, piazza del mercato. Un signore anziano sta comprando le arance. Due ragazze stanno bevendo un caffè al bar e stanno ridendo. Un bambino sta piangendo perché il palloncino gli è volato via. Il fruttivendolo sta gridando i prezzi e un cane sta dormendo all’ombra della fontana. Il campanile sta per suonare le dieci e mezza.', 'Why is the child crying, and what is the dog doing?', 'His balloon flew away; sleeping in the shade of the fountain.'],
+  listening: ['Scusa se non ho risposto: stavo guidando. Adesso sono al parcheggio e sto per entrare in palestra.', 'Listen. Why didn’t he answer, and what is he about to do?', 'He was driving; he’s about to go into the gym.'],
+  speaking: 'Look around you and describe five things people are doing right now; then say what you were doing yesterday at 8 p.m.',
+  writing: ['Write a short message to a friend describing what is happening at home right now.', 'Ciao Bea! Qui è un caos: mia sorella sta suonando la chitarra, mio fratello sta guardando la partita a tutto volume e il cane sta abbaiando. Io sto cercando di studiare… impossibile! Sto per uscire e andare in biblioteca. Ci vediamo lì?', 'Check: stare + gerund for actions in progress, stare per for something imminent, and correct gerund forms.'],
+  corrections: [
+    ['Domani sto partendo per Roma.', 'Domani parto per Roma.', 'For a future plan, Italian uses the simple present, not stare + gerund.'],
+    ['Stavo facevo la doccia quando hai chiamato.', 'Stavo facendo la doccia quando hai chiamato.', 'After stavo, use the gerund: facendo.']
+  ],
+  questions: [
+    ['What is Sofia doing?', ['Studying for an exam', 'Cooking', 'Shopping'], 0, 'Sto studiando per l’esame.'],
+    ['Where is Luca playing?', ['In the garden', 'At school', 'In his room'], 0, 'Luca sta giocando in giardino.'],
+    ['What is Mum about to do?', ['Come back', 'Leave the shop', 'Call Dad'], 0, 'Sta per tornare.'],
+    ['What is happening to the weather at Sofia’s home?', ['It’s starting to rain', 'It’s snowing', 'It’s sunny'], 0, 'Sta cominciando a piovere.'],
+    ['What are the two girls doing in the market square?', ['Drinking coffee and laughing', 'Buying oranges', 'Crying'], 0, 'Stanno bevendo un caffè… e stanno ridendo.'],
+    ['Listen. Where is he about to go?', ['Into the gym', 'Into the office', 'Home'], 0, 'Sto per entrare in palestra.', 'listen'],
+    ['Gerund of bere:', ['bevendo', 'berendo', 'beendo'], 0, 'Irregular: bevendo.'],
+    ['Complete: Il concerto ___ per cominciare.', ['sta', 'è', 'stava facendo'], 0, 'Stare per + infinitive.'],
+    ['Complete: Quando sei arrivato, noi ___ cenando.', ['stavamo', 'stiamo', 'siamo stati'], 0, 'Past progressive: imperfetto of stare.'],
+    ['Which sentence is natural Italian for a plan?', ['Stasera vado al cinema.', 'Stasera sto andando al cinema per un piano.', 'Stasera sto per andando al cinema.'], 0, 'Plans use the simple present.']
+  ]
+};
+
+expandedLessons[26] = {
+  level: 'A2', title: 'Reflexive verbs', focus: 'Daily routine with reflexive verbs in the present and past.',
+  objectives: ['Conjugate reflexive verbs with mi, ti, si, ci, vi, si.', 'Describe a daily routine.', 'Use reflexive verbs in the passato prossimo with essere and agreement.'],
+  explanation: [
+    'I verbi riflessivi (svegliarsi, alzarsi, lavarsi, vestirsi, divertirsi) hanno un pronome che cambia con il soggetto: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano. Al passato prossimo usano sempre essere e il participio concorda: Lei si è svegliata, noi ci siamo divertiti. Con i verbi modali il pronome va prima o si attacca all’infinito: Mi devo alzare = Devo alzarmi.',
+    'Reflexive pronoun + verb: mi lavo, ti vesti, si pettina. Many routine verbs are reflexive in Italian but not in English: svegliarsi (wake up), alzarsi (get up), farsi la doccia (have a shower), sbrigarsi (hurry), annoiarsi (get bored), sentirsi (feel). In the passato prossimo: pronoun + essere + agreeing participle (mi sono alzata). With body parts use the article, not a possessive: mi lavo i denti.'
+  ],
+  pronunciation: ['Gli in svegliarsi and sveglio: zvel-LYAR-si. Mi sono vestito flows as one unit: mi-so-no-ve-STI-to.', 'Di solito mi sveglio alle sette, ma oggi mi sono svegliata tardi.'],
+  words: [
+    ['svegliarsi', 'reflexive verb', '—', 'to wake up', 'Mi sveglio senza sveglia.', 'I wake up without an alarm.'],
+    ['alzarsi', 'reflexive verb', '—', 'to get up', 'La domenica ci alziamo tardi.', 'On Sundays we get up late.'],
+    ['vestirsi', 'reflexive verb', '—', 'to get dressed', 'I bambini si vestono da soli.', 'The children get dressed by themselves.'],
+    ['farsi la doccia', 'reflexive expression', '—', 'to have a shower', 'Mi faccio la doccia la sera.', 'I have a shower in the evening.'],
+    ['sbrigarsi', 'reflexive verb', '—', 'to hurry up', 'Sbrigati, siamo in ritardo!', 'Hurry up, we’re late!'],
+    ['addormentarsi', 'reflexive verb', '—', 'to fall asleep', 'Mi sono addormentato sul divano.', 'I fell asleep on the sofa.']
+  ],
+  construction: 'Present: mi / ti / si / ci / vi / si + verb. Past: pronoun + essere + participle agreeing with the subject. With modals: Mi devo sbrigare / Devo sbrigarmi. Imperative: Alzati! Sbrigatevi! Body parts: mi lavo le mani (not le mie mani).',
+  patterns: [['A che ora ti alzi la mattina?', 'What time do you get up in the morning?'], ['Ieri sera ci siamo divertiti molto.', 'We had a lot of fun last night.'], ['Devo prepararmi in dieci minuti.', 'I have to get ready in ten minutes.']],
+  verb: ['Alzarsi · present and passato prossimo', 'mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano · mi sono alzato/a, ti sei alzato/a, si è alzato/a…'],
+  registers: [['Formal', 'Si accomodi, prego. Come si sente oggi?', 'Please take a seat. How are you feeling today?'], ['Informal', 'Ti sei divertita alla festa?', 'Did you have fun at the party?']],
+  dialogue: [
+    ['Dottore', 'Mi descriva la sua giornata tipo.', 'Describe a typical day for me.'],
+    ['Paziente', 'Mi sveglio alle sei, mi faccio la doccia e mi vesto in fretta.', 'I wake up at six, have a shower and get dressed in a hurry.'],
+    ['Dottore', 'Fa colazione?', 'Do you have breakfast?'],
+    ['Paziente', 'No, non ho tempo. Mi devo sbrigare per prendere il treno.', 'No, I don’t have time. I have to hurry to catch the train.'],
+    ['Dottore', 'E la sera a che ora si addormenta?', 'And what time do you fall asleep at night?'],
+    ['Paziente', 'Tardi. Ieri mi sono addormentato all’una davanti alla TV.', 'Late. Yesterday I fell asleep at one in front of the TV.'],
+    ['Dottore', 'Capisco perché si sente stanco. Deve riposarsi di più.', 'I understand why you feel tired. You need to rest more.']
+  ],
+  reading: ['La domenica di Carla è diversa dagli altri giorni. Non si sveglia con la sveglia: si alza verso le nove, si prepara un caffè e si siede sul balcone a leggere. Poi si veste con calma e va a correre al parco. Il pomeriggio si riposa o si incontra con le amiche. La sera si fa un bagno caldo e si addormenta presto, perché il lunedì si deve alzare alle cinque e mezza.', 'What does Carla do after getting dressed, and why does she fall asleep early on Sunday?', 'She goes running in the park; because on Monday she has to get up at half past five.'],
+  listening: ['Stamattina i bambini si sono svegliati tardi, si sono vestiti in cinque minuti e sono arrivati a scuola di corsa.', 'Listen. What happened to the children this morning?', 'They woke up late, got dressed in five minutes and ran to school.'],
+  speaking: 'Describe your typical weekday with at least six reflexive verbs, then say what was different last Sunday using the passato prossimo.',
+  writing: ['Write 60–80 words comparing your routine on a weekday and on a holiday.', 'Durante la settimana mi sveglio alle sei e mezza. Mi lavo, mi vesto e mi preparo un caffè veloce. Torno a casa alle sette e la sera mi riposo un po’. In vacanza invece non mi sveglio mai prima delle nove! Mi faccio una lunga colazione e poi mi rilasso in spiaggia. Ieri, per esempio, mi sono addormentata sotto l’ombrellone.', 'Check: reflexive pronouns matching the subject, essere + agreeing participle in the past, and contrast words (invece, ma).'],
+  corrections: [
+    ['Mi ho svegliato tardi.', 'Mi sono svegliato tardi.', 'Reflexive verbs always take essere in the passato prossimo.'],
+    ['Mi lavo le mie mani.', 'Mi lavo le mani.', 'With body parts, the reflexive pronoun already shows whose: no possessive.']
+  ],
+  questions: [
+    ['What time does the patient wake up?', ['At six', 'At seven', 'At five'], 0, 'Mi sveglio alle sei.'],
+    ['Why doesn’t the patient have breakfast?', ['He has to hurry for the train', 'He isn’t hungry', 'He is on a diet'], 0, 'Mi devo sbrigare per prendere il treno.'],
+    ['What time did the patient fall asleep yesterday?', ['At one', 'At eleven', 'At midnight'], 0, 'Mi sono addormentato all’una.'],
+    ['Where does Carla drink her Sunday coffee?', ['On the balcony', 'At a bar', 'In bed'], 0, 'Si siede sul balcone a leggere.'],
+    ['What time does Carla get up on Mondays?', ['At 5:30', 'At 6:30', 'At 9'], 0, 'Si deve alzare alle cinque e mezza.'],
+    ['Listen. How long did the children take to get dressed?', ['Five minutes', 'Ten minutes', 'Half an hour'], 0, 'Si sono vestiti in cinque minuti.', 'listen'],
+    ['Complete: Noi ___ alziamo presto.', ['ci', 'si', 'vi'], 0, 'Noi → ci.'],
+    ['Complete: Giulia ___ divertita alla festa.', ['si è', 'si ha', 'è si'], 0, 'Pronoun + essere: si è divertita.'],
+    ['Another way to say Mi devo sbrigare:', ['Devo sbrigarmi', 'Devo mi sbrigare', 'Devo sbrigare me'], 0, 'The pronoun can attach to the infinitive.'],
+    ['Informal imperative of alzarsi (tu):', ['Alzati!', 'Ti alza!', 'Alzarti!'], 0, 'Tu imperative + attached pronoun.']
+  ]
+};
+
+expandedLessons[27] = {
+  level: 'A2', title: 'Direct pronouns', focus: 'Lo, la, li, le (and mi, ti, ci, vi) to avoid repeating the object.',
+  objectives: ['Replace a direct object with lo, la, li, le.', 'Place the pronoun before a conjugated verb or attach it to an infinitive.', 'Make the participle agree after lo / la / li / le in the passato prossimo.'],
+  explanation: [
+    'I pronomi diretti sostituiscono il complemento oggetto: Compri il pane? Sì, lo compro. Mangi la pizza? Sì, la mangio. Li e le sono per i plurali. Altri pronomi diretti: mi, ti, ci, vi (Mi senti? Ti chiamo dopo). Il pronome va prima del verbo coniugato, ma si attacca all’infinito: Devo chiamarla / La devo chiamare. Al passato prossimo lo e la diventano l’ e il participio concorda: L’ho vista, Li ho comprati.',
+    'Direct object pronouns answer “who / what?”: lo (him / it m.), la (her / it f.), li (them m.), le (them f.), plus mi, ti, ci, vi. Position: before a conjugated verb (la conosco), attached to an infinitive (voglio vederlo) or an informal imperative (prendilo!). In the passato prossimo, lo and la elide (l’ho) and the participle agrees with lo / la / li / le: le ho comprate. In the formal register, La (capital) means “you”: La ringrazio.'
+  ],
+  pronunciation: ['Make the elision smooth: l’ho = “lo”, l’abbiamo = “lab-BYA-mo”. Stress stays on the verb: CHIA-ma-la, com-PRAR-li.', 'Le chiavi? Le ho lasciate in macchina!'],
+  words: [
+    ['conoscere', 'verb', '—', 'to know (a person / place)', 'Conosci Marta? Sì, la conosco bene.', 'Do you know Marta? Yes, I know her well.'],
+    ['invitare', 'verb', '—', 'to invite', 'Li invito a cena sabato.', 'I’m inviting them to dinner on Saturday.'],
+    ['aspettare', 'verb', '—', 'to wait for', 'Ti aspetto davanti al cinema.', 'I’ll wait for you in front of the cinema.'],
+    ['le chiavi', 'feminine plural', 'le chiavi', 'keys', 'Dove le hai messe?', 'Where did you put them?'],
+    ['gli occhiali', 'masculine plural', 'gli occhiali', 'glasses', 'Li cerco da un’ora.', 'I’ve been looking for them for an hour.'],
+    ['ringraziare', 'verb', '—', 'to thank', 'La ringrazio per l’aiuto.', 'Thank you (formal) for your help.']
+  ],
+  construction: 'Pronoun + conjugated verb: lo / la / li / le vedo. Infinitive: devo vederlo (or lo devo vedere). Passato prossimo: l’ho visto / l’ho vista / li ho visti / le ho viste. Negative: non lo so, non la trovo. Formal you: La chiamo domani.',
+  patterns: [['Il giornale? L’ho già letto.', 'The newspaper? I’ve already read it.'], ['I biscotti? Li compro io.', 'The biscuits? I’ll buy them.'], ['Mi aspetti? Arrivo subito!', 'Will you wait for me? I’m coming right away!']],
+  verb: ['Vedere · with direct pronouns', 'lo vedo, la vedi, li vede… · l’ho visto, l’ho vista, li ho visti, le ho viste'],
+  registers: [['Formal', 'La richiamo appena ho notizie.', 'I’ll call you back as soon as I have news.'], ['Informal', 'Ti chiamo appena arrivo, va bene?', 'I’ll call you as soon as I arrive, OK?']],
+  dialogue: [
+    ['Sara', 'Hai preso i biglietti per il concerto?', 'Did you get the tickets for the concert?'],
+    ['Leo', 'Sì, li ho comprati ieri online.', 'Yes, I bought them online yesterday.'],
+    ['Sara', 'E la torta per Giulia?', 'And the cake for Giulia?'],
+    ['Leo', 'La ritiro domani mattina in pasticceria.', 'I’m picking it up tomorrow morning at the pastry shop.'],
+    ['Sara', 'Hai invitato anche Marco e Paolo?', 'Did you invite Marco and Paolo too?'],
+    ['Leo', 'No, devo ancora chiamarli. Lo faccio adesso.', 'No, I still have to call them. I’ll do it now.'],
+    ['Sara', 'Perfetto. E le candeline? Le porto io!', 'Perfect. And the candles? I’ll bring them!']
+  ],
+  reading: ['Cara Elena, ieri ho finalmente visto Roma! Il Colosseo l’ho visitato la mattina, con una guida bravissima. La Fontana di Trevi l’ho vista di sera, tutta illuminata. Ho fatto tante foto: le metto online domani. Ho comprato anche due cartoline per i miei genitori, ma non le ho ancora spedite. Ti chiamo quando torno! Baci, Ines.', 'When did Ines see the Trevi Fountain, and what hasn’t she done with the postcards yet?', 'In the evening, lit up; she hasn’t sent them yet.'],
+  listening: ['Gli occhiali? Li ho cercati dappertutto. Alla fine li ho trovati in frigorifero!', 'Listen. Where did he finally find his glasses?', 'In the fridge.'],
+  speaking: 'Answer these with a pronoun: Hai visto l’ultimo film di Sorrentino? Conosci i tuoi vicini? Dove compri la frutta? Quando hai fatto i compiti?',
+  writing: ['Write a to-do list conversation: answer each question with a pronoun.', '— Hai pagato la bolletta? — Sì, l’ho pagata ieri. — E i biglietti del treno? — Li compro stasera online. — Hai chiamato la nonna? — No, la chiamo domani mattina. — E le camicie? — Le ho portate in lavanderia.', 'Check: the right pronoun for gender and number, pronoun position, and participle agreement with l’ / li / le.'],
+  corrections: [
+    ['La pizza? L’ho mangiato tutta.', 'La pizza? L’ho mangiata tutta.', 'After la (l’), the participle agrees: mangiata.'],
+    ['Voglio lo vedere.', 'Voglio vederlo. / Lo voglio vedere.', 'The pronoun attaches to the infinitive or goes before the modal.']
+  ],
+  questions: [
+    ['When did Leo buy the tickets?', ['Yesterday, online', 'Today, at the box office', 'Last week'], 0, 'Li ho comprati ieri online.'],
+    ['Where will Leo pick up the cake?', ['At the pastry shop', 'At the supermarket', 'At Giulia’s house'], 0, 'La ritiro domani mattina in pasticceria.'],
+    ['Who will bring the candles?', ['Sara', 'Leo', 'Marco'], 0, 'Le porto io!'],
+    ['When did Ines visit the Colosseum?', ['In the morning', 'In the evening', 'At night'], 0, 'L’ho visitato la mattina.'],
+    ['What will Ines do with the photos tomorrow?', ['Put them online', 'Print them', 'Delete them'], 0, 'Le metto online domani.'],
+    ['Listen. What was he looking for?', ['His glasses', 'His keys', 'His phone'], 0, 'Gli occhiali? Li ho cercati dappertutto.', 'listen'],
+    ['Complete: Conosci Anna? Sì, ___ conosco.', ['la', 'lo', 'le'], 0, 'Anna is feminine singular: la.'],
+    ['Complete: I libri? ___ ho letti tutti.', ['Li', 'Le', 'L’'], 0, 'Masculine plural: li.'],
+    ['Complete: Le lettere? Le ho ___ ieri. (scrivere)', ['scritte', 'scritto', 'scritti'], 0, 'After le: feminine plural participle.'],
+    ['Which is correct?', ['Devo chiamarti.', 'Devo ti chiamare.', 'Devo chiamare ti.'], 0, 'Pronoun attached to the infinitive.']
+  ]
+};
