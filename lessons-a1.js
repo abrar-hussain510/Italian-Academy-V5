@@ -804,3 +804,126 @@ addedLessons.push({
     ['Ask the stallholder formally for 200 g of olives.', ['Mi dà due etti di olive?', 'Mi dai due etti olive?', 'Dammi due etto di olive?'], 0, 'Formal mi dà, plural etti, di before the noun.']
   ]
 });
+
+/* ---------- Milestone 2: existing A1 units upgraded to the full standard ---------- */
+expandedLessons[1] = {
+  level: 'A1', title: 'Spell your name', focus: 'The Italian alphabet, hard and soft c and g, and spelling at a counter.',
+  objectives: ['Distinguish hard and soft c and g sounds.', 'Ask someone to repeat or spell a surname.', 'Confirm a name at a reception desk.'],
+  explanation: ["Davanti a e e i, c e g hanno un suono dolce, come in cena e giro. Negli stessi contesti, h mantiene il suono duro, come in chi e ghiaccio. La h non si pronuncia da sola.","Before e or i, c and g are soft in words such as cena and giro. In che, chi, ghe and ghi, h keeps the consonant hard. Compare the opening sounds in cena and che, then in giro and ghiaccio."],
+  pronunciation: ['The Italian alphabet has 21 letters; j, k, w, x and y appear in foreign words. Say the letter names: a, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne, o, pi, qu, erre, esse, ti, u, vu, zeta. A double letter is spelled con due or doppia: doppia elle.', 'A, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne.'],
+  words: [
+    ['la lettera', 'feminine', 'le lettere', 'letter', 'Il mio nome ha cinque lettere.', 'My name has five letters.'],
+    ['il cognome', 'masculine', 'i cognomi', 'surname', 'Come si scrive il suo cognome?', 'How do you spell your surname?'],
+    ['la tessera', 'feminine', 'le tessere', 'card or pass', 'Sulla tessera c’è il mio nome.', 'My name is on the card.'],
+    ['l’errore', 'masculine', 'gli errori', 'mistake', 'C’è un errore nel cognome.', 'There is a mistake in the surname.'],
+    ['il suono', 'masculine', 'i suoni', 'sound', 'La c di cena ha un suono dolce.', 'The c in cena has a soft sound.'],
+    ['il modulo', 'masculine', 'i moduli', 'form (to fill in)', 'Scriva il nome sul modulo.', 'Write your name on the form.']
+  ],
+  construction: "Use Come + si scrive + singular noun to ask how something is written. With a plural noun use si scrivono. Wait for the answer, then repeat the spelling to verify it. Use con due + letter to clarify doubled consonants.",
+  patterns: [['Come si scrive “Ghezzi”? Gi, acca, e, doppia zeta, i.', 'How do you spell Ghezzi? G, H, E, double Z, I.'], ['Si scrive con la ci o con la gi?', 'Is it spelled with a C or a G?'], ['Può ripetere più lentamente?', 'Could you repeat more slowly?']],
+  verb: ["Scrivere · presente","scrivo, scrivi, scrive, scriviamo, scrivete, scrivono"],
+  registers: [["Formal","Può ripetere il suo cognome, per favore?","Could you repeat your surname, please?"],["Informal","Puoi ripetere il tuo cognome?","Can you repeat your surname?"]],
+  dialogue: [
+    ['Addetta', 'Buongiorno. Come si chiama?', 'Good morning. What is your name?'],
+    ['Cliente', 'Elena Ricci.', 'Elena Ricci.'],
+    ['Addetta', 'Come si scrive il suo cognome?', 'How do you spell your surname?'],
+    ['Cliente', 'Ricci. Erre, i, ci, ci, i. Con due ci.', 'Ricci. R, I, C, C, I. With two Cs.'],
+    ['Addetta', 'Grazie. Controlli il nome sulla tessera, per favore.', 'Thank you. Please check the name on the card.'],
+    ['Cliente', 'Sì, adesso è giusto. Grazie mille.', 'Yes, it is correct now. Thanks a lot.']
+  ],
+  reading: ['Sulla tessera della biblioteca c’è scritto “Rici”. Elena mostra un documento all’addetta. Il cognome sul documento è “Ricci”, con due c. L’addetta corregge la tessera e chiede scusa. Elena prende in prestito due libri.', 'Which document shows the correct spelling?', 'The document Elena shows the attendant gives the correct spelling, Ricci. The library card has a missing C.'],
+  listening: ["Mi chiamo Gina, con la gi. Il mio cognome è Galli, con due elle.","Listen for Gina’s surname and the letter she repeats.","Galli, with two Ls."],
+  speaking: "Spell your surname aloud. Then play “Come si scrive il suo cognome?” from the dialogue and reply as if you were at reception.",
+  writing: ["Write a two-line request asking a receptionist to correct one letter in your surname. State which letter belongs there.", "Scusi, c’è un errore nel cognome. Si scrive Galli, con due elle.", 'Check: a polite opening (Scusi), the problem (c’è un errore), the correct spelling, and con due or doppia for double letters.'],
+  corrections: [
+    ["Si scrive i cognomi.","Si scrivono i cognomi.","With a plural noun, use the plural form scrivono in this construction."],
+    ['Il mio nome è Chiara: ci, i, a, erre, a.', 'Il mio nome è Chiara: ci, acca, i, a, erre, a.', 'Chiara has an h after the c; without it, the c would be soft (ciara).']
+  ],
+  questions: [["Which word starts with the same consonant sound as cena?",["casa","chiave","cinema"],2,"Cena and cinema both use soft c."],["Which word starts with the same hard consonant as gatto?",["giro","ghiaccio","gelato"],1,"The h in ghiaccio keeps g hard before i."],["Choose the singular question “How is the surname written?”",["Come si scrive il cognome?","Come si scrivono il cognome?","Quando scrivi il nome?"],0,"Use si scrive with the singular il cognome."],["At a public counter, how can you politely ask someone to repeat their surname?",["Ripeti il tuo cognome!","Come ti chiami?","Può ripetere il suo cognome, per favore?"],2,"Può and suo are compatible with formal Lei in this context."],["What is the plural of la tessera?",["i tesseri","le tessere","gli tessere"],1,"Tessera is feminine. The plural is le tessere."],["In the dialogue, how many Cs does Ricci contain?",["Two","One","Three"],0,"The visitor says con due ci and spells both letters."],["In the reading, why does Elena show her document?",["To ask for a new library","To pay for a card","To confirm the spelling of her surname"],2,"The document shows Ricci with both Cs."],["Listen to Gina. Which surname does she give?",["Gali","Galli","Cali"],1,"Gina says Galli and specifies con due elle.","listen"],["Complete “Noi ___ il nome sul modulo.”",["scrivo","scrivete","scriviamo"],2,"Noi takes scriviamo."],["Which instruction means “Please check the name on the card”?",["Controlli il nome sulla tessera, per favore.","Scrivo il numero sul foglio.","Come si scrivono i nomi?"],0,"Controlli is a formal instruction to check the name on the card."]]
+};
+
+expandedLessons[2] = {
+  level: 'A1', title: 'Tell the time and confirm an appointment', focus: 'Numbers to 60, telling the time and confirming appointments.',
+  objectives: ["Ask for and tell the time.","Distinguish a clock time from an appointment time.","Confirm a changed appointment clearly."],
+  explanation: ["Per dire l’ora, usa È l’una oppure Sono le più un numero. Per un appuntamento usa all’una o alle più un numero. Puoi usare e un quarto per quindici minuti ed e mezza per trenta minuti.","Use È l’una for one o’clock and Sono le for the other numbered hours. Use all’una or alle when saying at what time an event takes place. For thirty minutes past the hour, say e mezza or e trenta. Written schedules often use the 24-hour clock."],
+  pronunciation: ['Numbers have stress on predictable syllables: VEN-ti, TREN-ta, QUA-ran-ta. Words ending in -tré carry a written accent: ventitré. Mezza has a voiced z (dz): MED-dza.', 'Sono le sette e mezza. È l’una e un quarto.'],
+  words: [
+    ['l’ora', 'feminine', 'le ore', 'hour', 'Il corso dura due ore.', 'The course lasts two hours.'],
+    ['il minuto', 'masculine', 'i minuti', 'minute', 'Aspettiamo cinque minuti.', 'We wait five minutes.'],
+    ['l’appuntamento', 'masculine', 'gli appuntamenti', 'appointment', 'Il mio appuntamento è alle tre.', 'My appointment is at three.'],
+    ['il quarto', 'masculine', 'i quarti', 'quarter', 'Sono le due e un quarto.', 'It is a quarter past two.'],
+    ['la mezzanotte', 'feminine', 'le mezzanotti', 'midnight', 'Il negozio chiude a mezzanotte.', 'The shop closes at midnight.'],
+    ['in anticipo', 'expression', '—', 'early, in advance', 'Arrivo dieci minuti in anticipo.', 'I arrive ten minutes early.']
+  ],
+  construction: "Use the pattern Sono le + hour + e + minutes for the current time. To ask for an appointment time, use A che ora + verb. To confirm a change, repeat both the day and the new time.",
+  patterns: [['Che ore sono? Sono le quattro meno dieci.', 'What time is it? It is ten to four.'], ['A che ora comincia il film? Alle nove.', 'What time does the film start? At nine.'], ['È mezzogiorno.', 'It is midday.']],
+  verb: ["Essere · presente","sono, sei, è, siamo, siete, sono"],
+  registers: [["Formal","Scusi, mi conferma l’orario?","Excuse me, can you confirm the time for me?"],["Informal","Mi confermi l’orario?","Can you confirm the time for me?"]],
+  dialogue: [
+    ['Segreteria', 'Buongiorno, studio dentistico Neri.', 'Good morning, Neri dental practice.'],
+    ['Paolo', 'Buongiorno, sono Paolo Fumagalli. Ho un appuntamento martedì alle due.', 'Good morning, this is Paolo Fumagalli. I have an appointment on Tuesday at two.'],
+    ['Segreteria', 'Possiamo spostare l’appuntamento alle tre e un quarto?', 'Can we move the appointment to quarter past three?'],
+    ['Paolo', 'Martedì alle tre e un quarto, giusto?', 'Tuesday at quarter past three, right?'],
+    ['Segreteria', 'Sì, martedì alle quindici e quindici.', 'Yes, Tuesday at 15:15.'],
+    ['Paolo', 'Va bene, grazie. A martedì.', 'That works. Thank you. See you Tuesday.']
+  ],
+  reading: ['Messaggio della biblioteca. Il laboratorio di sabato inizia alle 10:30 in sala due e finisce a mezzogiorno. La biblioteca apre alle dieci. Per il laboratorio arriva cinque minuti prima. Il caffè è nella pausa delle undici e un quarto.', 'When does the library open, and when should participants arrive?', 'It opens at 10:00. Participants should arrive at 10:25.'],
+  listening: ["Il corso del mattino comincia alle nove e mezza. La pausa è alle undici.","Listen for the start time and the break time.","The course starts at 9:30 and the break is at 11:00."],
+  speaking: "Say the current time in Italian. Then imagine an appointment moves from 14:00 to 15:30 and repeat the new day and time aloud.",
+  writing: ["Write a short message confirming a meeting on Thursday at 13:15. Include a greeting and farewell.", "Ciao, ti confermo il nostro incontro di giovedì all’una e un quarto. A giovedì!", 'Check: the day, alle or all’una for the time, the 12- or 24-hour form used consistently, and a greeting and farewell.'],
+  corrections: [
+    ["Sono le una. Il corso comincia alle una.","È l’una. Il corso comincia all’una.","One o’clock is singular, and a + l’una becomes all’una."],
+    ['Sono le tre e mezzo e un quarto.', 'Sono le tre e tre quarti. / Sono le quattro meno un quarto.', 'For 3:45, say e tre quarti or count back from the next hour with meno un quarto.']
+  ],
+  questions: [["What is the natural answer to Che ore sono? at 1:00?",["Sono le uno.","È l’una.","È alle una."],1,"One o’clock uses the singular È l’una."],["Choose “The appointment is at one.”",["L’appuntamento è all’una.","L’appuntamento sono l’una.","L’appuntamento è alle una."],0,"Use all’una for at one o’clock."],["Which phrase expresses 2:15?",["Le due meno un quarto","Le due e mezza","Le due e un quarto"],2,"E un quarto adds fifteen minutes."],["What time does Paolo confirm in the dialogue?",["15:15","13:15","15:30"],0,"Le tre e un quarto and le quindici e quindici both refer to 15:15 in this dialogue."],["At what time should workshop participants arrive?",["10:35","10:25","10:00"],1,"Five minutes before 10:30 is 10:25."],["Listen to the morning announcement. When does the break start?",["09:30","10:30","11:00"],2,"The announcement says La pausa è alle undici.","listen"],["Which question asks for the time at which class starts?",["A che ora comincia il corso?","Quante ore dura il corso?","Che giorno è oggi?"],0,"A che ora asks when an event occurs."],["Which request uses the informal second person?",["Scusi, mi conferma l’orario?","Mi confermi l’orario?","Ci conferma l’orario, signora?"],1,"Confermi is the present form for tu in a direct question."],["What is the plural of l’appuntamento?",["le appuntamente","i appuntamenti","gli appuntamenti"],2,"Use gli before a masculine plural noun beginning with a vowel."],["Complete “___ le sette e mezza.”",["Sono","È","Siamo"],0,"Use Sono le to tell time for other numbered hours."]]
+};
+
+expandedLessons[3] = {
+  level: 'A1', title: 'Family and possessives', focus: 'Talk about your family with mio, tuo, suo and the article rule.',
+  objectives: ['Name close family members.', 'Use possessives with and without the article.', 'Ask about someone’s family with tu and Lei.'],
+  explanation: [
+    'Il possessivo concorda con la cosa posseduta, non con il possessore: mio fratello, mia sorella, i miei genitori, le mie cugine. Con i nomi di famiglia al singolare non si usa l’articolo (mia madre), ma si usa al plurale (le mie sorelle), con loro (la loro figlia) e con nomi modificati (la mia sorellina).',
+    'Possessives agree with the noun owned, not the owner: suo marito can be her husband or his husband. Drop the article with singular, unmodified family nouns (mio padre, tua zia), but keep it in the plural (i miei fratelli), with loro (il loro figlio) and with diminutives or adjectives (la mia sorella maggiore).'
+  ],
+  pronunciation: ['Figlio and figlia use gli, like lli in million: FEE-lyo. Fratello has a long ll: fra-TEL-lo. Miei is one syllable glide: myay.', 'Mio fratello, mia figlia e i miei genitori.'],
+  words: [
+    ['il fratello', 'masculine', 'i fratelli', 'brother', 'Mio fratello abita a Genova.', 'My brother lives in Genoa.'],
+    ['la sorella', 'feminine', 'le sorelle', 'sister', 'Le mie sorelle sono gemelle.', 'My sisters are twins.'],
+    ['il genitore', 'masculine', 'i genitori', 'parent', 'I miei genitori sono in pensione.', 'My parents are retired.'],
+    ['il marito', 'masculine', 'i mariti', 'husband', 'Suo marito fa il cuoco.', 'Her husband is a cook.'],
+    ['la moglie', 'feminine', 'le mogli', 'wife', 'Mia moglie lavora in ospedale.', 'My wife works in a hospital.'],
+    ['il nipote', 'masculine', 'i nipoti', 'grandson; nephew', 'Mio nipote ha due anni.', 'My nephew is two years old.']
+  ],
+  construction: 'Singular family noun: possessive without article (mio zio). Plural, loro, or modified noun: article + possessive (i tuoi cugini, la loro madre, il mio fratellino). Question: Hai fratelli? / Ha figli? Answer: Sì, ho una sorella. / No, sono figlio unico.',
+  patterns: [['Hai fratelli o sorelle?', 'Do you have brothers or sisters?'], ['Sua figlia studia medicina.', 'His/her daughter studies medicine.'], ['La loro casa è grande.', 'Their house is big.']],
+  verb: ['Avere · present', 'ho, hai, ha, abbiamo, avete, hanno · Ho due fratelli. Avete figli?'],
+  registers: [['Formal', 'Signora, ha figli?', 'Madam, do you have children?'], ['Informal', 'Come si chiama tua sorella?', 'What’s your sister called?']],
+  dialogue: [
+    ['Marta', 'Chi è in questa foto?', 'Who is in this photo?'],
+    ['Davide', 'È la mia famiglia. Questi sono i miei genitori.', 'It’s my family. These are my parents.'],
+    ['Marta', 'E il ragazzo alto?', 'And the tall boy?'],
+    ['Davide', 'È mio fratello Luca. Ha diciotto anni.', 'That’s my brother Luca. He’s eighteen.'],
+    ['Marta', 'E la bambina con il cane?', 'And the little girl with the dog?'],
+    ['Davide', 'È mia nipote Sara, la figlia di mia sorella.', 'That’s my niece Sara, my sister’s daughter.']
+  ],
+  reading: ['Mi chiamo Giorgio e ho settant’anni. Mia moglie, Carla, è insegnante in pensione. Abbiamo due figli: nostro figlio Andrea vive a Londra, nostra figlia Paola abita vicino a noi. Paola e suo marito hanno tre bambini. La domenica i nostri nipoti pranzano sempre da noi.', 'Where does Andrea live, and who has lunch with Giorgio on Sundays?', 'Andrea lives in London. The grandchildren have lunch with Giorgio and Carla every Sunday.'],
+  listening: ['La mia famiglia è piccola: mio padre, mia madre e io. Sono figlia unica, ma ho tanti cugini.', 'Listen. Does the speaker have brothers or sisters?', 'No. She is an only child (figlia unica), but she has many cousins.'],
+  speaking: 'Show (or imagine) a family photo and describe four people: who they are, their age and one detail.',
+  writing: ['Write five sentences about your family. Use at least one plural possessive and one singular family noun without the article.', 'La mia famiglia abita a Bari. Mio padre si chiama Nicola e mia madre si chiama Anna. I miei nonni hanno ottant’anni. Ho una sorella: si chiama Lucia. Le mie cugine abitano a Roma.', 'Check: no article with singular family nouns (mio padre), the article in the plural (i miei nonni), and agreement with the noun owned.'],
+  corrections: [
+    ['La mia madre è medico.', 'Mia madre è medico.', 'Singular family nouns drop the article.'],
+    ['Miei fratelli sono alti.', 'I miei fratelli sono alti.', 'Plural family nouns keep the article.']
+  ],
+  questions: [
+    ['Who is the tall boy in the photo?', ['Davide’s brother', 'Davide’s cousin', 'Davide’s father'], 0, 'È mio fratello Luca.'],
+    ['Who is Sara?', ['Davide’s sister', 'Davide’s niece', 'Davide’s daughter'], 1, 'Mia nipote Sara, la figlia di mia sorella.'],
+    ['How many grandchildren does Giorgio have through Paola?', ['Two', 'Three', 'Four'], 1, 'Paola e suo marito hanno tre bambini.'],
+    ['What was Carla’s job?', ['Doctor', 'Teacher', 'Nurse'], 1, 'Insegnante in pensione.'],
+    ['Listen. What does figlia unica mean?', ['Only child', 'Youngest daughter', 'Twin'], 0, 'Figlia unica: she has no brothers or sisters.', 'listen'],
+    ['Complete: ___ padre lavora in banca.', ['Il mio', 'Mio', 'Mia'], 1, 'Singular family noun without article: mio padre.'],
+    ['Complete: ___ sorelle abitano a Roma.', ['Mie', 'Le mie', 'I miei'], 1, 'Feminine plural with article: le mie.'],
+    ['Complete: ___ figlio studia a Pisa. (their)', ['Loro', 'Il loro', 'Suo'], 1, 'Loro always takes the article: il loro figlio.'],
+    ['Suo marito can mean…', ['only his husband', 'his or her husband', 'only your husband'], 1, 'Suo agrees with marito, not with the owner.'],
+    ['Ask a new colleague formally if they have children.', ['Hai figli?', 'Ha figli?', 'Avete figlio?'], 1, 'Formal Lei: ha.']
+  ]
+};
