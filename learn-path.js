@@ -127,9 +127,12 @@ function stepBody(lesson, key, run, id) {
       <details><summary>Compare with a model answer</summary><p lang="it">${esc(model)}</p>
       <p>${esc(guidance || 'Check the verb forms, the register and the word order against the model. Ask a tutor to review your writing.')}</p></details>`;
     }
-    case 'mistakes': return `<h2>Common mistakes</h2>${corrections(lesson).map(([wrong, right, why]) => `<div class="lp-mistake">
+    case 'mistakes': return `<h2>Common mistakes</h2>${corrections(lesson).map(([wrong, right, why, english]) => {
+      const meaning = english || (typeof correctionEnglish === 'object' ? correctionEnglish[right] : '');
+      return `<div class="lp-mistake">
       <p><span class="lp-x" aria-label="Incorrect">✗</span> <del lang="it">${esc(wrong)}</del></p>
-      <p><span class="lp-tick" aria-label="Correct">✓</span> <b lang="it">${esc(right)}</b> ${audioBtn(right)}</p><p>${esc(why)}</p></div>`).join('')}`;
+      <p><span class="lp-tick" aria-label="Correct">✓</span> <b lang="it">${esc(right)}</b> ${audioBtn(right)}</p>${meaning ? `<p class="lp-en lp-meaning">${esc(meaning)}</p>` : ''}<p>${esc(why)}</p></div>`;
+    }).join('')}`;
     case 'quiz': return quizBody(lesson, run, id);
   }
   return '';

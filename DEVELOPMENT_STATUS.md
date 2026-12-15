@@ -89,7 +89,8 @@ Still needed:
   - *Limits, stated in the app:* the checker is rule-based and is not a teacher. Speech recognition tends to write what it expects, so it can hide small grammar slips. It is best at catching the lesson's typical errors.
 - **Sentence-coach fixes:** it no longer flags correct "io sono", "io e Marco" (e = and) or a capital day or month at the start of a sentence.
 - **Line endings:** some files had been committed with Windows (CRLF) line endings. All text files are back to LF.
-- `sw.js` cache bumped to `studio-8`.
+- **English under each correction:** the Common mistakes step now shows the English meaning of every corrected sentence in small italic text. The 206 translations live in `corrections-en.js`. A lesson can also give its own as a fourth item, and `tools/validate.js` fails if a correction has no translation.
+- `sw.js` cache bumped to `studio-9`.
 
 ## Complete-lesson standard (`lesson-standard.js`)
 

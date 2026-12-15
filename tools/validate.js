@@ -11,6 +11,7 @@ const warnings = [];
 const fail = message => errors.push(message);
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const {LESSON_TARGETS, FINAL_TARGETS, lessonGaps} = require('../lesson-standard.js');
+const {correctionEnglish} = require('../corrections-en.js');
 
 /* ---------- Catalogue ---------- */
 const html = read('index.html');
@@ -75,6 +76,8 @@ for (const lesson of catalogue) {
   const gaps = lessonGaps(workshop);
   if (gaps.length) incomplete.push(`${lesson.id} ${lesson.level} ${lesson.title}: ${gaps.join('; ')}`);
   else counts[lesson.level].complete += 1;
+  const fixes = Array.isArray(workshop.corrections) ? workshop.corrections : workshop.correction ? [workshop.correction] : [];
+  for (const [, right, , english] of fixes) if (!english && !correctionEnglish[right]) fail(`Lesson ${lesson.id}: no English translation for the correction "${right}" (add it to corrections-en.js)`);
   for (const question of workshop.questions || []) {
     const [prompt, choices, key] = question;
     if (!Array.isArray(choices) || !Number.isInteger(key) || key < 0 || key >= choices.length) fail(`Lesson ${lesson.id}: invalid answer key for "${prompt}"`);
@@ -95,7 +98,7 @@ if (!workshops.has(0) && /greetingQuestions = \[/.test(read('academy.js'))) {
 
 /* ---------- Final exams ---------- */
 const finalFiles = LEVELS.map(level => `finals-${level.toLowerCase()}.js`);
-for (const file of ['lesson-standard.js', 'finals.js', ...finalFiles, 'learn-path.js']) if (!html.includes(`src="./${file}"`)) fail(`index.html does not load ${file}`);
+for (const file of ['lesson-standard.js', 'finals.js', ...finalFiles, 'corrections-en.js', 'learn-path.js']) if (!html.includes(`src="./${file}"`)) fail(`index.html does not load ${file}`);
 const sandbox = {
   console, LEVELS, FINAL_TARGETS, PAGES: [], VIEWS: {exams4: () => ''}, state: {}, LESSONS: catalogue,
   save() {}, render() {}, toast() {}, addXP() {}, navigate5() {}, go() {}, audioBtn: () => '', esc: value => String(value), confirm: () => true,
