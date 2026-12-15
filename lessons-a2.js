@@ -563,3 +563,208 @@ addedLessons.push({
     ['What does vivace mean?', ['Lively', 'Expensive', 'Ancient'], 0, 'Vivace = lively.']
   ]
 });
+
+addedLessons.push({
+  id: 151, level: 'A2', title: 'Italian holidays and celebrations', emoji: '🎉',
+  objectives: ['Name the main Italian holidays and their dates.', 'Describe what people usually do with si impersonale.', 'Exchange holiday greetings.'],
+  explanation: [
+    'Le feste principali in Italia sono Natale (25 dicembre), Capodanno (1° gennaio), l’Epifania (6 gennaio), Pasqua e Pasquetta, la Festa della Liberazione (25 aprile), la Festa dei Lavoratori (1° maggio), la Festa della Repubblica (2 giugno) e Ferragosto (15 agosto). Per descrivere le tradizioni si usa il si impersonale: A Natale si mangia il panettone, a Ferragosto si va al mare.',
+    'Use si + third-person verb to say what people generally do: si mangia (people eat), si va (people go). With a plural object the verb is plural: si mangiano le lenticchie. Greetings: Buon Natale!, Buon anno!, Buona Pasqua!, Auguri! (for any celebration, including birthdays). Pasquetta is Easter Monday, often a picnic day.'
+  ],
+  pronunciation: ['Epifania is stressed on ni: e-pi-fa-NEE-a. Ferragosto: fer-ra-GO-sto. Auguri: au-GU-ri.', 'Auguri! Buon Natale e felice anno nuovo!'],
+  words: [
+    ['la festa', 'feminine', 'le feste', 'holiday, party', 'Il 2 giugno è festa nazionale.', '2 June is a national holiday.'],
+    ['il Natale', 'masculine', 'i Natali', 'Christmas', 'A Natale torno dai miei genitori.', 'At Christmas I go back to my parents.'],
+    ['la Pasqua', 'feminine', 'le Pasque', 'Easter', 'A Pasqua si regalano uova di cioccolato.', 'At Easter people give chocolate eggs.'],
+    ['il ponte', 'masculine', 'i ponti', 'long weekend (bridge day)', 'Facciamo il ponte del primo maggio.', 'We’re taking the long weekend around 1 May.'],
+    ['la tradizione', 'feminine', 'le tradizioni', 'tradition', 'È una tradizione di famiglia.', 'It’s a family tradition.'],
+    ['gli auguri', 'masculine plural', 'gli auguri', 'best wishes', 'Ti faccio tanti auguri!', 'All the best to you!']
+  ],
+  construction: 'Si impersonale: si + third-person singular (si mangia il panettone) or plural with a plural noun (si mangiano le lenticchie). Dates: il 25 dicembre, il primo maggio (ordinal for the 1st). Greetings: Buon / Buona + holiday; Auguri!',
+  patterns: [['A Capodanno si mangiano le lenticchie.', 'On New Year’s Day people eat lentils.'], ['Il 6 gennaio arriva la Befana.', 'On 6 January the Befana arrives.'], ['Per il ponte andiamo in montagna.', 'We’re going to the mountains for the long weekend.']],
+  verb: ['Festeggiare · present and passato prossimo', 'festeggio, festeggi, festeggia, festeggiamo, festeggiate, festeggiano · ho festeggiato'],
+  registers: [['Formal', 'Le porgo i miei migliori auguri di buone feste.', 'I offer you my best wishes for the holidays.'], ['Informal', 'Buone feste! Ci vediamo dopo Capodanno.', 'Happy holidays! See you after New Year.']],
+  dialogue: [
+    ['Yuki', 'Cosa si fa in Italia a Natale?', 'What do people do in Italy at Christmas?'],
+    ['Matteo', 'Di solito si passa il giorno con la famiglia e si mangia tantissimo!', 'Usually people spend the day with family and eat a huge amount!'],
+    ['Yuki', 'E il 6 gennaio? Ho sentito parlare della Befana.', 'And 6 January? I’ve heard about the Befana.'],
+    ['Matteo', 'Sì, è l’Epifania. La Befana porta dolci ai bambini buoni e carbone a quelli cattivi.', 'Yes, it’s Epiphany. The Befana brings sweets to good children and coal to naughty ones.'],
+    ['Yuki', 'Che bello! E a Ferragosto?', 'How lovely! And at Ferragosto?'],
+    ['Matteo', 'Il 15 agosto quasi tutti sono in vacanza. Si va al mare o in montagna e le città sono vuote.', 'On 15 August almost everyone is on holiday. People go to the sea or the mountains and the cities are empty.'],
+    ['Yuki', 'Allora quest’anno festeggio Ferragosto con voi!', 'Then this year I’ll celebrate Ferragosto with you!']
+  ],
+  reading: ['Il 25 aprile in Italia si festeggia la Liberazione, cioè la fine dell’occupazione nazifascista nel 1945. Le scuole e molti uffici sono chiusi. Nelle città ci sono cerimonie e concerti. Se il 25 aprile è un giovedì, molti italiani “fanno il ponte”: prendono un giorno di ferie il venerdì e hanno quattro giorni di vacanza.', 'What does 25 April celebrate, and what does fare il ponte mean here?', 'Liberation (the end of the Nazi-Fascist occupation in 1945); taking Friday off to get a four-day break.'],
+  listening: ['A Pasquetta di solito si fa un picnic in campagna con gli amici. Si porta da mangiare e si gioca a pallone.', 'Listen. What do people usually do at Pasquetta?', 'They have a picnic in the countryside with friends, bring food and play football.'],
+  speaking: 'Describe a holiday from your country with the si impersonale: when it is, what people eat and do, and how you celebrate.',
+  writing: ['Write a holiday message to an Italian colleague and explain one tradition from your country.', 'Caro Paolo, ti faccio tanti auguri di buon anno! Da noi in Iran il nuovo anno si festeggia il 21 marzo: si chiama Nowruz. Si pulisce tutta la casa e si prepara una tavola con sette oggetti speciali. Spero di festeggiare insieme un giorno! Un abbraccio, Shirin.', 'Check: greeting (auguri / buon…), the date, si impersonale with correct agreement, and a friendly closing.'],
+  corrections: [
+    ['A Natale si mangia i tortellini.', 'A Natale si mangiano i tortellini.', 'With a plural noun, the si impersonale verb is plural.'],
+    ['Buono Natale!', 'Buon Natale!', 'Buono shortens to buon before a masculine noun.']
+  ],
+  questions: [
+    ['How do people usually spend Christmas Day in Italy, according to Matteo?', ['With family, eating a lot', 'At the beach', 'Working'], 0, 'Si passa il giorno con la famiglia e si mangia tantissimo.'],
+    ['What does the Befana bring to naughty children?', ['Sweets', 'Coal', 'Toys'], 1, 'Carbone a quelli cattivi.'],
+    ['What date is Ferragosto?', ['15 August', '2 June', '25 April'], 0, 'Il 15 agosto.'],
+    ['What year does the Liberation holiday refer to?', ['1945', '1946', '1918'], 0, 'Nel 1945.'],
+    ['If 25 April is a Thursday, how many days of holiday do people get by “making the bridge”?', ['Two', 'Three', 'Four'], 2, 'Hanno quattro giorni di vacanza.'],
+    ['Listen. Where do people go at Pasquetta?', ['To the countryside', 'To church', 'To the city centre'], 0, 'Un picnic in campagna.', 'listen'],
+    ['Complete: A Capodanno si ___ le lenticchie. (mangiare)', ['mangiano', 'mangia', 'mangiamo'], 0, 'Plural noun: si mangiano.'],
+    ['Complete: In estate si ___ al mare. (andare)', ['va', 'vanno', 'andiamo'], 0, 'No object: si va.'],
+    ['Which greeting works for any celebration?', ['Auguri!', 'Buon appetito!', 'Salute!'], 0, 'Auguri! fits birthdays and holidays.'],
+    ['When is the Festa della Repubblica?', ['2 June', '1 May', '6 January'], 0, 'Il 2 giugno.']
+  ]
+});
+
+addedLessons.push({
+  id: 152, level: 'A2', title: 'Follow a recipe', emoji: '🍝',
+  objectives: ['Understand recipe instructions in the infinitive and imperative.', 'Use quantities and the pronoun ne.', 'Explain how to cook a simple dish.'],
+  explanation: [
+    'Le ricette usano spesso l’infinito (Tagliare le cipolle) o l’imperativo (Taglia le cipolle / Tagliate le cipolle). Le quantità si esprimono con grammi, cucchiai, un pizzico, q.b. (quanto basta). Il pronome ne sostituisce una quantità: Quante uova servono? Ne servono due. Con le parole di tempo organizzi i passaggi: prima, poi, nel frattempo, infine.',
+    'Recipes use the infinitive (Cuocere per 10 minuti) or the imperative (Cuoci / Cuocete). Quantities: 200 grammi di, un cucchiaio di (a tablespoon of), un pizzico di sale (a pinch of salt), q.b. = quanto basta (as needed). Ne replaces di + noun: Quanta farina usi? Ne uso mezzo chilo. Sequence: prima, poi, nel frattempo (meanwhile), quando + present, infine.'
+  ],
+  pronunciation: ['Cucchiaio: kuk-KYA-yo. Soffriggere has long ff and gg: sof-FRID-je-re. Q.b. is read as quanto basta.', 'Fate soffriggere la cipolla, poi aggiungete i pomodori.'],
+  words: [
+    ['la cipolla', 'feminine', 'le cipolle', 'onion', 'Taglia la cipolla a pezzetti.', 'Chop the onion into small pieces.'],
+    ['il cucchiaio', 'masculine', 'i cucchiai', 'spoon, tablespoon', 'Aggiungi due cucchiai d’olio.', 'Add two tablespoons of oil.'],
+    ['la padella', 'feminine', 'le padelle', 'frying pan', 'Scalda l’olio in padella.', 'Heat the oil in a frying pan.'],
+    ['mescolare', 'verb', '—', 'to stir', 'Mescolate ogni tanto.', 'Stir from time to time.'],
+    ['scolare', 'verb', '—', 'to drain', 'Scola la pasta al dente.', 'Drain the pasta al dente.'],
+    ['il pizzico', 'masculine', 'i pizzichi', 'pinch', 'Un pizzico di sale e basta.', 'A pinch of salt and that’s it.']
+  ],
+  construction: 'Instructions: infinitive (Lavare le verdure) or imperative tu / voi (Lava / Lavate). Quantities: number + di + noun. Ne + verb for quantities: Ne metto un po’. Time: Cuocere per + time; Quando l’acqua bolle, + instruction.',
+  patterns: [['Quanto sale ci vuole? Ne basta un pizzico.', 'How much salt is needed? A pinch is enough.'], ['Nel frattempo, fate bollire l’acqua.', 'Meanwhile, bring the water to the boil.'], ['Cuocete a fuoco basso per venti minuti.', 'Cook over a low heat for twenty minutes.']],
+  verb: ['Cuocere · present and imperative', 'cuocio, cuoci, cuoce, cuociamo, cuocete, cuociono · imperative: cuoci! cuocete!'],
+  registers: [['Formal', 'Mi scusi, quanto tempo devo cuocere l’arrosto?', 'Excuse me, how long should I cook the roast?'], ['Informal', 'Mi passi la ricetta del tiramisù?', 'Will you give me the tiramisu recipe?']],
+  dialogue: [
+    ['Kofi', 'Zia, come si fa la pasta al pomodoro?', 'Auntie, how do you make pasta with tomato sauce?'],
+    ['Zia', 'È facile. Prima fai soffriggere una cipolla con l’olio in padella.', 'It’s easy. First fry an onion gently in oil in a pan.'],
+    ['Kofi', 'Quanto olio?', 'How much oil?'],
+    ['Zia', 'Ne bastano tre cucchiai. Poi aggiungi i pomodori e un pizzico di sale.', 'Three tablespoons are enough. Then add the tomatoes and a pinch of salt.'],
+    ['Kofi', 'E la pasta?', 'And the pasta?'],
+    ['Zia', 'Nel frattempo fai bollire l’acqua. Quando bolle, butta la pasta e scolala al dente.', 'Meanwhile bring the water to the boil. When it boils, put the pasta in and drain it al dente.'],
+    ['Kofi', 'E il basilico?', 'And the basil?'],
+    ['Zia', 'Alla fine, qualche foglia fresca. Mai cotto!', 'At the end, a few fresh leaves. Never cooked!']
+  ],
+  reading: ['Frittata di zucchine (per 4 persone). Ingredienti: 6 uova, 2 zucchine, 50 grammi di parmigiano, olio, sale e pepe q.b. Preparazione: lavare e tagliare le zucchine a rondelle. Cuocerle in padella con un po’ d’olio per 10 minuti. Nel frattempo, sbattere le uova con il parmigiano, il sale e il pepe. Versare le uova sulle zucchine e cuocere a fuoco basso per 5 minuti per lato.', 'How many eggs are needed, and how long do you cook each side?', 'Six eggs; five minutes per side.'],
+  listening: ['Per il tiramisù servono quattro uova, ma io ne uso solo tre. Ci metto anche un po’ di cacao amaro sopra.', 'Listen. How many eggs does the recipe need, and how many does the speaker use?', 'The recipe needs four; she uses only three.'],
+  speaking: 'Explain how to make a simple dish from your country: ingredients with quantities, then at least five steps in order.',
+  writing: ['Write a short recipe (ingredients and 5–6 steps) using the infinitive or the voi imperative.', 'Insalata di riso (per 4 persone). Ingredienti: 300 g di riso, 1 scatola di tonno, 10 pomodorini, olive, olio e sale q.b. Cuocere il riso in acqua salata per 15 minuti. Scolarlo e lasciarlo raffreddare. Nel frattempo, tagliare i pomodorini a metà. Unire il tonno, le olive e i pomodorini. Condire con olio e sale. Servire fredda.', 'Check: consistent infinitive or imperative, quantities with di, sequence words, and cooking times with per.'],
+  corrections: [
+    ['Quante uova servono? Servono due di loro.', 'Quante uova servono? Ne servono due.', 'Use ne to replace a quantity: ne servono due.'],
+    ['Cuocete la pasta per dieci minuti e poi scolatelo.', 'Cuocete la pasta per dieci minuti e poi scolatela.', 'Pasta is feminine, so the pronoun attached to the imperative is la.']
+  ],
+  questions: [
+    ['What is the first step for the tomato sauce?', ['Gently frying an onion', 'Boiling water', 'Adding basil'], 0, 'Prima fai soffriggere una cipolla.'],
+    ['How much oil does the aunt use?', ['One tablespoon', 'Three tablespoons', 'Half a glass'], 1, 'Ne bastano tre cucchiai.'],
+    ['When should you add the basil?', ['At the beginning', 'At the end, fresh', 'With the pasta water'], 1, 'Alla fine, qualche foglia fresca.'],
+    ['How many people is the frittata for?', ['Two', 'Four', 'Six'], 1, 'Per 4 persone.'],
+    ['How long do you cook the courgettes?', ['5 minutes', '10 minutes', '15 minutes'], 1, 'Per 10 minuti.'],
+    ['Listen. What does the speaker put on top of the tiramisu?', ['Bitter cocoa', 'Sugar', 'Coffee beans'], 0, 'Un po’ di cacao amaro sopra.', 'listen'],
+    ['What does q.b. mean?', ['As much as needed', 'A quarter kilo', 'Very hot'], 0, 'Quanto basta.'],
+    ['Complete: Quanti pomodori usi? ___ uso cinque.', ['Ne', 'Li', 'Ci'], 0, 'Ne replaces the quantity.'],
+    ['Voi imperative of mescolare:', ['mescolate', 'mescola', 'mescolare'], 0, 'Voi: mescolate!'],
+    ['What does nel frattempo mean?', ['Meanwhile', 'Finally', 'Before'], 0, 'Nel frattempo = meanwhile.']
+  ]
+});
+
+addedLessons.push({
+  id: 153, level: 'A2', title: 'Sort out an online order', emoji: '🛒',
+  objectives: ['Describe a problem with an online order.', 'Use direct object pronouns with the passato prossimo (l’ho ricevuto).', 'Ask for a replacement or refund in writing or by chat.'],
+  explanation: [
+    'Per un problema con un ordine online spieghi cosa è successo: L’ordine non è arrivato, Ho ricevuto un prodotto sbagliato, La scatola era danneggiata. Con i pronomi diretti al passato prossimo il participio concorda: La borsa? L’ho ricevuta ieri. Le scarpe? Le ho restituite. Per chiedere: Vorrei sostituirlo / Vorrei il rimborso.',
+    'Explain the issue: non è ancora arrivato, è arrivato in ritardo, è danneggiato (damaged), è sbagliato (wrong item / size). With lo / la / li / le before avere, the participle agrees: l’ho ricevuto (lo), l’ho ricevuta (la), li ho ricevuti, le ho ricevute. Request a reso (return), una sostituzione (replacement) or un rimborso (refund), and quote il numero d’ordine.'
+  ],
+  pronunciation: ['Danneggiato has long nn and gg: dan-ned-JA-to. Sostituzione: so-sti-tu-TSYO-ne. Reso: RE-so.', 'L’ho ricevuta ieri, ma la scatola era danneggiata.'],
+  words: [
+    ['l’ordine', 'masculine', 'gli ordini', 'order', 'Il numero d’ordine è 4471.', 'The order number is 4471.'],
+    ['la consegna', 'feminine', 'le consegne', 'delivery', 'La consegna è prevista per martedì.', 'Delivery is expected on Tuesday.'],
+    ['danneggiato', 'adjective', 'danneggiati', 'damaged', 'Il pacco è arrivato danneggiato.', 'The parcel arrived damaged.'],
+    ['il reso', 'masculine', 'i resi', 'return (of goods)', 'Il reso è gratuito entro trenta giorni.', 'Returns are free within thirty days.'],
+    ['la sostituzione', 'feminine', 'le sostituzioni', 'replacement', 'Ho chiesto la sostituzione del prodotto.', 'I asked for the product to be replaced.'],
+    ['il servizio clienti', 'masculine', 'i servizi clienti', 'customer service', 'Ho scritto al servizio clienti.', 'I wrote to customer service.']
+  ],
+  construction: 'Problem: L’ordine non è (ancora) arrivato / è arrivato danneggiato / ho ricevuto + wrong item. Pronoun + avere + agreeing participle: l’ho ricevuta, li ho restituiti. Request: Vorrei + rimborso / sostituzione / fare il reso. Reference: Il mio numero d’ordine è…',
+  patterns: [['Ho ordinato una taglia M, ma mi avete mandato una L.', 'I ordered a size M, but you sent me an L.'], ['Le scarpe? Le ho restituite lunedì.', 'The shoes? I returned them on Monday.'], ['Quando riceverò il rimborso?', 'When will I receive the refund?']],
+  verb: ['Ricevere · passato prossimo with pronouns', 'l’ho ricevuto / ricevuta · li ho ricevuti · le ho ricevute'],
+  registers: [['Formal', 'Vi scrivo perché l’ordine n. 4471 non è ancora arrivato.', 'I’m writing because order no. 4471 hasn’t arrived yet.'], ['Informal', 'Il pacco? Non l’ho ancora ricevuto, che disastro!', 'The parcel? I haven’t received it yet, what a mess!']],
+  dialogue: [
+    ['Operatore', 'Servizio clienti, sono Fabio. Come posso aiutarla?', 'Customer service, this is Fabio. How can I help you?'],
+    ['Cliente', 'Buongiorno. Ho ordinato una lampada la settimana scorsa. L’ho ricevuta ieri, ma è rotta.', 'Good morning. I ordered a lamp last week. I received it yesterday, but it’s broken.'],
+    ['Operatore', 'Mi dispiace. Mi dà il numero d’ordine?', 'I’m sorry. Can you give me the order number?'],
+    ['Cliente', 'Sì, è 58 213. La scatola era già danneggiata.', 'Yes, it’s 58 213. The box was already damaged.'],
+    ['Operatore', 'Preferisce la sostituzione o il rimborso?', 'Do you prefer a replacement or a refund?'],
+    ['Cliente', 'La sostituzione, per favore. Mi piace molto quella lampada.', 'A replacement, please. I really like that lamp.'],
+    ['Operatore', 'Perfetto. Il corriere ritirerà quella rotta e le porterà la nuova venerdì.', 'Perfect. The courier will collect the broken one and bring you the new one on Friday.']
+  ],
+  reading: ['Condizioni di reso: puoi restituire un prodotto entro 30 giorni dalla consegna. Il prodotto deve essere nella confezione originale e non usato. Il reso è gratuito se il prodotto è difettoso o sbagliato; negli altri casi costa 4,90 euro. Il rimborso arriva sul tuo conto entro 14 giorni dal momento in cui riceviamo il pacco.', 'When is a return free, and how long does the refund take?', 'If the product is faulty or wrong; within 14 days of the shop receiving the parcel.'],
+  listening: ['Ho ordinato due magliette blu, ma ne ho ricevute due rosse. Le ho già rimandate indietro e aspetto quelle giuste.', 'Listen. What was wrong with the order, and what has the speaker done?', 'She got two red T-shirts instead of blue; she has already sent them back and is waiting for the right ones.'],
+  speaking: 'Call customer service (role-play): give your order number, explain what went wrong, and ask for a replacement or a refund.',
+  writing: ['Write a short email to an online shop about an order that has not arrived.', 'Gentile servizio clienti, il 3 marzo ho ordinato un paio di cuffie (ordine n. 90 152). La consegna era prevista per l’8 marzo, ma non le ho ancora ricevute. Potete verificare dov’è il pacco? Se non è possibile, vorrei il rimborso. Cordiali saluti, Tomás Ruiz.', 'Check: order number and dates, the problem, pronoun + agreeing participle (non le ho ricevute), a clear request and a formal closing.'],
+  corrections: [
+    ['La borsa? L’ho ricevuto ieri.', 'La borsa? L’ho ricevuta ieri.', 'With la before avere, the participle agrees: ricevuta.'],
+    ['Li ho restituito.', 'Li ho restituiti.', 'With li, the participle is masculine plural.']
+  ],
+  questions: [
+    ['What did the customer order?', ['A lamp', 'A chair', 'A phone'], 0, 'Ho ordinato una lampada.'],
+    ['What was wrong with it?', ['It was broken', 'Wrong colour', 'It never arrived'], 0, 'L’ho ricevuta ieri, ma è rotta.'],
+    ['What does the customer choose?', ['A refund', 'A replacement', 'A discount'], 1, 'La sostituzione, per favore.'],
+    ['When will the new item arrive?', ['Tomorrow', 'Friday', 'Next week'], 1, 'Le porterà la nuova venerdì.'],
+    ['How much is a return if the product is not faulty?', ['Free', '€4.90', '€9.40'], 1, 'Negli altri casi costa 4,90 euro.'],
+    ['Listen. What colour were the T-shirts she received?', ['Blue', 'Red', 'Green'], 1, 'Ne ho ricevute due rosse.', 'listen'],
+    ['Complete: Le scarpe? Le ho ___ ieri. (ricevere)', ['ricevute', 'ricevuto', 'ricevuti'], 0, 'Le → feminine plural participle.'],
+    ['Complete: Il pacco? Non ___ ancora ricevuto.', ['l’ho', 'lo ho', 'ne ho'], 0, 'Lo + ho = l’ho.'],
+    ['What is il reso?', ['A return of goods', 'A receipt', 'A delivery'], 0, 'Reso = return.'],
+    ['What should you always give customer service?', ['Your order number', 'Your password', 'Your bank PIN'], 0, 'Il numero d’ordine identifies the order. Never share passwords or PINs.']
+  ]
+});
+
+addedLessons.push({
+  id: 154, level: 'A2', title: 'Leave a voicemail message', emoji: '📞',
+  objectives: ['Leave a clear voicemail with who you are, why you call and how to reach you.', 'Use richiamare, farsi sentire and other phone expressions.', 'Understand a recorded message and note the key details.'],
+  explanation: [
+    'In un messaggio in segreteria dici chi sei (Sono Laura Bassi, del corso di inglese), perché chiami (Chiamo per…, Volevo sapere se…) e come richiamarti (Mi può richiamare al…). Si usa volevo invece di voglio per essere gentili. Ripeti il numero lentamente e saluta: Grazie, a presto. Se il messaggio è per un amico: Fatti sentire! (Call me back / Get in touch!).',
+    'A good voicemail has four parts: who you are, why you’re calling, what you need, and how to reach you. Volevo + infinitive softens a request (Volevo chiedere…). Richiamare = call back; mi può richiamare? (formal), mi richiami? (informal). Say phone numbers in small groups and slowly. Fatti sentire is an informal “let me hear from you”.'
+  ],
+  pronunciation: ['Segreteria is stressed on ri: se-gre-te-REE-a. Richiamare: ri-kya-MA-re. Say numbers in pairs: tre-quattro-sette, ventidue, diciotto.', 'Sono Laura Bassi. Mi può richiamare al tre quattro sette, ventidue, diciotto, novanta?'],
+  words: [
+    ['la segreteria telefonica', 'feminine', 'le segreterie telefoniche', 'voicemail, answering machine', 'Ti ho lasciato un messaggio in segreteria.', 'I left you a message on your voicemail.'],
+    ['richiamare', 'verb', '—', 'to call back', 'La richiamo nel pomeriggio.', 'I’ll call you back in the afternoon.'],
+    ['il messaggio', 'masculine', 'i messaggi', 'message', 'Ho sentito il tuo messaggio.', 'I heard your message.'],
+    ['disponibile', 'adjective', 'disponibili', 'available', 'Sono disponibile dopo le tre.', 'I’m available after three.'],
+    ['il numero di telefono', 'masculine', 'i numeri di telefono', 'phone number', 'Le lascio il mio numero di telefono.', 'I’ll leave you my phone number.'],
+    ['farsi sentire', 'expression', '—', 'to get in touch', 'Fatti sentire quando arrivi!', 'Get in touch when you arrive!']
+  ],
+  construction: 'Who: Sono + name (+ di / del / della + place). Why: Chiamo per + noun / infinitive; Volevo + infinitive. Action: Mi può richiamare al + number? / Le mando una mail. Availability: Sono disponibile + time. Closing: Grazie, arrivederci / a presto.',
+  patterns: [['Chiamo per l’appuntamento di giovedì.', 'I’m calling about Thursday’s appointment.'], ['Volevo sapere se c’è ancora posto nel corso.', 'I wanted to know if there’s still a place on the course.'], ['Sono disponibile tutto il giorno.', 'I’m available all day.']],
+  verb: ['Richiamare · present and imperative', 'richiamo, richiami, richiama… · Mi richiami! (Lei) / Richiamami! (tu)'],
+  registers: [['Formal', 'Buongiorno, sono Omar Diallo. Volevo confermare il colloquio di domani. Mi può richiamare?', 'Good morning, this is Omar Diallo. I wanted to confirm tomorrow’s interview. Could you call me back?'], ['Informal', 'Ciao Bea, sono io! Richiamami quando puoi.', 'Hi Bea, it’s me! Call me back when you can.']],
+  dialogue: [
+    ['Segreteria', 'Studio Fontana. In questo momento non possiamo rispondere. Lasciate un messaggio dopo il segnale.', 'Fontana office. We can’t answer at the moment. Leave a message after the tone.'],
+    ['Cliente', 'Buongiorno, sono Laura Bassi.', 'Good morning, this is Laura Bassi.'],
+    ['Cliente', 'Chiamo per l’appuntamento di giovedì alle dieci.', 'I’m calling about Thursday’s appointment at ten.'],
+    ['Cliente', 'Purtroppo giovedì non posso. Volevo sapere se è possibile spostarlo a venerdì.', 'Unfortunately I can’t on Thursday. I wanted to know if it can be moved to Friday.'],
+    ['Cliente', 'Sono disponibile tutto il giorno.', 'I’m available all day.'],
+    ['Cliente', 'Mi può richiamare al 347 22 18 90? Ripeto: 347 22 18 90.', 'Could you call me back on 347 22 18 90? I repeat: 347 22 18 90.'],
+    ['Cliente', 'Grazie, arrivederci.', 'Thank you, goodbye.']
+  ],
+  reading: ['Messaggi ricevuti oggi. Ore 9:12, Marco Silvestri: chiede se il preventivo è pronto; richiamare entro le 18 al numero 333 410 2271. Ore 11:40, signora Ferri: l’ordine è arrivato ma manca una sedia; vuole sapere quando arriva. Ore 15:05, numero privato: nessun messaggio.', 'What does Mrs Ferri want to know, and by when should Marco Silvestri be called back?', 'When the missing chair will arrive; by 6 p.m.'],
+  listening: ['Ciao Chiara, sono Teo. Stasera la cena è spostata alle nove perché Luca arriva tardi. Fatti sentire!', 'Listen. Who is calling, what has changed, and why?', 'Teo; dinner has been moved to nine because Luca is arriving late.'],
+  speaking: 'Leave a voicemail (record yourself): say who you are, why you are calling, one question, when you are available and your number repeated twice.',
+  writing: ['Write the text of a voicemail to a language school asking about a course, then a short note summarising a message you received.', 'Buongiorno, sono Pedro Alves. Volevo sapere se c’è ancora posto nel corso di italiano A2 del martedì sera e quanto costa. Mi può richiamare al 349 55 66 70? Sono disponibile dopo le cinque. Grazie, arrivederci.', 'Check: the four parts (who, why, request, how to reach you), volevo for politeness, the number in groups, and a closing.'],
+  corrections: [
+    ['Voglio sapere il prezzo. Chiamami!', 'Volevo sapere il prezzo. Mi può richiamare?', 'Volevo and a question sound polite on a voicemail to a business.'],
+    ['Mi può chiamare indietro?', 'Mi può richiamare?', 'Italian uses richiamare, not chiamare indietro.']
+  ],
+  questions: [
+    ['Who is calling the office?', ['Laura Bassi', 'Marco Silvestri', 'Mrs Ferri'], 0, 'Sono Laura Bassi.'],
+    ['Why can’t she keep the appointment?', ['She can’t on Thursday', 'She is ill', 'She is abroad'], 0, 'Purtroppo giovedì non posso.'],
+    ['What day does she ask for?', ['Wednesday', 'Friday', 'Monday'], 1, 'Spostarlo a venerdì.'],
+    ['When is she available?', ['All day', 'Only in the morning', 'After six'], 0, 'Sono disponibile tutto il giorno.'],
+    ['What is missing from Mrs Ferri’s order?', ['A table', 'A chair', 'A lamp'], 1, 'Manca una sedia.'],
+    ['Listen. What time is dinner now?', ['Eight', 'Nine', 'Ten'], 1, 'La cena è spostata alle nove.', 'listen'],
+    ['Which opening is polite for a business voicemail?', ['Volevo chiedere un’informazione.', 'Dammi un’informazione.', 'Voglio subito una risposta.'], 0, 'Volevo softens the request.'],
+    ['Formal: “Could you call me back?”', ['Mi può richiamare?', 'Richiamami?', 'Mi richiamate tu?'], 0, 'Lei: mi può richiamare?'],
+    ['What does fatti sentire mean?', ['Get in touch', 'Speak louder', 'Listen to me'], 0, 'Farsi sentire = to get in touch.'],
+    ['Why repeat your phone number?', ['So it can be noted correctly', 'Because it is polite to talk longer', 'To fill time'], 0, 'Repeating numbers avoids mistakes.']
+  ]
+});
