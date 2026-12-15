@@ -1727,3 +1727,203 @@ expandedLessons[19] = {
     ['Complete: Noi ___ l’autobus delle otto. (prendere)', ['prendiamo', 'prendono', 'prendete'], 0, 'Noi: prendiamo.']
   ]
 };
+
+expandedLessons[86] = {
+  level: 'A1', title: 'Subject pronouns', focus: 'io, tu, lui, lei, noi, voi, loro — and when to leave them out.',
+  objectives: ['Know the six subject pronouns.', 'Understand why Italian usually omits the subject pronoun.', 'Use pronouns for contrast and emphasis.'],
+  explanation: [
+    'I pronomi soggetto sono io, tu, lui, lei, Lei (formale), noi, voi, loro. In italiano di solito non si usano, perché la desinenza del verbo indica già la persona: Parlo spagnolo (= io parlo). Si usano per contrasto (Io lavoro, tu dormi!), per enfasi (Pago io!) o quando la persona non è chiara (Lui è di Roma, lei è di Bari).',
+    'Italian verb endings already show who is acting, so subject pronouns are normally dropped: Abito a Milano, not usually Io abito a Milano. Use them to contrast two people, to stress who does something (Ci penso io = I’ll take care of it), after anche (anche io / anch’io), or to separate lui and lei, who share the same verb form. Note: io is never capitalised unless it starts a sentence.'
+  ],
+  pronunciation: ['Io has two syllables: EE-o. Lui is one gliding syllable: lwee. Loro has two open o sounds: LO-ro.', 'Io studio, tu lavori, lui cucina e lei canta.'],
+  words: [
+    ['io', 'pronoun', '—', 'I', 'Io sono di Lima, e tu?', 'I’m from Lima, and you?'],
+    ['tu', 'pronoun', '—', 'you (informal singular)', 'Tu cosa prendi?', 'What are you having?'],
+    ['lui / lei', 'pronoun', '—', 'he / she', 'Lui è medico, lei è avvocata.', 'He is a doctor, she is a lawyer.'],
+    ['noi', 'pronoun', '—', 'we', 'Noi partiamo domani.', 'We leave tomorrow.'],
+    ['voi', 'pronoun', '—', 'you (plural)', 'Voi venite alla festa?', 'Are you (all) coming to the party?'],
+    ['loro', 'pronoun', '—', 'they', 'Loro abitano in campagna.', 'They live in the countryside.']
+  ],
+  construction: 'Normal sentence: verb without pronoun (Studio inglese). Contrast: pronoun + verb, pronoun + verb (Io cucino, tu lavi i piatti). Emphasis: verb + pronoun at the end (Pago io). Also: anch’io, neanche io, e tu?',
+  patterns: [['Io prendo un caffè, e tu?', 'I’ll have a coffee, and you?'], ['Offro io stasera!', 'It’s on me tonight!'], ['Anch’io sono stanco.', 'I’m tired too.']],
+  verb: ['Essere with pronouns', 'io sono, tu sei, lui/lei/Lei è, noi siamo, voi siete, loro sono'],
+  registers: [['Formal', 'E Lei, signora, di dov’è?', 'And you, madam, where are you from?'], ['Informal', 'Io sono di Napoli. E tu?', 'I’m from Naples. And you?']],
+  dialogue: [
+    ['Cameriere', 'Allora, cosa prendete?', 'So, what are you having?'],
+    ['Bea', 'Io prendo una pizza margherita.', 'I’ll have a margherita pizza.'],
+    ['Teo', 'Anch’io. E una birra.', 'Me too. And a beer.'],
+    ['Cameriere', 'E per lei, signorina?', 'And for you, miss?'],
+    ['Lia', 'Io invece prendo un’insalata. Loro hanno più fame di me!', 'I’ll have a salad instead. They’re hungrier than me!'],
+    ['Teo', 'Stasera pago io, ragazze.', 'Tonight I’m paying, girls.']
+  ],
+  reading: ['Nella mia famiglia siamo in quattro. Io lavoro in un museo, mio marito fa il cuoco. Lui cucina benissimo, io no! I nostri figli sono gemelli, ma sono molto diversi: lui ama lo sport, lei preferisce leggere. Noi la domenica andiamo sempre al lago, e voi?', 'Who cooks well in the family, and how are the twins different?', 'The husband (lui); the boy loves sport, the girl prefers reading.'],
+  listening: ['Noi andiamo al cinema stasera. Voi venite? Loro non possono, hanno un esame domani.', 'Listen. Who can’t come, and why?', 'They (loro) can’t come because they have an exam tomorrow.'],
+  speaking: 'Introduce yourself and two other people, using pronouns only where you contrast or stress someone.',
+  writing: ['Write four sentences comparing what you and a friend or partner do, using pronouns for contrast.', 'Io mi alzo presto, lei dorme fino alle nove. Io bevo il tè, lei beve il caffè. Lei ama il mare, io preferisco la montagna. Il sabato però noi facciamo sempre colazione insieme.', 'Check: pronouns only where there is contrast, correct verb endings, and no capital I for io.'],
+  corrections: [
+    ['Io mi chiamo Ana. Io sono spagnola. Io abito a Roma.', 'Mi chiamo Ana. Sono spagnola. Abito a Roma.', 'Repeating io sounds heavy; the verb ending already shows the subject.'],
+    ['Anche me sono stanco.', 'Anch’io sono stanco.', 'After anche, as a subject, use io (anch’io).']
+  ],
+  questions: [
+    ['Who orders a salad?', ['Bea', 'Teo', 'Lia'], 2, 'Lia: Io invece prendo un’insalata.'],
+    ['What does Teo order?', ['A pizza and a beer', 'A salad', 'Only a beer'], 0, 'Anch’io (a pizza). E una birra.'],
+    ['Who pays tonight?', ['Lia', 'Teo', 'The waiter'], 1, 'Stasera pago io, says Teo.'],
+    ['In the reading, what is the husband’s job?', ['Cook', 'Museum guide', 'Teacher'], 0, 'Mio marito fa il cuoco.'],
+    ['Listen. Where are the speakers going tonight?', ['To the cinema', 'To an exam', 'To the theatre'], 0, 'Noi andiamo al cinema stasera.', 'listen'],
+    ['Which pronoun matches siamo?', ['voi', 'noi', 'loro'], 1, 'Noi siamo.'],
+    ['Which pronoun matches avete?', ['voi', 'loro', 'tu'], 0, 'Voi avete.'],
+    ['Why do Italians usually omit io?', ['The verb ending shows the person', 'It is rude', 'It is only written'], 0, 'Parlo already means I speak.'],
+    ['Say “I’m paying!” with emphasis.', ['Pago io!', 'Io pago!', 'Pago me!'], 0, 'Putting io after the verb stresses it.'],
+    ['Say “Me too” as a subject.', ['Anche me.', 'Anch’io.', 'Io anche.'], 1, 'Anch’io.']
+  ]
+};
+
+expandedLessons[87] = {
+  level: 'A1', title: 'Formal Lei', focus: 'When and how to use the formal you.',
+  objectives: ['Recognise when to use Lei instead of tu.', 'Conjugate verbs in the Lei form (third person singular).', 'Use formal greetings, titles and requests.'],
+  explanation: [
+    'Con persone che non conosci, con gli anziani e in situazioni di lavoro o di servizio si usa il Lei: Come si chiama? Di dov’è? Il verbo è alla terza persona singolare, anche se parli a un uomo. I possessivi diventano suo e i pronomi La/Le: La ringrazio, Le piace? Con il Lei si usano signore, signora, dottore e buongiorno / arrivederci.',
+    'Use Lei (often capitalised in writing) with strangers, older people, officials and in shops or offices. The verb uses the third-person singular, whatever the person’s gender: Lei è molto gentile, signor Rossi. Formal possessive: suo; object pronouns La / Le. Titles drop the final -e before a name: signore → signor Bianchi, dottore → dottor Neri. Switch to tu only when invited: Diamoci del tu!'
+  ],
+  pronunciation: ['Scusi (formal) vs scusa (informal): only the last vowel changes. Arrivederci is stressed on der: ar-ri-ve-DER-chi. Prego has an open e.', 'Scusi, signora, Lei è la dottoressa Neri?'],
+  words: [
+    ['il signore', 'masculine', 'i signori', 'gentleman, Mr', 'Buongiorno, signor Ferri.', 'Good morning, Mr Ferri.'],
+    ['la signora', 'feminine', 'le signore', 'lady, Mrs, Ms', 'Prego, signora, si accomodi.', 'Please, madam, take a seat.'],
+    ['il dottore', 'masculine', 'i dottori', 'doctor; graduate', 'Il dottor Neri è in riunione.', 'Dr Neri is in a meeting.'],
+    ['la dottoressa', 'feminine', 'le dottoresse', 'doctor (female)', 'La dottoressa La riceve subito.', 'The doctor will see you right away.'],
+    ['accomodarsi', 'reflexive verb', '—', 'to take a seat, come in', 'Si accomodi pure.', 'Please, come in / take a seat.'],
+    ['arrivederci', 'expression', '—', 'goodbye', 'Grazie e arrivederci!', 'Thank you and goodbye!']
+  ],
+  construction: 'Lei + third-person verb: (Lei) parla italiano? Formal imperative for requests: Scusi, Senta, Prego, Si accomodi. Possessive: il suo nome. Pronouns: La ringrazio, Le dispiace? Title + surname: signor / dottor / professor + surname.',
+  patterns: [['Senta, scusi, è libero questo posto?', 'Excuse me, is this seat free?'], ['Le dispiace chiudere la finestra?', 'Would you mind closing the window?'], ['Possiamo darci del tu?', 'Can we use tu with each other?']],
+  verb: ['Lei forms of common verbs', 'è, ha, parla, vuole, può, viene, si chiama · Come sta? Che cosa desidera?'],
+  registers: [['Formal', 'Buonasera, signora. Come sta?', 'Good evening, madam. How are you?'], ['Informal', 'Ciao, Giulia! Come stai?', 'Hi, Giulia! How are you?']],
+  dialogue: [
+    ['Impiegata', 'Buongiorno. Si accomodi, prego.', 'Good morning. Please take a seat.'],
+    ['Sig. Kumar', 'Grazie. Ho un appuntamento con il dottor Leoni.', 'Thank you. I have an appointment with Dr Leoni.'],
+    ['Impiegata', 'Certo. Come si chiama, scusi?', 'Of course. What’s your name, please?'],
+    ['Sig. Kumar', 'Raj Kumar. Ecco il mio documento.', 'Raj Kumar. Here’s my ID.'],
+    ['Impiegata', 'Grazie, signor Kumar. Il dottore La riceve tra cinque minuti.', 'Thank you, Mr Kumar. The doctor will see you in five minutes.'],
+    ['Sig. Kumar', 'Perfetto, La ringrazio.', 'Perfect, thank you.']
+  ],
+  reading: ['Gentile signora Martini, La informiamo che il Suo ordine è pronto. Può ritirarlo in negozio da lunedì a sabato, dalle 9 alle 19. Se preferisce la consegna a casa, ci chiami al numero del negozio. La ringraziamo per la fiducia. Cordiali saluti, il team del Negozio Verdi.', 'How can Mrs Martini get her order delivered, and how does the letter close?', 'She can call the shop; it closes with Cordiali saluti.'],
+  listening: ['Buonasera, professor Rossi. Le presento mia madre. Mamma, questo è il mio professore di storia.', 'Listen. Who is introduced, and to whom?', 'The speaker introduces his/her mother to Professor Rossi, the history teacher.'],
+  speaking: 'Role-play checking in at an office: greet formally, give your name, say who you have an appointment with and thank the receptionist.',
+  writing: ['Write a short formal email to a teacher asking for a meeting.', 'Gentile professoressa Sala, vorrei chiederLe un appuntamento per parlare del mio esame. È disponibile giovedì pomeriggio? La ringrazio. Cordiali saluti, Omar Haddad.', 'Check: Gentile + title, Lei forms (è disponibile), formal pronouns Le / La, and a formal closing.'],
+  corrections: [
+    ['Signora, come ti chiami?', 'Signora, come si chiama?', 'With signora you use Lei: si chiama.'],
+    ['Buongiorno, signore Bianchi.', 'Buongiorno, signor Bianchi.', 'Signore drops the -e before a surname.']
+  ],
+  questions: [
+    ['Who does Mr Kumar have an appointment with?', ['Dr Leoni', 'Dr Neri', 'Mrs Martini'], 0, 'Con il dottor Leoni.'],
+    ['How long must Mr Kumar wait?', ['Two minutes', 'Five minutes', 'Fifteen minutes'], 1, 'Tra cinque minuti.'],
+    ['What does Mr Kumar show?', ['His ticket', 'His ID document', 'His order'], 1, 'Ecco il mio documento.'],
+    ['When can Mrs Martini collect her order?', ['Monday to Saturday, 9–19', 'Every day', 'Only on Monday'], 0, 'Da lunedì a sabato, dalle 9 alle 19.'],
+    ['Listen. What subject does Professor Rossi teach?', ['Maths', 'History', 'Italian'], 1, 'Il mio professore di storia.', 'listen'],
+    ['Formal: “Where are you from?”', ['Di dove sei?', 'Di dov’è?', 'Di dove siete?'], 1, 'Lei: è.'],
+    ['Formal: “Do you speak English?”', ['Parli inglese?', 'Parla inglese?', 'Parlate inglese?'], 1, 'Lei: parla.'],
+    ['Complete: Buongiorno, ___ Galli. (Dr)', ['dottore', 'dottor', 'dottora'], 1, 'Title before surname: dottor.'],
+    ['Which phrase invites someone to sit down formally?', ['Siediti!', 'Si accomodi.', 'Accomodati.'], 1, 'Formal: si accomodi.'],
+    ['Which expression proposes switching to tu?', ['Diamoci del tu.', 'Mi dia del Lei.', 'Le dispiace?'], 0, 'Darsi del tu = to use tu with each other.']
+  ]
+};
+
+expandedLessons[88] = {
+  level: 'A1', title: 'Indefinite articles', focus: 'un, uno, una, un’ — and how to say “some”.',
+  objectives: ['Choose un, uno, una or un’.', 'Distinguish the indefinite from the definite article.', 'Say “some” with dei, degli, delle.'],
+  explanation: [
+    'L’articolo indeterminativo si usa per una cosa non specifica o nuova nel discorso. Maschile: un (un libro, un amico), uno davanti a s + consonante, z, gn, ps, y (uno zaino, uno studente). Femminile: una (una casa), un’ davanti a vocale (un’amica). Al plurale si usano dei, degli, delle (dei libri, degli amici, delle case) per dire “alcuni”.',
+    'Use the indefinite article (a / an) for something new or non-specific. Masculine: un before vowels and most consonants (no apostrophe: un amico), uno before s + consonant, z, gn, ps, y. Feminine: una, or un’ before a vowel (un’amica). The plural “some” uses di + article: dei, degli, delle. Compare: Ho un cane (a dog) / Il cane è nero (the dog we know).'
+  ],
+  pronunciation: ['Un’amica links into one word: u-na-MEE-ka. Uno zaino: U-no DZAI-no. Degli uses gli: DEL-lyi.', 'Un amico, un’amica, uno zio e degli amici.'],
+  words: [
+    ['l’amica', 'feminine', 'le amiche', 'friend (female)', 'Stasera esco con un’amica.', 'Tonight I’m going out with a friend.'],
+    ['lo specchio', 'masculine', 'gli specchi', 'mirror', 'C’è uno specchio in bagno.', 'There’s a mirror in the bathroom.'],
+    ['lo zio', 'masculine', 'gli zii', 'uncle', 'Ho uno zio in Argentina.', 'I have an uncle in Argentina.'],
+    ['l’idea', 'feminine', 'le idee', 'idea', 'Ho un’idea!', 'I have an idea!'],
+    ['l’ospite', 'masculine/feminine', 'gli ospiti', 'guest', 'Stasera abbiamo degli ospiti.', 'Tonight we have some guests.'],
+    ['la sedia', 'feminine', 'le sedie', 'chair', 'Ci servono delle sedie.', 'We need some chairs.']
+  ],
+  construction: 'Masc.: un + most nouns (un uomo), uno + s+consonant / z / gn / ps / y. Fem.: una, un’ + vowel. Plural “some”: dei (for il/i words), degli (for lo/gli words), delle (for la/le words).',
+  patterns: [['Vorrei un caffè e una brioche.', 'I’d like a coffee and a croissant.'], ['C’è uno studente nuovo in classe.', 'There’s a new student in class.'], ['Ho comprato delle mele.', 'I bought some apples.']],
+  verb: ['Volere · present', 'voglio, vuoi, vuole, vogliamo, volete, vogliono · Vorrei (conditional, polite)'],
+  registers: [['Formal', 'Vorrei un’informazione, per favore.', 'I’d like some information, please.'], ['Informal', 'Hai una penna?', 'Have you got a pen?']],
+  dialogue: [
+    ['Ada', 'Sabato faccio una festa. Mi aiuti?', 'I’m having a party on Saturday. Will you help me?'],
+    ['Tim', 'Certo! Cosa serve?', 'Of course! What do we need?'],
+    ['Ada', 'Delle sedie, dei bicchieri e uno stereo.', 'Some chairs, some glasses and a stereo.'],
+    ['Tim', 'Io ho uno stereo e degli altoparlanti.', 'I have a stereo and some speakers.'],
+    ['Ada', 'Perfetto! Poi preparo una torta e un’insalata.', 'Perfect! Then I’ll make a cake and a salad.'],
+    ['Tim', 'E io porto un amico, va bene?', 'And I’ll bring a friend, is that OK?']
+  ],
+  reading: ['Annuncio: vendo un divano blu, uno specchio antico, una lampada da tavolo e delle sedie di legno. Regalo anche degli scatoloni per il trasloco. Gli oggetti sono in buono stato. Per vederli, chiama la sera dopo le sei.', 'What is being given away for free, and when should you call?', 'Some moving boxes (scatoloni); in the evening after six.'],
+  listening: ['Nel frigo ci sono delle uova, un po’ di formaggio, uno yogurt e una bottiglia di latte.', 'Listen. Which items are in the fridge?', 'Some eggs, a bit of cheese, a yogurt and a bottle of milk.'],
+  speaking: 'Describe what is in your room or bag using un, uno, una, un’ and at least one plural with dei / degli / delle.',
+  writing: ['Write a shopping list for a picnic with articles, then a sentence explaining who brings what.', 'Per il picnic: un pane, uno yogurt, una torta, un’anguria, dei panini, degli asciugamani e delle bibite. Io porto la torta e tu porti le bibite.', 'Check: uno before z / s + consonant, un’ only with feminine vowel nouns, and dei / degli / delle for “some”.'],
+  corrections: [
+    ['Ho un’amico a Roma.', 'Ho un amico a Roma.', 'Masculine un never takes an apostrophe.'],
+    ['C’è un studente nuovo.', 'C’è uno studente nuovo.', 'Before s + consonant use uno.']
+  ],
+  questions: [
+    ['What is Ada organising?', ['A dinner', 'A party', 'A picnic'], 1, 'Faccio una festa.'],
+    ['What does Tim have?', ['Chairs and glasses', 'A stereo and speakers', 'A cake'], 1, 'Uno stereo e degli altoparlanti.'],
+    ['What will Ada prepare?', ['A cake and a salad', 'Pizza', 'Sandwiches'], 0, 'Una torta e un’insalata.'],
+    ['What colour is the sofa for sale?', ['Blue', 'Red', 'Brown'], 0, 'Un divano blu.'],
+    ['Listen. How many yogurts are in the fridge?', ['One', 'Two', 'None'], 0, 'Uno yogurt.', 'listen'],
+    ['Choose: ___ zaino', ['un', 'uno', 'un’'], 1, 'Before z: uno.'],
+    ['Choose: ___ isola', ['un', 'una', 'un’'], 2, 'Feminine before a vowel: un’.'],
+    ['Choose: ___ ombrello', ['un', 'uno', 'un’'], 0, 'Masculine before a vowel: un, no apostrophe.'],
+    ['“Some students” is…', ['dei studenti', 'degli studenti', 'delle studenti'], 1, 'Studente takes lo/gli, so degli.'],
+    ['“Some chairs” is…', ['dei sedie', 'delle sedie', 'degli sedie'], 1, 'Feminine plural: delle.']
+  ]
+};
+
+expandedLessons[89] = {
+  level: 'A1', title: 'Negation', focus: 'non, mai, niente, nessuno and the double negative.',
+  objectives: ['Make sentences negative with non.', 'Use non… mai, non… niente, non… nessuno.', 'Answer politely with no, grazie and non ancora.'],
+  explanation: [
+    'Per negare si mette non prima del verbo: Non lavoro il sabato. Con i pronomi, non va prima del pronome: Non mi piace. In italiano la doppia negazione è normale: Non vedo nessuno, Non mangio niente, Non vado mai al cinema. Se nessuno, niente o mai sono all’inizio della frase, non si usa non: Nessuno risponde. Mai più!',
+    'Put non directly before the verb (and before any pronoun): Non ti capisco. Italian requires double negatives: non… mai (never), non… niente / nulla (nothing), non… nessuno (nobody), non… più (no longer), non… ancora (not yet). If the negative word comes before the verb, drop non: Niente è impossibile.'
+  ],
+  pronunciation: ['Non is short and unstressed, linked to the verb: non-LA-vo-ro. Nessuno has a long ss: nes-SU-no. Niente: NYEN-te.', 'Non vado mai in palestra e non mangio niente dopo le otto.'],
+  words: [
+    ['mai', 'adverb', '—', 'never; ever', 'Non bevo mai il caffè la sera.', 'I never drink coffee in the evening.'],
+    ['niente', 'pronoun', '—', 'nothing', 'Non ho capito niente.', 'I didn’t understand anything.'],
+    ['nessuno', 'pronoun', '—', 'nobody; no', 'Non c’è nessuno in ufficio.', 'There’s nobody in the office.'],
+    ['più', 'adverb', '—', 'no longer (with non)', 'Non fumo più.', 'I don’t smoke any more.'],
+    ['ancora', 'adverb', '—', 'yet; still', 'Non ho ancora finito.', 'I haven’t finished yet.'],
+    ['neanche', 'adverb', '—', 'not even; neither', 'Neanche io lo so.', 'I don’t know either.']
+  ],
+  construction: 'non + (pronoun) + verb: Non lo so. Double negative: non + verb + mai / niente / nessuno / più / ancora. Negative word first, no non: Nessuno lo sa. Short answers: No, grazie. Neanche io. Non ancora.',
+  patterns: [['Non conosco nessuno qui.', 'I don’t know anyone here.'], ['Non c’è niente nel frigo.', 'There’s nothing in the fridge.'], ['— Hai mangiato? — Non ancora.', '— Have you eaten? — Not yet.']],
+  verb: ['Sapere · present', 'so, sai, sa, sappiamo, sapete, sanno · Non lo so.'],
+  registers: [['Formal', 'Mi dispiace, non lo so. Non sono di qui.', 'I’m sorry, I don’t know. I’m not from here.'], ['Informal', 'Boh, non lo so!', 'Dunno!']],
+  dialogue: [
+    ['Coinquilina', 'C’è qualcosa da mangiare?', 'Is there anything to eat?'],
+    ['Max', 'No, non c’è niente. Non ho fatto la spesa.', 'No, there’s nothing. I didn’t do the shopping.'],
+    ['Coinquilina', 'Ma tu non fai mai la spesa!', 'But you never do the shopping!'],
+    ['Max', 'Non è vero! La faccio il lunedì.', 'That’s not true! I do it on Mondays.'],
+    ['Coinquilina', 'Oggi è giovedì… Ordiniamo una pizza?', 'Today’s Thursday… Shall we order a pizza?'],
+    ['Max', 'Va bene, ma non chiamo io. Non ho più credito!', 'OK, but I’m not calling. I have no credit left!']
+  ],
+  reading: ['Regole della biblioteca: non si mangia e non si beve in sala lettura. Non si parla al telefono. Nessun libro può uscire senza registrazione. I libri rari non si prestano mai. Chi non restituisce un libro entro trenta giorni non può prendere altri libri.', 'Which books are never lent, and what happens if you don’t return a book within thirty days?', 'Rare books; you cannot borrow other books.'],
+  listening: ['Mi dispiace, il dottore non c’è. Non è ancora arrivato e non risponde al telefono.', 'Listen. Is the doctor in? Has he arrived?', 'No, he isn’t in; he hasn’t arrived yet and isn’t answering the phone.'],
+  speaking: 'Say five things you never do, one thing you no longer do and one thing you haven’t done yet today.',
+  writing: ['Write a note listing four house rules for guests, all with negatives.', 'Benvenuti! Per favore, non fumate in casa. Non lasciate niente sul balcone. Dopo le undici non fate rumore. Non aprite mai la porta del giardino: c’è il cane!', 'Check: non before the verb, double negatives with niente / mai, and voi forms for the guests.'],
+  corrections: [
+    ['Vedo nessuno.', 'Non vedo nessuno.', 'After the verb, nessuno needs non before the verb.'],
+    ['Io mai non bevo vino.', 'Io non bevo mai vino.', 'Non goes before the verb, mai after it.']
+  ],
+  questions: [
+    ['Why is there nothing to eat?', ['Max didn’t do the shopping', 'The shops are closed', 'They ate everything'], 0, 'Non ho fatto la spesa.'],
+    ['When does Max say he does the shopping?', ['On Thursdays', 'On Mondays', 'Never'], 1, 'La faccio il lunedì.'],
+    ['Why won’t Max call for the pizza?', ['He has no phone credit left', 'He’s not hungry', 'He doesn’t like pizza'], 0, 'Non ho più credito.'],
+    ['Which books are never lent?', ['New books', 'Rare books', 'Children’s books'], 1, 'I libri rari non si prestano mai.'],
+    ['Listen. Is the doctor answering the phone?', ['Yes', 'No', 'Only in the morning'], 1, 'Non risponde al telefono.', 'listen'],
+    ['Complete: Non ___ mai la TV. (guardare, io)', ['guardo', 'guardi', 'guarda'], 0, 'Io guardo.'],
+    ['Make negative: Mi piace il tè.', ['Non mi piace il tè.', 'Mi non piace il tè.', 'Mi piace non il tè.'], 0, 'Non before the pronoun.'],
+    ['Which sentence is correct?', ['Nessuno viene.', 'Non nessuno viene.', 'Nessuno non viene.'], 0, 'Negative word first: no non.'],
+    ['“I don’t live here any more” is…', ['Non abito ancora qui.', 'Non abito più qui.', 'Non abito mai qui.'], 1, 'Non… più = no longer.'],
+    ['Reply “Me neither”.', ['Anch’io.', 'Neanche io.', 'Io no anche.'], 1, 'Neanche io.']
+  ]
+};
