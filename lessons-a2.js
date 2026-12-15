@@ -768,3 +768,207 @@ addedLessons.push({
     ['Why repeat your phone number?', ['So it can be noted correctly', 'Because it is polite to talk longer', 'To fill time'], 0, 'Repeating numbers avoids mistakes.']
   ]
 });
+
+addedLessons.push({
+  id: 155, level: 'A2', title: 'Write a short CV profile', emoji: '📄',
+  objectives: ['Describe your education and work experience with the passato prossimo and da + time.', 'List skills and languages with livello and conoscenza.', 'Write a short personal profile for a CV.'],
+  explanation: [
+    'Nel curriculum (CV) c’è un breve profilo personale, poi le esperienze di lavoro, la formazione (studi), le lingue e le competenze. Per le esperienze concluse si usa il passato prossimo: Ho lavorato come cameriere dal 2019 al 2021. Per il lavoro attuale: Lavoro come… da due anni. Per le lingue: Inglese: livello B2; buona conoscenza del francese.',
+    'An Italian CV usually has a short profile, esperienze professionali (most recent first), formazione (education), lingue (with CEFR levels) and competenze (skills). Use the passato prossimo for finished jobs (ho lavorato, mi sono occupato di…), present + da for your current job (lavoro qui da…), and noun phrases for skills: ottima conoscenza di Excel, capacità di lavorare in squadra.'
+  ],
+  pronunciation: ['Curriculum is said as in Latin: kur-REE-ku-lum. Competenze: kom-pe-TEN-tse. Formazione: for-ma-TSYO-ne.', 'Ho lavorato come magazziniere dal 2020 al 2023.'],
+  words: [
+    ['il curriculum', 'masculine', 'i curriculum', 'CV, résumé', 'Ho mandato il curriculum a tre aziende.', 'I sent my CV to three companies.'],
+    ['l’esperienza', 'feminine', 'le esperienze', 'experience', 'Ho cinque anni di esperienza nella ristorazione.', 'I have five years of experience in catering.'],
+    ['la formazione', 'feminine', 'le formazioni', 'education, training', 'Nella formazione scrivi il diploma.', 'Under education, write your diploma.'],
+    ['la competenza', 'feminine', 'le competenze', 'skill, competence', 'Tra le mie competenze c’è la contabilità.', 'Accounting is among my skills.'],
+    ['il diploma', 'masculine', 'i diplomi', 'diploma, school certificate', 'Ho il diploma di scuola superiore.', 'I have a secondary-school diploma.'],
+    ['la laurea', 'feminine', 'le lauree', 'university degree', 'Ho una laurea in economia.', 'I have a degree in economics.']
+  ],
+  construction: 'Past job: Ho lavorato come + job + presso / per + company + dal… al… Current job: Lavoro come + job + da + time. Duties: Mi sono occupato/a di + noun / infinitive. Languages: [lingua]: livello B1 / madrelingua. Skills: buona / ottima conoscenza di + noun.',
+  patterns: [['Dal 2021 lavoro come addetta alle vendite.', 'Since 2021 I have worked as a sales assistant.'], ['Mi sono occupato della gestione degli ordini.', 'I was responsible for managing orders.'], ['Arabo: madrelingua. Italiano: livello B1.', 'Arabic: native. Italian: level B1.']],
+  verb: ['Occuparsi di · passato prossimo', 'mi sono occupato/a, ti sei occupato/a, si è occupato/a, ci siamo occupati/e…'],
+  registers: [['Formal', 'Allego il mio curriculum e resto a disposizione per un colloquio.', 'I attach my CV and remain available for an interview.'], ['Informal', 'Mi aiuti a sistemare il CV? Domani lo mando.', 'Will you help me fix my CV? I’m sending it tomorrow.']],
+  dialogue: [
+    ['Consulente', 'Allora, vediamo il suo curriculum. Che esperienze ha?', 'So, let’s look at your CV. What experience do you have?'],
+    ['Amina', 'Ho lavorato come cameriera a Tunisi per tre anni. In Italia lavoro in un supermercato da un anno.', 'I worked as a waitress in Tunis for three years. In Italy I’ve worked in a supermarket for a year.'],
+    ['Consulente', 'Bene. Di che cosa si occupa al supermercato?', 'Good. What do you do at the supermarket?'],
+    ['Amina', 'Mi occupo della cassa e del magazzino.', 'I handle the till and the stockroom.'],
+    ['Consulente', 'E le lingue?', 'And languages?'],
+    ['Amina', 'Arabo madrelingua, francese molto buono e italiano livello B1.', 'Native Arabic, very good French and Italian at B1.'],
+    ['Consulente', 'Ottimo. Nel profilo scriva anche che sa lavorare in squadra.', 'Excellent. In the profile, also write that you can work in a team.']
+  ],
+  reading: ['Profilo: sono una persona precisa e organizzata, con quattro anni di esperienza nella logistica. Esperienze: da marzo 2022 lavoro come magazziniere presso Trasporti Rapidi, dove mi occupo del controllo delle merci. Dal 2019 al 2022 ho lavorato come corriere. Formazione: diploma tecnico. Lingue: rumeno madrelingua, italiano C1, inglese B1. Patente B.', 'What does he do in his current job, and what did he do before?', 'He checks goods as a warehouse worker; before that he was a courier.'],
+  listening: ['Mi chiamo Rui e sono infermiere. Mi sono laureato a Lisbona nel 2018. Lavoro in un ospedale di Bologna da due anni.', 'Listen. What is Rui’s job, and how long has he worked in Bologna?', 'He is a nurse; for two years.'],
+  speaking: 'Present yourself as in a job interview: your current or last job, one past experience, your education, and your languages with levels.',
+  writing: ['Write a short CV profile (3–4 lines) and list two experiences with dates.', 'Profilo: sono una persona affidabile e puntuale, con esperienza nella ristorazione e nelle pulizie. Esperienze: dal 2023 lavoro come aiuto cuoco presso Trattoria Da Gino. Dal 2020 al 2022 ho lavorato come addetto alle pulizie presso un hotel di Rimini. Lingue: bengalese madrelingua, italiano B1, inglese B2.', 'Check: adjectives describing you, present + da for the current job, passato prossimo + dal… al… for past jobs, and language levels.'],
+  corrections: [
+    ['Lavoro come cuoco per due anni (e lavoro ancora lì).', 'Lavoro come cuoco da due anni.', 'For a job you still have, use present + da.'],
+    ['Ho lavorato come un cameriere.', 'Ho lavorato come cameriere.', 'After come, the job name has no article.']
+  ],
+  questions: [
+    ['Where did Amina work as a waitress?', ['In Tunis', 'In Milan', 'In Paris'], 0, 'A Tunisi per tre anni.'],
+    ['How long has she worked in the supermarket?', ['Six months', 'One year', 'Three years'], 1, 'Da un anno.'],
+    ['What does she handle at the supermarket?', ['The till and the stockroom', 'The bakery', 'Deliveries'], 0, 'Mi occupo della cassa e del magazzino.'],
+    ['What is her Italian level?', ['A2', 'B1', 'C1'], 1, 'Italiano livello B1.'],
+    ['Since when has the man in the reading worked as a warehouse worker?', ['2019', 'March 2022', '2018'], 1, 'Da marzo 2022.'],
+    ['Listen. Where did Rui graduate?', ['Bologna', 'Lisbon', 'Porto'], 1, 'Mi sono laureato a Lisbona.', 'listen'],
+    ['What does madrelingua mean?', ['Native speaker', 'Beginner', 'Translator'], 0, 'Madrelingua = mother tongue.'],
+    ['Complete: Ho lavorato in banca ___ 2015 ___ 2019.', ['dal / al', 'da / a', 'per / per'], 0, 'Dal… al… for a period with years.'],
+    ['Which section lists your studies?', ['Formazione', 'Competenze', 'Esperienze'], 0, 'Formazione = education.'],
+    ['Complete: Mi sono ___ di marketing. (occuparsi, she)', ['occupata', 'occupato', 'occupati'], 0, 'Essere auxiliary: agrees with a female subject.']
+  ]
+});
+
+addedLessons.push({
+  id: 156, level: 'A2', title: 'Describe personality and relationships', emoji: '🤝',
+  objectives: ['Describe personality with adjectives and their opposites.', 'Talk about relationships with andare d’accordo, conoscersi and litigare.', 'Use reciprocal verbs (ci conosciamo, si vedono).'],
+  explanation: [
+    'Per il carattere si usano aggettivi come simpatico, gentile, generoso, timido, testardo, allegro, e i loro contrari (antipatico, egoista, estroverso). Per le relazioni: andare d’accordo con qualcuno, litigare, fare pace, fidarsi di. I verbi reciproci usano ci, vi, si: Ci conosciamo da dieci anni, Si sentono ogni giorno, Vi vedete spesso?',
+    'Personality adjectives agree with the person: è simpatica, sono testardi. Many have opposites with a prefix: simpatico / antipatico, paziente / impaziente. Relationship verbs: andare d’accordo con (get on with), litigare (argue), fare pace (make up), fidarsi di (trust). Reciprocal actions use the plural reflexive pronouns: ci, vi, si (ci vediamo, si sono conosciuti all’università).'
+  ],
+  pronunciation: ['Simpatico is stressed on pa: sim-PA-ti-ko. Testardo: te-STAR-do. Andiamo d’accordo: an-DYA-mo dak-KOR-do.', 'Mia sorella è testarda, ma andiamo molto d’accordo.'],
+  words: [
+    ['simpatico', 'adjective', 'simpatici', 'nice, likeable', 'Il nuovo collega è molto simpatico.', 'The new colleague is very nice.'],
+    ['testardo', 'adjective', 'testardi', 'stubborn', 'Mio padre è testardo come un mulo.', 'My father is as stubborn as a mule.'],
+    ['generoso', 'adjective', 'generosi', 'generous', 'Lei è generosa con tutti.', 'She is generous with everyone.'],
+    ['litigare', 'verb', '—', 'to argue, quarrel', 'Litighiamo sempre per i soldi.', 'We always argue about money.'],
+    ['fidarsi di', 'reflexive verb', '—', 'to trust', 'Mi fido di te.', 'I trust you.'],
+    ['il rapporto', 'masculine', 'i rapporti', 'relationship', 'Ho un ottimo rapporto con mia suocera.', 'I have a great relationship with my mother-in-law.']
+  ],
+  construction: 'Description: essere + adjective (agreeing). Relationships: andare d’accordo con + person; litigare con / per; fidarsi di. Reciprocal: ci / vi / si + plural verb (ci conosciamo); passato prossimo with essere (ci siamo conosciuti). Contrast: è un po’ + adjective, però…',
+  patterns: [['Ci siamo conosciuti a un matrimonio.', 'We met at a wedding.'], ['Non vado d’accordo con il mio coinquilino.', 'I don’t get on with my flatmate.'], ['È un po’ timida, però è molto divertente.', 'She’s a bit shy, but she’s really funny.']],
+  verb: ['Conoscersi · reciprocal', 'ci conosciamo, vi conoscete, si conoscono · ci siamo conosciuti/e'],
+  registers: [['Formal', 'Come si trova con i nuovi colleghi?', 'How are you getting on with your new colleagues?'], ['Informal', 'Vai d’accordo con la tua nuova coinquilina?', 'Do you get on with your new flatmate?']],
+  dialogue: [
+    ['Irene', 'Come vi siete conosciuti tu e Samir?', 'How did you and Samir meet?'],
+    ['Olga', 'Ci siamo conosciuti a un corso di cucina, tre anni fa.', 'We met at a cooking class, three years ago.'],
+    ['Irene', 'Che tipo è?', 'What’s he like?'],
+    ['Olga', 'È generoso e molto paziente. Però è un po’ testardo!', 'He’s generous and very patient. But he’s a bit stubborn!'],
+    ['Irene', 'Litigate mai?', 'Do you ever argue?'],
+    ['Olga', 'A volte, per piccole cose, ma facciamo pace subito.', 'Sometimes, about little things, but we make up right away.'],
+    ['Irene', 'Si vede che andate d’accordo!', 'You can see you get on well!']
+  ],
+  reading: ['Io e Giada siamo amiche dalle elementari. Siamo molto diverse: lei è estroversa e parla con tutti, io sono timida e preferisco ascoltare. Lei è disordinata, io sono precisa. Però ci capiamo con uno sguardo. Ci sentiamo quasi ogni giorno, anche se adesso lei vive a Berlino. Di lei mi fido completamente.', 'How are the two friends different, and how often do they talk?', 'Giada is outgoing and messy, the writer is shy and precise; they talk almost every day.'],
+  listening: ['Con mio fratello non andavo d’accordo da piccolo: litigavamo sempre. Adesso invece ci vediamo ogni domenica e siamo molto amici.', 'Listen. How was the relationship before, and how is it now?', 'They argued all the time as children; now they see each other every Sunday and are good friends.'],
+  speaking: 'Describe a person important to you: their personality (three adjectives, one negative), how you met, and how you get on.',
+  writing: ['Write a short paragraph (60–80 words) about a friend or family member and your relationship.', 'Il mio migliore amico si chiama Diego. Ci siamo conosciuti all’università, a Madrid. È allegro e generoso, ma un po’ disordinato. Andiamo molto d’accordo perché abbiamo gli stessi interessi: il calcio e la musica. A volte litighiamo per politica, ma facciamo pace subito. Ci sentiamo ogni settimana.', 'Check: adjective agreement, a reciprocal verb in the passato prossimo (ci siamo conosciuti), andare d’accordo, and però / ma for contrast.'],
+  corrections: [
+    ['Ci abbiamo conosciuto nel 2019.', 'Ci siamo conosciuti nel 2019.', 'Reciprocal verbs take essere in the passato prossimo, and the participle agrees.'],
+    ['Vado d’accordo a mia sorella.', 'Vado d’accordo con mia sorella.', 'Andare d’accordo takes con.']
+  ],
+  questions: [
+    ['Where did Olga and Samir meet?', ['At a cooking class', 'At work', 'At university'], 0, 'A un corso di cucina.'],
+    ['How long ago did they meet?', ['One year', 'Three years', 'Ten years'], 1, 'Tre anni fa.'],
+    ['What is Samir’s negative trait?', ['He’s a bit stubborn', 'He’s lazy', 'He’s mean'], 0, 'È un po’ testardo.'],
+    ['How does the writer describe herself?', ['Shy and precise', 'Outgoing and messy', 'Funny and lazy'], 0, 'Io sono timida… io sono precisa.'],
+    ['Where does Giada live now?', ['Berlin', 'Rome', 'Paris'], 0, 'Adesso lei vive a Berlino.'],
+    ['Listen. How often does he see his brother now?', ['Every Sunday', 'Every day', 'Once a month'], 0, 'Ci vediamo ogni domenica.', 'listen'],
+    ['Opposite of simpatico:', ['antipatico', 'insimpatico', 'disimpatico'], 0, 'Simpatico / antipatico.'],
+    ['Complete: Marco e Lia si ___ ogni giorno. (sentire)', ['sentono', 'sente', 'sentiamo'], 0, 'Reciprocal loro: si sentono.'],
+    ['Complete: Mi ___ di te. (fidarsi)', ['fido', 'fida', 'fidi'], 0, 'Io: mi fido.'],
+    ['Complete: Le mie sorelle sono molto ___. (generous)', ['generose', 'generosi', 'generosa'], 0, 'Feminine plural: generose.']
+  ]
+});
+
+addedLessons.push({
+  id: 157, level: 'A2', title: 'Give your opinion on films and books', emoji: '🎬',
+  objectives: ['Give opinions with secondo me, per me and mi è piaciuto.', 'Describe a plot briefly in the present.', 'Agree and disagree politely.'],
+  explanation: [
+    'Per dare un’opinione si usa secondo me, per me, a mio parere, trovo che. Al passato: Il film mi è piaciuto / I libri mi sono piaciuti (piacere usa essere e concorda con la cosa che piace). La trama si racconta di solito al presente: Il film parla di una ragazza che… Per essere d’accordo: Sono d’accordo, Hai ragione. Per non esserlo: Non sono d’accordo, Secondo me invece…',
+    'Opinions: secondo me, per me, a mio parere (in my opinion), trovo che + clause (I find that). In the past, piacere takes essere and agrees with the thing liked: Mi è piaciuta la storia, non mi sono piaciuti gli attori. Summarise plots in the present: Il libro racconta / parla di… Agree: Sono d’accordo. Disagree softly: Capisco, però secondo me…'
+  ],
+  pronunciation: ['Piaciuto: pya-CHU-to. Noioso has two o sounds: no-YO-zo. Emozionante: e-mo-tsyo-NAN-te.', 'Secondo me il film è emozionante, ma il finale non mi è piaciuto.'],
+  words: [
+    ['la trama', 'feminine', 'le trame', 'plot', 'La trama è un po’ complicata.', 'The plot is a bit complicated.'],
+    ['il finale', 'masculine', 'i finali', 'ending', 'Il finale è stato una sorpresa.', 'The ending was a surprise.'],
+    ['il protagonista', 'masculine', 'i protagonisti', 'main character', 'Il protagonista è un medico.', 'The main character is a doctor.'],
+    ['noioso', 'adjective', 'noiosi', 'boring', 'Il secondo tempo è noioso.', 'The second half is boring.'],
+    ['emozionante', 'adjective', 'emozionanti', 'moving, exciting', 'È un libro emozionante.', 'It’s a moving book.'],
+    ['la recensione', 'feminine', 'le recensioni', 'review', 'Ho letto una recensione positiva.', 'I read a positive review.']
+  ],
+  construction: 'Opinion: Secondo me / Per me / A mio parere + clause. Past liking: mi è piaciuto (m. sing.), mi è piaciuta (f. sing.), mi sono piaciuti / piaciute (plural). Plot: Il film parla di / racconta + noun; present tense. Agree / disagree: Sono d’accordo / Non sono d’accordo, secondo me invece…',
+  patterns: [['Il film parla di due fratelli che aprono un ristorante.', 'The film is about two brothers who open a restaurant.'], ['La musica mi è piaciuta moltissimo.', 'I really liked the music.'], ['Non sono d’accordo: secondo me è troppo lungo.', 'I disagree: I think it’s too long.']],
+  verb: ['Piacere · passato prossimo', 'mi è piaciuto/a (one thing), mi sono piaciuti/e (several) · ti è piaciuto? gli / le è piaciuto?'],
+  registers: [['Formal', 'Le è piaciuto lo spettacolo, signora?', 'Did you enjoy the show, madam?'], ['Informal', 'Allora, ti è piaciuto il film?', 'So, did you like the film?']],
+  dialogue: [
+    ['Marco', 'Allora, ti è piaciuto il film?', 'So, did you like the film?'],
+    ['Lucia', 'Sì, moltissimo! La storia è emozionante e gli attori sono bravissimi.', 'Yes, a lot! The story is moving and the actors are excellent.'],
+    ['Marco', 'Secondo me invece è troppo lungo. Due ore e mezza!', 'I think it’s too long, though. Two and a half hours!'],
+    ['Lucia', 'È vero, è lungo, ma non è mai noioso.', 'True, it’s long, but it’s never boring.'],
+    ['Marco', 'E il finale? A me non è piaciuto per niente.', 'And the ending? I didn’t like it at all.'],
+    ['Lucia', 'Non sono d’accordo. Per me è il momento più bello del film.', 'I disagree. For me it’s the best moment in the film.'],
+    ['Marco', 'Va bene, la prossima volta scegli tu!', 'All right, next time you choose!']
+  ],
+  reading: ['Recensione: “La casa sul lago” è il primo romanzo di Elena Sarti. Racconta la storia di Anna, una donna di quarant’anni che torna nel paese dove è cresciuta dopo la morte della madre. Lì scopre un segreto di famiglia. Secondo me la prima parte è un po’ lenta, ma dalla metà in poi il libro è molto emozionante. I personaggi sono credibili e il finale mi è piaciuto molto. Voto: 4 stelle su 5.', 'What is the novel about, and what is the reviewer’s criticism?', 'Anna returns to her home village after her mother’s death and discovers a family secret; the first part is a bit slow.'],
+  listening: ['Ho visto la serie che mi hai consigliato. Gli attori mi sono piaciuti, ma la storia secondo me è troppo prevedibile.', 'Listen. What did the speaker like, and what is the criticism?', 'The actors; the story is too predictable.'],
+  speaking: 'Talk about a film, series or book you saw or read recently: what it is about, what you liked and didn’t like, and a score out of five.',
+  writing: ['Write a short review (70–90 words) of a film or book.', 'Ieri ho visto “Perfetti sconosciuti”, un film italiano del 2016. Parla di sette amici che, durante una cena, decidono di leggere ad alta voce tutti i messaggi dei loro telefoni. Secondo me l’idea è geniale e i dialoghi sono molto divertenti. Gli attori mi sono piaciuti tutti. Il finale però è un po’ strano. Voto: 4 su 5.', 'Check: a plot summary in the present, at least two opinion phrases, piacere in the past with agreement, and a final score.'],
+  corrections: [
+    ['Mi ha piaciuto il film.', 'Mi è piaciuto il film.', 'Piacere takes essere in the passato prossimo.'],
+    ['Mi è piaciuto le canzoni.', 'Mi sono piaciute le canzoni.', 'With a plural feminine subject: sono piaciute.']
+  ],
+  questions: [
+    ['What does Lucia think of the actors?', ['They’re excellent', 'They’re boring', 'She didn’t notice'], 0, 'Gli attori sono bravissimi.'],
+    ['What is Marco’s criticism?', ['It’s too long', 'It’s too violent', 'It’s too short'], 0, 'Secondo me invece è troppo lungo.'],
+    ['How long is the film?', ['Two hours', 'Two and a half hours', 'Three hours'], 1, 'Due ore e mezza.'],
+    ['Why does Anna go back to her village?', ['Her mother died', 'She got married', 'She lost her job'], 0, 'Dopo la morte della madre.'],
+    ['How many stars does the reviewer give?', ['Three', 'Four', 'Five'], 1, 'Voto: 4 stelle su 5.'],
+    ['Listen. What is wrong with the story, according to the speaker?', ['Too predictable', 'Too sad', 'Too complicated'], 0, 'Troppo prevedibile.', 'listen'],
+    ['Complete: La canzone mi è ___. (piacere)', ['piaciuta', 'piaciuto', 'piaciute'], 0, 'Feminine singular: piaciuta.'],
+    ['Which phrase introduces an opinion?', ['Secondo me', 'Mentre', 'Fino a'], 0, 'Secondo me = in my opinion.'],
+    ['Disagree politely:', ['Non sono d’accordo, secondo me…', 'Hai torto e basta.', 'Sei stupido.'], 0, 'Polite disagreement with a reason.'],
+    ['What does noioso mean?', ['Boring', 'Noisy', 'New'], 0, 'Noioso = boring.']
+  ]
+});
+
+addedLessons.push({
+  id: 158, level: 'A2', title: 'Recycling and the environment at home', emoji: '♻️',
+  objectives: ['Understand the raccolta differenziata (separate waste collection).', 'Say where things go with va / vanno + in.', 'Talk about small eco-friendly habits with bisogna and si deve.'],
+  explanation: [
+    'In Italia la raccolta differenziata divide i rifiuti in carta, plastica (spesso con metallo), vetro, organico (umido) e indifferenziato (secco). Per dire dove va una cosa: La bottiglia di vetro va nel vetro, I giornali vanno nella carta. Per le regole si usa bisogna + infinito o si deve: Bisogna lavare i barattoli, Non si deve buttare l’olio nel lavandino.',
+    'Italian towns separate waste: carta (paper), plastica e metalli, vetro (glass), organico / umido (food waste) and indifferenziato / secco (general waste). Collection days vary by comune. Say where things go with andare in: va nell’organico, vanno nella plastica. Rules: bisogna + infinitive (it’s necessary to), si deve / non si deve + infinitive. Habits: spegnere la luce, risparmiare acqua.'
+  ],
+  pronunciation: ['Differenziata: dif-fe-ren-TSYA-ta. Rifiuti: ri-FYU-ti. Vetro has an open e: VE-tro.', 'La plastica va nel sacco giallo, il vetro nella campana verde.'],
+  words: [
+    ['i rifiuti', 'masculine plural', 'i rifiuti', 'waste, rubbish', 'Porto fuori i rifiuti la sera.', 'I take the rubbish out in the evening.'],
+    ['il vetro', 'masculine', 'i vetri', 'glass', 'Il vetro si raccoglie il giovedì.', 'Glass is collected on Thursdays.'],
+    ['l’organico', 'masculine', '—', 'food waste, organic waste', 'Le bucce vanno nell’organico.', 'Peelings go in the food waste.'],
+    ['il cassonetto', 'masculine', 'i cassonetti', 'large street bin', 'Il cassonetto della carta è pieno.', 'The paper bin is full.'],
+    ['risparmiare', 'verb', '—', 'to save', 'Bisogna risparmiare acqua d’estate.', 'You need to save water in summer.'],
+    ['buttare', 'verb', '—', 'to throw away', 'Non buttare le pile nella plastica!', 'Don’t throw batteries in the plastic!']
+  ],
+  construction: 'Where: [thing] va in + article + bin (va nel vetro); plural: vanno. Rules: Bisogna + infinitive; Si deve / Non si deve + infinitive. Collection: Il / La + type + si raccoglie + il + day. Advice: È meglio + infinitive.',
+  patterns: [['Le lattine vanno con la plastica.', 'Cans go with the plastic.'], ['Bisogna sciacquare i barattoli prima di buttarli.', 'You need to rinse jars before throwing them away.'], ['Non si deve lasciare la spazzatura fuori dal cassonetto.', 'You mustn’t leave rubbish outside the bin.']],
+  verb: ['Buttare · present and imperative', 'butto, butti, butta, buttiamo, buttate, buttano · non buttare! (tu) · non butti! (Lei)'],
+  registers: [['Formal', 'Scusi, sa in che giorno si raccoglie la carta?', 'Excuse me, do you know which day paper is collected?'], ['Informal', 'Dove butto il cartone della pizza?', 'Where do I throw the pizza box?']],
+  dialogue: [
+    ['Nuovo inquilino', 'Scusi, sono appena arrivato. Come funziona la raccolta differenziata qui?', 'Excuse me, I’ve just moved in. How does recycling work here?'],
+    ['Vicina', 'Allora: la carta va nel sacco blu, la plastica e le lattine in quello giallo.', 'So: paper goes in the blue bag, plastic and cans in the yellow one.'],
+    ['Nuovo inquilino', 'E il vetro?', 'And glass?'],
+    ['Vicina', 'Il vetro va nella campana verde all’angolo. Non si mette nei sacchi.', 'Glass goes in the green bell bin on the corner. You don’t put it in bags.'],
+    ['Nuovo inquilino', 'E gli avanzi di cibo?', 'And food leftovers?'],
+    ['Vicina', 'Vanno nell’organico, nel bidoncino marrone. Si raccoglie il lunedì e il giovedì.', 'They go in the food waste, in the small brown bin. It’s collected on Mondays and Thursdays.'],
+    ['Nuovo inquilino', 'Grazie mille, è stata gentilissima!', 'Thank you so much, you’ve been very kind!']
+  ],
+  reading: ['Comune di Novara – Calendario raccolta. Lunedì: organico. Martedì: carta e cartone. Mercoledì: plastica e metalli. Giovedì: organico. Venerdì: indifferenziato. I sacchi si espongono la sera prima, dopo le 20. Il vetro si porta nelle campane stradali. Pile e farmaci scaduti vanno negli appositi contenitori nei negozi e nelle farmacie. Chi non rispetta le regole può ricevere una multa.', 'When should bags be put out, and where do expired medicines go?', 'The evening before, after 8 p.m.; in special containers in pharmacies (and shops).'],
+  listening: ['Il cartone della pizza, se è sporco di olio, non va nella carta: va nell’indifferenziato.', 'Listen. Where does a greasy pizza box go?', 'In the general waste (indifferenziato), not the paper.'],
+  speaking: 'Explain to a new flatmate how to separate the rubbish in your home and give two eco-friendly tips with bisogna.',
+  writing: ['Write a short note for your flatmates with the recycling rules and collection days.', 'Ragazzi, ecco le regole! La carta va nel sacco blu (martedì), la plastica e le lattine nel sacco giallo (mercoledì). L’organico va nel bidoncino marrone (lunedì e giovedì). Il vetro si porta nella campana in piazza. Bisogna portare fuori i sacchi la sera prima. Non buttate le pile nei sacchi!', 'Check: va / vanno + in + article, collection days, bisogna + infinitive, and a negative voi imperative.'],
+  corrections: [
+    ['Le bottiglie va nel vetro.', 'Le bottiglie vanno nel vetro.', 'Plural subject: vanno.'],
+    ['Bisogna di lavare i barattoli.', 'Bisogna lavare i barattoli.', 'Bisogna takes the infinitive directly, with no di.']
+  ],
+  questions: [
+    ['What colour is the paper bag in the dialogue?', ['Blue', 'Yellow', 'Brown'], 0, 'La carta va nel sacco blu.'],
+    ['Where does glass go?', ['In the green bell bin on the corner', 'In the yellow bag', 'In the brown bin'], 0, 'Nella campana verde all’angolo.'],
+    ['When is food waste collected?', ['Monday and Thursday', 'Tuesday only', 'Every day'], 0, 'Il lunedì e il giovedì.'],
+    ['In Novara, when is plastic collected?', ['Tuesday', 'Wednesday', 'Friday'], 1, 'Mercoledì: plastica e metalli.'],
+    ['What can happen if you don’t follow the rules?', ['You can get a fine', 'Nothing', 'You lose your flat'], 0, 'Può ricevere una multa.'],
+    ['Listen. Where does a greasy pizza box go?', ['Paper', 'General waste', 'Food waste'], 1, 'Va nell’indifferenziato.', 'listen'],
+    ['Complete: I giornali ___ nella carta.', ['vanno', 'va', 'andiamo'], 0, 'Plural: vanno.'],
+    ['Complete: ___ spegnere la luce quando esci.', ['Bisogna', 'Bisogna di', 'Si bisogna'], 0, 'Bisogna + infinitive.'],
+    ['What is l’organico?', ['Food waste', 'Glass', 'Paper'], 0, 'Organico / umido = food waste.'],
+    ['Informal: “Don’t throw the batteries away!”', ['Non buttare le pile!', 'Non butti le pile!', 'Non buttate pile tu!'], 0, 'Negative tu imperative: non + infinitive.']
+  ]
+});
