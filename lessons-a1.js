@@ -814,7 +814,19 @@ expandedLessons[1] = {
   words: [
     ['la lettera', 'feminine', 'le lettere', 'letter', 'Il mio nome ha cinque lettere.', 'My name has five letters.'],
     ['il cognome', 'masculine', 'i cognomi', 'surname', 'Come si scrive il suo cognome?', 'How do you spell your surname?'],
-    ['la tessera', 'feminine', 'le tessere', 'card or pass', 'Sulla tessera c’è il mio nome.', 'My name is on the card.'],
+    ['la tessera', 'feminine', 'le tessere', 'card or pass', 'Sulla tessera c’è il mio nome.', 'My name is on the card.', [
+      'Sulla = su + la. Two small words join into one.',
+      'su = on · la = the (before a feminine word). su + la → sulla (note the double l).',
+      'Sulla tessera = on the card.',
+      'The same joining happens with every “the”: su + il → sul · su + lo → sullo · su + l’ → sull’ · su + la → sulla · su + i → sui · su + gli → sugli · su + le → sulle.',
+      'c’è = ci + è = there is. For more than one, use ci sono (there are).',
+      'Sulla tessera c’è il mio nome = literally “On the card there is my name”, so we say in English “My name is on the card”.'
+    ]],
+    ['c’è', 'expression (ci + è)', 'ci sono', 'there is', 'Nella borsa c’è una tessera.', 'There is a card in the bag.', [
+      'c’è = there is (one thing). ci sono = there are (more than one).',
+      'Question: C’è un errore? = Is there a mistake? Negative: Non c’è = There isn’t.',
+      'Tip: c’è sounds like “cheh”. The c is soft, like in cena.'
+    ]],
     ['l’errore', 'masculine', 'gli errori', 'mistake', 'C’è un errore nel cognome.', 'There is a mistake in the surname.'],
     ['il suono', 'masculine', 'i suoni', 'sound', 'La c di cena ha un suono dolce.', 'The c in cena has a soft sound.'],
     ['il modulo', 'masculine', 'i moduli', 'form (to fill in)', 'Scriva il nome sul modulo.', 'Write your name on the form.']

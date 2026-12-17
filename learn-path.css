@@ -144,3 +144,7 @@
 .lp-mistake .lp-meaning { font-size: 13px; font-style: italic; margin: -2px 0 6px 22px; }
 .lp-listening { background: #c0392b !important; color: #fff !important; animation: lpPulse 1s ease-in-out infinite; }
 @keyframes lpPulse { 50% { opacity: .65; } }
+
+.lp-remember { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: var(--brand-soft); border-left: 4px solid var(--brand); }
+.lp-remember b { display: block; margin-bottom: 4px; }
+.lp-remember p { margin: 4px 0; font-size: 15px; line-height: 1.45; }
