@@ -173,3 +173,9 @@ table.cs thead th { background: var(--brand-soft); font-size: 11px; letter-spaci
 table.cs tbody th { background: var(--panel-2, #f7fbfa); font-weight: 650; }
 .cs-end { color: var(--accent, #e0642f); }
 .cs-note { font-size: 14px; line-height: 1.45; margin: 4px 0 10px; }
+
+.eq-choices { display: grid; gap: 10px; margin: 12px 0; }
+.eq-choice { min-height: 54px; font-size: 18px; text-align: left; padding: 10px 14px; border: 2px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--ink); box-shadow: 0 3px 0 var(--line); }
+.eq-right { border-color: var(--good); background: #e3f7df; color: #0a5a33; box-shadow: 0 3px 0 var(--good); }
+.eq-wrong { border-color: var(--bad); background: #fde8ea; color: #8f1623; box-shadow: 0 3px 0 var(--bad); }
+.eq-choice:disabled { opacity: 1; }

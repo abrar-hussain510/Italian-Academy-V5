@@ -118,13 +118,14 @@ aiutare|to help|help|helped|helped|A|-|-|-`;
       else fs += kind === 'ere' ? 'erò' : 'irò';
       future = fs;
     }
-    const v = {inf, gloss, en, past, pp, aux, present, participle, future};
+    const v = {inf, gloss, en, past, pp, aux, present, participle, future, reg: pres === '-' || pres === 'isc'};
     VERBS.push(v);
     reg(FORMS, inf, {v, type: 'inf'});
     present.forEach((f, i) => reg(FORMS, f, {v, type: 'pres', i}));
     const pstem = participle.slice(0, -1);
     [participle, pstem + 'a', pstem + 'i', pstem + 'e'].forEach(f => reg(FORMS, f, {v, type: 'part'}));
   });
+  window.verbDB = VERBS;
   const SKIP_AFTER = new Set(['il', 'lo', 'la', 'l’', 'i', 'gli', 'le', 'un', 'uno', 'una', 'un’', 'del', 'della', 'dello', 'dei', 'delle', 'mio', 'mia', 'tuo', 'tua', 'suo', 'sua', 'questo', 'questa', 'quel', 'quella', 'nostro', 'nostra']);
   const TIME = new Set(['anno', 'anni', 'mese', 'mesi', 'giorno', 'giorni', 'ora', 'ore', 'minuto', 'minuti', 'settimana', 'settimane', 'euro', 'persone', 'libri', 'volte']);
   const NEVER = new Set(['dai', 'do', 'sa']);   // too ambiguous (dai!, do/sol, etc.) — sa is fine in most cases but we keep it out of the noun check below
