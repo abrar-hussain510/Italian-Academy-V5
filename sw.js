@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-21';
+const CACHE = PREFIX + 'studio-22';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg',
   './lessons-a1.js', './lessons-a2.js', './lessons-b1.js', './lessons-b2.js', './lessons-c1.js', './lessons-c2.js',
@@ -10,15 +10,23 @@ const assets = new Set(SHELL.map(file => new URL(file, scope).pathname));
 
 self.addEventListener('install', event => {
   // cache: 'reload' bypasses the HTTP cache so a new release never stores an older copy of a file.
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(file => new Request(file, {cache: 'reload'})))));
+  // skipWaiting: a new version takes over at once instead of waiting until every tab is closed
+  // (a Home Screen app on iPhone is almost never fully closed, so users stayed on old versions).
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(file => new Request(file, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
+    const upgraded = names.some(name => name !== CACHE && name.startsWith(PREFIX));
     await Promise.all(names.filter(name => name !== CACHE && (name.startsWith(PREFIX) || ['italian-academy-v6-use-1', 'italian-academy-v6-dev-2'].includes(name)))
       .map(name => caches.delete(name)));
     await self.clients.claim();
+    // On an upgrade, reload the open pages once so they show the new version straight away.
+    if (upgraded) {
+      const open = await self.clients.matchAll({type: 'window'});
+      open.forEach(client => { try { client.navigate(client.url); } catch (err) { /* ignore */ } });
+    }
   })());
 });
 
