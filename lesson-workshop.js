@@ -26,7 +26,7 @@ VIEWS.course5 = () => {
     <p><b>${esc(verbTitle)}</b><br><span lang="it">${esc(forms)}</span> ${audioBtn(forms)}</p>
     <h3>Vocabulary</h3>
     <dl>${lesson.words.map(([word, gender, plural, translation, example, , note]) => `<dt><b lang="it">${esc(word)}</b> ${audioBtn(word + ', ' + plural)}</dt>
-    <dd>${esc(translation)} · ${esc(gender)} · <span lang="it">${esc(plural)}</span><br><span lang="it">${esc(example)}</span> ${audioBtn(example)}${Array.isArray(note) ? note.map(line => `<br><i>${esc(line)}</i>`).join('') : ''}</dd>`).join('')}</dl>
+    <dd>${esc(translation)} · ${esc(gender)} · <span lang="it">${esc(plural)}</span><br><span lang="it">${esc(example)}</span> ${audioBtn(example)}${Array.isArray(note = note || (window.grammarNotes && window.grammarNotes(example))) ? note.map(line => `<br><i>${esc(line)}</i>`).join('') : ''}</dd>`).join('')}</dl>
     <h3>Formal and informal</h3>
     ${lesson.registers.map(([register, line, translation]) => `<p><b>${esc(register)}</b><br><span lang="it">${esc(line)}</span> ${audioBtn(line)}<br>${esc(translation)}</p>`).join('')}
     <h3>Conversation</h3>
