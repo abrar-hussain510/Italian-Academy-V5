@@ -159,3 +159,6 @@
 .wo-msg { margin: 6px 0 0; min-height: 22px; }
 .wo-ok { color: var(--good); }
 .wo-bad { color: var(--bad); }
+
+.lp-verbhelp { background: #fff4df; border-left-color: var(--accent); }
+[data-theme=dark] .lp-verbhelp { background: #3a2c14; }

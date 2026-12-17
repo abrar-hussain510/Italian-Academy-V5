@@ -107,7 +107,7 @@ function stepBody(lesson, key, run, id) {
       <p class="lp-hint">Listen, then repeat aloud. Change the audio speed in the menu if needed.</p>`;
     case 'words': return `<h2>Vocabulary</h2><div class="lp-words">${lesson.words.map(([word, gender, plural, translation, example, exampleEn, note]) => `<article class="lp-word">
       <h3 lang="it">${esc(word)} ${audioBtn(word)}</h3><p><b>${esc(translation)}</b> · ${esc(gender)}${plural && plural !== '—' ? ` · plural <span lang="it">${esc(plural)}</span>` : ''}</p>
-      ${example ? `<p lang="it" class="lp-ex">${esc(example)} ${audioBtn(example)}</p>` : ''}${exampleEn ? `<p class="lp-en">${esc(exampleEn)}</p>` : ''}${Array.isArray(note = note || (window.grammarNotes && window.grammarNotes(example))) ? `<div class="lp-remember"><b>Remember</b>${note.map(line => `<p>${esc(line)}</p>`).join('')}</div>` : ''}</article>`).join('')}</div>`;
+      ${example ? `<p lang="it" class="lp-ex">${esc(example)} ${audioBtn(example)}</p>` : ''}${exampleEn ? `<p class="lp-en">${esc(exampleEn)}</p>` : ''}${(() => { const n = window.vocabNotes ? window.vocabNotes(example, note) : {remember: Array.isArray(note) ? note : null}; return (n.remember ? `<div class="lp-remember"><b>Remember</b>${n.remember.map(line => `<p>${esc(line)}</p>`).join('')}</div>` : '') + (n.verb ? `<div class="lp-remember lp-verbhelp"><b>Verb help</b>${n.verb.map(line => `<p>${esc(line)}</p>`).join('')}</div>` : ''); })()}</article>`).join('')}</div>`;
     case 'build': return `<h2>Build the sentence</h2><p>${esc(lesson.construction)}</p>
       ${(lesson.patterns || []).map(([it, en]) => line(it, en)).join('')}
       ${window.wordOrderBlock ? window.wordOrderBlock(lesson) : ''}
