@@ -162,3 +162,14 @@
 
 .lp-verbhelp { background: #fff4df; border-left-color: var(--accent); }
 [data-theme=dark] .lp-verbhelp { background: #3a2c14; }
+
+.cs-sec { margin: 8px 0; border: 1px solid var(--line); border-radius: 12px; padding: 4px 10px; background: var(--panel); }
+.cs-sec > summary { cursor: pointer; font-weight: 650; min-height: 44px; display: flex; align-items: center; }
+.cs-wrap { overflow-x: auto; margin: 6px 0; -webkit-overflow-scrolling: touch; }
+table.cs { border-collapse: collapse; width: 100%; font-size: 13px; }
+table.cs th, table.cs td { border: 1px solid var(--line); padding: 5px 4px; text-align: left; white-space: nowrap; }
+table.cs thead th { background: var(--brand-soft); font-size: 11px; letter-spacing: 0; text-transform: none; }
+.cs-sec { padding: 4px 6px; }
+table.cs tbody th { background: var(--panel-2, #f7fbfa); font-weight: 650; }
+.cs-end { color: var(--accent, #e0642f); }
+.cs-note { font-size: 14px; line-height: 1.45; margin: 4px 0 10px; }
