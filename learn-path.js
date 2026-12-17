@@ -110,6 +110,7 @@ function stepBody(lesson, key, run, id) {
       ${example ? `<p lang="it" class="lp-ex">${esc(example)} ${audioBtn(example)}</p>` : ''}${exampleEn ? `<p class="lp-en">${esc(exampleEn)}</p>` : ''}${Array.isArray(note = note || (window.grammarNotes && window.grammarNotes(example))) ? `<div class="lp-remember"><b>Remember</b>${note.map(line => `<p>${esc(line)}</p>`).join('')}</div>` : ''}</article>`).join('')}</div>`;
     case 'build': return `<h2>Build the sentence</h2><p>${esc(lesson.construction)}</p>
       ${(lesson.patterns || []).map(([it, en]) => line(it, en)).join('')}
+      ${window.wordOrderBlock ? window.wordOrderBlock(lesson) : ''}
       <h3>${esc(lesson.verb[0])}</h3><p lang="it" class="lp-forms">${esc(lesson.verb[1])} ${audioBtn(lesson.verb[1])}</p>
       <h3>Formal and informal</h3>${lesson.registers.map(([register, it, en]) => line(it, en, register)).join('')}`;
     case 'talk': return `<h2>Conversation</h2>${audioBtn(lesson.dialogue.map(row => row[1]).join(' '), 'lp-big-audio')} <span class="lp-hint">Play the whole conversation</span>
