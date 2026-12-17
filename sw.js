@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-10';
+const CACHE = PREFIX + 'studio-11';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg',
   './lessons-a1.js', './lessons-a2.js', './lessons-b1.js', './lessons-b2.js', './lessons-c1.js', './lessons-c2.js',
@@ -22,16 +22,35 @@ self.addEventListener('activate', event => {
   })());
 });
 
+const offline = () => new Response('Offline: open Italian Academy once with internet so the lessons can be saved to this device.',
+  {status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+
+// Re-download the app shell if the browser (e.g. iOS Safari) has cleared the cache.
+const refill = cache => Promise.allSettled(SHELL.map(file => cache.add(new Request(file, {cache: 'reload'}))));
+
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== scope.origin) return;
   const entry = url.pathname === scope.pathname || url.pathname === new URL('./index.html', scope).pathname;
   if (entry && event.request.mode === 'navigate') {
-    event.respondWith(caches.open(CACHE).then(cache => cache.match('./index.html')));
+    // Always answer with a real Response. Cache first (offline), then network, then a plain message.
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const cached = await cache.match(new URL('./index.html', scope).pathname);
+      if (cached) return cached;
+      let res;
+      try { res = await fetch(event.request); } catch (err) { return offline(); }
+      try { event.waitUntil(refill(cache)); } catch (err) { /* refill is best effort */ }
+      return res;
+    })());
     return;
   }
   if (assets.has(url.pathname)) {
-    event.respondWith(caches.open(CACHE).then(async cache =>
-      await cache.match(url.pathname) || fetch(event.request)));
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const cached = await cache.match(url.pathname);
+      if (cached) return cached;
+      try { return await fetch(event.request); } catch (err) { return offline(); }
+    })());
   }
 });
