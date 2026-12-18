@@ -20,7 +20,7 @@
     const lines = [], seen = new Set();
     for (const token of tokens) {
       const info = LOOKUP[token];
-      if (!info || seen.has(token) || (AMBIGUOUS.has(token) && token !== 'dei')) continue;
+      if (!info || seen.has(token) || (AMBIGUOUS.has(token) && token !== 'dei' && !(token === 'dai' && !/\bdai\s*[,!]/i.test(example)))) continue;
       if (lines.length >= 4) break;
       seen.add(token);
       const art = info.art === 'l’' ? 'l’' : info.art;

@@ -42,6 +42,6 @@
   window.verbCheatHtml = body;
   window.verbCheatBlock = () => `<details class="wo-cheat"><summary>Verb cheat sheet: endings for every person</summary>${body()}<button class="primary" onclick="go('endquiz')">Practise with the endings quiz</button></details>`;
   if (typeof VIEWS !== 'undefined') {
-    VIEWS.cheat = () => `<section class="hero4"><h1>Verb cheat sheet</h1><p>Endings for every person. Tap a title to open it.</p></section>${body().split('<details class="cs-sec">').join('<details class="cs-sec" open>')}<button class="primary" onclick="go('endquiz')">Practise with the endings quiz</button> <button onclick="go('verbs4')">← Verbs</button>`;
+    VIEWS.cheat = () => `<section class="hero4"><h1>Verb cheat sheet</h1><p>Endings for every person. Tap a title to open it.</p></section>${body().split('<details class="cs-sec">').join('<details class="cs-sec" open>')}<button class="primary" onclick="go('endquiz')">Practise with the endings quiz</button> <button onclick="go('helpers')">Helping words (al, nel, sulla…)</button> <button onclick="go('verbs4')">← Verbs</button>`;
   }
 })();

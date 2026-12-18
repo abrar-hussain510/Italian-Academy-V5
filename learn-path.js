@@ -112,6 +112,7 @@ function stepBody(lesson, key, run, id) {
       ${(lesson.patterns || []).map(([it, en]) => line(it, en)).join('')}
       ${window.wordOrderBlock ? window.wordOrderBlock(lesson) : ''}
       ${window.verbCheatBlock ? window.verbCheatBlock() : ''}
+      <p><button onclick="go('helpers')">🔗 Helping words: al, nel, sulla, dal, del…</button></p>
       <h3>${esc(lesson.verb[0])}</h3><p lang="it" class="lp-forms">${esc(lesson.verb[1])} ${audioBtn(lesson.verb[1])}</p>
       <h3>Formal and informal</h3>${lesson.registers.map(([register, it, en]) => line(it, en, register)).join('')}`;
     case 'talk': return `<h2>Conversation</h2>${audioBtn(lesson.dialogue.map(row => row[1]).join(' '), 'lp-big-audio')} <span class="lp-hint">Play the whole conversation</span>
