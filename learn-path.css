@@ -194,3 +194,10 @@ tr.hw-m th, tr.hw-m > td:nth-child(2) { color: #174a80; } tr.hw-f th, tr.hw-f > 
 table.hw-matrix td b { color: var(--accent, #e0642f); font-size: 15px; }
 
 table.hw-wrap th, table.hw-wrap td { white-space: normal; font-size: 12.5px; }
+
+tr.hw-hi th, tr.hw-hi td { background: #fff4df; }
+
+.hw-rule { margin: 6px 0 12px; } .hw-rn { font-size: 17px; margin: 4px 0; }
+.hw-num { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: var(--brand); color: #fff; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.hw-ask { background: #fff4df; border-radius: 10px; padding: 6px 10px; margin: 6px 0; font-weight: 600; }
+td.hw-hi { background: #fff4df; }

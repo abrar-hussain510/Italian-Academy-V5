@@ -98,7 +98,7 @@
     <ul class="hw-uses"><li>a casa (at home) · a scuola · a letto · a lavoro</li><li>in Italia (in Italy) · in centro · in ufficio · in macchina · in treno</li><li>da Roma (from Rome) · di Marco (Marco’s) · di sera (in the evening)</li><li>Cities: a Roma, a Milano. Countries: in Italia, in Francia.</li></ul></details>
   <details class="cs-sec"><summary>Common mistakes</summary>
     <ul class="hw-uses"><li><b>✗ in il negozio</b> → ✓ nel negozio</li><li><b>✗ su la tessera</b> → ✓ sulla tessera</li><li><b>✗ al stazione</b> → ✓ alla stazione (stazione is feminine)</li><li><b>✗ nel borsa</b> → ✓ nella borsa (borsa is feminine)</li><li><b>✗ del amico</b> → ✓ dell’amico (before a vowel use dell’)</li><li><b>✗ sul zaino</b> → ✓ sullo zaino (lo before z)</li></ul></details>
-  <button class="primary" onclick="hwStart()">Practise: choose the right word</button> <button onclick="go('articoli')">Articles page</button> <button onclick="go('grammar4')">← Grammar</button>`;
+  <button class="primary" onclick="hwStart()">Practise: choose the right word</button> <button onclick="go('pronouns')">Pronouns &amp; possessives</button> <button onclick="go('articoli')">Articles page</button> <button onclick="go('grammar4')">← Grammar</button>`;
 
   // ---------- practice ----------
   const rnd = n => Math.floor(Math.random() * n);
