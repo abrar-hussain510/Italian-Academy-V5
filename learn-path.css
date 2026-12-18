@@ -201,3 +201,11 @@ tr.hw-hi th, tr.hw-hi td { background: #fff4df; }
 .hw-num { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: var(--brand); color: #fff; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
 .hw-ask { background: #fff4df; border-radius: 10px; padding: 6px 10px; margin: 6px 0; font-weight: 600; }
 td.hw-hi { background: #fff4df; }
+
+.tr-ex { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin: 10px 0; }
+.tr-en { margin: 0 0 6px; font-weight: 650; font-size: 16px; }
+.tr-n { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: var(--brand); color: #fff; align-items: center; justify-content: center; font-size: 12px; margin-right: 4px; }
+.tr-help summary { cursor: pointer; min-height: 36px; display: flex; align-items: center; color: var(--brand); font-size: 14px; }
+.tr-w { display: inline-block; background: var(--brand-soft); border-radius: 8px; padding: 2px 8px; margin: 2px 4px 2px 0; font-size: 14px; }
+.tr-in { width: 100%; box-sizing: border-box; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin: 6px 0; }
+.tr-msg { margin: 6px 0 0; min-height: 1.2em; } .tr-ok { color: #1b6b3a; } .tr-bad { color: #a33; }

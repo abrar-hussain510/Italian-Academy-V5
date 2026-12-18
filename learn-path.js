@@ -111,6 +111,7 @@ function stepBody(lesson, key, run, id) {
     case 'build': return `<h2>Build the sentence</h2><p>${esc(lesson.construction)}</p>
       ${(lesson.patterns || []).map(([it, en]) => line(it, en)).join('')}
       ${window.wordOrderBlock ? window.wordOrderBlock(lesson) : ''}
+      ${window.translateBlock ? window.translateBlock(lesson) : ''}
       ${window.verbCheatBlock ? window.verbCheatBlock() : ''}
       <p><button onclick="go('helpers')">🔗 Helping words: al, nel, sulla, dal, del…</button> <button onclick="go('pronouns')">🧩 tu, ti, te, tuo, tua, suo…</button></p>
       <h3>${esc(lesson.verb[0])}</h3><p lang="it" class="lp-forms">${esc(lesson.verb[1])} ${audioBtn(lesson.verb[1])}</p>
@@ -253,7 +254,7 @@ const legacyLessonView = VIEWS.course5;
 VIEWS.course5 = () => {
   if (courseId !== null && LESSONS[courseId]?.level === state.level) {
     if (lessonWorkshops.has(courseId)) return lessonFlowView(courseId);
-    return `<p class="lp-note">This is a short unit. A full lesson with conversation, reading, listening, writing and a 10-question quiz is being written.</p>` + legacyLessonView();
+    return `<p class="lp-note">This is a short unit. A full lesson with conversation, reading, listening, writing and a 10-question quiz is being written.</p>` + legacyLessonView() + `<section class="card">${window.translateStubBlock ? window.translateStubBlock(LESSONS[courseId]) : ''}</section>`;
   }
   return pathView();
 };
