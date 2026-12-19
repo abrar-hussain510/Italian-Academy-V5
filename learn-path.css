@@ -213,3 +213,13 @@ td.hw-hi { background: #fff4df; }
 table.hw-full th, table.hw-full td { font-size: 12px; padding: 5px 4px; text-align: center; } table.hw-full th:first-child { text-align: left; }
 table.hw-full tr.hw-two td { color: #666; }
 table.hw-az td, table.hw-az th { font-size: 13px; vertical-align: top; white-space: normal; text-align: left; }
+
+.tn-line { display: flex; gap: 6px; margin: 10px 0; } .tn-zone { flex: 1; border: 1px solid var(--line); border-radius: 12px; padding: 8px; text-align: center; background: var(--brand-soft); }
+.tn-zone.tn-now { background: #fff4df; } .tn-zone b { display: block; font-size: 12px; margin-bottom: 4px; } .tn-zone small { display: block; font-size: 11px; color: #555; margin-top: 4px; line-height: 1.25; }
+.tn-dot, .tn-num { display: inline-flex; width: 24px; height: 24px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 13px; margin: 0 2px; }
+.tn-num { background: var(--tc, var(--brand)); margin-right: 6px; }
+.tn-rule > summary { border-left: 4px solid var(--tc); padding-left: 8px; } .tn-rule summary small { font-weight: 400; color: #666; }
+.tn-chip { display: inline-block; background: var(--brand-soft); border-radius: 8px; padding: 2px 8px; margin: 2px 4px 2px 0; font-size: 14px; }
+.tn-ex { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--tc); border-radius: 10px; padding: 6px 12px; margin: 8px 0; } .tn-it { font-size: 18px; margin: 4px 0; }
+.tn-trick { background: #fff4df; border-radius: 10px; padding: 6px 10px; }
+table.tn-map td, table.tn-map th, table.tn-vault td, table.tn-vault th { font-size: 13px; white-space: normal; text-align: left; vertical-align: top; } tr.tn-bonus td { background: #f5f5f0; }
