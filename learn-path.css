@@ -209,3 +209,7 @@ td.hw-hi { background: #fff4df; }
 .tr-w { display: inline-block; background: var(--brand-soft); border-radius: 8px; padding: 2px 8px; margin: 2px 4px 2px 0; font-size: 14px; }
 .tr-in { width: 100%; box-sizing: border-box; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin: 6px 0; }
 .tr-msg { margin: 6px 0 0; min-height: 1.2em; } .tr-ok { color: #1b6b3a; } .tr-bad { color: #a33; }
+
+table.hw-full th, table.hw-full td { font-size: 12px; padding: 5px 4px; text-align: center; } table.hw-full th:first-child { text-align: left; }
+table.hw-full tr.hw-two td { color: #666; }
+table.hw-az td, table.hw-az th { font-size: 13px; vertical-align: top; white-space: normal; text-align: left; }

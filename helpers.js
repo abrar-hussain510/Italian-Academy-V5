@@ -75,6 +75,21 @@
       <div class="hw-body"><p class="hw-mean"><b>${esc(form)} = ${esc(p.merged)}</b></p><p>${tag(art)} <span class="hw-for">before: ${esc(ART[art][2])}</span></p>
       <p class="hw-ex" lang="it">${esc(noun)} → <i>${esc(it)}</i> ${audioBtn(it)}</p><p class="muted">${esc(en)}</p></div></div>`;
   const matrix = () => `<div class="cs-wrap"><table class="cs hw-matrix hw-wrap"><thead><tr><th>The…</th><th>Gender · number</th>${PREPS.map(p => `<th>${p.id}</th>`).join('')}</tr></thead><tbody>${ORDER.map(a => `<tr class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}"><th scope="row">${esc(a)}</th><td>${esc(ART[a][1].replace(' of lo and l’', '').replace(' of il', '').replace(' of la and l’', ''))}</td>${PREPS.map(p => `<td lang="it"><b>${esc(p.rows.find(r => r[1] === a)[0])}</b></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // Full lists: by English meaning, and A-Z of every merged form.
+  const EN_OF = {a: 'to the / at the', da: 'from the / by the / at the … place', di: 'of the / some', in: 'in the / into the', su: 'on the / about the'};
+  const GNAME = {il: 'masc. sing.', lo: 'masc. sing.', 'l’': 'masc./fem. sing.', la: 'fem. sing.', i: 'masc. plural', gli: 'masc. plural', le: 'fem. plural'};
+  const TWO = [['con', 'with the', 'con il collega (with the colleague)'], ['per', 'for the', 'per il lavoro (for the work)'], ['tra', 'between the / among the', 'tra i libri (among the books)']];
+  const byEnglish = () => `<div class="cs-wrap"><table class="cs hw-wrap hw-full"><thead><tr><th>English</th>${ORDER.map(a => `<th class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}">${esc(a)}<br><small>${esc(GNAME[a])}</small></th>`).join('')}</tr></thead><tbody>
+    ${PREPS.map(p => `<tr><th scope="row">${esc(EN_OF[p.id].split(' / ')[0])}<br><small>${esc(p.id)}</small></th>${p.rows.map(r => `<td lang="it"><b>${esc(r[0])}</b></td>`).join('')}</tr>`).join('')}
+    ${TWO.map(([w, en]) => `<tr class="hw-two"><th scope="row">${esc(en)}<br><small>${w} (2 words)</small></th>${ORDER.map(a => `<td lang="it">${esc(w + ' ' + a + (a === 'l’' ? '' : ''))}</td>`).join('')}</tr>`).join('')}
+    </tbody></table></div>`;
+  const azList = () => {
+    const rows = PREPS.flatMap(p => p.rows.map(r => ({form: r[0], p, art: r[1], noun: r[2], it: r[3], en: r[4]}))).sort((x, y) => x.form.replace('’', '').localeCompare(y.form.replace('’', ''), 'it'));
+    return `<div class="cs-wrap"><table class="cs hw-wrap hw-az"><thead><tr><th>Italian</th><th>English · gender</th><th>Example</th></tr></thead><tbody>
+    ${rows.map(r => `<tr class="hw-${GENDER[r.art] === 'm' ? 'm' : GENDER[r.art] === 'f' ? 'f' : 'mf'}"><th scope="row" lang="it">${esc(r.form)} ${audioBtn(r.form)}<br><small class="muted">${esc(r.p.id)} + ${esc(r.art)}</small></th>
+      <td><b>${esc(EN_OF[r.p.id])}</b><br><small>${esc(GNAME[r.art])}</small></td>
+      <td lang="it"><i>${esc(r.it)}</i> ${audioBtn(r.it)}<br><small class="muted" lang="en">${esc(r.en)}</small></td></tr>`).join('')}</tbody></table></div>`;
+  };
   const view = () => `<section class="hero4"><h1>Helping words</h1><p>a, da, di, in, su + the: al, dal, del, nel, sul… Every form, with English, gender and use.</p></section>
   <details class="cs-sec" open><summary>The idea in 30 seconds</summary>
     <p>In English you say “<b>on the</b> table” and “<b>in the</b> bag”. In Italian these two small words <b>join into one</b>: su + il = <b lang="it">sul</b> tavolo, in + la = <b lang="it">nella</b> borsa.</p>
@@ -85,6 +100,9 @@
     <p class="cs-note"><span class="hw-tag hw-m">masculine</span> <span class="hw-tag hw-f">feminine</span> <span class="hw-tag hw-mf">both</span>. Things have gender too: il tavolo (m.), la sedia (f.), l’ufficio (m.), l’aula (f.). Learn each noun with its article.</p></details>
   <details class="cs-sec" open><summary>Step 2: the big table (a, da, di, in, su + the)</summary>${matrix()}
     <p class="cs-note">Read across: <b>in + la = nella</b>, <b>su + gli = sugli</b>, <b>di + il = del</b>. Never write “in il”, “a il”, “di il”, “su la”: they must join. With <b>con</b>, <b>per</b>, <b>tra / fra</b> keep two words: con il, per la, tra i.</p></details>
+  <details class="cs-sec" open><summary>Full list 1: find it by the English (on the, of the, to the…)</summary>${byEnglish()}
+    <p class="cs-note">Pick the English row, then the column for the noun: <b>del</b> = of the (masc.), <b>della</b> = of the (fem.), <b>delle</b> = of the (fem. plural). <b>di</b> also means “some”: <i lang="it">delle mele</i> = some apples. <b>con, per, tra</b> stay as two words.</p></details>
+  <details class="cs-sec" open><summary>Full list 2: all 35 forms A to Z, with English and an example</summary>${azList()}</details>
   ${PREPS.map(p => `<details class="cs-sec" open><summary>${p.title} = ${p.en}</summary>
     <p class="hw-join"><b>How it joins:</b> ${esc(p.join)}</p>
     <p><b>Use ${p.id} for:</b></p><ul class="hw-uses">${p.uses.map(u => `<li>${esc(u)}</li>`).join('')}</ul>
