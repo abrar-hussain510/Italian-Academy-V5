@@ -40,6 +40,12 @@
     STORIES[name] = L.map(l => { if (l === '-') return null; const a = l.split('|'); return a.length === 2 ? [a[0].trim(), a[1].trim()] : null; });
   }));
   const hasStory = v => !!STORIES[v.it];
+  // Avere or Essere, plus a memory label such as: lui/lei + ricevere (to receive) (Avere), past (passato prossimo)
+  const auxOf = v => (ESSERE_VERBS.has(baseOf(v.it)) || /si$/.test(v.it)) ? 'Essere' : 'Avere';
+  const TENLBL = ['present (presente)', 'past (passato prossimo)', 'future (futuro semplice)', 'past habit (imperfetto)', 'would (condizionale)', 'right now (stare + gerundio)', 'past before past (trapassato prossimo)', 'future perfect (futuro anteriore)'];
+  const PSHORT = ['io', 'tu', 'lui/lei', 'noi', 'voi', 'loro'];
+  const enTo = v => 'to ' + String(v.en).replace(/^to /, '');
+  const tagOf = (v, p, k) => `${PSHORT[p]} + ${v.it} (${enTo(v)}) (${auxOf(v)}), ${(k === 'pc' ? 'was doing (stavo + gerundio)' : TENLBL[k])}`;
   const NOSLOT = n => n === 2 || n === 5 ? 'This verb is not normally used with stare + gerund, so Italian uses the simple present or imperfect instead.' : 'This time slot does not sound natural with this verb, so there is no model sentence for it.';
   const NOEX = 'No real-life example for this verb yet. The forms are shown so you can still practise them.';
   const getV = () => VERBS.find(x => x.it === T.v) || VERBS[0];
@@ -120,6 +126,7 @@
     const v = getV(), [it, en, note] = sentence(r, v, T.p, T.f), c = COLORS[r.n - 1];
     return `<details class="cs-sec tn-rule" open style="--tc:${c}"><summary><span class="tn-num">${r.n}</span> ${esc(r.title)} <small>· ${esc(r.en)}</small></summary>
       <p class="hw-ask">Ask: ${esc(r.ask)}</p>
+      <p class="cs-note tn-tag"><b>Pattern:</b> ${esc(tagOf(v, T.p, r.k === 'pc' ? 'pc' : r.k))}</p>
       <p class="tn-clues"><b>Clue words:</b> ${r.clues.map(([a, b]) => `<span class="tn-chip" lang="it"><b>${esc(a)}</b> = ${esc(b)}</span>`).join(' ')}</p>
       <div class="tn-ex">${exBlock([it, en, note, true])}</div>
       <p class="cs-note"><b>How to make it:</b> ${esc(r.recipe)}</p>
@@ -145,6 +152,7 @@
       <p class="cs-note" style="margin-top:6px">${hasStory(v) ? '★ Model sentences are written by hand for this verb. The person and gender below change only the verb-form tables.' : 'No hand-written sentences for this verb yet: you see the forms only. Pick a ★ verb to see real-life examples.'}</p><div class="grid" style="margin-top:6px"><div><label>Person (for the form tables)</label><select onchange="tnSet('p',+this.value)">${PERSONS.map((p, i) => `<option value="${i}"${i === T.p ? ' selected' : ''}>${p} — ${ENP[i]}</option>`).join('')}</select></div>
       <div><label>Gender (for essere verbs)</label><select onchange="tnSet('f',this.value==='f')"><option value="m">Masculine</option><option value="f"${T.f ? ' selected' : ''}>Feminine</option></select></div></div>
       <div class="row" style="margin-top:8px"><button onclick="tnRandom()">🎲 Random verb</button> <button class="primary" onclick="tqMenu()">🎯 Practise</button> <button onclick="go('verbs')">Verb explorer</button></div></div>
+    <div class="card"><p class="tn-tag" lang="en"><b lang="it">${esc(v.it)}</b> (${esc(enTo(v))}) uses <b>${auxOf(v)}</b> in the compound tenses: <span lang="it">${esc(conj(v.it, 1, T.p, T.f))}</span>.</p></div>
     ${PECULIAR[v.it] ? `<div class="card"><p class="cs-note">ⓘ ${esc(PECULIAR[v.it])}</p></div>` : ''}
     ${timeline()}
     <details class="cs-sec" open><summary>The whole map in one table:&nbsp;<span lang="it">${esc(v.it)}</span></summary>
@@ -206,9 +214,9 @@
     const options = shuffle([correct, ...shuffle(uniq).slice(0, 3)]);
     let stem = m[0].slice(0, hit.at) + '____' + m[0].slice(hit.at + hit.text.length);
     return {kind: 'time', v, p, rule: r, correct, options, en: m[1],
-      stem, hint: `${v.it} (${v.en}) · what does the time of the sentence tell you?`,
+      stem, hint: `${v.it} (${enTo(v)}) (${auxOf(v)}) · what does the time of the sentence tell you?`,
       full: m[0].slice(0, hit.at) + correct + m[0].slice(hit.at + hit.text.length),
-      why: `Rule ${r.n}: ${r.title} (${r.en}). ${r.trick}`};
+      why: `Rule ${r.n}: ${r.title} (${r.en}). Remember: ${tagOf(v, p, k)}. ${r.trick}`};
   }
   const FORMQ = [[0, 'Present'], [1, 'Passato prossimo'], [2, 'Future'], [3, 'Imperfect']];
   function regularOf(k, t, p, f) {
@@ -271,6 +279,8 @@
   window.verbResult = function () {
     oldResult.apply(this, arguments);
     const v = VERBS[vi], box = document.getElementById('vr');
+    const h2 = box && box.querySelector('h2');
+    if (v && h2) h2.insertAdjacentHTML('afterend', `<p class="cs-note tn-tag"><b>${esc(tagOf(v, pi, ti))}</b></p>`);
     if (v && box) box.insertAdjacentHTML('afterbegin', `<div class="card"><button class="primary" onclick="tnOpen('${v.it.replace(/'/g, "\\'")}')">🕰️ See “${esc(v.it)}” in the 7 rules, every time period</button></div>`);
   };
 })();
