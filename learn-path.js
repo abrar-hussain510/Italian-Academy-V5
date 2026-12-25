@@ -314,7 +314,9 @@ function lpVoiceRelease(session, deliver) {
   if (deliver) session.finish();
 }
 function lpVoiceStopAll() { if (lpVoice) lpVoiceRelease(lpVoice, true); }
-['pagehide', 'blur'].forEach(name => window.addEventListener(name, lpVoiceStopAll));
+window.addEventListener('pagehide', lpVoiceStopAll);
+/* The iPhone permission pop-up also blurs the page, so ignore blur until listening has really started. */
+window.addEventListener('blur', () => { if (lpVoice && lpVoice.started) lpVoiceStopAll(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden) lpVoiceStopAll(); });
 
 /* options: {lang, say(message), onInterim(text), onFinal(text, alternatives), onStart(), onStop()} */
@@ -337,7 +339,12 @@ function lpVoiceListen(options) {
     lpVoice = session;
     rec.lang = options.lang || 'it-IT'; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 3;
     const quietAfter = ms => { clearTimeout(session.silence); session.silence = setTimeout(() => lpVoiceRelease(session, true), ms); };
-    rec.onstart = () => { say('Listening… speak now. It stops by itself.'); options.onStart && options.onStart(); };
+    rec.onstart = () => {
+      session.started = true;
+      clearTimeout(session.noSpeech); clearTimeout(session.limit);
+      session.noSpeech = setTimeout(() => lpVoiceRelease(session, true), 7000);
+      session.limit = setTimeout(() => lpVoiceRelease(session, true), 20000);
+      say('Listening… speak now. It stops by itself.'); options.onStart && options.onStart(); };
     rec.onresult = event => {
       clearTimeout(session.noSpeech);
       const results = Array.from(event.results);
@@ -350,8 +357,9 @@ function lpVoiceListen(options) {
     rec.onspeechend = () => quietAfter(500);
     rec.onerror = event => { session.problem = event.error; lpVoiceRelease(session, true); };
     rec.onend = () => lpVoiceRelease(session, true);
-    session.noSpeech = setTimeout(() => lpVoiceRelease(session, true), 7000);
-    session.limit = setTimeout(() => lpVoiceRelease(session, true), 20000);
+    /* Before it starts, allow time to read and answer the permission pop-up. */
+    session.limit = setTimeout(() => lpVoiceRelease(session, true), 45000);
+    say('Starting the microphone. Tap Allow if your phone asks.');
     try { rec.start(); } catch (e) { session.problem = e.name === 'InvalidStateError' ? 'busy' : e.message; lpVoiceRelease(session, true); }
   };
   start();
@@ -371,7 +379,9 @@ micStart5 = function (inputId, statusId) {
   if (!input) return;
   const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
   const fill = text => { input.value = text; input.dispatchEvent(new Event('input', {bubbles: true})); };
-  lpVoiceListen({lang: 'it-IT', say, onInterim: fill, onFinal: text => { fill(text); say('Done: ' + text); }});
+  const button = window.event && window.event.target && window.event.target.closest ? window.event.target.closest('button') : null;
+  lpVoiceListen({lang: 'it-IT', say, onInterim: fill, onFinal: text => { fill(text); say('Done: ' + text); },
+    onStart: () => button && button.classList.add('lp-listening'), onStop: () => button && button.classList.remove('lp-listening')});
 };
 stopMic = lpVoiceStopAll;
 

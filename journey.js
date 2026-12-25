@@ -58,7 +58,15 @@ const jOpenResult = globalOpen;
 globalOpen = function (index) { jOpenResult(index); jSearch(false); };
 
 const jRender = render;
+let jPlace = '';
 render = function () {
+  /* Leaving a page switches the microphone and any recording off. */
+  const place = `${current}|${courseId}`;
+  if (jPlace && place !== jPlace) {
+    if (lpVoice) lpVoiceRelease(lpVoice, false);
+    if (rec5?.state === 'recording') rec5.stop();
+  }
+  jPlace = place;
   jRender();
   const lessonOpen = current === 'course5' && courseId !== null && LESSONS[courseId]?.level === state.level;
   const root = jRoots[current] && !lessonOpen;

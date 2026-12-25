@@ -1610,7 +1610,7 @@ let coachPrefill='',coachResult=null;
 VIEWS.coach=function(){
   return `<div class="card"><h1>🩺 Sentence coach</h1><p class="muted">Write or speak an Italian sentence. The coach will <b>check it, explain mistakes in English, and show the correction</b>.</p>
     <label>La tua frase in italiano / Your Italian sentence</label><textarea id="coachInput" placeholder="es. Io ho andato in Milano ieri.">${esc(coachPrefill)}</textarea>
-    <div class="row" style="margin-top:10px"><button class="primary" onclick="runCoach()">🩺 Controlla</button><button onclick="coachMic()">🎙️ Dettare</button><button onclick="stopMic()">⏹ Stop</button><button onclick="document.getElementById('coachInput').value='';document.getElementById('coachOut').innerHTML='';coachPrefill='';">🗑️ Pulisci</button></div>
+    <div class="row" style="margin-top:10px"><button class="primary" onclick="runCoach()">🩺 Controlla</button><button onclick="coachMic()">🎤 Speak</button><button onclick="stopMic()">⏹ Stop</button><button onclick="document.getElementById('coachInput').value='';document.getElementById('coachOut').innerHTML='';coachPrefill='';">🗑️ Pulisci</button></div>
     <p id="coachMicStatus" class="muted"></p><div id="coachOut"></div></div>
   <div class="card"><h2>What the coach catches</h2><ul>
     <li><b>Auxiliary errors:</b> "ho andato" → "sono andato"</li>
