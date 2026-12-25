@@ -297,18 +297,32 @@ const lpNorm = text => String(text || '').normalize('NFC').toLowerCase().replace
   .replace(/[.,!?;:«»"“”()¿¡…—–€%-]/g, ' ').replace(/\s*'\s*/g, "' ").replace(/\s+/g, ' ').trim();
 const lpTokens = text => lpNorm(text).split(' ').filter(Boolean);
 
-/* One shared recogniser for every microphone button. iPhone Safari often never fires "end" and keeps the
-   microphone open, and refuses a new start while an old one is alive. So: interim results, stop by itself
-   after a short silence, deliver the text without waiting for "end", and always abort to release the mic. */
-let lpVoice = null;
+/* One shared recogniser for every microphone button.
+   iPhone and iPad (WebKit bug 321436, iOS 26-27, open in December 2026): after a session is cut with stop() or abort(),
+   every later one opens the microphone but hears nothing. What works on real devices: say a short phrase first, start a
+   new recogniser 0.4 s after it ends, never use continuous, and never cut a session. So on iOS the text is
+   used as soon as you pause, while the recogniser closes by itself. Other browsers are stopped at once. */
+const lpIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let lpVoice = null, lpClosing = null;
 function lpVoiceRelease(session, deliver) {
   if (!session || session.done) return;
   session.done = true;
-  clearTimeout(session.silence); clearTimeout(session.noSpeech); clearTimeout(session.limit);
+  ['silence', 'noSpeech', 'limit', 'lead'].forEach(name => clearTimeout(session[name]));
   const rec = session.rec;
-  rec.onresult = rec.onerror = rec.onstart = rec.onspeechend = null;
-  try { rec.stop(); } catch (e) {}
-  setTimeout(() => { try { rec.abort(); } catch (e) {} }, 250);
+  if (rec) {
+    rec.onresult = rec.onerror = rec.onstart = rec.onspeechend = null;
+    if (!lpIOS) {
+      rec.onend = null;
+      try { rec.stop(); } catch (e) {}
+      setTimeout(() => { try { rec.abort(); } catch (e) {} }, 250);
+    } else if (!session.ended) {
+      lpClosing = session;
+      const closed = () => { session.ended = true; clearTimeout(session.kill); if (lpClosing === session) lpClosing = null; };
+      rec.onend = closed;
+      /* Last resort, so the microphone never stays open. */
+      session.kill = setTimeout(() => { try { rec.abort(); } catch (e) {} closed(); }, 20000);
+    }
+  }
   if (lpVoice === session) lpVoice = null;
   session.onStop && session.onStop();
   if (deliver) session.finish();
@@ -319,32 +333,54 @@ window.addEventListener('pagehide', lpVoiceStopAll);
 window.addEventListener('blur', () => { if (lpVoice && lpVoice.started) lpVoiceStopAll(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden) lpVoiceStopAll(); });
 
-/* options: {lang, say(message), onInterim(text), onFinal(text, alternatives), onStart(), onStop()} */
+/* Say "Ti ascolto" (I'm listening), then call next() once. */
+function lpLeadIn(session, next) {
+  let gone = false;
+  const go = wait => { if (gone) return; gone = true; clearTimeout(session.lead); session.lead = setTimeout(() => { if (!session.done) next(); }, wait); };
+  const engine = window.speechSynthesis;
+  if (!engine || !window.SpeechSynthesisUtterance) { go(0); return; }
+  try {
+    if (engine.speaking || engine.pending) stopSpeak();
+    const phrase = session.phrase = new SpeechSynthesisUtterance('Ti ascolto');
+    phrase.lang = 'it-IT';
+    const voice = italianVoices5().find(item => item.voiceURI === state.voice5) || italianVoices5()[0];
+    if (voice) phrase.voice = voice;
+    phrase.onend = () => go(400);
+    phrase.onerror = () => go(0);
+    session.lead = setTimeout(() => go(0), 4000);
+    engine.speak(phrase);
+  } catch (e) { go(0); }
+}
+
+/* options: {lang, say(message), onInterim(text), onFinal(text, alternatives), onStart(), onStop(), typed()}
+   typed() opens a text box for the keyboard microphone, which this bug does not touch. */
 function lpVoiceListen(options) {
   const say = options.say || (() => {});
   if (lpVoice) { lpVoiceRelease(lpVoice, true); return; }            /* second tap = stop now */
+  const failed = message => { say(message); options.typed && options.typed(); };
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!Recognition) { say('Voice input is not available here. Tap the text box and use the microphone key on your keyboard.'); return; }
-  try { stopSpeak(); } catch (e) {}
+  if (!Recognition) { failed('Voice input is not available here. Use the microphone key on your keyboard.'); return; }
+  const session = {rec: null, done: false, ended: false, text: '', alternatives: [], problem: '', onStop: options.onStop};
+  session.finish = () => {
+    const p = session.problem;
+    if (session.text) options.onFinal(session.text, session.alternatives.length ? session.alternatives : [session.text]);
+    else if (p === 'not-allowed' || p === 'service-not-allowed') failed(lpIOS ? 'The iPhone blocked the microphone. Use the microphone key on your keyboard. It works without this permission.' : 'Microphone blocked. Allow it in your browser settings, or use the keyboard microphone.');
+    else if (p && p !== 'aborted' && p !== 'no-speech') failed('Could not hear clearly (' + p + '). Tap 🎤 to try again.');
+    else failed(lpIOS ? 'The iPhone did not pass on any words. Try again in a minute, or use the microphone key on your keyboard.' : 'No words heard. Tap 🎤 and speak a little closer.');
+  };
+  lpVoice = session;
   const start = () => {
-    const rec = new Recognition();
-    const session = {rec, done: false, text: '', alternatives: [], problem: '', onStop: options.onStop};
-    session.finish = () => {
-      const p = session.problem;
-      if (session.text) options.onFinal(session.text, session.alternatives.length ? session.alternatives : [session.text]);
-      else if (p === 'not-allowed' || p === 'service-not-allowed') say('Microphone blocked. Allow it in Settings › Safari › Microphone, or use the keyboard microphone in the text box.');
-      else if (p && p !== 'aborted' && p !== 'no-speech') say('Could not hear clearly (' + p + '). Tap 🎤 to try again.');
-      else say('No words heard. Tap 🎤 and speak a little closer to the phone.');
-    };
-    lpVoice = session;
+    const rec = session.rec = new Recognition();
     rec.lang = options.lang || 'it-IT'; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 3;
     const quietAfter = ms => { clearTimeout(session.silence); session.silence = setTimeout(() => lpVoiceRelease(session, true), ms); };
     rec.onstart = () => {
       session.started = true;
       clearTimeout(session.noSpeech); clearTimeout(session.limit);
-      session.noSpeech = setTimeout(() => lpVoiceRelease(session, true), 7000);
+      session.noSpeech = setTimeout(() => lpVoiceRelease(session, true), lpIOS ? 9000 : 7000);
       session.limit = setTimeout(() => lpVoiceRelease(session, true), 20000);
-      say('Listening… speak now. It stops by itself.'); options.onStart && options.onStart(); };
+      say('Listening… speak now. It stops by itself.');
+      options.onStart && options.onStart();
+    };
     rec.onresult = event => {
       clearTimeout(session.noSpeech);
       const results = Array.from(event.results);
@@ -352,24 +388,47 @@ function lpVoiceListen(options) {
       const last = results[results.length - 1];
       if (results.length === 1) session.alternatives = Array.from(last).map(alt => alt.transcript.trim()).filter(Boolean);
       if (session.text) { say('Heard: ' + session.text); options.onInterim && options.onInterim(session.text); }
-      if (last.isFinal) lpVoiceRelease(session, true); else quietAfter(1400);
+      if (last.isFinal) lpVoiceRelease(session, true); else quietAfter(lpIOS ? 1800 : 1400);
     };
-    rec.onspeechend = () => quietAfter(500);
-    rec.onerror = event => { session.problem = event.error; lpVoiceRelease(session, true); };
-    rec.onend = () => lpVoiceRelease(session, true);
+    rec.onspeechend = () => quietAfter(lpIOS ? 1200 : 500);
+    rec.onerror = event => { session.problem = event.error; if (!lpIOS || !session.text) lpVoiceRelease(session, true); };
+    rec.onend = () => { session.ended = true; lpVoiceRelease(session, true); };
     /* Before it starts, allow time to read and answer the permission pop-up. */
     session.limit = setTimeout(() => lpVoiceRelease(session, true), 45000);
-    say('Starting the microphone. Tap Allow if your phone asks.');
-    try { rec.start(); } catch (e) { session.problem = e.name === 'InvalidStateError' ? 'busy' : e.message; lpVoiceRelease(session, true); }
+    say(lpIOS ? 'Starting the microphone…' : 'Starting the microphone. Allow it if your browser asks.');
+    try { rec.start(); } catch (e) { session.ended = true; session.problem = e.name === 'InvalidStateError' ? 'busy' : e.message; lpVoiceRelease(session, true); }
   };
-  start();
+  if (!lpIOS) {
+    if (window.speechSynthesis?.speaking || window.speechSynthesis?.pending) try { stopSpeak(); } catch (e) {}
+    start();
+    return;
+  }
+  /* Let the previous recording close by itself first. */
+  const asked = Date.now();
+  const ready = () => {
+    if (session.done) return;
+    if (!lpClosing) { say('Wait for “Ti ascolto”, then speak.'); lpLeadIn(session, start); return; }
+    if (Date.now() - asked > 8000) { session.problem = 'busy'; session.done = true; lpVoice = null; failed('The iPhone is still closing the last recording. Try again in a minute, or use the microphone key on your keyboard.'); return; }
+    say('One moment, closing the last recording…');
+    session.lead = setTimeout(ready, 250);
+  };
+  ready();
+}
+/* Show a button that opens a text box. Focusing it from a tap brings up the keyboard, with its microphone key. */
+function lpTypedHelp(statusId, fieldId) {
+  const status = document.getElementById(statusId), field = document.getElementById(fieldId);
+  if (!status || !field) return;
+  const button = document.createElement('button');
+  button.type = 'button'; button.className = 'lp-keyboard'; button.textContent = 'Open the keyboard';
+  button.addEventListener('click', () => { field.scrollIntoView({block: 'center'}); field.focus(); });
+  status.append(document.createElement('br'), button);
 }
 
-function lpListen(lang, statusId, onText) {
+function lpListen(lang, statusId, onText, fieldId) {
   const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
   const tapped = window.event && window.event.target;
   const button = tapped && tapped.closest ? tapped.closest('button') : null;
-  lpVoiceListen({lang, say, onFinal: (text, alternatives) => onText(text, alternatives),
+  lpVoiceListen({lang, say, onFinal: (text, alternatives) => onText(text, alternatives), typed: () => fieldId && lpTypedHelp(statusId, fieldId),
     onStart: () => button && button.classList.add('lp-listening'), onStop: () => button && button.classList.remove('lp-listening')});
 }
 
@@ -380,7 +439,7 @@ micStart5 = function (inputId, statusId) {
   const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
   const fill = text => { input.value = text; input.dispatchEvent(new Event('input', {bubbles: true})); };
   const button = window.event && window.event.target && window.event.target.closest ? window.event.target.closest('button') : null;
-  lpVoiceListen({lang: 'it-IT', say, onInterim: fill, onFinal: text => { fill(text); say('Done: ' + text); },
+  lpVoiceListen({lang: 'it-IT', say, typed: () => lpTypedHelp(statusId, inputId), onInterim: fill, onFinal: text => { fill(text); say('Done: ' + text); },
     onStart: () => button && button.classList.add('lp-listening'), onStop: () => button && button.classList.remove('lp-listening')});
 };
 stopMic = lpVoiceStopAll;
@@ -424,7 +483,7 @@ function lessonSayAnswer(id) {
   const question = lesson.questions[run.qi];
   if (!question || Number.isInteger(run.picks[run.qi])) return;
   const choices = question[1];
-  lpListen(lpChoiceLang(choices), 'lpQuizMic', (heard, alternatives) => lessonUseSpoken(id, heard, alternatives));
+  lpListen(lpChoiceLang(choices), 'lpQuizMic', (heard, alternatives) => lessonUseSpoken(id, heard, alternatives), 'lpQuizSay');
 }
 function lessonUseSpoken(id, heard, alternatives = [heard]) {
   const lesson = lessonWorkshops.get(id);
@@ -467,15 +526,20 @@ function speakModels(lesson) {
   return [...new Set(models)].slice(0, 4);
 }
 function lessonRepeat(id, index) {
-  const target = speakModels(lessonWorkshops.get(id))[index];
-  lpListen('it-IT', 'lpRep' + index, (heard, alternatives) => {
-    const best = alternatives.map(alt => lpRepeatScore(target, alt)).sort((a, b) => b.percent - a.percent)[0];
+  lpListen('it-IT', 'lpRep' + index, (heard, alternatives) => lessonRepeatScore(id, index, alternatives), 'lpRepSay' + index);
+}
+function lessonRepeatTyped(id, index) {
+  const field = document.getElementById('lpRepSay' + index);
+  if (field && field.value.trim()) { lessonRepeatScore(id, index, [field.value.trim()]); field.value = ''; field.blur(); }
+}
+function lessonRepeatScore(id, index, alternatives) {
+    const target = speakModels(lessonWorkshops.get(id))[index];
+    const best = alternatives.map(heard => ({heard, ...lpRepeatScore(target, heard)})).sort((a, b) => b.percent - a.percent)[0];
     const box = document.getElementById('lpRep' + index);
     if (!box) return;
     const verdict = best.percent >= 90 ? '🎉 Excellent' : best.percent >= 70 ? '👍 Good' : '🔁 Try again';
-    box.innerHTML = `<b>${verdict} · ${best.percent}%</b> — heard “${esc(heard)}”${best.missed.length ? `<br>Listen again for: <b lang="it">${esc(best.missed.join(', '))}</b>` : ''}`;
+    box.innerHTML = `<b>${verdict} · ${best.percent}%</b> — heard “${esc(best.heard)}”${best.missed.length ? `<br>Listen again for: <b lang="it">${esc(best.missed.join(', '))}</b>` : ''}`;
     if (best.percent >= 70) { state.speakingReps = (state.speakingReps || 0) + 1; save(); }
-  });
 }
 
 /* Own sentences: general rule checker plus this lesson's own common mistakes and vocabulary. */
@@ -543,7 +607,7 @@ function lessonSpeakOwn(id) {
     field.value = (field.value.trim() ? field.value.trim() + ' ' : '') + heard.charAt(0).toUpperCase() + heard.slice(1) + (/[.!?]$/.test(heard) ? '' : '.');
     document.getElementById('lpOwnMic').textContent = 'Heard. Checking…';
     lessonCheckOwn(id);
-  });
+  }, 'lpOwn');
 }
 function speakStepBody(lesson, id) {
   const models = speakModels(lesson);
@@ -551,7 +615,7 @@ function speakStepBody(lesson, id) {
   return `<h2>Speaking</h2><p>${esc(lesson.speaking)}</p>
     <h3>1 · Repeat after me</h3><p class="lp-hint">Listen, then tap 🎤 and say the sentence. You get a score and the words to practise.</p>
     ${models.map((it, index) => `<div class="lp-say"><p lang="it">${esc(it)}</p>${audioBtn(it)}<button class="lp-mic" onclick="lessonRepeat(${id}, ${index})" >🎤 Say it</button>
-      <span id="lpRep${index}" class="lp-rep" aria-live="polite"></span></div>`).join('')}
+      <span id="lpRep${index}" class="lp-rep" aria-live="polite"></span>${lpIOS ? `<div class="lp-dictate"><input id="lpRepSay${index}" lang="it" aria-label="Say it with the keyboard microphone" placeholder="…or use the keyboard mic" autocomplete="off" onkeydown="if(event.key==='Enter')lessonRepeatTyped(${id}, ${index})"><button onclick="lessonRepeatTyped(${id}, ${index})">Check</button></div>` : ''}</div>`).join('')}
     <h3>2 · Make your own sentences</h3>
     <p class="lp-hint">Use this lesson: <b lang="it">${esc(words.slice(0, 6).map(item => item.show).join(' · '))}</b></p>
     <textarea id="lpOwn" lang="it" rows="3" placeholder="Tap 🎤 Speak, or tap here and use the keyboard microphone">${esc(speakDrafts[id] || '')}</textarea>
