@@ -4,7 +4,7 @@ Last updated: 15 December 2026 · Milestone 3 in progress (A2 lessons and speaki
 Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `fd78c6e`, published 15 December 2026 with your approval: the `0de89d9` release plus the iPhone microphone fix)
 Status: **in development — not complete.** Everything up to `fd78c6e` is published to `main`. New work (A2 units 116–118, the A2 final, then B1) continues on `dev/v6-milestone-1` until the next approved release.
 
-## New interface (branch `new-interface`, 25 December 2026, not live yet)
+## New interface (live since 25 December 2026; previous version is commit `8e0ce03`)
 
 - `journey.js` and `journey.css` load last and replace the Home, Journey (course path), Practise, Grammar, verb and session screens. Lessons, exams and saved-progress fields are unchanged.
 - The course is shown as a train line, one city per level: Torino, Genova, Firenze, Roma, Napoli, Palermo.
