@@ -4,6 +4,15 @@ Last updated: 15 December 2026 · Milestone 3 in progress (A2 lessons and speaki
 Live site: https://abrar-hussain510.github.io/Italian-Academy-V5/ (serving `fd78c6e`, published 15 December 2026 with your approval: the `0de89d9` release plus the iPhone microphone fix)
 Status: **in development — not complete.** Everything up to `fd78c6e` is published to `main`. New work (A2 units 116–118, the A2 final, then B1) continues on `dev/v6-milestone-1` until the next approved release.
 
+## New interface (branch `new-interface`, 25 December 2026, not live yet)
+
+- `journey.js` and `journey.css` load last and replace the Home, Journey (course path), Practise, Grammar, verb and session screens. Lessons, exams and saved-progress fields are unchanged.
+- The course is shown as a train line, one city per level: Torino, Genova, Firenze, Roma, Napoli, Palermo.
+- **My mistakes** (`state.mistakes`): wrong answers from lesson quizzes, the practice quiz, and the tense, endings, helping-words and pronoun quizzes. An item returns after 1, 3 and 7 days and leaves after four right answers in a row. Final exams are not included.
+- **Daily session** (`state.daily`): 5 flashcards, up to 4 mistakes (verb endings if there are none), 5 word-order sentences and 3 questions on the verb of the day.
+- Fonts are stored in `fonts/` (SIL Open Font License) so they work offline. The cache is `studio-30`.
+- Not tested on a real iPhone.
+
 ## Counts (from `node tools/validate.js`)
 
 The validator reports these counts separately. A **catalogue entry** is any lesson unit in the course list. A **complete lesson** meets every item of the standard below. An **expanded** unit has a full lesson section but may still fall short of that standard.

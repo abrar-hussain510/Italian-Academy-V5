@@ -68,7 +68,7 @@
     if (state.picked !== null) return;
     const q = state.qs[state.i];
     state.picked = k;
-    if (q.choices[k] === q.answer) state.score++; else state.wrong.push(q);
+    if (q.choices[k] === q.answer) state.score++; else { state.wrong.push(q); window.recordMistake?.({q: q.prompt, a: q.answer, opts: q.choices, why: q.rule, src: 'Endings quiz'}); }
     render();
   };
   window.eqNext = function () {

@@ -243,7 +243,7 @@
     Q.qs = Array.from({length: 10}, () => mode === 'time' ? timeQuestion() : mode === 'form' ? formQuestion() : (Math.random() < 0.5 ? timeQuestion() : formQuestion()));
     render();
   };
-  window.tqPick = k => { if (Q.picked !== null) return; Q.picked = k; const q = Q.qs[Q.i]; if (q.options[k] === q.correct) Q.score++; else Q.wrong.push(q); render(); };
+  window.tqPick = k => { if (Q.picked !== null) return; Q.picked = k; const q = Q.qs[Q.i]; if (q.options[k] === q.correct) Q.score++; else { Q.wrong.push(q); window.recordMistake?.({q: `${q.stem} (${q.en})`, a: q.correct, opts: q.options, why: q.why, src: 'Tense quiz'}); } render(); };
   window.tqNext = () => {
     Q.i++; Q.picked = null;
     if (Q.i >= Q.qs.length) { try { const key = 'ia-tq-' + Q.mode, best = +localStorage.getItem(key) || 0; if (Q.score > best) localStorage.setItem(key, Q.score); } catch (e) { /* ignore */ } }

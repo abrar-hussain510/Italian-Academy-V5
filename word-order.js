@@ -36,6 +36,8 @@
       <li><b>Place and time are flexible:</b> <i lang="it">Domani vado a Roma.</i> = <i lang="it">Vado a Roma domani.</i></li>
       <li><b>With c’è, place comes first:</b> <i lang="it">Sulla tessera c’è il mio nome.</i> = On the card there is my name.</li>
     </ol></details>`;
+  window.wordOrderPool = pool;
+  window.wordOrderTokens = tokensOf;
   window.wordOrderBlock = function (lesson) {
     const items = pool(lesson).slice(0, 5);
     let html = `<h3>Word order</h3>${CHEAT}`;

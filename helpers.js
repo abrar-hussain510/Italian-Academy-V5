@@ -135,7 +135,7 @@
     S.qs = shuffle(all).slice(0, 10).map(question); S.i = 0; S.score = 0; S.picked = null; S.wrong = []; S.on = true;
     go('helpquiz');
   };
-  window.hwPick = function (k) { if (S.picked !== null) return; const q = S.qs[S.i]; S.picked = k; if (q.choices[k] === q.form) S.score++; else S.wrong.push(q); render(); };
+  window.hwPick = function (k) { if (S.picked !== null) return; const q = S.qs[S.i]; S.picked = k; if (q.choices[k] === q.form) S.score++; else { S.wrong.push(q); window.recordMistake?.({q: `${q.blank} (${q.en})`, a: q.form, opts: q.choices, why: `${q.p.id} + ${q.art} = ${q.form}. ${q.it}`, src: 'Helping words quiz'}); } render(); };
   window.hwNext = function () { S.i++; S.picked = null; render(); };
   const quizView = () => {
     if (!S.on) return `<section class="hero4"><h1>Helping words quiz</h1></section><button class="primary" onclick="hwStart()">Start</button> <button onclick="go('helpers')">← Lesson</button>`;

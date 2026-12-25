@@ -143,7 +143,7 @@
     return {...item, blank, options: shuffle([item.form, ...others])};
   }
   window.prStart = function () { S.qs = shuffle(items).slice(0, 10).map(build); S.i = 0; S.score = 0; S.picked = null; S.wrong = []; S.on = true; go('pronquiz'); };
-  window.prPick = function (k) { if (S.picked !== null) return; const q = S.qs[S.i]; S.picked = k; if (q.options[k] === q.form) S.score++; else S.wrong.push(q); render(); };
+  window.prPick = function (k) { if (S.picked !== null) return; const q = S.qs[S.i]; S.picked = k; if (q.options[k] === q.form) S.score++; else { S.wrong.push(q); window.recordMistake?.({q: `${q.blank} (${q.en})`, a: q.form, opts: q.options, why: q.rule, src: 'Pronouns quiz'}); } render(); };
   window.prNext = function () { S.i++; S.picked = null; render(); };
   const quizView = () => {
     if (!S.on) return `<section class="hero4"><h1>Pronouns quiz</h1></section><button class="primary" onclick="prStart()">Start</button> <button onclick="go('pronouns')">← Lesson</button>`;
