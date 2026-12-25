@@ -424,7 +424,42 @@ function lpTypedHelp(statusId, fieldId) {
   status.append(document.createElement('br'), button);
 }
 
-function lpListen(lang, statusId, onText, fieldId) {
+/* iPhone and iPad: 🎤 opens the text box, because the keyboard's own microphone always works and needs no permission.
+   The app's microphone stays available as a small second option. */
+function lpKeyboard(statusId, fieldId, direct) {
+  const status = document.getElementById(statusId), field = document.getElementById(fieldId);
+  if (!lpIOS || !field) return false;
+  if (status) {
+    status.textContent = 'Now tap the 🎤 key on your keyboard and speak.';
+    const other = document.createElement('button');
+    other.type = 'button'; other.className = 'lp-other-mic'; other.textContent = 'Use the app microphone instead';
+    other.addEventListener('click', () => { field.blur(); direct(); });
+    status.append(document.createElement('br'), other);
+  }
+  field.focus();
+  field.scrollIntoView({block: 'center'});
+  return true;
+}
+/* Dictation adds whole words at once and typing adds one letter at a time. Only dictated text is checked by itself. */
+const lpDictated = {timer: 0, field: null, length: 0};
+document.addEventListener('focusin', event => { if (event.target.value !== undefined) { clearTimeout(lpDictated.timer); lpDictated.field = event.target; lpDictated.length = event.target.value.length; } });
+document.addEventListener('input', event => {
+  const field = event.target;
+  if (!lpIOS || !event.isTrusted || !/^(lpQuizSay|lpRepSay\d+|lpOwn|coachInput)$/.test(field.id)) return;
+  const grew = field.value.length - (lpDictated.field === field ? lpDictated.length : 0);
+  lpDictated.field = field; lpDictated.length = field.value.length;
+  clearTimeout(lpDictated.timer);
+  if (grew < 2 && !/dictation/i.test(event.inputType || '')) return;
+  lpDictated.timer = setTimeout(() => {
+    if (!field.isConnected || !field.value.trim()) return;
+    if (field.id === 'lpOwn') lessonCheckOwn(courseId);
+    else if (field.id === 'coachInput') runCoach();
+    else field.nextElementSibling.click();
+  }, field.tagName === 'TEXTAREA' ? 2600 : 1800);
+});
+
+function lpListen(lang, statusId, onText, fieldId, direct) {
+  if (!direct && fieldId && lpKeyboard(statusId, fieldId, () => lpListen(lang, statusId, onText, fieldId, true))) return;
   const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
   const tapped = window.event && window.event.target;
   const button = tapped && tapped.closest ? tapped.closest('button') : null;
@@ -433,9 +468,10 @@ function lpListen(lang, statusId, onText, fieldId) {
 }
 
 /* The Coach, Talk and Voice lab text boxes use the same listener. */
-micStart5 = function (inputId, statusId) {
+micStart5 = function (inputId, statusId, direct) {
   const input = document.getElementById(inputId);
   if (!input) return;
+  if (!direct && lpKeyboard(statusId, inputId, () => micStart5(inputId, statusId, true))) return;
   const say = message => { const status = document.getElementById(statusId); if (status) status.textContent = message; };
   const fill = text => { input.value = text; input.dispatchEvent(new Event('input', {bubbles: true})); };
   const button = window.event && window.event.target && window.event.target.closest ? window.event.target.closest('button') : null;

@@ -212,3 +212,4 @@
 @media (prefers-reduced-motion: reduce) { .j-train, .j-line i { animation: none; transition: none; } }
 
 .studio .lp-keyboard { min-height: 46px; margin-top: 8px; padding: 0 18px; border: 0; border-radius: 23px; background: var(--yellow); color: #14285a; font-weight: 700; }
+.studio .lp-other-mic { min-height: 44px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 14px; text-decoration: underline; }
