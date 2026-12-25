@@ -38,7 +38,7 @@
     });
     everyday6.forEach(row => { add(row[1]); add(row[3]); }); familyRows.forEach(row => add(row.it));
     VISUAL.forEach(group => group.items.forEach(item => { add(item[0]); add(item[3]); })); NATIVE.forEach(group => group.phrases.forEach(item => add(item[0])));
-    HR.forEach(item => { add(item.a); add(item.q); }); CITIES.forEach(add); COUNTRIES.forEach(add);
+    HR.forEach(item => { add(item.a); add(item.q); }); window.prepositionData?.sentences.forEach(add); CITIES.forEach(add); COUNTRIES.forEach(add);
     return lexicon;
   }
   function known(word) {
@@ -84,6 +84,11 @@
   const MODAL = new Set(['potere', 'volere', 'dovere']);
   const NOT_VERB = new Set('sei sono stato stata porta conto parti parte volta volto lista visita cura prova via fine resta posta sera cena pranzo ora arrivo ritorno lavoro lavori ordine costo costi aiuto uso gioco bisogno cambio invito inviti vista vini viaggi viaggio'.split(' '));
 
+  /* Common regular verbs that have no page in the app. They still count as a verb in the sentence. */
+  const PRESENT = new Set('restare cenare pranzare cucinare camminare guidare giocare cantare ballare nuotare viaggiare visitare affittare riposare sperare continuare lasciare portare passare entrare girare contare imparare cominciare iniziare aiutare incontrare invitare ordinare pagare cercare provare riparare pulire spedire preferire vendere correre ridere piangere'.split(' ').flatMap(verb => {
+    const stem = verb.slice(0, -3), are = verb.endsWith('are');
+    return ['o', 'i', ...(are ? ['a', 'ate', 'ano'] : ['e', 'ete', 'ite', 'ono', 'isco', 'isci', 'isce', 'iscono'])].map(end => (stem + (/[cg]$/.test(stem) && are && end === 'i' ? 'h' : '') + end).replace(/ii$/, 'i'));
+  }));
   function strictIssues(text) {
     const source = clean(text), out = [];
     const tokens = [...source.matchAll(/[A-Za-zÀ-ÿ]+'?|[.!?;:,]/g)].map(hit => ({raw: hit[0], at: hit.index, w: hit[0].toLowerCase()}));
@@ -135,7 +140,7 @@
       }
     });
     /* Domani a Milano: a time word or a subject, but no verb */
-    const plain = tokens.filter(token => !stop(token)), hasVerb = plain.some(token => map.has(token.w) || /(are|ere|ire|arsi|ersi|irsi|ando|endo|iamo|at[oaie]|ut[oaie]|it[oaie])$/.test(token.w) || /^(ecco|c'|c'è|buon.*|ciao|grazie|scusi|scusa)$/.test(token.w));
+    const plain = tokens.filter(token => !stop(token)), hasVerb = plain.some(token => map.has(token.w) || PRESENT.has(token.w) || /(are|ere|ire|arsi|ersi|irsi|ando|endo|iamo|at[oaie]|ut[oaie]|it[oaie])$/.test(token.w) || /^(ecco|c'|c'è|buon.*|ciao|grazie|scusi|scusa)$/.test(token.w));
     if (!hasVerb && plain.length >= 3 && !/[?]/.test(source) && !/per favore|per piacere|prego|a domani/i.test(source) && (plain[0].w in SUBJECT || /^(domani|oggi|ieri|stasera)$/.test(plain[0].w)))
       out.push({start: 0, end: 0, wrong: source, right: '', explanation: 'I can’t find a verb. Every sentence needs one, for example vado, sono or ho.', type: 'verb'});
     return out;

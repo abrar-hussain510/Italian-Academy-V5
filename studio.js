@@ -20,7 +20,7 @@ function studioIcon(name) {
 
 const studioTabs = [
   ['home6', 'home', 'Home', ['home6']],
-  ['course5', 'learn', 'Learn', ['course5', 'levels', 'lessons', 'grammar', 'grammar4', 'words4', 'families', 'visual', 'everyday6', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli', 'patterns', 'coach']],
+  ['course5', 'learn', 'Learn', ['course5', 'levels', 'lessons', 'grammar', 'grammar4', 'words4', 'families', 'visual', 'everyday6', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'prepositions', 'prepquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli', 'patterns', 'coach']],
   ['talk4', 'talk', 'Talk', ['talk4', 'daily4', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5', 'listen4', 'writing4', 'native', 'translation']],
   ['exams4', 'exam', 'Exams', ['exams4', 'exam6', 'quiz', 'placement', 'drive6']],
   ['profile4', 'person', 'Profile', ['profile4', 'dashboard', 'cards', 'fav', 'plan4']]

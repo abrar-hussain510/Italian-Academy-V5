@@ -36,7 +36,7 @@ studioTabs.splice(0, studioTabs.length,
   ['course5', 'train', 'Journey', ['course5', 'levels', 'lessons']],
   ['practise7', 'bolt', 'Practise', ['practise7', 'session7', 'mistakes7', 'cards', 'quiz', 'talk4', 'daily4', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5',
     'listen4', 'writing4', 'native', 'translation', 'coach', 'patterns', 'words4', 'families', 'visual', 'everyday6', 'fav', 'exams4', 'finals', 'exam6', 'placement', 'drive6']],
-  ['grammar7', 'learn', 'Grammar', ['grammar7', 'grammar4', 'grammar', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli']],
+  ['grammar7', 'learn', 'Grammar', ['grammar7', 'grammar4', 'grammar', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'prepositions', 'prepquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli']],
   ['profile4', 'person', 'Profile', ['profile4', 'dashboard', 'plan4']]);
 $('studioNav').innerHTML = studioNavItems() + `<button data-studio-tab="explore" onclick="go('explore')">${studioIcon('grid')}<span>Explore academies</span></button>`;
 bottomBar6.innerHTML = studioNavItems();
@@ -376,7 +376,7 @@ window.jVerbOpen = function (index) { vi = index; ti = 0; if (current === 'verbs
 const jVerbSearch = () => `<div class="j-find"><label for="jVerbQuery">Find a verb</label><input id="jVerbQuery" type="search" placeholder="go, mangiare, work" autocomplete="off" oninput="jVerbFind(this.value)"><div id="jVerbHits"></div></div>`;
 VIEWS.grammar7 = () => `<section class="j-panel">${jVerbSearch()}<div class="j-chips" lang="it">${['essere', 'avere', 'andare', 'fare', 'venire', 'potere', 'volere', 'dovere', 'mangiare', 'parlare'].map(it => { const index = VERBS.findIndex(verb => verb.it === it); return index < 0 ? '' : `<button onclick="jVerbOpen(${index})">${it}</button>`; }).join('')}</div></section>
   ${jTiles([['tenses', 'Which tense?', '7 simple rules', 'green'], ['cheat', 'Endings sheet', 'For every person', 'yellow'], ['tensequiz', 'Tense quiz', 'Pick the right tense', 'navy'], ['endquiz', 'Endings quiz', 'Tap the right form', 'red']])}
-  <h2 class="j-h">Small words</h2>${jTiles([['helpers', 'Helping words', 'al, nel, sulla, dal', 'plain'], ['pronouns', 'Pronouns', 'tu, ti, te, tuo', 'plain'], ['articoli', 'Articles', 'il, lo, la, un', 'plain'], ['modals', 'Can, must, want', 'posso, devo, voglio', 'plain']])}
+  <h2 class="j-h">Small words</h2>${jTiles([['prepositions', 'Prepositions', 'di, a, da, in, con, per', 'plain'], ['helpers', 'Helping words', 'al, nel, sulla, dal', 'plain'], ['pronouns', 'Pronouns', 'tu, ti, te, tuo', 'plain'], ['articoli', 'Articles', 'il, lo, la, un', 'plain'], ['modals', 'Can, must, want', 'posso, devo, voglio', 'plain']])}
   <h2 class="j-h">More</h2>${jTiles([['grammar', 'Grammar rules', 'By level', 'plain'], ['drills', 'Verb drills', 'Type the form', 'plain']])}`;
 
 /* ---------- Verb page ---------- */
