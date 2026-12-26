@@ -269,6 +269,6 @@
         : `<div class="card pp-speak"><button class="lp-mic" onclick="ppListen()">🎤 Say the whole sentence</button><p id="ppMic" class="lp-hint" role="status"></p><div class="lp-dictate"><input id="ppSay" lang="it" aria-label="Your sentence" placeholder="Speak or type the whole sentence" autocomplete="off" onkeydown="if(event.key==='Enter')ppSpoken(this.value)"><button onclick="ppSpoken($('ppSay').value)">Check</button></div></div>`}
       <button onclick="go('prepositions')">← Quit</button>`;
   };
-  window.prepositionData = {GROUPS, MORE, items, build, accepted, sentences: [...items, ...[...MORE, ...VERB_PREPS].flatMap(part => part[1])].map(row => row.it)};
+  window.prepositionData = {GROUPS, MORE, VERB_PREPS, items, build, accepted, sentences: [...items, ...[...MORE, ...VERB_PREPS].flatMap(part => part[1])].map(row => row.it)};
   VIEWS.prepositions = view; VIEWS.prepquiz = quizView;
 })();

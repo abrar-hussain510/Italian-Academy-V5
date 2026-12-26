@@ -1099,7 +1099,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
   const words = WORDS.map(([title, note, text]) => ({title, note, rows: lines(text).map(line => line.split('|'))}));
 
   const PLACES = ['Home', 'Gym', 'Bus', 'Train', 'Doctor', 'Manager', 'Employer', 'Warehouse', 'Farm work', 'Landlord', 'Friends', 'Shop', 'Supermarket', 'Bar and restaurant', 'Colleagues', 'Street', 'Offices'];
-  const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay']};
+  const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay'], Warehouse: ['toolwords', 'Tools: names and pictures']};
   const S = {place: '', level: 'Mix', id: '', tab: 'listen', english: true, slow: false, playing: -1, token: 0, order: [], role: '', turn: 0, hint: false, said: 0, picks: [], opts: []};
   const Q = {on: false, level: 'Mix', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
   const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
@@ -1157,9 +1157,9 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
     return `<section class="hero4"><h1>Native Italian</h1><p>Hear how Italians really talk, then take one of the parts yourself.</p><small>${finished} of ${scenes.length} conversations finished</small></section>
     ${chips(S.level, 'ntLevel')}
     <div class="j-tiles nt-top"><button class="j-tile j-red" onclick="ntSurprise()"><b>Surprise me</b><span>A random conversation</span></button><button class="j-tile j-navy" onclick="nqStart('${S.level}')"><b>Quick answers</b><span>They ask, you answer</span></button><button class="j-tile j-yellow" onclick="go('nativewords')"><b>Short words</b><span>boh, dai, magari, cioè</span></button><button class="j-tile j-green" onclick="go('native')"><b>Phrase list</b><span>By situation</span></button></div>
-    <h2 class="j-h">Choose a place</h2><div class="nt-places" role="group" aria-label="Place">${PLACES.map(place => `<button aria-pressed="${place === S.place}" class="${place === S.place ? 'active' : ''}" onclick="ntPlace('${place}')">${place}</button>`).join('')}</div>
+    <h2 class="j-h">Choose a place</h2><div class="nt-places" role="group" aria-label="Place">${PLACES.map(place => `<button aria-pressed="${place === S.place}" class="${place === S.place ? 'active' : ''}" onclick="ntPlace('${place}')">${pic('place/' + place)} ${place}</button>`).join('')}</div>
     ${WORD_PAGES[S.place] ? `<div class="nt-gym"><button class="primary" onclick="go('${WORD_PAGES[S.place][0]}')">${WORD_PAGES[S.place][1]}</button></div>` : ''}
-    ${!show.length ? `<p>No ${S.level} conversation for ${esc(S.place.toLowerCase())} yet. Tap Mix to see the other levels.</p>` : rows.map(([level, items]) => `<h2 class="j-h">${level}</h2><div class="nt-list">${items.map(item => `<button onclick="ntOpen('${item.id}')"><span><b lang="it">${esc(item.it)}</b><small>${esc(item.en)}</small></span><i>${done()[item.id] ? '✓ Done' : esc(item.topic)}</i></button>`).join('')}</div>`).join('')}`;
+    ${!show.length ? `<p>No ${S.level} conversation for ${esc(S.place.toLowerCase())} yet. Tap Mix to see the other levels.</p>` : rows.map(([level, items]) => `<h2 class="j-h">${level}</h2><div class="nt-list">${items.map(item => `<button onclick="ntOpen('${item.id}')"><em class="pic-tile">${pic('place/' + item.topic)}</em><span><b lang="it">${esc(item.it)}</b><small>${esc(item.en)}</small></span><i>${done()[item.id] ? '✓ Done' : esc(item.topic)}</i></button>`).join('')}</div>`).join('')}`;
   };
 
   /* ---------- One conversation ---------- */
@@ -1246,6 +1246,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
     if (current === 'nativeqa') render(); else go('nativeqa');
     window.scrollTo(0, 0); nqAsk();
   };
+  window.nqOpen = pair => { nqStart('Mix'); Q.list = [{...pair, options: shuffle(pair.options)}]; render(); };
   window.nqAsk = () => { const q = Q.list[Q.i]; if (q && current === 'nativeqa') sayLine(q.q, true); };
   window.nqPick = (option, spoken = '') => {
     const q = Q.list[Q.i];

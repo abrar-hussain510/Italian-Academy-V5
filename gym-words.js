@@ -10,11 +10,19 @@ function wordBook(book) {
   const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
   const part = () => PARTS.find(item => item.id === S.part) || PARTS[0];
 
+  /* A picture of the thing, or the body with the muscles in red. */
+  function wordPicture(row) {
+    if (row.part === 'exercises') return muscleMap(row.extra);
+    if (row.part === 'muscles') return muscleMap(row.it);
+    const art = pic(row.it, book.scope);
+    return art && `<span class="pic-tile">${art}</span>`;
+  }
   function rowHtml(row) {
     const label = PARTS.find(item => item.id === row.part).label;
     const detail = !row.extra ? '' : row.extraEn ? `<p class="pp-ex"><i lang="it">${esc(row.extra)}</i> ${audioBtn(row.extra)}<br><span class="muted">${esc(row.extraEn)}</span></p>`
       : `<p class="pp-ex"><span class="muted">${label}:</span> <span lang="it">${esc(row.extra)}</span>${label === 'Plural' ? ' ' + audioBtn(row.extra) : ''}</p>`;
-    return `<div class="pp-row"><p class="pp-head"><b lang="it">${esc(row.it)}</b> ${audioBtn(row.it)}<span>${esc(row.en)}</span></p>${detail}</div>`;
+    const picture = wordPicture(row);
+    return `<div class="pp-row${picture ? ' has-pic' : ''}">${picture}<div><p class="pp-head"><b lang="it">${esc(row.it)}</b> ${audioBtn(row.it)}<span>${esc(row.en)}</span></p>${detail}</div></div>`;
   }
   function results() {
     const words = searchNorm(S.query).split(' ').filter(Boolean);
@@ -23,7 +31,7 @@ function wordBook(book) {
       return `<section class="card">${hits.length ? hits.map(rowHtml).join('') : '<p>No word found. Try another word, in Italian or English.</p>'}</section>`;
     }
     const now = part();
-    return `<h2 class="j-h">${esc(now.title)}</h2><p class="muted">${now.note}</p><button class="primary" onclick="${P}Start('${now.id}')">Quiz: ${esc(now.title.toLowerCase())}</button>
+    return `<h2 class="j-h">${esc(now.title)}</h2><p class="muted">${now.note}</p>${book.map?.includes(now.id) ? bodyMap(now.id) : ''}<button class="primary" onclick="${P}Start('${now.id}')">Quiz: ${esc(now.title.toLowerCase())}</button>
       ${now.groups.map((group, k) => `<details class="cs-sec"${k < 1 ? ' open' : ''}><summary>${esc(group.title)} (${group.rows.length})</summary>${group.rows.map(rowHtml).join('')}</details>`).join('')}`;
   }
   window[P + 'Part'] = id => { S.part = id; S.query = ''; render(); };
@@ -32,7 +40,8 @@ function wordBook(book) {
     <div class="nt-places" role="group" aria-label="Topic">${PARTS.map(item => `<button aria-pressed="${item.id === S.part}" class="${item.id === S.part ? 'active' : ''}" onclick="${P}Part('${item.id}')">${esc(item.short || item.title)}</button>`).join('')}</div>
     <div class="j-find gw-find"><label for="${P}Query">${book.find}</label><input id="${P}Query" type="search" value="${esc(S.query)}" placeholder="${book.holder}" autocomplete="off" oninput="${P}Find(this.value)"></div>
     <div id="${P}Out" class="gw-out">${results()}</div>
-    <button onclick="${P}Start('')">Quiz: everything mixed</button> <button onclick="${P}Talks()">${book.talks}</button>`;
+    <button onclick="${P}Start('')">Quiz: everything mixed</button> <button onclick="${P}Talks()">${book.talks}</button>
+    <p class="pic-credit">Pictures: Fluent Emoji (Microsoft), Material Design Icons, Health Icons, react-native-body-highlighter, and game-icons.net by Lorc, Delapouite and contributors (CC BY 3.0).</p>`;
   window[P + 'Talks'] = () => { nativeTalkData.S.place = book.place; nativeTalkData.S.level = 'Mix'; go('daily4'); };
 
   /* ---------- Quiz: English to Italian, tap or speak ---------- */
@@ -71,23 +80,21 @@ function wordBook(book) {
     if (S.i >= S.list.length) return `<section class="hero4"><h1>${S.score} / ${S.list.length}</h1><p>${S.score === S.list.length ? 'Perfetto!' : 'Good practice. Look at these, then try again.'}</p></section>
       ${S.wrong.length ? `<div class="card"><h2>Review your mistakes</h2>${S.wrong.map(rowHtml).join('')}</div>` : ''}<button class="primary" onclick="${P}Start('${S.quiz}')">Again</button> <button onclick="go('${book.page}')">← ${book.title}</button>`;
     const q = S.list[S.i], done = S.picked !== null;
-    return `<section class="hero4"><small>${book.title} · ${S.i + 1} of ${S.list.length} · score ${S.score}</small><h1>${esc(q.en)}</h1></section>
+    return `<section class="hero4"><small>${book.title} · ${S.i + 1} of ${S.list.length} · score ${S.score}</small><h1>${esc(q.en)}</h1></section>${wordPicture(q) ? `<div class="pic-big">${wordPicture(q)}</div>` : ''}
       <div class="eq-choices">${q.options.map((option, k) => `<button class="eq-choice${done ? option === q.it ? ' eq-right' : option === S.picked ? ' eq-wrong' : '' : ''}" lang="it" ${done ? 'disabled' : ''} onclick="${P}Pick(${k})">${esc(option)}</button>`).join('')}</div>
       ${done ? `<div class="card"><p>${S.picked === q.it ? '<b class="wo-ok">✓ Correct!</b>' : '<b class="wo-bad">✗ Not quite.</b>'}${S.spoken ? ` You said: <span lang="it">“${esc(S.spoken)}”</span>` : ''}</p>${rowHtml(q)}<button class="primary" onclick="${P}Next()">${S.i + 1 >= S.list.length ? 'See score' : 'Next'}</button></div>`
         : `<div class="card"><button class="lp-mic" onclick="${P}Listen()">🎤 Say it in Italian</button><p id="${P}Mic" class="lp-hint" role="status"></p><div class="lp-dictate"><input id="${P}Say" lang="it" aria-label="The Italian word" placeholder="Speak or type in Italian" autocomplete="off" onkeydown="if(event.key==='Enter')${P}Spoken(this.value)"><button onclick="${P}Spoken($('${P}Say').value)">Check</button></div></div>`}
       <button onclick="go('${book.page}')">← Quit</button>`;
   };
 
-  /* The app's own search finds these words too. */
-  const oldIndex = searchIndex;
-  searchIndex = function () { return [...oldIndex(), ...all.map(row => ({it: row.it, en: row.en, page: book.page, detail: book.detail, a: searchNorm(row.it), b: searchNorm(row.en), d: searchNorm(book.detail)}))]; };
   window[book.data] = {PARTS, all, S};
+  (window.wordBooks = window.wordBooks || []).push({book, all, S});
   (window.wordBookSentences = window.wordBookSentences || []).push(...all.flatMap(row => [row.it, row.extra]));
   VIEWS[book.page] = view; VIEWS[book.quiz] = quizView;
 }
 
 wordBook({
-  prefix: 'gw', page: 'gymwords', quiz: 'gymquiz', data: 'gymData', title: 'Gym words', quizTitle: 'Gym quiz', intro: 'In palestra', from: 'from your head to the safety clips.', src: 'Gym words', find: 'Find a gym word', holder: 'belt, rope, ginocchio', place: 'Gym', talks: 'Gym conversations', detail: 'Gym', ask: 'In the gym',
+  prefix: 'gw', scope: 'gym', map: ['body', 'muscles'], page: 'gymwords', quiz: 'gymquiz', data: 'gymData', title: 'Gym words', quizTitle: 'Gym quiz', intro: 'In palestra', from: 'from your head to the safety clips.', src: 'Gym words', find: 'Find a gym word', holder: 'belt, rope, ginocchio', place: 'Gym', talks: 'Gym conversations', detail: 'Gym', ask: 'In the gym',
   parts: [
     {id: 'body', title: 'Body parts', note: 'Watch the plurals: some change gender. <i lang="it">il braccio</i> becomes <i lang="it">le braccia</i>.', label: 'Plural', groups: [
       ['Head and face', `
@@ -407,9 +414,3 @@ Oggi faccio gambe.|Today I’m doing legs.
 Sono sfinito!|I’m exhausted! (a woman: sfinita)`]]}
   ]
 });
-
-/* The app's own search finds the native conversations. */
-(function () {
-  const oldIndex = searchIndex;
-  searchIndex = function () { return [...oldIndex(), ...nativeTalkData.scenes.flatMap(scene => scene.lines.map(line => ({it: line.it, en: line.en, page: 'daily4', detail: 'Native: ' + scene.it, a: searchNorm(line.it), b: searchNorm(line.en), d: searchNorm(scene.it)})))]; };
-})();

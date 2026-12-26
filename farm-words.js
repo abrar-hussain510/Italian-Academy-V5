@@ -2,7 +2,7 @@
 
 /* Farm words, mainly for tomato work: plant, ripeness, places, tools, jobs, problems, safety, pay and what people say. Uses wordBook from gym-words.js. */
 wordBook({
-  prefix: 'fw', page: 'farmwords', quiz: 'farmquiz', data: 'farmData', title: 'Farm words', quizTitle: 'Farm quiz', intro: 'In campagna', from: 'mostly for work with tomatoes.', src: 'Farm words', find: 'Find a farm word', holder: 'crate, twine, maturo', place: 'Farm work', talks: 'Farm conversations', detail: 'Farm', ask: 'On the farm',
+  prefix: 'fw', scope: 'farm', page: 'farmwords', quiz: 'farmquiz', data: 'farmData', title: 'Farm words', quizTitle: 'Farm quiz', intro: 'In campagna', from: 'mostly for work with tomatoes.', src: 'Farm words', find: 'Find a farm word', holder: 'crate, twine, maturo', place: 'Farm work', talks: 'Farm conversations', detail: 'Farm', ask: 'On the farm',
   parts: [
     {id: 'plant', title: 'The tomato plant', note: 'One is <b lang="it">il pomodoro</b>, many are <b lang="it">i pomodori</b>.', groups: [
       ['Parts of the plant', `
