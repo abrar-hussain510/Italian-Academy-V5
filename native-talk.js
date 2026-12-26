@@ -1099,7 +1099,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
   const words = WORDS.map(([title, note, text]) => ({title, note, rows: lines(text).map(line => line.split('|'))}));
 
   const PLACES = ['Home', 'Gym', 'Bus', 'Train', 'Doctor', 'Manager', 'Employer', 'Warehouse', 'Farm work', 'Landlord', 'Friends', 'Shop', 'Supermarket', 'Bar and restaurant', 'Colleagues', 'Street', 'Offices'];
-  const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay'], Warehouse: ['toolwords', 'Tools: names and pictures']};
+  const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay'], Warehouse: ['toolwords', 'Tools: names and pictures'], Home: ['homewords', 'Home words with pictures'], Supermarket: ['marketwords', 'Food and shop words with pictures'], Doctor: ['doctorwords', 'Doctor words with pictures']};
   const S = {place: '', level: 'Mix', id: '', tab: 'listen', english: true, slow: false, playing: -1, token: 0, order: [], role: '', turn: 0, hint: false, said: 0, picks: [], opts: []};
   const Q = {on: false, level: 'Mix', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
   const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
