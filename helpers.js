@@ -74,18 +74,18 @@
       <div class="hw-form"><b lang="it">${esc(form)}</b> ${audioBtn(form)}<span class="hw-sum">${esc(p.id)} + ${esc(art)}</span></div>
       <div class="hw-body"><p class="hw-mean"><b>${esc(form)} = ${esc(p.merged)}</b></p><p>${tag(art)} <span class="hw-for">before: ${esc(ART[art][2])}</span></p>
       <p class="hw-ex" lang="it">${esc(noun)} → <i>${esc(it)}</i> ${audioBtn(it)}</p><p class="muted">${esc(en)}</p></div></div>`;
-  const matrix = () => `<div class="cs-wrap"><table class="cs hw-matrix hw-wrap"><thead><tr><th>The…</th><th>Gender · number</th>${PREPS.map(p => `<th>${p.id}</th>`).join('')}</tr></thead><tbody>${ORDER.map(a => `<tr class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}"><th scope="row">${esc(a)}</th><td>${esc(ART[a][1].replace(' of lo and l’', '').replace(' of il', '').replace(' of la and l’', ''))}</td>${PREPS.map(p => `<td lang="it"><b>${esc(p.rows.find(r => r[1] === a)[0])}</b></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const matrix = () => `<div class="cs-wrap" tabindex="0" role="group" aria-label="Table"><table class="cs hw-matrix hw-wrap"><thead><tr><th>The…</th><th>Gender · number</th>${PREPS.map(p => `<th>${p.id}</th>`).join('')}</tr></thead><tbody>${ORDER.map(a => `<tr class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}"><th scope="row">${esc(a)}</th><td>${esc(ART[a][1].replace(' of lo and l’', '').replace(' of il', '').replace(' of la and l’', ''))}</td>${PREPS.map(p => `<td lang="it"><b>${esc(p.rows.find(r => r[1] === a)[0])}</b></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   // Full lists: by English meaning, and A-Z of every merged form.
   const EN_OF = {a: 'to the / at the', da: 'from the / by the / at the … place', di: 'of the / some', in: 'in the / into the', su: 'on the / about the'};
   const GNAME = {il: 'masc. sing.', lo: 'masc. sing.', 'l’': 'masc./fem. sing.', la: 'fem. sing.', i: 'masc. plural', gli: 'masc. plural', le: 'fem. plural'};
   const TWO = [['con', 'with the', 'con il collega (with the colleague)'], ['per', 'for the', 'per il lavoro (for the work)'], ['tra', 'between the / among the', 'tra i libri (among the books)']];
-  const byEnglish = () => `<div class="cs-wrap"><table class="cs hw-wrap hw-full"><thead><tr><th>English</th>${ORDER.map(a => `<th class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}">${esc(a)}<br><small>${esc(GNAME[a])}</small></th>`).join('')}</tr></thead><tbody>
+  const byEnglish = () => `<div class="cs-wrap" tabindex="0" role="group" aria-label="Table"><table class="cs hw-wrap hw-full"><thead><tr><th>English</th>${ORDER.map(a => `<th class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}">${esc(a)}<br><small>${esc(GNAME[a])}</small></th>`).join('')}</tr></thead><tbody>
     ${PREPS.map(p => `<tr><th scope="row">${esc(EN_OF[p.id].split(' / ')[0])}<br><small>${esc(p.id)}</small></th>${p.rows.map(r => `<td lang="it"><b>${esc(r[0])}</b></td>`).join('')}</tr>`).join('')}
     ${TWO.map(([w, en]) => `<tr class="hw-two"><th scope="row">${esc(en)}<br><small>${w} (2 words)</small></th>${ORDER.map(a => `<td lang="it">${esc(w + ' ' + a + (a === 'l’' ? '' : ''))}</td>`).join('')}</tr>`).join('')}
     </tbody></table></div>`;
   const azList = () => {
     const rows = PREPS.flatMap(p => p.rows.map(r => ({form: r[0], p, art: r[1], noun: r[2], it: r[3], en: r[4]}))).sort((x, y) => x.form.replace('’', '').localeCompare(y.form.replace('’', ''), 'it'));
-    return `<div class="cs-wrap"><table class="cs hw-wrap hw-az"><thead><tr><th>Italian</th><th>English · gender</th><th>Example</th></tr></thead><tbody>
+    return `<div class="cs-wrap" tabindex="0" role="group" aria-label="Table"><table class="cs hw-wrap hw-az"><thead><tr><th>Italian</th><th>English · gender</th><th>Example</th></tr></thead><tbody>
     ${rows.map(r => `<tr class="hw-${GENDER[r.art] === 'm' ? 'm' : GENDER[r.art] === 'f' ? 'f' : 'mf'}"><th scope="row" lang="it">${esc(r.form)} ${audioBtn(r.form)}<br><small class="muted">${esc(r.p.id)} + ${esc(r.art)}</small></th>
       <td><b>${esc(EN_OF[r.p.id])}</b><br><small>${esc(GNAME[r.art])}</small></td>
       <td lang="it"><i>${esc(r.it)}</i> ${audioBtn(r.it)}<br><small class="muted" lang="en">${esc(r.en)}</small></td></tr>`).join('')}</tbody></table></div>`;
@@ -96,7 +96,7 @@
     <p>They also <b>change with the noun</b>: Italian has no “it”. Every noun, even a thing, is masculine or feminine, singular or plural. A table is masculine (il tavolo), a card is feminine (la tessera). So English has one “the”, and Italian has seven.</p>
     <p><b>3 steps:</b> 1) find the noun and its article (il, lo, l’, la, i, gli, le) 2) take the little word you need (a, da, di, in, su) 3) join them with the big table below.</p></details>
   <details class="cs-sec" open><summary>Step 1: the 7 forms of “the” (gender and number)</summary>
-    <div class="cs-wrap"><table class="cs hw-wrap"><thead><tr><th>Article</th><th>Gender · number</th><th>Use it before</th><th>Examples</th></tr></thead><tbody>${ORDER.map(a => `<tr class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}"><th scope="row" lang="it">${esc(a)}</th><td>${esc(ART[a][1])}</td><td>${esc(ART[a][2])}</td><td lang="it" style="white-space:normal">${esc(ART[a][3])}</td></tr>`).join('')}</tbody></table></div>
+    <div class="cs-wrap" tabindex="0" role="group" aria-label="Table"><table class="cs hw-wrap"><thead><tr><th>Article</th><th>Gender · number</th><th>Use it before</th><th>Examples</th></tr></thead><tbody>${ORDER.map(a => `<tr class="hw-${GENDER[a] === 'm' ? 'm' : GENDER[a] === 'f' ? 'f' : 'mf'}"><th scope="row" lang="it">${esc(a)}</th><td>${esc(ART[a][1])}</td><td>${esc(ART[a][2])}</td><td lang="it" style="white-space:normal">${esc(ART[a][3])}</td></tr>`).join('')}</tbody></table></div>
     <p class="cs-note"><span class="hw-tag hw-m">masculine</span> <span class="hw-tag hw-f">feminine</span> <span class="hw-tag hw-mf">both</span>. Things have gender too: il tavolo (m.), la sedia (f.), l’ufficio (m.), l’aula (f.). Learn each noun with its article.</p></details>
   <details class="cs-sec" open><summary>Step 2: the big table (a, da, di, in, su + the)</summary>${matrix()}
     <p class="cs-note">Read across: <b>in + la = nella</b>, <b>su + gli = sugli</b>, <b>di + il = del</b>. Never write “in il”, “a il”, “di il”, “su la”: they must join. With <b>con</b>, <b>per</b>, <b>tra / fra</b> keep two words: con il, per la, tra i.</p></details>
@@ -108,7 +108,7 @@
     <p><b>Use ${p.id} for:</b></p><ul class="hw-uses">${p.uses.map(u => `<li>${esc(u)}</li>`).join('')}</ul>
     ${p.rows.map(r => rowHtml(p, r)).join('')}</details>`).join('')}
   <details class="cs-sec"><summary>con, per, tra / fra: keep two words</summary>
-    <div class="cs-wrap"><table class="cs"><thead><tr><th>Word</th><th>English</th><th>Examples</th></tr></thead><tbody>
+    <div class="cs-wrap" tabindex="0" role="group" aria-label="Table"><table class="cs"><thead><tr><th>Word</th><th>English</th><th>Examples</th></tr></thead><tbody>
     <tr><th scope="row">con</th><td>with</td><td lang="it" style="white-space:normal">con il collega (with the colleague) · con la collega · con i colleghi · con le amiche. Spoken short form: col, coi (optional).</td></tr>
     <tr><th scope="row">per</th><td>for · to · through</td><td lang="it" style="white-space:normal">per il lavoro (for work) · per la strada · per gli amici</td></tr>
     <tr><th scope="row">tra / fra</th><td>between · among · in (time)</td><td lang="it" style="white-space:normal">tra i libri (among the books) · fra le due case · tra un’ora (in an hour)</td></tr></tbody></table></div></details>

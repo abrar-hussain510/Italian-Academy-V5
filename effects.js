@@ -129,6 +129,7 @@
   /* A number from 0 to 1 when something has just been finished, otherwise null. */
   function finished() {
     if (current === 'fastrun') { const run = fastData.run; return run && run.i >= run.steps.length ? run.right / Math.max(1, run.right + run.wrong) : null; }
+    if (current === 'mywordsrun') { const run = myWords.run; return run && run.i >= run.steps.length ? run.right / Math.max(1, run.right + run.wrong) : null; }
     if (current === 'session7') return jRun && jRun.i >= jRun.queue.length ? jRun.right / Math.max(1, jRun.right + jRun.wrong) : null;
     if (current === 'nativescene') { const {S, scenes} = nativeTalkData, scene = scenes.find(item => item.id === S.id); return S.tab === 'speak' && scene && S.turn >= scene.lines.length && S.said ? 1 : null; }
     if (current === 'course5' && courseId !== null && lessonWorkshops.has(courseId)) { const run = lessonRun(courseId), total = lessonWorkshops.get(courseId).questions.length; return run.qi >= total && run.picks.length >= total ? run.picks.filter((pick, k) => pick === lessonWorkshops.get(courseId).questions[k][2]).length / total : null; }

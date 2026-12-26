@@ -62,12 +62,13 @@
   };
   function voice() { const now = run?.steps[run.i]; if (now && (now.kind === 'meet' || now.kind === 'hear')) speak(now.word.row.it); }
   /* Each review and each finished new word gets its next date once. */
-  function plan(word, isNew) {
-    const words = store().words, old = words[word.id], bad = run.missed.has(word.id);
+  const plan = (word, isNew) => dated(word.id, isNew, run.missed.has(word.id));
+  function dated(id, isNew, bad) {
+    const words = store().words, old = words[id];
     const box = bad ? 1 : isNew ? 1 : Math.min(GAPS.length, (old?.box || 0) + 1);
     /* A new or missed word returns tomorrow; after that the memory model decides (memory.js). */
     const next = memoryNext(old, !bad, old?.s ? undefined : old?.box ? GAPS[Math.min(GAPS.length, old.box) - 1] : 0), wait = bad || isNew ? 1 : next.interval;
-    words[word.id] = {...next, interval: wait, box, due: new Date(jDay() + 'T00:00').getTime() + wait * 864e5};
+    words[id] = {...next, interval: wait, box, due: new Date(jDay() + 'T00:00').getTime() + wait * 864e5};
     if (isNew) store().fresh += 1;
     save();
   }
@@ -162,5 +163,8 @@
   VIEWS.home6 = () => oldHome().replace('<div class="j-side">', `<div class="j-side">${card()}`);
   const oldPractise = VIEWS.practise7;
   VIEWS.practise7 = () => card() + oldPractise();
-  window.fastData = {store, waiting, fresh, counts, get run() { return run; }};
+  /* For "My words": every word met here, with its record, and a way to give it its next date. */
+  const all = () => { const words = store().words; return books().flatMap(item => item.all.filter(row => words[idOf(item.book, row)]).map(row => ({id: idOf(item.book, row), row, scope: item.book.scope, rec: words[idOf(item.book, row)]}))); };
+  const planned = (id, bad) => dated(id, false, bad);
+  window.fastData = {store, waiting, fresh, counts, all, plan: planned, get run() { return run; }};
 })();
