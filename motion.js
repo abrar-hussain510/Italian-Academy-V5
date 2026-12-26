@@ -60,7 +60,7 @@
   const oldXP = addXP; addXP = function (points) { oldXP(points); if (!(points > 0) || current === 'family7' && !points) return; const fresh = Date.now() - finger[2] < 1500, x = fresh ? finger[0] : innerWidth / 2, y = fresh ? finger[1] : innerHeight / 2, tag = document.createElement('div'); tag.className = 't-xp'; tag.setAttribute('aria-hidden', 'true'); tag.textContent = `+${points} XP`; tag.style.cssText = `left:${Math.max(8, Math.min(innerWidth - 84, x - 36))}px;top:${Math.max(60, y - 58)}px`; document.body.append(tag); setTimeout(() => tag.remove(), 1000); spark(x, y); };
 
   /* ---------- Taps, flying words, page changes ---------- */
-  const PUT = '.j-tray button, .j-bank button, .bank button, .built button, .wo-ex button:not([data-wo])', QUIET = '.audio, [data-say], .lp-mic, [class*="mic"], [data-ws="back"], .w-tap, .t-body, [data-ans], [data-act], [data-verb], [data-pair], [data-tf], .j-options button, .lp-choice';
+  const PUT = '.j-tray button, .j-bank button, .bank button, .built button, .wo-ex button:not([data-wo])', QUIET = '.audio, [data-say], .lp-mic, [class*="mic"], [data-ws="back"], .w-tap, .t-body, [data-ans], [data-act], [data-verb], [data-pair], [data-tf], .j-options button, .lp-choice, .opt, .eq-choice, [onclick^="check"], [onclick^="runCoach"], [onclick^="sendChat"], [onclick^="card"], [onclick^="jCheck"]';
   function watch(doc, outer) {
     let fly = null; const shift = () => { const f = outer?.getBoundingClientRect(); return f ? [f.left, f.top] : [0, 0]; };
     doc.addEventListener('pointerdown', e => { const [x, y] = shift(); finger = [e.clientX + x, e.clientY + y, Date.now()]; }, true);

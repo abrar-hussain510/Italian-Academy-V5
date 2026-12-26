@@ -10,7 +10,8 @@
   const TUNES = {
     tap: [[0, 520, .06, .07, 'pluck', 380]], pop: [[0, 420, .09, .16, 'pluck', 860]], swish: [[0, 700, .2, .05, 'air', 2600]],
     ok: [[0, 784, .32, .2, 'bell'], [.09, 1175, .5, .22, 'bell']],
-    no: [[0, 311, .2, .13, 'tone', 294], [.15, 247, .34, .13, 'tone', 220]],
+    no: [[0, 415, .17, .17, 'horn', 392], [.17, 311, .36, .19, 'horn', 262]],
+    almost: [[0, 659, .16, .15, 'horn'], [.16, 659, .26, .13, 'horn', 622]], again: [[0, 587, .2, .1, 'bell'], [.1, 494, .3, .1, 'bell']],
     /* Three hops and a rising tune: as long as the bunny needs to cross the screen. */
     row: [[0, 784, .3, .18, 'bell'], [.12, 988, .3, .18, 'bell'], [.24, 1175, .3, .18, 'bell'], [.36, 1568, .5, .2, 'bell'], [.1, 170, .16, .2, 'pluck', 420], [.62, 190, .16, .2, 'pluck', 470], [1.14, 210, .16, .2, 'pluck', 520], [.72, 1175, .3, .16, 'bell'], [.84, 1568, .3, .16, 'bell'], [.96, 1976, .4, .16, 'bell'], [1.26, 1568, .8, .18, 'bell'], [1.26, 2349, .9, .12, 'bell'], [1.2, 900, .5, .05, 'air', 5200]],
     done: [[0, 523, .4, .17, 'bell'], [.14, 659, .4, .17, 'bell'], [.28, 784, .4, .17, 'bell'], [.42, 1047, .6, .2, 'bell'], [.42, 262, .5, .13, 'tone'], [.72, 880, .3, .16, 'bell'], [.86, 1047, .3, .16, 'bell'], [1.0, 1319, .6, .2, 'bell'], [1.0, 349, .5, .13, 'tone'], [1.34, 1175, .3, .16, 'bell'], [1.48, 1319, .3, .16, 'bell'], [1.62, 1568, 1.2, .2, 'bell'], [1.62, 1047, 1.2, .12, 'bell'], [1.62, 262, 1.0, .14, 'tone'], [1.7, 2093, 1.1, .09, 'bell'], [.3, 800, .6, .05, 'air', 5200], [1.55, 900, .8, .06, 'air', 6000],
@@ -28,8 +29,8 @@
       const n = audio.createBufferSource(), f = audio.createBiquadFilter(); n.buffer = noise; f.type = 'bandpass'; f.Q.value = kind === 'air' ? .8 : 1.4; f.frequency.setValueAtTime(pitch, at); if (to) f.frequency.exponentialRampToValueAtTime(to, at + length);
       out.gain.linearRampToValueAtTime(volume, at + (kind === 'air' ? length * .45 : .004)); out.gain.exponentialRampToValueAtTime(.0001, at + length); n.connect(f).connect(out); n.start(at, Math.random() * .5); n.stop(at + length + .02); return;
     }
-    out.gain.linearRampToValueAtTime(volume, at + (kind === 'tone' ? .025 : .005)); out.gain.exponentialRampToValueAtTime(.0001, at + length);
-    for (const [times, loud, short] of kind === 'bell' ? [[1, 1, 1], [3.93, .22, .25], [9.2, .06, .1]] : kind === 'tone' ? [[1, .8, 1], [2, .2, 1]] : [[1, 1, 1]]) {
+    out.gain.linearRampToValueAtTime(volume, at + (kind === 'tone' ? .025 : kind === 'horn' ? .012 : .005)); out.gain.exponentialRampToValueAtTime(.0001, at + length);
+    for (const [times, loud, short] of kind === 'bell' ? [[1, 1, 1], [3.93, .22, .25], [9.2, .06, .1]] : kind === 'tone' ? [[1, .8, 1], [2, .2, 1]] : kind === 'horn' ? [[1, .5, 1], [2, .42, .9], [3, .24, .7], [4, .1, .5]] : [[1, .8, 1], [2, .35, .8]]) {
       const o = audio.createOscillator(), g = audio.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(pitch * times, at); if (to) o.frequency.exponentialRampToValueAtTime(to * times, at + length * (kind === 'pluck' ? .7 : 1)); g.gain.setValueAtTime(loud, at); if (short < 1) g.gain.exponentialRampToValueAtTime(.0001, at + length * short); o.connect(g).connect(out); o.start(at); o.stop(at + length + .03);
     }
   }
@@ -116,7 +117,7 @@
     if (right && row % 5 === 0) { play('row'); celebrate(1, `${row} in a row!`); }
     else play(right ? 'ok' : 'no');
   }
-  const RIGHT = '.eq-right, .j-tip.is-ok, .lp-yes, .lp-feedback.is-right, .wo-ok', WRONG = '.eq-wrong, .j-tip.is-no, .lp-no, .lp-feedback.is-wrong, .wo-bad';
+  const RIGHT = '.fb.ok, .eq-right, .j-tip.is-ok, .lp-yes, .lp-feedback.is-right, .wo-ok', WRONG = '.fb.no, .eq-wrong, .j-tip.is-no, .lp-no, .lp-feedback.is-wrong, .wo-bad';
   const place = () => `${current}|${courseId}|${current === 'nativescene' ? nativeTalkData.S.id + nativeTalkData.S.tab : ''}`;
   /* A number from 0 to 1 when something has just been finished, otherwise null. */
   function finished() {
@@ -128,10 +129,13 @@
     return score ? score[1] / Math.max(1, score[2]) : null;
   }
   let seen = {place: '', right: 0, wrong: 0, done: false};
-  function look() {
+  function look(records) {
     const page = $('page'), now = {place: place(), right: page.querySelectorAll(RIGHT).length, wrong: page.querySelectorAll(WRONG).length}, mark = finished();
     now.done = mark !== null;
     const same = now.place === seen.place, old = seen; seen = now;
+    /* New feedback in the same box, such as a second try. */
+    const box = Array.isArray(records) && same && !now.done && records.filter(record => record.target !== page).flatMap(record => [...record.addedNodes]).filter(node => node.nodeType === 1 && node.isConnected);
+    if (box && box.length) { const has = q => box.some(node => node.matches(q) || node.querySelector(q)); if (has('.fb.meh')) return play('almost'); if (has(WRONG)) return answered(false); if (has(RIGHT)) return answered(true); }
     if (!same) { if (!old.place.startsWith(current + '|')) row = 0; return; }
     if (now.done && !old.done) {
       const words = ['Perfetto!', 'Bravo!'];
@@ -144,9 +148,17 @@
   const oldXP = addXP;
   addXP = function (points) { oldXP(points); if (points <= 5) setTimeout(() => { if (!seen.done) answered(true); }, 30); };
 
+  /* Exercises that go on without showing feedback. */
+  const wrap = (name, after) => { const old = window[name]; if (typeof old === 'function') window[name] = function () { const before = after.before?.(), out = old.apply(this, arguments); after(before); return out; }; };
+  const level = before => answered(pl.score > before); level.before = () => pl.score; wrap('answerPlacement', level);
+  const chat = before => { if (chatState.log.length > before && chatState.log.at(-1).verdict !== 'ok') { row = 0; play('almost'); } }; chat.before = () => chatState.log.length; wrap('sendChat', chat);
+  wrap('cardAgain', () => { row = 0; play('again'); });
+  /* "Start" and "Try again" of a quiz that is already open. */
+  for (const name of ['hwStart', 'prStart', 'tqStart', 'tqMenu', 'eqStart', 'gwStart', 'fwStart']) { const quiz = before => { if (before === current) { render(); window.scrollTo(0, 0); } }; quiz.before = () => current; wrap(name, quiz); }
+
   /* ---------- Switch in Profile ---------- */
   window.fxToggle = () => { state.effects = !isOn(); save(); render(); if (isOn()) { play('done'); celebrate(2, 'Bravo!'); } else stop(); };
   const oldProfile = VIEWS.profile4;
   VIEWS.profile4 = () => { const html = oldProfile(), at = html.indexOf('</section>') + 10; return html.slice(0, at) + `<section class="card yay-card"><h2>Sounds and celebration</h2><button role="switch" aria-checked="${isOn()}" class="${isOn() ? 'active' : ''}" onclick="fxToggle()">${isOn() ? 'On' : 'Off'}</button></section>` + html.slice(at); };
-  window.fxData = {log, look, celebrate, play, listen, hush};
+  window.fxData = {log, look, celebrate, play, listen, hush, answered};
 })();

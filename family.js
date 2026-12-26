@@ -9,6 +9,8 @@
     sound: () => state.effects !== false,
     talked: () => ({...state.familyTalks}),
     talkDone(id, score) { state.familyTalks = {...state.familyTalks, [id]: score}; save(); },
+    /* The same sounds as in the rest of the app. */
+    sfx(name) { if (name === 'no') fxData.answered(false); else fxData.play(name); },
     level: () => state.level || 'A1'
   };
   let wanted = '';
