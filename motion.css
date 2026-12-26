@@ -36,3 +36,5 @@
 @keyframes t-spin { to { transform: rotate(1turn); } } @keyframes t-pop { from { opacity: 0; transform: scale(.6); } } @keyframes t-in { from { transform: translateY(170px); } } @keyframes t-out { to { transform: translateY(190px); } } @keyframes t-drop { from { opacity: 0; transform: translateY(-60vh); } } @keyframes t-cross { from { transform: translateX(-140px); } to { transform: translateX(calc(100vw + 20px)); } } @keyframes t-xp { 0% { opacity: 0; transform: translateY(8px) scale(.7); } 20% { opacity: 1; transform: translateY(-8px) scale(1.12); } 75% { opacity: 1; } 100% { opacity: 0; transform: translateY(-52px); } }
 @media (prefers-reduced-motion: reduce) { .m-in > *, .m-in .j-tiles > *, .m-next, .m-back, .m-win, .m-no, .m-tip, #wordSheet .ws-in, .t-home::before, .t-say, #tPeek, .t-xp, .yay-party .t-body, .bottom6 button.m-hop svg { animation: none !important; } }
 body.j-focus:has(.j-session) { padding-bottom: 0 !important; }
+/* A page that slides in must not make the screen wider. */
+.studio main { overflow-x: clip; }

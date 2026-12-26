@@ -16,7 +16,7 @@
   window.familyOpen = id => { wanted = id; if (current === 'family7') render(); else go('family7'); window.scrollTo(0, 0); };
   window.familyFit = () => {
     const frame = document.querySelector('.fam-frame'); if (!frame) return;
-    const bar = [...document.querySelectorAll('nav, .bottom-nav, .j-nav')].map(item => item.getBoundingClientRect()).find(box => box.width > innerWidth * .6 && box.height && box.bottom > innerHeight - 40 && box.top > innerHeight * .6);
+    const bar = [...document.querySelectorAll('nav, .bottom-nav, .j-nav')].map(item => item.getBoundingClientRect()).find(box => box.left >= 0 && box.width > innerWidth * .6 && box.height && box.bottom > innerHeight - 40 && box.top > innerHeight * .6);
     frame.style.height = Math.max(480, Math.round((bar ? bar.top : innerHeight) - Math.max(0, frame.getBoundingClientRect().top + scrollY) - 8)) + 'px';
   };
   addEventListener('resize', familyFit);

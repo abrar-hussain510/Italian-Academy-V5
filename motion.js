@@ -78,7 +78,7 @@
     }
   }
   let going = 0, lastBar = {place: '', width: 0};
-  const TABS = ['home6', 'path', 'plan4', 'practise7', 'grammar7', 'profile4'], page = $('page');
+  const TABS = ['home6', 'path', 'plan4', 'practise7', 'grammar7', 'profile4', 'talk8'], page = $('page');
   function enter(kind) { if (calm()) return; page.classList.remove('m-in', 'm-next', 'm-back'); void page.offsetWidth; page.classList.add(kind); clearTimeout(enter.t); enter.t = setTimeout(() => page.classList.remove('m-in', 'm-next', 'm-back'), 700); }
   const oldGo = go; go = function (id) { const from = current; oldGo(id); if (current !== id) return; if (from !== id) enter(TABS.includes(id) ? 'm-in' : 'm-next'); };
   if (typeof back5 === 'function') { const oldBack = back5; back5 = function () { oldBack.apply(this, arguments); enter('m-back'); sound('swish'); }; }
