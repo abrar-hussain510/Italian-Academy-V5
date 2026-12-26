@@ -445,7 +445,7 @@ const lpDictated = {timer: 0, field: null, length: 0};
 document.addEventListener('focusin', event => { if (event.target.value !== undefined) { clearTimeout(lpDictated.timer); lpDictated.field = event.target; lpDictated.length = event.target.value.length; } });
 document.addEventListener('input', event => {
   const field = event.target;
-  if (!lpIOS || !event.isTrusted || !/^(lpQuizSay|lpRepSay\d+|lpOwn|coachInput|ppSay|ntSayBox|nqSay|gwSay)$/.test(field.id)) return;
+  if (!lpIOS || !event.isTrusted || !/^(lpQuizSay|lpRepSay\d+|lpOwn|coachInput|ppSay|ntSayBox|nqSay|gwSay|fwSay)$/.test(field.id)) return;
   const grew = field.value.length - (lpDictated.field === field ? lpDictated.length : 0);
   lpDictated.field = field; lpDictated.length = field.value.length;
   clearTimeout(lpDictated.timer);

@@ -1,9 +1,94 @@
 'use strict';
 
-/* Gym words: body, muscles, exercises, machines, bars, grips, equipment and what people say, with sound, search and a tap-or-speak quiz.
-   Lines: Italian | English | detail | English of the detail. The detail is a plural (body), muscles (exercises) or a sentence (equipment). */
-(function () {
-  const PARTS = [
+/* wordBook builds a word page with topics, sound, search and a tap-or-speak quiz. Used here for the gym and in farm-words.js.
+   Lines: Italian | English | detail | English of the detail. The detail is a plural (body), muscles (exercises) or a sentence. */
+function wordBook(book) {
+  const PARTS = book.parts, P = book.prefix;
+  PARTS.forEach(part => { part.groups = part.groups.map(([title, text]) => ({title, rows: text.trim().split('\n').map(line => { const [it, en, extra = '', extraEn = ''] = line.split('|'); return {it, en, extra, extraEn, part: part.id}; })})); part.rows = part.groups.flatMap(group => group.rows); });
+  const all = PARTS.flatMap(part => part.rows);
+  const S = {part: PARTS[0].id, query: '', on: false, quiz: '', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
+  const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
+  const part = () => PARTS.find(item => item.id === S.part) || PARTS[0];
+
+  function rowHtml(row) {
+    const label = PARTS.find(item => item.id === row.part).label;
+    const detail = !row.extra ? '' : row.extraEn ? `<p class="pp-ex"><i lang="it">${esc(row.extra)}</i> ${audioBtn(row.extra)}<br><span class="muted">${esc(row.extraEn)}</span></p>`
+      : `<p class="pp-ex"><span class="muted">${label}:</span> <span lang="it">${esc(row.extra)}</span>${label === 'Plural' ? ' ' + audioBtn(row.extra) : ''}</p>`;
+    return `<div class="pp-row"><p class="pp-head"><b lang="it">${esc(row.it)}</b> ${audioBtn(row.it)}<span>${esc(row.en)}</span></p>${detail}</div>`;
+  }
+  function results() {
+    const words = searchNorm(S.query).split(' ').filter(Boolean);
+    if (words.length) {
+      const hits = all.filter(row => words.every(word => searchNorm(row.it + ' ' + row.en + ' ' + row.extra).includes(word)));
+      return `<section class="card">${hits.length ? hits.map(rowHtml).join('') : '<p>No word found. Try another word, in Italian or English.</p>'}</section>`;
+    }
+    const now = part();
+    return `<h2 class="j-h">${esc(now.title)}</h2><p class="muted">${now.note}</p><button class="primary" onclick="${P}Start('${now.id}')">Quiz: ${esc(now.title.toLowerCase())}</button>
+      ${now.groups.map((group, k) => `<details class="cs-sec"${k < 1 ? ' open' : ''}><summary>${esc(group.title)} (${group.rows.length})</summary>${group.rows.map(rowHtml).join('')}</details>`).join('')}`;
+  }
+  window[P + 'Part'] = id => { S.part = id; S.query = ''; render(); };
+  window[P + 'Find'] = value => { S.query = value; $(P + 'Out').innerHTML = results(); };
+  const view = () => `<section class="hero4"><h1>${book.title}</h1><p>${book.intro}: ${all.length} words and phrases, ${book.from}</p></section>
+    <div class="nt-places" role="group" aria-label="Topic">${PARTS.map(item => `<button aria-pressed="${item.id === S.part}" class="${item.id === S.part ? 'active' : ''}" onclick="${P}Part('${item.id}')">${esc(item.short || item.title)}</button>`).join('')}</div>
+    <div class="j-find gw-find"><label for="${P}Query">${book.find}</label><input id="${P}Query" type="search" value="${esc(S.query)}" placeholder="${book.holder}" autocomplete="off" oninput="${P}Find(this.value)"></div>
+    <div id="${P}Out" class="gw-out">${results()}</div>
+    <button onclick="${P}Start('')">Quiz: everything mixed</button> <button onclick="${P}Talks()">${book.talks}</button>`;
+  window[P + 'Talks'] = () => { nativeTalkData.S.place = book.place; nativeTalkData.S.level = 'Mix'; go('daily4'); };
+
+  /* ---------- Quiz: English to Italian, tap or speak ---------- */
+  const bare = text => text.replace(/^(il|lo|la|i|gli|le)\s|^l’/i, '');
+  window[P + 'Start'] = id => {
+    S.quiz = id || ''; const pool = all.filter(row => !id || row.part === id);
+    S.list = shuffle(pool).slice(0, 10).map(row => {
+      const same = PARTS.find(item => item.id === row.part), near = same.groups.find(group => group.rows.includes(row)).rows, meaning = row.en.split(' (')[0];
+      const others = [...shuffle(near), ...shuffle(same.rows)].filter((item, k, list) => item.it !== row.it && item.en.split(' (')[0] !== meaning && list.findIndex(x => x.it === item.it) === k).slice(0, 3);
+      return {...row, options: shuffle([row.it, ...others.map(item => item.it)])};
+    });
+    S.i = S.score = 0; S.picked = null; S.spoken = ''; S.wrong = []; S.on = true;
+    if (current === book.quiz) render(); else go(book.quiz);
+    window.scrollTo(0, 0);
+  };
+  window[P + 'Pick'] = (k, spoken = '') => {
+    const q = S.list[S.i];
+    if (!q || S.picked !== null) return;
+    S.picked = q.options[k]; S.spoken = spoken;
+    if (S.picked === q.it) { S.score++; addXP(spoken ? 2 : 1); }
+    else { S.wrong.push(q); window.recordMistake?.({q: `${book.ask}: ${q.en}`, a: q.it, opts: q.options, why: q.extraEn ? q.extra : `${q.it} = ${q.en}`, src: book.src}); }
+    render(); speak(q.it);
+  };
+  window[P + 'Spoken'] = (heard, alternatives = [heard]) => {
+    const q = S.list[S.i], status = $(P + 'Mic'), field = $(P + 'Say');
+    if (!q || S.picked !== null || !heard.trim()) return;
+    /* The article may be left out, but a wrong article is not accepted. */
+    if (alternatives.some(item => nativeTalkData.matches(q.it, item) || nativeTalkData.matches(bare(q.it), item))) return window[P + 'Pick'](q.options.indexOf(q.it), heard);
+    if (status) status.textContent = `Not accepted yet. You said “${heard}”. Try again.`;
+    if (field) field.value = '';
+  };
+  window[P + 'Listen'] = () => lpListen('it-IT', P + 'Mic', (heard, alternatives) => window[P + 'Spoken'](heard, alternatives), P + 'Say');
+  window[P + 'Next'] = () => { S.i++; S.picked = null; S.spoken = ''; render(); window.scrollTo(0, 0); };
+  const quizView = () => {
+    if (!S.on) return `<section class="hero4"><h1>${book.quizTitle}</h1><p>See the English, then tap or say the Italian.</p></section><button class="primary" onclick="${P}Start('')">Start</button> <button onclick="go('${book.page}')">← ${book.title}</button>`;
+    if (S.i >= S.list.length) return `<section class="hero4"><h1>${S.score} / ${S.list.length}</h1><p>${S.score === S.list.length ? 'Perfetto!' : 'Good practice. Look at these, then try again.'}</p></section>
+      ${S.wrong.length ? `<div class="card"><h2>Review your mistakes</h2>${S.wrong.map(rowHtml).join('')}</div>` : ''}<button class="primary" onclick="${P}Start('${S.quiz}')">Again</button> <button onclick="go('${book.page}')">← ${book.title}</button>`;
+    const q = S.list[S.i], done = S.picked !== null;
+    return `<section class="hero4"><small>${book.title} · ${S.i + 1} of ${S.list.length} · score ${S.score}</small><h1>${esc(q.en)}</h1></section>
+      <div class="eq-choices">${q.options.map((option, k) => `<button class="eq-choice${done ? option === q.it ? ' eq-right' : option === S.picked ? ' eq-wrong' : '' : ''}" lang="it" ${done ? 'disabled' : ''} onclick="${P}Pick(${k})">${esc(option)}</button>`).join('')}</div>
+      ${done ? `<div class="card"><p>${S.picked === q.it ? '<b class="wo-ok">✓ Correct!</b>' : '<b class="wo-bad">✗ Not quite.</b>'}${S.spoken ? ` You said: <span lang="it">“${esc(S.spoken)}”</span>` : ''}</p>${rowHtml(q)}<button class="primary" onclick="${P}Next()">${S.i + 1 >= S.list.length ? 'See score' : 'Next'}</button></div>`
+        : `<div class="card"><button class="lp-mic" onclick="${P}Listen()">🎤 Say it in Italian</button><p id="${P}Mic" class="lp-hint" role="status"></p><div class="lp-dictate"><input id="${P}Say" lang="it" aria-label="The Italian word" placeholder="Speak or type in Italian" autocomplete="off" onkeydown="if(event.key==='Enter')${P}Spoken(this.value)"><button onclick="${P}Spoken($('${P}Say').value)">Check</button></div></div>`}
+      <button onclick="go('${book.page}')">← Quit</button>`;
+  };
+
+  /* The app's own search finds these words too. */
+  const oldIndex = searchIndex;
+  searchIndex = function () { return [...oldIndex(), ...all.map(row => ({it: row.it, en: row.en, page: book.page, detail: book.detail, a: searchNorm(row.it), b: searchNorm(row.en), d: searchNorm(book.detail)}))]; };
+  window[book.data] = {PARTS, all, S};
+  (window.wordBookSentences = window.wordBookSentences || []).push(...all.flatMap(row => [row.it, row.extra]));
+  VIEWS[book.page] = view; VIEWS[book.quiz] = quizView;
+}
+
+wordBook({
+  prefix: 'gw', page: 'gymwords', quiz: 'gymquiz', data: 'gymData', title: 'Gym words', quizTitle: 'Gym quiz', intro: 'In palestra', from: 'from your head to the safety clips.', src: 'Gym words', find: 'Find a gym word', holder: 'belt, rope, ginocchio', place: 'Gym', talks: 'Gym conversations', detail: 'Gym', ask: 'In the gym',
+  parts: [
     {id: 'body', title: 'Body parts', note: 'Watch the plurals: some change gender. <i lang="it">il braccio</i> becomes <i lang="it">le braccia</i>.', label: 'Plural', groups: [
       ['Head and face', `
 la testa|head|le teste
@@ -212,7 +297,7 @@ la carrucola|pulley|Abbassa la carrucola.|Lower the pulley.
 il moschettone|carabiner, snap hook|Attacca la corda al moschettone.|Clip the rope to the carabiner.
 la leva|lever|Tira la leva per regolare.|Pull the lever to adjust.
 il cuscino|pad|Metti i piedi sotto il cuscino.|Put your feet under the pad.`]]},
-    {id: 'equipment', title: 'Bars, grips and equipment', note: 'Bar has two names: <b lang="it">il bilanciere</b> has weights on it, <b lang="it">la barra</b> hangs from a cable.', label: '', groups: [
+    {id: 'equipment', short: 'Bars and equipment', title: 'Bars, grips and equipment', note: 'Bar has two names: <b lang="it">il bilanciere</b> has weights on it, <b lang="it">la barra</b> hangs from a cable.', label: '', groups: [
       ['Bars and weights', `
 il bilanciere|barbell, bar|Il bilanciere pesa venti chili.|The bar weighs twenty kilos.
 il bilanciere EZ|EZ curl bar|Con il bilanciere EZ i polsi non fanno male.|With the EZ bar your wrists don’t hurt.
@@ -272,7 +357,7 @@ lo spray|cleaning spray|Pulisci la panca con lo spray.|Clean the bench with the 
 la tessera|membership card|Passa la tessera all’entrata.|Swipe your card at the entrance.
 l’abbonamento|membership|L’abbonamento scade a luglio.|The membership runs out in July.
 l’istruttore|trainer (a woman: l’istruttrice)|Chiedi all’istruttore.|Ask the trainer.`]]},
-    {id: 'talk', title: 'Training words and what people say', note: 'Trainers use the short <b>tu</b> command: <i lang="it">Spingi! Respira!</i>', label: '', groups: [
+    {id: 'talk', short: 'What people say', title: 'Training words and what people say', note: 'Trainers use the short <b>tu</b> command: <i lang="it">Spingi! Respira!</i>', label: '', groups: [
       ['Training words', `
 la serie|set (plural: le serie)|Faccio tre serie.|I do three sets.
 la ripetizione|repetition, rep|Dieci ripetizioni per serie.|Ten reps per set.
@@ -320,89 +405,11 @@ Oggi faccio gambe.|Today I’m doing legs.
 È troppo pesante.|It’s too heavy.
 È troppo leggero.|It’s too light.
 Sono sfinito!|I’m exhausted! (a woman: sfinita)`]]}
-  ];
-  PARTS.forEach(part => { part.groups = part.groups.map(([title, text]) => ({title, rows: text.trim().split('\n').map(line => { const [it, en, extra = '', extraEn = ''] = line.split('|'); return {it, en, extra, extraEn, part: part.id}; })})); part.rows = part.groups.flatMap(group => group.rows); });
-  const all = PARTS.flatMap(part => part.rows);
-  const S = {part: 'body', query: '', on: false, quiz: '', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
-  const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
-  const part = () => PARTS.find(item => item.id === S.part) || PARTS[0];
+  ]
+});
 
-  function rowHtml(row) {
-    const label = PARTS.find(item => item.id === row.part).label;
-    const detail = !row.extra ? '' : row.extraEn ? `<p class="pp-ex"><i lang="it">${esc(row.extra)}</i> ${audioBtn(row.extra)}<br><span class="muted">${esc(row.extraEn)}</span></p>`
-      : `<p class="pp-ex"><span class="muted">${label}:</span> <span lang="it">${esc(row.extra)}</span>${label === 'Plural' ? ' ' + audioBtn(row.extra) : ''}</p>`;
-    return `<div class="pp-row"><p class="pp-head"><b lang="it">${esc(row.it)}</b> ${audioBtn(row.it)}<span>${esc(row.en)}</span></p>${detail}</div>`;
-  }
-  function results() {
-    const words = searchNorm(S.query).split(' ').filter(Boolean);
-    if (words.length) {
-      const hits = all.filter(row => words.every(word => searchNorm(row.it + ' ' + row.en + ' ' + row.extra).includes(word)));
-      return `<section class="card">${hits.length ? hits.map(rowHtml).join('') : '<p>No gym word found. Try another word, in Italian or English.</p>'}</section>`;
-    }
-    const now = part();
-    return `<h2 class="j-h">${esc(now.title)}</h2><p class="muted">${now.note}</p><button class="primary" onclick="gwStart('${now.id}')">Quiz: ${esc(now.title.toLowerCase())}</button>
-      ${now.groups.map((group, k) => `<details class="cs-sec"${k < 1 ? ' open' : ''}><summary>${esc(group.title)} (${group.rows.length})</summary>${group.rows.map(rowHtml).join('')}</details>`).join('')}`;
-  }
-  window.gwPart = id => { S.part = id; S.query = ''; render(); };
-  window.gwFind = value => { S.query = value; $('gwOut').innerHTML = results(); };
-  const view = () => `<section class="hero4"><h1>Gym words</h1><p>In palestra: ${all.length} words and phrases, from your head to the safety clips.</p></section>
-    <div class="nt-places" role="group" aria-label="Topic">${PARTS.map(item => `<button aria-pressed="${item.id === S.part}" class="${item.id === S.part ? 'active' : ''}" onclick="gwPart('${item.id}')">${esc(item.id === 'equipment' ? 'Bars and equipment' : item.id === 'talk' ? 'What people say' : item.title)}</button>`).join('')}</div>
-    <div class="j-find gw-find"><label for="gwQuery">Find a gym word</label><input id="gwQuery" type="search" value="${esc(S.query)}" placeholder="belt, rope, ginocchio" autocomplete="off" oninput="gwFind(this.value)"></div>
-    <div id="gwOut">${results()}</div>
-    <button onclick="gwStart('')">Quiz: everything mixed</button> <button onclick="gwTalks()">Gym conversations</button>`;
-  window.gwTalks = () => { nativeTalkData.S.place = 'Gym'; nativeTalkData.S.level = 'Mix'; go('daily4'); };
-
-  /* ---------- Quiz: English to Italian, tap or speak ---------- */
-  const bare = text => text.replace(/^(il|lo|la|i|gli|le)\s|^l’/i, '');
-  window.gwStart = id => {
-    S.quiz = id || ''; const pool = all.filter(row => !id || row.part === id);
-    S.list = shuffle(pool).slice(0, 10).map(row => {
-      const same = PARTS.find(item => item.id === row.part), near = same.groups.find(group => group.rows.includes(row)).rows, meaning = row.en.split(' (')[0];
-      const others = [...shuffle(near), ...shuffle(same.rows)].filter((item, k, list) => item.it !== row.it && item.en.split(' (')[0] !== meaning && list.findIndex(x => x.it === item.it) === k).slice(0, 3);
-      return {...row, options: shuffle([row.it, ...others.map(item => item.it)])};
-    });
-    S.i = S.score = 0; S.picked = null; S.spoken = ''; S.wrong = []; S.on = true;
-    if (current === 'gymquiz') render(); else go('gymquiz');
-    window.scrollTo(0, 0);
-  };
-  window.gwPick = (k, spoken = '') => {
-    const q = S.list[S.i];
-    if (!q || S.picked !== null) return;
-    S.picked = q.options[k]; S.spoken = spoken;
-    if (S.picked === q.it) { S.score++; addXP(spoken ? 2 : 1); }
-    else { S.wrong.push(q); window.recordMistake?.({q: `In the gym: ${q.en}`, a: q.it, opts: q.options, why: q.extraEn ? q.extra : `${q.it} = ${q.en}`, src: 'Gym words'}); }
-    render(); speak(q.it);
-  };
-  window.gwSpoken = (heard, alternatives = [heard]) => {
-    const q = S.list[S.i], status = $('gwMic'), field = $('gwSay');
-    if (!q || S.picked !== null || !heard.trim()) return;
-    /* The article may be left out, but a wrong article is not accepted. */
-    if (alternatives.some(item => nativeTalkData.matches(q.it, item) || nativeTalkData.matches(bare(q.it), item))) return gwPick(q.options.indexOf(q.it), heard);
-    if (status) status.textContent = `Not accepted yet. You said “${heard}”. Try again.`;
-    if (field) field.value = '';
-  };
-  window.gwListen = () => lpListen('it-IT', 'gwMic', (heard, alternatives) => gwSpoken(heard, alternatives), 'gwSay');
-  window.gwNext = () => { S.i++; S.picked = null; S.spoken = ''; render(); window.scrollTo(0, 0); };
-  const quizView = () => {
-    if (!S.on) return '<section class="hero4"><h1>Gym quiz</h1><p>See the English, then tap or say the Italian.</p></section><button class="primary" onclick="gwStart(\'\')">Start</button> <button onclick="go(\'gymwords\')">← Gym words</button>';
-    if (S.i >= S.list.length) return `<section class="hero4"><h1>${S.score} / ${S.list.length}</h1><p>${S.score === S.list.length ? 'Perfetto!' : 'Good workout. Look at these, then try again.'}</p></section>
-      ${S.wrong.length ? `<div class="card"><h2>Review your mistakes</h2>${S.wrong.map(rowHtml).join('')}</div>` : ''}<button class="primary" onclick="gwStart('${S.quiz}')">Again</button> <button onclick="go('gymwords')">← Gym words</button>`;
-    const q = S.list[S.i], done = S.picked !== null;
-    return `<section class="hero4"><small>Gym words · ${S.i + 1} of ${S.list.length} · score ${S.score}</small><h1>${esc(q.en)}</h1></section>
-      <div class="eq-choices">${q.options.map((option, k) => `<button class="eq-choice${done ? option === q.it ? ' eq-right' : option === S.picked ? ' eq-wrong' : '' : ''}" lang="it" ${done ? 'disabled' : ''} onclick="gwPick(${k})">${esc(option)}</button>`).join('')}</div>
-      ${done ? `<div class="card"><p>${S.picked === q.it ? '<b class="wo-ok">✓ Correct!</b>' : '<b class="wo-bad">✗ Not quite.</b>'}${S.spoken ? ` You said: <span lang="it">“${esc(S.spoken)}”</span>` : ''}</p>${rowHtml(q)}<button class="primary" onclick="gwNext()">${S.i + 1 >= S.list.length ? 'See score' : 'Next'}</button></div>`
-        : `<div class="card"><button class="lp-mic" onclick="gwListen()">🎤 Say it in Italian</button><p id="gwMic" class="lp-hint" role="status"></p><div class="lp-dictate"><input id="gwSay" lang="it" aria-label="The Italian word" placeholder="Speak or type in Italian" autocomplete="off" onkeydown="if(event.key==='Enter')gwSpoken(this.value)"><button onclick="gwSpoken($('gwSay').value)">Check</button></div></div>`}
-      <button onclick="go('gymwords')">← Quit</button>`;
-  };
-
-  /* The app's own search finds gym words and native conversations too. */
+/* The app's own search finds the native conversations. */
+(function () {
   const oldIndex = searchIndex;
-  searchIndex = function () {
-    const rows = oldIndex(), add = (it, en, page, detail) => rows.push({it, en, page, detail, a: searchNorm(it), b: searchNorm(en), d: searchNorm(detail)});
-    all.forEach(row => add(row.it, row.en, 'gymwords', 'Gym'));
-    nativeTalkData.scenes.forEach(scene => scene.lines.forEach(line => add(line.it, line.en, 'daily4', 'Native: ' + scene.it)));
-    return rows;
-  };
-  window.gymData = {PARTS, all, S, sentences: all.flatMap(row => [row.it, row.extra])};
-  VIEWS.gymwords = view; VIEWS.gymquiz = quizView;
+  searchIndex = function () { return [...oldIndex(), ...nativeTalkData.scenes.flatMap(scene => scene.lines.map(line => ({it: line.it, en: line.en, page: 'daily4', detail: 'Native: ' + scene.it, a: searchNorm(line.it), b: searchNorm(line.en), d: searchNorm(scene.it)})))]; };
 })();

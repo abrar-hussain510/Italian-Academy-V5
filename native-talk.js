@@ -838,7 +838,145 @@ w gentilissimo|very kind of you (to a woman: gentilissima)
 w in offerta|on offer
 w ne prendo due|I’ll take two of them
 w fa bene|good idea, you’re right to
-w sono a posto così|I’m fine, I don’t need anything else`;
+w sono a posto così|I’m fine, I don’t need anything else
+# serra|A1|Primo giorno in serra|First day in the greenhouse|Farm work
+Capo: Buongiorno! Sei qui per i pomodori?|Good morning! Are you here for the tomatoes?
+Nabil: Sì, è il mio primo giorno.|Yes, it’s my first day.
+Capo: Bene. Hai i guanti?|Good. Do you have gloves?
+Nabil: Sì, eccoli.|Yes, here they are.
+Capo: Allora, comincia da questa fila.|So, start from this row.
+Nabil: Ok. Prendo solo quelli rossi?|OK. Do I take only the red ones?
+Capo: Esatto. Fai piano, si rompono subito.|Exactly. Be gentle, they break easily.
+Nabil: Così va bene?|Is it OK like this?
+Capo: Perfetto, bravo!|Perfect, well done!
+? Dove comincia Nabil?|Da questa fila|Dal capannone|Dal campo
+? Quali pomodori prende?|Quelli rossi|Quelli verdi|Tutti
+w eccoli|here they are (li = i guanti)
+w allora|so, right
+w fai piano|be gentle, go slowly
+w così va bene?|is it OK like this?
+w bravo|well done (to a woman: brava)
+# cassette|A1|Quante cassette?|Counting the crates|Farm work
+Capo: Allora, quante cassette hai fatto?|So, how many crates have you done?
+Nabil: Dodici, più o meno.|Twelve, more or less.
+Capo: Più o meno? Contale bene!|More or less? Count them properly!
+Nabil: Un attimo. Sì, sono dodici.|One moment. Yes, there are twelve.
+Capo: Ottimo. Mettile sul bancale.|Great. Put them on the pallet.
+Nabil: Tutte insieme?|All together?
+Capo: No, otto qui e quattro là.|No, eight here and four there.
+Nabil: Fatto! E adesso?|Done! And now?
+Capo: Adesso pausa, dai!|Now a break, come on!
+? Quante cassette ha fatto Nabil?|Dodici|Otto|Quattro
+? Dove le mette?|Sul bancale|Sul camion|Per terra
+w più o meno|more or less
+w contale|count them (le = le cassette)
+w mettile|put them
+w qui e là|here and there
+w e adesso?|and now? what next?
+# legare|A2|Legare le piante|Tying up the plants|Farm work
+Rosa: Oggi leghiamo le piante. L’hai già fatto?|Today we’re tying up the plants. Have you done it before?
+Imran: No, mai. Mi fai vedere?|No, never. Can you show me?
+Rosa: Certo. Prendi lo spago e fai un giro così.|Sure. Take the twine and go round once like this.
+Imran: Stretto?|Tight?
+Rosa: No no, largo! Il fusto deve crescere.|No, no, loose! The stem has to grow.
+Imran: Ah, giusto. E questa foglia?|Ah, right. And this leaf?
+Rosa: Se è gialla, toglila pure.|If it’s yellow, go ahead and take it off.
+Imran: Ho capito. Dai, provo io.|Got it. Right, let me try.
+Rosa: Vedi? Mica difficile!|See? Not hard at all!
+? Come deve essere lo spago?|Largo|Stretto|Corto
+? Quali foglie si tolgono?|Quelle gialle|Quelle grandi|Tutte
+w mi fai vedere?|can you show me?
+w fai un giro|go round once
+w giusto|right, of course
+w toglila pure|go ahead and take it off
+w provo io|let me try
+w mica difficile|not hard at all
+# femminelle|A2|Che cosa sono le femminelle?|Removing side shoots|Farm work
+Capo: Stamattina togliamo le femminelle.|This morning we’re removing the side shoots.
+Imran: Scusi, le cosa?|Sorry, the what?
+Capo: Le femminelle! Guarda, i rametti qui in mezzo.|The side shoots! Look, the little branches here in the middle.
+Imran: Ah, ecco! E perché si tolgono?|Ah, I see! And why do you take them off?
+Capo: Perché rubano forza alla pianta.|Because they steal strength from the plant.
+Imran: Uso le forbici?|Do I use the shears?
+Capo: Macché! Con le dita, così: tac!|No way! With your fingers, like this: snap!
+Imran: Facile! E la cima la lascio?|Easy! And do I leave the top?
+Capo: Quella sì, mi raccomando!|Yes, leave that one, please!
+? Che cosa sono le femminelle?|Rametti in mezzo alla pianta|Foglie gialle|Pomodori piccoli
+? Come si tolgono?|Con le dita|Con le forbici|Con il coltello
+w le cosa?|the what? A quick way to ask about one word
+w in mezzo|in the middle
+w macché|no way!
+w tac|snap! (the sound)
+w mi raccomando|please be careful, don’t forget
+# caldo|A2|Fa troppo caldo|Too hot in the greenhouse|Farm work
+Yara: Mamma mia, che caldo qui dentro!|My goodness, it’s hot in here!
+Joseph: Eh sì. Tutto bene? Sei bianca.|Yeah. Are you OK? You look pale.
+Yara: Insomma, mi gira la testa.|Not really, I feel dizzy.
+Joseph: Fermati subito! Vieni all’ombra.|Stop right now! Come into the shade.
+Yara: Ma devo finire la fila.|But I have to finish the row.
+Joseph: Lascia stare la fila! Bevi un po’ d’acqua.|Forget the row! Drink some water.
+Yara: Grazie. Lo dici tu al capo?|Thanks. Will you tell the boss?
+Joseph: Certo, ci penso io. Tu riposati.|Sure, I’ll take care of it. You rest.
+? Che problema ha Yara?|Le gira la testa|Si è tagliata|Ha fame
+? Dove va?|All’ombra|A casa|In ospedale
+w mamma mia|my goodness!
+w qui dentro|in here
+w sei bianca|you look pale (to a man: sei bianco)
+w lascia stare|forget it, leave it
+w ci penso io|I’ll take care of it
+# campagna|A2|Cerco lavoro in campagna|Asking for farm work|Farm work
+Tariq: Buongiorno, cercate gente per i pomodori?|Good morning, are you looking for people for the tomatoes?
+Signora: Sì, ci serve qualcuno. Ha esperienza?|Yes, we need someone. Do you have experience?
+Tariq: Non molta, però imparo in fretta.|Not much, but I learn quickly.
+Signora: Va bene. Si comincia presto, eh: alle sei.|All right. We start early, mind you: at six.
+Tariq: Nessun problema. E il contratto?|No problem. And the contract?
+Signora: Stagionale, tutto in regola.|Seasonal, all legal.
+Tariq: Perfetto. Quant’è la paga?|Perfect. How much is the pay?
+Signora: Ne parliamo in ufficio. Venga, si accomodi.|Let’s talk about it in the office. Come in, have a seat.
+? A che ora si comincia?|Alle sei|Alle otto|Alle dieci
+? Che contratto è?|Stagionale|Fisso|A ore
+w cercate gente?|are you looking for people?
+w ci serve|we need
+w in fretta|quickly
+w in regola|legal, with proper papers
+w ne parliamo|we’ll talk about it
+w si accomodi|come in, have a seat (polite)
+# trattamento|B1|Non entrare in serra!|The greenhouse was sprayed|Farm work
+Capo: Fermo! Dove stai andando?|Stop! Where are you going?
+Nabil: In serra, a finire la fila di ieri.|To the greenhouse, to finish yesterday’s row.
+Capo: Non si può, hanno appena trattato.|You can’t, they’ve just sprayed.
+Nabil: Ah, non lo sapevo. Quando si può entrare?|Oh, I didn’t know. When can we go in?
+Capo: C’è scritto sul cartello: dopodomani.|It’s written on the sign: the day after tomorrow.
+Nabil: Meno male che me l’ha detto!|Good thing you told me!
+Capo: Guarda sempre il cartello, non si scherza.|Always look at the sign, it’s no joke.
+Nabil: Ha ragione. Intanto cosa faccio?|You’re right. What do I do in the meantime?
+Capo: Vai nel capannone, c’è da lavare le cassette.|Go to the shed, there are crates to wash.
+? Perché Nabil non può entrare?|Hanno appena trattato|È troppo tardi|Fa troppo caldo
+? Che cosa fa intanto?|Lava le cassette|Va a casa|Raccoglie i pomodori
+w non si può|you can’t, it’s not allowed
+w appena|just, a moment ago
+w c’è scritto|it’s written, it says
+w non si scherza|it’s no joke, it’s serious
+w intanto|in the meantime
+w c’è da lavare|there is washing to do
+# bustapaga|B1|La busta paga|Something is missing from my pay|Farm work
+Tariq: Scusi, avrei una domanda sulla busta paga.|Excuse me, I have a question about my payslip.
+Ufficio: Dimmi, cosa non ti torna?|Tell me, what doesn’t add up?
+Tariq: Qui ci sono quindici giornate, ma ne ho fatte venti.|There are fifteen days here, but I worked twenty.
+Ufficio: Sei sicuro? Aspetta che controllo.|Are you sure? Hang on while I check.
+Tariq: Sì, le ho segnate tutte sul telefono.|Yes, I noted them all on my phone.
+Ufficio: Hai ragione, mancano cinque giorni. Colpa nostra.|You’re right, five days are missing. Our fault.
+Tariq: E quando me li pagate?|And when will you pay me for them?
+Ufficio: Con la prossima busta. Va bene?|With the next payslip. Is that OK?
+Tariq: D’accordo, però me lo può scrivere, per favore?|Agreed, but can you put it in writing for me, please?
+? Quante giornate ha fatto Tariq?|Venti|Quindici|Cinque
+? Che cosa chiede alla fine?|Di scriverlo|Un aumento|Un giorno libero
+w avrei una domanda|a polite way to start: “I would have a question”
+w non ti torna?|doesn’t it add up for you?
+w ne ho fatte venti|I did twenty of them
+w le ho segnate|I noted them down
+w colpa nostra|our fault
+w me lo può scrivere?|can you put it in writing for me?`;
 
   /* level | question | English | natural answer | English | wrong | wrong | why */
   const QA = `
@@ -961,6 +1099,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
   const words = WORDS.map(([title, note, text]) => ({title, note, rows: lines(text).map(line => line.split('|'))}));
 
   const PLACES = ['Home', 'Gym', 'Bus', 'Train', 'Doctor', 'Manager', 'Employer', 'Warehouse', 'Farm work', 'Landlord', 'Friends', 'Shop', 'Supermarket', 'Bar and restaurant', 'Colleagues', 'Street', 'Offices'];
+  const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay']};
   const S = {place: '', level: 'Mix', id: '', tab: 'listen', english: true, slow: false, playing: -1, token: 0, order: [], role: '', turn: 0, hint: false, said: 0, picks: [], opts: []};
   const Q = {on: false, level: 'Mix', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
   const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
@@ -1019,7 +1158,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
     ${chips(S.level, 'ntLevel')}
     <div class="j-tiles nt-top"><button class="j-tile j-red" onclick="ntSurprise()"><b>Surprise me</b><span>A random conversation</span></button><button class="j-tile j-navy" onclick="nqStart('${S.level}')"><b>Quick answers</b><span>They ask, you answer</span></button><button class="j-tile j-yellow" onclick="go('nativewords')"><b>Short words</b><span>boh, dai, magari, cioè</span></button><button class="j-tile j-green" onclick="go('native')"><b>Phrase list</b><span>By situation</span></button></div>
     <h2 class="j-h">Choose a place</h2><div class="nt-places" role="group" aria-label="Place">${PLACES.map(place => `<button aria-pressed="${place === S.place}" class="${place === S.place ? 'active' : ''}" onclick="ntPlace('${place}')">${place}</button>`).join('')}</div>
-    ${S.place === 'Gym' ? `<div class="nt-gym"><button class="primary" onclick="go('gymwords')">Gym words: body, exercises, machines, equipment</button></div>` : ''}
+    ${WORD_PAGES[S.place] ? `<div class="nt-gym"><button class="primary" onclick="go('${WORD_PAGES[S.place][0]}')">${WORD_PAGES[S.place][1]}</button></div>` : ''}
     ${!show.length ? `<p>No ${S.level} conversation for ${esc(S.place.toLowerCase())} yet. Tap Mix to see the other levels.</p>` : rows.map(([level, items]) => `<h2 class="j-h">${level}</h2><div class="nt-list">${items.map(item => `<button onclick="ntOpen('${item.id}')"><span><b lang="it">${esc(item.it)}</b><small>${esc(item.en)}</small></span><i>${done()[item.id] ? '✓ Done' : esc(item.topic)}</i></button>`).join('')}</div>`).join('')}`;
   };
 
