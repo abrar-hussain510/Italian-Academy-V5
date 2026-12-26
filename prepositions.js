@@ -189,7 +189,6 @@
       grazie per|thanks for|Grazie per l’aiuto.|Thanks for the help.
       contare su|to count on|Conto su di te.|I am counting on you.`)]
   ];
-  if (window.urPrepositions) urPrepositions(GROUPS, MORE, VERB_PREPS);
   const JOINED = window.helpersData?.PREPS || [];
   const WHICH = [
     ['City or town', 'a', 'a Milano, a Cressa'], ['Country or region', 'in', 'in Italia, in Piemonte'], ['Where you come from', 'da / di', 'Vengo da Roma. · Sono di Roma.'],

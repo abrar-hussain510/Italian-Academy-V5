@@ -1097,7 +1097,6 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
   });
   const pairs = lines(QA).map(line => { const [level, q, qen, a, aen, w1, w2, why] = line.split('|'); return {level, q, qen, a, aen, options: [a, w1, w2], why}; });
   const words = WORDS.map(([title, note, text]) => ({title, note, rows: lines(text).map(line => line.split('|'))}));
-  if (window.urNative) urNative(scenes, pairs, words);
 
   const PLACES = ['Home', 'Gym', 'Bus', 'Train', 'Doctor', 'Manager', 'Employer', 'Warehouse', 'Farm work', 'Landlord', 'Friends', 'Shop', 'Supermarket', 'Bar and restaurant', 'Colleagues', 'Street', 'Offices'];
   const WORD_PAGES = {Gym: ['gymwords', 'Gym words: body, exercises, machines, equipment'], 'Farm work': ['farmwords', 'Farm words: tomatoes, tools, safety, pay'], Warehouse: ['toolwords', 'Tools: names and pictures'], Home: ['homewords', 'Home words with pictures'], Supermarket: ['marketwords', 'Food and shop words with pictures'], Doctor: ['doctorwords', 'Doctor words with pictures']};
