@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-43';
+const CACHE = PREFIX + 'studio-44';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg',
   './lessons-a1.js', './lessons-a2.js', './lessons-b1.js', './lessons-b2.js', './lessons-c1.js', './lessons-c2.js',
@@ -11,11 +11,15 @@ const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.
    After changing a recording, raise the number in VOICES. */
 const VOICES = 'italian-academy-voices-1:' + scope.pathname;
 const SOUND = ['./family/voice-nina.json', './family/voice-beppe.json', './family/voice-karim.json', './family/voice-pina.json', './family/voice-marco.json', './family/voice-giulia.json',
-  './family/voice-rita.json', './family/voice-rossi.json', './family/voice-sofia.json', './family/voice-pepe.json', './family/voice-micio.json', './family/talk-a1-nina.json',
+  './family/voice-rita.json', './family/voice-rossi.json', './family/voice-sofia.json', './family/voice-pepe.json', './family/voice-micio.json', './family/voice-acts.json', './family/talk-a1-nina.json',
   './family/talk-a1-beppe.json', './family/talk-a1-rita.json', './family/talk-a1-sofia.json', './family/talk-a2-karim.json', './family/talk-a2-giulia.json', './family/talk-a2-rossi.json',
   './family/talk-a2-pina.json', './family/talk-b1-marco.json', './family/talk-b1-karim.json', './family/talk-b1-nina.json', './family/talk-b1-pepe.json', './family/talk-b2-rossi.json',
   './family/talk-b2-giulia.json', './family/talk-b2-beppe.json', './family/talk-b2-marco.json', './family/talk-c1-pina.json', './family/talk-c1-rita.json', './family/talk-c1-karim.json',
-  './family/talk-c1-micio.json', './family/talk-c2-pina.json', './family/talk-c2-beppe.json', './family/talk-c2-rossi.json', './family/talk-c2-pepe.json'];
+  './family/talk-c1-micio.json', './family/talk-c2-pina.json', './family/talk-c2-beppe.json', './family/talk-c2-rossi.json', './family/talk-c2-pepe.json',
+  './family/talk-a1-karim-2.json', './family/talk-a1-nina-2.json', './family/talk-a1-rita-2.json', './family/talk-a1-beppe-2.json', './family/talk-a2-marco-2.json', './family/talk-a2-giulia-2.json',
+  './family/talk-a2-nina-3.json', './family/talk-a2-sofia-2.json', './family/talk-a2-karim-3.json', './family/talk-a2-rossi-2.json', './family/talk-b1-beppe-3.json', './family/talk-b1-rita-3.json',
+  './family/talk-b1-marco-3.json', './family/talk-b1-giulia-3.json', './family/talk-b1-karim-4.json', './family/talk-b1-nina-4.json', './family/talk-b2-rossi-3.json', './family/talk-b2-pina-3.json',
+  './family/talk-b2-beppe-4.json', './family/talk-b2-rita-4.json'];
 const sounds = new Set(SOUND.map(file => new URL(file, scope).pathname));
 const saveVoices = async () => {
   for (const name of await caches.keys()) if (name.startsWith('italian-academy-voices-') && name.endsWith(':' + scope.pathname) && name !== VOICES) await caches.delete(name);

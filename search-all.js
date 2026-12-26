@@ -31,8 +31,9 @@
     });
     native.pairs.forEach(pair => { add(pair.q, pair.qen, 'Quick answers', 'nativeqa', () => nqOpen(pair)); add(pair.a, pair.aen, 'Quick answers', 'nativeqa', () => nqOpen(pair)); });
     native.words.forEach(group => group.rows.forEach(([it, en, ex, exEn]) => { const open = () => openAt('nativewords', it); add(it, en, 'Short words', 'nativewords', open); add(ex, exEn, 'Short words', 'nativewords', open); }));
-    (window.FAMILY_FIND || []).forEach(talk => { const open = () => familyOpen(talk.id); add(talk.it, talk.en, `Long talk, ${talk.level}`, 'family7', open); talk.lines.forEach(([it, en]) => add(it, en, `Long talk: ${talk.it}`, 'family7', open)); });
+    (window.FAMILY_FIND || []).forEach(talk => { const open = () => familyOpen(talk.id); add(talk.it, talk.en, `Long talk, ${talk.level}`, 'family7', open); talk.lines.forEach(([it, en]) => add(it, en, `Long talk: ${talk.it}`, 'family7', open)); (talk.verbs || []).forEach(v => add(v[0], v[1], `Verb: ${v[2]}, ${v[3]}, ${v[4]}`, 'family7', open)); });
     const preps = prepositionData;
+    (window.FAMILY_ACTS || []).forEach((act, i) => { const open = () => familyOpen(`film-${i}`); add(act.it, act.en, 'Action video', 'family7', open); act.lines.forEach(([it, en]) => add(it, en, `Action video: ${act.it}`, 'family7', open)); });
     [...preps.GROUPS.map(group => group.rows), ...preps.MORE.map(part => part[1]), ...preps.VERB_PREPS.map(part => part[1])].flat().forEach(row => { const open = () => openAt('prepositions', row.phrase); add(row.phrase, row.en, 'Prepositions', 'prepositions', open); add(row.it, row.itEn, 'Prepositions', 'prepositions', open); });
     helpersData.PREPS.forEach(prep => prep.rows.forEach(([form, article, noun, it, en]) => { add(form, `${prep.en.split(' · ')[0]} the (${prep.id} + ${article})`, 'Helping words', 'helpers', () => openAt('helpers', it)); add(it, en, 'Helping words', 'helpers', () => openAt('helpers', it)); }));
     pronounData.items.forEach(item => add(item.it, item.en, 'Pronouns', 'pronouns', () => openAt('pronouns', item.it), item.form));

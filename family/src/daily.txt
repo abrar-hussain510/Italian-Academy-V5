@@ -1,0 +1,697 @@
+@A1|karim|Che giornata!|What a day!|2
+- Ciao! Come stai oggi? = Hi! How are you today? #N
+> Sono stanco. Ho dormito poco. = I am tired. I slept little. #P / Sono un letto. Dormo ieri. / Domani ero bene.
+- A che ora ti sei svegliato? = What time did you wake up? #P
+~ Mi sono [svegliato|sveglio|svegliare] alle cinque. = I woke up at five. #P
+- Alle cinque! Perché? = At five! Why?
++ Ho sentito il telefono. = I heard the phone. #P
+-* Io mi sveglio sempre alle sei. = I always wake up at six. #N
+> E che cosa fai la mattina? = And what do you do in the morning? #N / E che cosa sei la mattina? / E la mattina mangia te?
+- Bevo il caffè, mi lavo ed esco. = I drink coffee, I wash and I go out. #N
++ Vai al lavoro a piedi? = Do you walk to work? #N
+- No, prendo l’autobus. Ieri l’ho perso! = No, I take the bus. Yesterday I missed it! #P
+~ E come [sei|hai|vai] arrivato al lavoro? = And how did you get to work? #P
+- Ho corso per due chilometri! = I ran for two kilometres! #P
+> Povero Karim! = Poor Karim! / Povero autobus blu! / Che pane buono!
+- E tu, che cosa hai fatto ieri sera? = And you, what did you do last night? #P
++ Ho cucinato e ho guardato un film. = I cooked and watched a film. #P
+- Bello! E stasera? = Nice! And tonight?
+~ Stasera [mangerò|ho mangiato|mangiavo] presto e dormirò. = Tonight I will eat early and sleep. #F
+-* Domani finisco alle due. = Tomorrow I finish at two. #F
+> Allora domani ci vediamo? = So shall we meet tomorrow? #F / Allora ieri ci vediamo? / Allora domani è rosso?
+- Sì! Andremo al bar di Beppe. = Yes! We will go to Beppe’s bar. #F
++ Perfetto. Ti chiamo alle tre. = Perfect. I will call you at three. #F
+- Va bene. Adesso vai a dormire! = All right. Now go to sleep! #N
+? You woke up at five. = T
+? Yesterday Karim took the bus. = F
+? Tomorrow you will meet at the bar. = T
+% svegliarsi | to wake up | mi sveglio | mi sono svegliato | mi sveglierò
+% dormire | to sleep | dormo | ho dormito | dormirò
+% cucinare | to cook | cucino | ho cucinato | cucinerò
+% prendere | to take | prendo | ho preso | prenderò
+% guardare | to watch | guardo | ho guardato | guarderò
+% andare | to go | vado | sono andato | andrò
+
+@A1|nina|Che tempo fa?|What is the weather like?|2
+- Guarda, oggi c’è il sole! = Look, today it is sunny! #N
+> Che bello! Ieri ha piovuto. = How nice! Yesterday it rained. #P / Che bello! Ieri pioverà. / Che sole! Ho mangiato la pioggia.
+- Sì, ha piovuto tutto il giorno. = Yes, it rained all day. #P
++ Hai lavorato ieri? = Did you work yesterday? #P
+- No, sono rimasta a casa. = No, I stayed at home. #P
+~ E che cosa hai [fatto|fai|fare]? = And what did you do? #P
+-* Ho pulito la cucina e ho dormito. = I cleaned the kitchen and slept. #P
+> Io ho lavato i vestiti. = I washed the clothes. #P / Io ho lavato la pioggia. / Io laverò ieri.
+- E oggi sono asciutti? = And are they dry today? #N
++ No, sono ancora bagnati. = No, they are still wet. #N
+- Mettili al sole! = Put them in the sun! #N
+~ Sì, li [metto|ho messo|mettevo] fuori adesso. = Yes, I am putting them outside now. #N
+- Che cosa mangi a pranzo? = What are you eating for lunch? #N
+> Ho portato un panino. = I brought a sandwich. #P / Ho portato una nuvola. / Porterò un panino ieri.
+- Io ho preparato la pasta fredda. = I made cold pasta. #P
++ Posso assaggiare? = Can I taste it? #N
+-* Certo! Domani la farò anche per te. = Of course! Tomorrow I will make it for you too. #F
+~ Grazie! Domani io [porterò|ho portato|portavo] la frutta. = Thanks! Tomorrow I will bring the fruit. #F
+- E che tempo farà domani? = And what will the weather be like tomorrow? #F
+> Farà caldo. = It will be hot. #F / Ha fatto caldo domani. / Il caldo farà pane.
+- Allora cominceremo presto. = Then we will start early. #F
++ Verrò alle sei. = I will come at six. #F
+- Bravo! Adesso beviamo un po’ d’acqua. = Good! Now let us drink some water. #N
+? Yesterday it rained. = T
+? Nina worked yesterday. = F
+? Tomorrow you will come at six. = T
+% piovere | to rain | piove | ha piovuto | pioverà
+% fare | to do, to make | faccio | ho fatto | farò
+% lavare | to wash | lavo | ho lavato | laverò
+% portare | to bring | porto | ho portato | porterò
+% venire | to come | vengo | sono venuto | verrò
+% cominciare | to start | comincio | ho cominciato | comincerò
+
+@A1|rita|Il fine settimana|The weekend|2
+- Buongiorno! Pronto per il fine settimana? = Good morning! Ready for the weekend? #N
+> Sì! Finalmente è venerdì. = Yes! At last it is Friday. #N / Sì! Sono venerdì. / No, il venerdì è pronto me.
+- Che cosa hai fatto sabato scorso? = What did you do last Saturday? #P
++ Sono andato al mercato. = I went to the market. #P
+- Che cosa hai comprato? = What did you buy? #P
+~ Ho [comprato|compro|comprare] il pane e il formaggio. = I bought bread and cheese. #P
+-* E domenica sei uscito? = And did you go out on Sunday? #P
+> No, ho riposato. = No, I rested. #P / No, ho riposato il pane. / Sì, uscirò ieri.
+- Io ho visto mia sorella. = I saw my sister. #P
++ Dove abita tua sorella? = Where does your sister live? #N
+- Abita a Torino. Ha tre bambini. = She lives in Turin. She has three children. #N
+~ La [vedi|hai visto domani|vedevi] spesso? = Do you see her often? #N
+- No, lavoro troppo. Ci telefoniamo. = No, I work too much. We phone each other. #N
+> E questo fine settimana? = And this weekend? / E questa settimana scorsa? / E il sabato chi è?
+- Domani andrò al lago. = Tomorrow I will go to the lake. #F
++ Che bello! Con chi andrai? = How nice! Who will you go with? #F
+-* Con due amiche. Mangeremo il pesce. = With two friends. We will eat fish. #F
+~ Io [resterò|sono restato|restavo] qui e pulirò la casa. = I will stay here and clean the house. #F
+- Pulire! Che noia! = Cleaning! How boring!
+> Poi farò una passeggiata. = Then I will go for a walk. #F / Poi ho fatto domani. / Poi la casa passeggia.
+- Meglio! E lunedì mi racconterai tutto. = Better! And on Monday you will tell me everything. #F
++ Certo. Buon viaggio al lago! = Of course. Have a good trip to the lake!
+- Grazie! Questa è la tua fermata. = Thanks! This is your stop. #N
+? Last Saturday you went to the market. = T
+? Rita’s sister lives in Milan. = F
+? Rita will go to the lake tomorrow. = T
+% comprare | to buy | compro | ho comprato | comprerò
+% uscire | to go out | esco | sono uscito | uscirò
+% vedere | to see | vedo | ho visto | vedrò
+% restare | to stay | resto | sono restato | resterò
+% pulire | to clean | pulisco | ho pulito | pulirò
+% telefonare | to phone | telefono | ho telefonato | telefonerò
+
+@A1|beppe|La spesa|The shopping|2
+- Ciao! Dove vai con quella borsa? = Hi! Where are you going with that bag? #N
+> Vado al supermercato. = I am going to the supermarket. #N / Vado nella borsa. / Sono andato domani.
+- Ma ci sei andato ieri! = But you went there yesterday! #P
++ Sì, ma ho dimenticato il latte. = Yes, but I forgot the milk. #P
+- Ah ah! Hai scritto la lista? = Ha ha! Did you write the list? #P
+~ Sì, l’ho [scritta|scrivo|scriverò] adesso. = Yes, I have written it now. #P
+-* Leggi, che cosa ti serve? = Read it, what do you need? #N
+> Mi servono latte, uova e pane. = I need milk, eggs and bread. #N / Mi servono tre domani. / Il latte serve ieri me.
+- Il pane lo vendo anch’io. = I sell bread too. #N
++ Quanto costa? = How much does it cost? #N
+- Due euro. L’ho preso stamattina. = Two euros. I got it this morning. #P
+~ Allora lo [compro|compravo|ho comprare] qui. = Then I will buy it here. #N
+- Bravo! Che cosa cucini stasera? = Good! What are you cooking tonight? #N
+> Farò una frittata. = I will make an omelette. #F / Ho fatto una frittata stasera prossima. / Farò un supermercato.
+- Buona! Ieri ho mangiato il riso. = Good! Yesterday I ate rice. #P
++ Ti è piaciuto? = Did you like it? #P
+-* No, l’ho cotto troppo! = No, I cooked it too long! #P
+~ Domani ti [darò|ho dato|davo] la mia ricetta. = Tomorrow I will give you my recipe. #F
+- Grazie! E quando mi inviti? = Thanks! And when are you inviting me? #N
+> Domenica mangeremo insieme. = On Sunday we will eat together. #F / Domenica abbiamo mangiato domani. / Domenica è il pane insieme.
+- Io porterò il vino. = I will bring the wine. #F
++ E io comprerò il dolce. = And I will buy the dessert. #F
+- Scrivilo sulla lista, o lo dimentichi! = Write it on the list, or you will forget it! #N
+? You forgot the milk yesterday. = T
+? Beppe’s bread costs three euros. = F
+? You will eat together on Sunday. = T
+% dimenticare | to forget | dimentico | ho dimenticato | dimenticherò
+% scrivere | to write | scrivo | ho scritto | scriverò
+% leggere | to read | leggo | ho letto | leggerò
+% costare | to cost | costa | è costato | costerà
+% mangiare | to eat | mangio | ho mangiato | mangerò
+% dare | to give | do | ho dato | darò
+
+@A2|marco|In ritardo|Late for work|2
+- Sono le otto e venti. Che cosa è successo? = It is twenty past eight. What happened? #P
+> Scusa, ho perso il treno. = Sorry, I missed the train. #P / Scusa, il treno ha perso me ieri domani. / Scusa, perderò il treno stamattina.
+- Di nuovo? Anche lunedì sei arrivato tardi. = Again? You arrived late on Monday too. #P
++ Lunedì c’era lo sciopero. = On Monday there was a strike. #P
+- E oggi? = And today?
+~ La sveglia non [ha suonato|suona domani|suonerà]. = The alarm didn’t ring. #P
+-* Perché non mi hai chiamato? = Why didn’t you call me? #P
+> Il telefono era scarico. = The phone was flat. #P / Il telefono era salato. / Il telefono sarà ieri.
+- Capisco. Però il camion è già partito. = I see. But the lorry has already left. #P
++ Chi l’ha caricato? = Who loaded it? #P
+- Karim. Ha fatto tutto da solo. = Karim. He did everything alone. #P
+~ Mi dispiace. Lo [ringrazierò|ho ringraziato domani|ringraziavo] subito. = I am sorry. I will thank him right away. #F
+- Adesso aprite quelle scatole insieme. = Now open those boxes together. #N
+> Va bene. Quante sono? = All right. How many are there? #N / Va bene. Quante hanno? / Va bene. Le scatole chi sono?
+- Quaranta. Dovete finire entro mezzogiorno. = Forty. You must finish by noon. #N
++ Ce la faremo. = We will manage. #F
+-* E domani arriva l’ispettore. = And tomorrow the inspector is coming. #F
+~ Domani [sarò|ero|sono stato] qui alle sette e mezza. = Tomorrow I will be here at half past seven. #F
+- Me lo prometti? = Do you promise me? #N
+> Promesso. Metterò due sveglie. = Promised. I will set two alarms. #F / Promesso. Ho messo due sveglie domani. / Promesso. Mangerò due sveglie.
+- Mettine tre! = Set three!
++ Resterò anche mezz’ora in più stasera. = I will also stay half an hour longer tonight. #F
+- Bene. Così siamo pari. = Good. Then we are even. #N
+? The alarm didn’t ring. = T
+? You loaded the lorry with Karim. = F
+? The inspector comes tomorrow. = T
+% perdere | to lose, to miss | perdo | ho perso | perderò
+% arrivare | to arrive | arrivo | sono arrivato | arriverò
+% chiamare | to call | chiamo | ho chiamato | chiamerò
+% partire | to leave | parto | sono partito | partirò
+% aprire | to open | apro | ho aperto | aprirò
+% finire | to finish | finisco | ho finito | finirò
+
+@A2|giulia|Ho la febbre|I have a fever|2
+- Ciao! Hai una brutta voce. = Hi! Your voice sounds bad. #N
+> Sì, da ieri ho la febbre. = Yes, I have had a fever since yesterday. #N / Sì, ho la febbre domani scorso. / Sì, la febbre ha me bella.
+- L’hai misurata stamattina? = Did you measure it this morning? #P
++ Sì, avevo trentotto e mezzo. = Yes, I had thirty-eight and a half. #P
+- Hai tosse? = Do you have a cough? #N
+~ Un po’. Stanotte non [ho dormito|dormo ieri|dormirò]. = A little. I didn’t sleep last night. #P
+-* Che cosa hai mangiato oggi? = What have you eaten today? #P
+> Niente. Ho bevuto solo un tè. = Nothing. I only drank a tea. #P / Niente. Ho bevuto solo un tavolo. / Niente. Berrò un tè ieri.
+- Devi bere molto e riposare. = You must drink a lot and rest. #N
++ Ma stasera devo lavorare. = But I have to work tonight. #N
+- No! Così ti ammali di più. = No! Like that you will get more ill. #N
+~ Allora [chiamo|chiamavo|ho chiamato] Marco e glielo dico. = Then I will call Marco and tell him. #N
+- Bravo. L’anno scorso lui ha lavorato con la febbre. = Good. Last year he worked with a fever. #P
+> E com’è finita? = And how did it end? #P / E com’è finito il pane? / E la fine è rossa?
+- È rimasto a letto dieci giorni! = He stayed in bed for ten days! #P
++ Io non voglio fare lo stesso errore. = I don’t want to make the same mistake. #N
+-* Ti porterò una zuppa calda. = I will bring you some hot soup. #F
+~ Sei gentilissima! A che ora [verrai|sei venuta|venivi]? = You are so kind! What time will you come? #F
+- Verso le sette, dopo il turno. = Around seven, after my shift.
+> Ti lascerò la porta aperta. = I will leave the door open for you. #F / Ti ho lasciato la porta domani. / Ti lascerò la zuppa ieri.
+- E se domani starai ancora male? = And if you are still ill tomorrow? #F
++ Andrò dal medico, promesso. = I will go to the doctor, I promise. #F
+- Perfetto. Adesso torna a letto! = Perfect. Now go back to bed! #N
+? You have a fever of 38.5. = T
+? Marco stayed in bed for two days. = F
+? Giulia will bring soup at about seven. = T
+% bere | to drink | bevo | ho bevuto | berrò
+% misurare | to measure | misuro | ho misurato | misurerò
+% riposare | to rest | riposo | ho riposato | riposerò
+% ammalarsi | to get ill | mi ammalo | mi sono ammalato | mi ammalerò
+% dire | to say, to tell | dico | ho detto | dirò
+% lasciare | to leave | lascio | ho lasciato | lascerò
+
+@A2|nina|La pausa pranzo|The lunch break|3
+- Uffa, che caldo! Sediamoci all’ombra. = Phew, how hot! Let us sit in the shade. #N
+> Sì, ho le gambe stanche. = Yes, my legs are tired. #N / Sì, ho le gambe chiuse. / Sì, le gambe erano domani.
+- Quante cassette hai riempito? = How many crates did you fill? #P
++ Ne ho riempite trenta. = I filled thirty. #P
+- Trenta! Ieri ne hai fatte venti. = Thirty! Yesterday you did twenty. #P
+~ Sì, sto [imparando|imparato|imparare]. All’inizio ero lento. = Yes, I am learning. At first I was slow. #N
+-* Ricordo: tagliavi anche le foglie! = I remember: you used to cut the leaves too! #P
+> E tu mi correggevi sempre. = And you always corrected me. #P / E tu mi mangiavi sempre. / E tu mi correggerai ieri.
+- Adesso tagli meglio di me. = Now you cut better than me. #N
++ Non è vero, ma grazie. = It isn’t true, but thanks. #N
+- Che cosa hai portato da mangiare? = What did you bring to eat? #P
+~ Riso e verdure. L’ha [preparato|prepara|preparerà] mia moglie. = Rice and vegetables. My wife made it. #P
+- Che profumo! Io ho solo il pane. = What a smell! I only have bread. #N
+> Dividiamo! Ce n’è abbastanza. = Let us share! There is enough. #N / Dividiamo le gambe! / Dividevamo domani il pane.
+-* Quando ero piccola, mangiavo qui con mio nonno. = When I was little, I used to eat here with my grandfather. #P
++ Anche lui coltivava i pomodori? = Did he grow tomatoes too? #P
+- Sì, e cantava mentre lavorava. = Yes, and he sang while he worked. #P
+~ E tu, [canterai|hai cantato|cantavi] per noi domani? = And you, will you sing for us tomorrow? #F
+- No! Pioverà di sicuro! = No! It will surely rain! #F
+> Allora canterò io. = Then I will sing. #F / Allora ho cantato domani. / Allora pioverà il canto.
+- Ah ah! Dopo la pausa pianteremo la fila nuova. = Ha ha! After the break we will plant the new row. #F
++ Quanto tempo ci vorrà? = How long will it take? #F
+- Due ore. Poi andremo tutti a casa. = Two hours. Then we will all go home. #F
+? Today you filled thirty crates. = T
+? Nina’s grandfather sang while he worked. = T
+? After the break you go home at once. = F
+% riempire | to fill | riempio | ho riempito | riempirò
+% tagliare | to cut | taglio | ho tagliato | taglierò
+% imparare | to learn | imparo | ho imparato | imparerò
+% preparare | to prepare | preparo | ho preparato | preparerò
+% cantare | to sing | canto | ho cantato | canterò
+% piantare | to plant | pianto | ho piantato | pianterò
+
+@A2|sofia|Dopo la scuola|After school|2
+- Ciao! Il nonno non viene oggi? = Hi! Isn’t grandpa coming today? #N
+> No, oggi ti porto a casa io. = No, today I am taking you home. #N / No, il nonno porta la scuola. / No, ti ho portato domani.
+- Perché? Sta male? = Why? Is he ill? #N
++ No, aspetta un tecnico al bar. = No, he is waiting for a technician at the bar. #N
+- Si è rotta la macchina del caffè? = Did the coffee machine break? #P
+~ Sì, si è [rotta|rompe|rompere] stamattina. = Yes, it broke this morning. #P
+-* Povero nonno! Senza caffè piange. = Poor grandpa! Without coffee he cries. #N
+> Com’è andata a scuola? = How was school? #P / Com’è andata la sedia? / Come andrà ieri?
+- Bene! Ho preso otto in italiano. = Good! I got eight in Italian. #P
++ Bravissima! Hai studiato molto? = Very good! Did you study a lot? #P
+- Sì, ho letto con mamma ogni sera. = Yes, I read with mum every evening. #P
+~ E hai [giocato|gioca|giocherai] con Luca? = And did you play with Luca? #P
+- No, abbiamo litigato. = No, we had a fight. #P
+> Che cosa ha fatto? = What did he do? #P / Che cosa ha pesce? / Che cosa farà ieri?
+-* Ha mangiato la mia merenda! = He ate my snack! #P
++ E tu che cosa gli hai detto? = And what did you say to him? #P
+- Niente. Non gli parlo più. = Nothing. I am not talking to him any more. #N
+~ Domani [farete|avete fatto|facevate] la pace, vedrai. = Tomorrow you will make up, you will see. #F
+- Forse. Se mi porterà un biscotto. = Maybe. If he brings me a biscuit. #F
+> Adesso hai fame? = Are you hungry now? #N / Adesso hai scuola il pane? / Adesso avevi domani?
+- Sì! Che cosa mangeremo? = Yes! What will we eat? #F
++ Ti preparerò pane e marmellata. = I will make you bread and jam. #F
+- Evviva! E poi giocheremo a carte. = Hooray! And then we will play cards. #F
+? The coffee machine broke. = T
+? Sofia ate Luca’s snack. = F
+? Later you will play cards. = T
+% rompere | to break | rompo | ho rotto | romperò
+% studiare | to study | studio | ho studiato | studierò
+% giocare | to play | gioco | ho giocato | giocherò
+% litigare | to argue | litigo | ho litigato | litigherò
+% parlare | to speak | parlo | ho parlato | parlerò
+% aspettare | to wait | aspetto | ho aspettato | aspetterò
+
+@A2|karim|Il colloquio|The job interview|3
+- Allora, hai trovato un secondo lavoro? = So, have you found a second job? #P
+> Non ancora. Domani ho un colloquio. = Not yet. Tomorrow I have an interview. #F / Non ancora. Ieri avrò un colloquio. / Sì, il lavoro ha trovato me blu.
+- Davvero? Dove? = Really? Where?
++ In un negozio, in centro. = In a shop, in the centre.
+- Come l’hai trovato? = How did you find it? #P
+~ Ho [mandato|mando|mandare] il curriculum due settimane fa. = I sent my CV two weeks ago. #P
+-* E ti hanno risposto subito? = And did they answer you right away? #P
+> No, mi hanno chiamato ieri. = No, they called me yesterday. #P / No, mi chiameranno ieri. / No, ho chiamato la risposta.
+- Sei nervoso? = Are you nervous? #N
++ Un po’. Non so che cosa dire. = A little. I don’t know what to say. #N
+- Ti chiederanno del tuo passato. = They will ask you about your past. #F
+~ Ho [lavorato|lavoro|lavorerò] tre anni in un magazzino. = I worked in a warehouse for three years. #P
+- Bene! E che cosa facevi? = Good! And what did you use to do? #P
+> Controllavo la merce e aiutavo i clienti. = I checked the goods and helped the customers. #P / Controllavo il mare e mangiavo i clienti. / Controllerò la merce l’anno scorso.
+-* Perfetto. E perché vuoi cambiare? = Perfect. And why do you want to change? #N
++ Perché voglio parlare di più. = Because I want to talk more. #N
+- Ottima risposta! Che cosa ti metti? = Great answer! What are you wearing? #N
+~ Mi [metterò|sono messo|mettevo] la camicia bianca. = I will put on the white shirt. #F
+- Arriva dieci minuti prima. = Arrive ten minutes early. #N
+> Uscirò di casa alle otto. = I will leave home at eight. #F / Sono uscito domani alle otto. / Uscirò dalla camicia.
+- E sorridi! Io al primo colloquio tremavo. = And smile! I was shaking at my first interview. #P
++ E ti hanno preso lo stesso? = And did they take you anyway? #P
+- Sì! Domani prenderanno anche te. = Yes! Tomorrow they will take you too. #F
+? You sent your CV two weeks ago. = T
+? The interview is in a warehouse. = F
+? You will wear a white shirt. = T
+% trovare | to find | trovo | ho trovato | troverò
+% mandare | to send | mando | ho mandato | manderò
+% rispondere | to answer | rispondo | ho risposto | risponderò
+% chiedere | to ask | chiedo | ho chiesto | chiederò
+% mettersi | to put on | mi metto | mi sono messo | mi metterò
+% cambiare | to change | cambio | ho cambiato | cambierò
+
+@A2|rossi|I vicini rumorosi|Noisy neighbours|2
+- Buonasera. Mi ha chiamato? = Good evening. Did you call me? #P
+> Sì. I vicini fanno troppo rumore. = Yes. The neighbours make too much noise. #N / Sì. I vicini fanno troppo rosso. / Sì. Chiamerò i vicini ieri.
+- Che cosa succede? = What is happening? #N
++ Ascoltano la musica fino alle due. = They listen to music until two. #N
+- Anche ieri notte? = Last night too?
+~ Sì, ieri [hanno ballato|ballano domani|balleranno] tutta la notte. = Yes, last night they danced all night. #P
+-* Ha parlato con loro? = Did you talk to them? #P
+> Ho bussato, ma non hanno aperto. = I knocked, but they didn’t open. #P / Ho bussato, ma ero una porta. / Busserò, ma non hanno aperto domani.
+- L’anno scorso erano tranquilli. = Last year they were quiet. #P
++ Forse hanno comprato casse nuove. = Maybe they bought new speakers. #P
+- Lei a che ora si alza? = What time do you get up? #N
+~ Mi [alzo|sono alzato|alzerò ieri] alle cinque per lavorare. = I get up at five to work. #N
+- Capisco. Ha ragione. = I see. You are right. #N
+> Non riesco più a dormire. = I can’t sleep any more. #N / Non riesco più a bere le porte. / Non riuscivo domani a dormire.
+-* Stasera salirò io e parlerò con loro. = Tonight I will go up and speak to them. #F
++ Grazie. E se non ascoltano? = Thank you. And if they don’t listen? #N
+- Scriverò una lettera. = I will write a letter. #F
+~ Io nel frattempo [userò|ho usato|usavo] i tappi. = In the meantime I will use earplugs. #F
+- Anch’io da giovane facevo rumore. = I made noise too when I was young. #P
+> Lei? Non ci credo! = You? I don’t believe it! #N / Lei? Non ci cammino! / Lei? Ci crederò ieri!
+- Suonavo la batteria! = I used to play the drums! #P
++ Allora sa bene come parlare con loro! = Then you know well how to talk to them! #N
+- Vedrà, stanotte dormirà. = You will see, tonight you will sleep. #F
+? The neighbours danced last night. = T
+? The neighbours opened the door to you. = F
+? Rossi used to play the drums. = T
+% ascoltare | to listen | ascolto | ho ascoltato | ascolterò
+% ballare | to dance | ballo | ho ballato | ballerò
+% bussare | to knock | busso | ho bussato | busserò
+% alzarsi | to get up | mi alzo | mi sono alzato | mi alzerò
+% salire | to go up | salgo | sono salito | salirò
+% usare | to use | uso | ho usato | userò
+
+@B1|beppe|Il telefono perso|The lost phone|3
+- Che faccia! Che cosa hai perso? = What a face! What have you lost? #P
+> Il telefono. L’ho cercato dappertutto. = My phone. I have looked for it everywhere. #P / Il telefono. L’ho cucinato dappertutto. / La faccia. La cercherò ieri.
+- Quando l’hai usato l’ultima volta? = When did you use it last? #P
++ Stamattina, mentre aspettavo l’autobus. = This morning, while I was waiting for the bus. #P
+- E poi dove sei andato? = And then where did you go? #P
+~ Sono sceso in piazza e [ho comprato|compravo sempre|comprerò] il giornale. = I got off in the square and bought the newspaper. #P
+-* Forse l’hai lasciato all’edicola. = Maybe you left it at the newsstand. #P
+> Ci sono già tornato: niente. = I have already gone back there: nothing. #P / Ci sono già tornato: domani. / Ci tornerò ieri: niente.
+- Prova a chiamarlo dal mio. = Try calling it from mine. #N
++ Squilla, ma non risponde nessuno. = It rings, but nobody answers. #N
+- Almeno è acceso. Buon segno. = At least it is on. Good sign. #N
+~ Se qualcuno lo [trova|trovasse ieri|ha trovare], risponderà. = If someone finds it, they will answer. #F
+- Una volta ho perso il portafoglio. = Once I lost my wallet. #P
+> E l’hai ritrovato? = And did you find it again? #P / E l’hai mangiato? / E lo ritrovavi domani?
+-* Sì, era nel frigorifero! = Yes, it was in the fridge! #P
++ Nel frigorifero? Come ci era finito? = In the fridge? How had it ended up there? #P
+- Avevo messo via il latte e avevo le mani piene. = I had put the milk away and my hands were full. #P
+~ Aspetta! Anch’io stamattina [ho aperto|aprirò|aprissi] lo zaino di Sofia. = Wait! I opened Sofia’s backpack this morning too. #P
+- Sofia? È a scuola fino all’una. = Sofia? She is at school until one. #N
+> Tra poco uscirà. Corro da lei! = She will come out soon. I am running to her! #F / Tra poco è uscita ieri. Corro! / Tra poco lo zaino correrà da scuola.
+- Fermo! Senti? Squilla qualcosa. = Stop! Can you hear? Something is ringing. #N
++ Viene dalla tua tasca! = It is coming from your pocket! #N
+- Ops! L’ho preso io. Credevo fosse il mio. = Oops! I took it. I thought it was mine. #P
+~ La prossima volta lo [legherò|ho legato|legavo] al polso! = Next time I will tie it to my wrist! #F
+- E io metterò gli occhiali. = And I will put my glasses on. #F
+? Beppe once found his wallet in the fridge. = T
+? Sofia had the phone. = F
+? The phone was in Beppe’s pocket. = T
+% cercare | to look for | cerco | ho cercato | cercherò
+% scendere | to get off | scendo | sono sceso | scenderò
+% tornare | to go back | torno | sono tornato | tornerò
+% squillare | to ring | squilla | ha squillato | squillerà
+% credere | to believe | credo | ho creduto | crederò
+% correre | to run | corro | ho corso | correrò
+
+@B1|rita|La patente|The driving licence|3
+- Com’è andato l’esame? = How did the exam go? #P
+> Quello di teoria l’ho superato! = I passed the theory one! #P / Quello di teoria l’ho guidato! / Quello di teoria lo supererò ieri!
+- Bravissimo! Quanti errori hai fatto? = Very good! How many mistakes did you make? #P
++ Solo due. Avevo studiato per mesi. = Only two. I had studied for months. #P
+- E adesso comincia il bello. = And now the fun begins. #N
+~ Sì, domani [farò|ho fatto|facevo] la prima guida. = Yes, tomorrow I will have my first drive. #F
+-* Hai mai guidato prima? = Have you ever driven before? #P
+> Guidavo nel mio paese, tanti anni fa. = I used to drive in my country, many years ago. #P / Guiderò nel mio paese, tanti anni fa. / Guidavo un paese, tanti anni fa.
+- Allora ti ricorderai in fretta. = Then you will remember quickly. #F
++ Qui però i segnali sono diversi. = But the signs are different here. #N
+- E la gente ha sempre fretta. = And people are always in a hurry. #N
+~ Ieri uno mi [ha suonato|suona|suonerà] perché attraversavo piano. = Yesterday someone honked at me because I was crossing slowly. #P
+- Lo so! Io guido da quindici anni. = I know! I have been driving for fifteen years. #N
+> Hai mai avuto un incidente? = Have you ever had an accident? #P / Hai mai avuto un accidente di pane? / Avrai mai un incidente ieri?
+-* Uno piccolo. Ho toccato un palo. = A small one. I touched a pole. #P
++ Con l’autobus pieno? = With the bus full?
+- Sì, e tutti hanno applaudito! = Yes, and everybody clapped! #P
+~ Io [comincerò|ho cominciato|cominciavo] con una macchina piccola. = I will start with a small car. #F
+- Un consiglio: respira e guarda lontano. = One tip: breathe and look far ahead. #N
+> E se mi si spegne il motore? = And if my engine stalls? #N / E se mi si spegne la luna? / E se il motore si è spento domani?
+- Lo riaccendi e sorridi. = You start it again and smile. #N
++ Quando avrò la patente, ti porterò al mare. = When I have my licence, I will take you to the seaside. #F
+- Finalmente qualcuno guiderà per me! = At last someone will drive for me! #F
+? You made two mistakes in the theory exam. = T
+? Rita has never had an accident. = F
+? You will take Rita to the seaside. = T
+% guidare | to drive | guido | ho guidato | guiderò
+% superare | to pass | supero | ho superato | supererò
+% ricordarsi | to remember | mi ricordo | mi sono ricordato | mi ricorderò
+% attraversare | to cross | attraverso | ho attraversato | attraverserò
+% spegnere | to turn off | spengo | ho spento | spegnerò
+% toccare | to touch | tocco | ho toccato | toccherò
+
+@B1|marco|La busta paga|The payslip|3
+- Hai ricevuto la busta paga? = Have you received your payslip? #P
+> Sì, ma non ci capisco niente. = Yes, but I don’t understand any of it. #N / Sì, ma non ci cammino niente. / Sì, la riceverò ieri.
+- Fammi vedere. Che cosa non torna? = Let me see. What doesn’t add up? #N
++ Il mese scorso ho guadagnato di più. = Last month I earned more. #P
+- Il mese scorso avevi fatto lo straordinario. = Last month you had done overtime. #P
+~ Anche questo mese [sono rimasto|resterò|restassi] due sere. = I stayed two evenings this month too. #P
+-* Hai segnato le ore sul foglio? = Did you write the hours on the sheet? #P
+> Credo di averlo dimenticato. = I think I forgot. #P / Credo di averlo mangiato. / Credo che dimenticherò ieri.
+- Ecco il problema! Loro pagano quello che leggono. = There is the problem! They pay what they read. #N
++ Posso ancora correggerlo? = Can I still correct it? #N
+- Sì. Quando hai lavorato di più? = Yes. When did you work extra? #P
+~ Martedì e giovedì: [abbiamo scaricato|scaricheremo|scarichiamo ieri] due camion. = Tuesday and Thursday: we unloaded two lorries. #P
+- Giusto, c’ero anch’io. Lo confermo. = Right, I was there too. I confirm it. #N
+> E questa parola, “trattenute”? = And this word, “trattenute”? / E questa parola, chi mangia? / E questa parola domani era?
+-* Sono i soldi che togli per tasse e pensione. = It is the money you take out for taxes and pension. #N
++ Così tanto? = That much?
+- Eh, benvenuto in Italia! = Well, welcome to Italy!
+~ Quando [andrò|andavo|sono andato] in pensione, mi serviranno. = When I retire, I will need them. #F
+- Bravo, vedi il lato positivo. = Good, you see the bright side. #N
+> Quando mi pagheranno la differenza? = When will they pay me the difference? #F / Quando mi hanno pagato domani? / Quando pagherò la differenza a me?
+- La troverai nella prossima busta. = You will find it in the next payslip. #F
++ Da oggi scriverò tutto. = From today I will write everything down. #F
+- Io lo faccio da vent’anni. Mai fidarsi della memoria! = I have been doing it for twenty years. Never trust your memory! #N
+? You forgot to write down your hours. = T
+? You unloaded the lorries on Monday. = F
+? The difference will be in the next payslip. = T
+% ricevere | to receive | ricevo | ho ricevuto | riceverò
+% guadagnare | to earn | guadagno | ho guadagnato | guadagnerò
+% pagare | to pay | pago | ho pagato | pagherò
+% capire | to understand | capisco | ho capito | capirò
+% correggere | to correct | correggo | ho corretto | correggerò
+% scaricare | to unload | scarico | ho scaricato | scaricherò
+
+@B1|giulia|La festa a sorpresa|The surprise party|3
+- Parla piano! Marco è di là. = Speak quietly! Marco is in the next room. #N
+> Va bene. Che cosa stai organizzando? = All right. What are you organising? #N / Va bene. Che cosa stai piovendo? / Va bene. Che cosa organizzavi domani?
+- Sabato compie quarantasei anni. = On Saturday he turns forty-six. #N
++ L’anno scorso che cosa avete fatto? = What did you do last year? #P
+- Niente! Lavorava, come sempre. = Nothing! He was working, as always. #P
+~ Allora quest’anno lo [sorprenderemo|abbiamo sorpreso|sorprendevamo]. = Then this year we will surprise him. #F
+-* Ho già ordinato la torta. = I have already ordered the cake. #P
+> A chi l’hai detto finora? = Who have you told so far? #P / A chi l’hai cucito finora? / A chi lo dirai ieri?
+- A Beppe, a Nina e a te. = Beppe, Nina and you.
++ Beppe sa tenere un segreto? = Can Beppe keep a secret? #N
+- No! L’ultima volta ha raccontato tutto. = No! Last time he told everything. #P
+~ Gli [parlerò|ho parlato domani|parlavo] io. = I will talk to him. #F
+- Grazie. Tu riesci a portare Marco al bar? = Thanks. Can you bring Marco to the bar? #N
+> Gli dirò che si è rotto un tubo. = I will tell him that a pipe has broken. #F / Gli dirò che si è rotto il sabato. / Gli ho detto domani un tubo.
+-* Ah ah! Arriverà correndo con gli attrezzi. = Ha ha! He will arrive running with his tools. #F
++ A che ora ci troviamo? = What time do we meet? #N
+- Noi alle sette, lui alle otto. = Us at seven, him at eight.
+~ Mentre lui arriva, [spegneremo|spegnevamo|abbiamo spento] le luci. = While he arrives, we will turn off the lights. #F
+- Quando ero piccola, mio padre mi fece la stessa sorpresa. = When I was little, my father gave me the same surprise. #P
+> E tu come hai reagito? = And how did you react? #P / E tu come hai pescato? / E tu come reagirai da piccola?
+- Ho pianto per mezz’ora! = I cried for half an hour! #P
++ Speriamo che Marco non pianga. = Let us hope Marco doesn’t cry. #N
+- Piangerà, vedrai. Ssh, sta arrivando! = He will cry, you will see. Shh, he is coming! #F
+~ Dicevamo che domani [farà|ha fatto|faceva] bel tempo, vero? = We were saying the weather will be nice tomorrow, right? #F
+- Bravissimo. Sei un attore nato! = Very good. You are a born actor! #N
+? Marco turns forty-six. = T
+? Beppe always keeps secrets. = F
+? You will say that a pipe has broken. = T
+% organizzare | to organise | organizzo | ho organizzato | organizzerò
+% ordinare | to order | ordino | ho ordinato | ordinerò
+% raccontare | to tell | racconto | ho raccontato | racconterò
+% piangere | to cry | piango | ho pianto | piangerò
+% riuscire | to manage | riesco | sono riuscito | riuscirò
+% sperare | to hope | spero | ho sperato | spererò
+
+@B1|karim|All’ufficio postale|At the post office|4
+- Che fila! Da quanto aspetti? = What a queue! How long have you been waiting? #N
+> Da quaranta minuti. = For forty minutes. / Da quaranta banane. / Tra quaranta minuti fa.
+- Hai preso il numero? = Did you take a number? #P
++ Sì, ma avevo premuto il tasto sbagliato. = Yes, but I had pressed the wrong button. #P
+- È successo anche a me la prima volta. = It happened to me too the first time. #P
+~ Ho dovuto [ricominciare|ricomincio|ricominciato] da capo. = I had to start again from the beginning. #P
+-* Che cosa devi spedire? = What do you have to send? #N
+> Un pacco per mia madre. = A parcel for my mother. / Una madre per il pacco. / Un pacco che spedivo domani.
+- Che cosa le hai comprato? = What did you buy her? #P
++ Una sciarpa e il caffè di Beppe. = A scarf and Beppe’s coffee.
+- Che pensiero carino! Sarà contenta. = What a sweet thought! She will be happy. #F
+~ L’anno scorso il pacco si [è perso|perde|perderà]. = Last year the parcel got lost. #P
+- Davvero? E che cosa hai fatto? = Really? And what did you do? #P
+> Ho protestato, ma non è servito. = I complained, but it didn’t help. #P / Ho protestato, ma ero servito. / Protesterò, ma l’anno scorso.
+-* Stavolta mandalo con la raccomandata. = This time send it by registered mail. #N
++ Costerà di più, immagino. = It will cost more, I imagine. #F
+- Sì, ma potrai seguirlo sul telefono. = Yes, but you will be able to follow it on your phone. #F
+~ Quanto tempo ci [metterà|ha messo|metteva] ad arrivare? = How long will it take to arrive? #F
+- Una settimana, forse dieci giorni. = A week, maybe ten days.
+> Allora arriverà per il suo compleanno! = Then it will arrive for her birthday! #F / Allora è arrivato il compleanno domani! / Allora arriverà il mese scorso!
+- E tu quando andrai a trovarla? = And when will you go and see her? #F
++ In estate, se troverò un volo economico. = In summer, if I find a cheap flight. #F
+- Guarda! Hanno chiamato il tuo numero! = Look! They have called your number! #P
+~ Finalmente! Tienimi il posto se mi [mancherà|è mancato|mancava] un modulo. = At last! Keep my place if I am missing a form. #F
+- Corri! Ti aspetto qui fuori. = Run! I will wait for you outside. #N
+? You have been waiting for forty minutes. = T
+? Last year the parcel arrived on time. = F
+? You will visit your mother in summer. = T
+% spedire | to send | spedisco | ho spedito | spedirò
+% premere | to press | premo | ho premuto | premerò
+% succedere | to happen | succede | è successo | succederà
+% seguire | to follow | seguo | ho seguito | seguirò
+% trovare | to find, to visit | trovo | ho trovato | troverò
+% mancare | to be missing | manca | è mancato | mancherà
+
+@B1|nina|La stagione è finita|The season is over|4
+- Ecco l’ultima cassetta dell’anno! = Here is the last crate of the year! #N
+> Non ci credo, abbiamo finito! = I can’t believe it, we have finished! #P / Non ci credo, finiremo ieri! / Non ci credo, la cassetta ha finito me!
+- Ti ricordi il primo giorno? = Do you remember the first day? #N
++ Sì, non sapevo tenere le forbici. = Yes, I didn’t know how to hold the scissors. #P
+- E avevi paura di Pepe! = And you were afraid of Pepe! #P
+~ Mi [aveva rubato|ruberà|ruba domani] il panino! = He had stolen my sandwich! #P
+-* Quante cose hai imparato in cinque mesi! = How many things you have learned in five months! #P
+> E quanti chili ho perso! = And how many kilos I have lost! #P / E quanti chili ho cantato! / E quanti chili perderò ieri!
+- Che cosa ti è piaciuto di più? = What did you like most? #P
++ Le mattine, quando sorgeva il sole. = The mornings, when the sun was rising. #P
+- E di meno? = And least?
+~ La schiena! La sera non [riuscivo|riuscirò|riesca] a piegarmi. = My back! In the evening I couldn’t bend. #P
+- Ti capisco. Io ormai ci sono abituata. = I understand. I am used to it by now. #N
+> E adesso che cosa farai? = And now what will you do? #F / E adesso che cosa hai fatto domani? / E adesso la terra dove abita?
+-* Pulirò le serre e poi dormirò tre giorni. = I will clean the greenhouses and then sleep for three days. #F
++ Io cercherò un lavoro per l’inverno. = I will look for a job for the winter. #F
+- Marco cerca gente in magazzino. = Marco is looking for people in the warehouse. #N
+~ Ottimo! Gli [scriverò|ho scritto domani|scrivevo] stasera. = Great! I will write to him tonight. #F
+- Digli che ti mando io. = Tell him I sent you. #N
+> E in primavera torno qui. = And in spring I am coming back here. #F / E in primavera tornavo qui domani. / E la primavera torna in magazzino.
+- Lo spero! Pianteremo una varietà nuova. = I hope so! We will plant a new variety. #F
++ Dolce come quella di tuo nonno? = Sweet like your grandfather’s?
+- Ancora di più. Ho conservato i suoi semi. = Even more. I have kept his seeds. #P
+~ Allora non [mancherò|sono mancato|mancavo] di sicuro! = Then I won’t miss it for sure! #F
+- Grazie di tutto. Sei stato un grande aiuto. = Thank you for everything. You have been a great help. #P
+? Pepe stole your sandwich. = T
+? The season lasted five months. = T
+? You will never come back to the farm. = F
+% finire | to finish | finisco | ho finito | finirò
+% rubare | to steal | rubo | ho rubato | ruberò
+% piegarsi | to bend | mi piego | mi sono piegato | mi piegherò
+% conservare | to keep | conservo | ho conservato | conserverò
+% piacere | to be liked | mi piace | mi è piaciuto | mi piacerà
+% sapere | to know | so | ho saputo | saprò
+
+@B2|rossi|Il trasloco|Moving house|3
+- Allora ha deciso: lascia l’appartamento. = So you have decided: you are leaving the flat. #P
+> Sì, ne abbiamo trovato uno più grande. = Yes, we have found a bigger one. #P / Sì, ne troveremo uno ieri. / Sì, l’appartamento ha deciso noi.
+- Mi dispiace. Era un ottimo inquilino. = I am sorry. You were an excellent tenant. #P
++ E Lei è stato un padrone di casa corretto. = And you were a fair landlord. #P
+- Quando pensa di consegnarmi le chiavi? = When do you plan to give me the keys? #N
+~ Entro la fine del mese [avremo portato|avevamo portato|portassimo] via tutto. = By the end of the month we will have taken everything away. #F
+-* Il contratto prevedeva tre mesi di preavviso. = The contract required three months’ notice. #P
+> L’avevo avvisata a settembre, per lettera. = I had let you know in September, by letter. #P / L’avviserò a settembre scorso. / La lettera aveva avvisato settembre.
+- Ha ragione, l’ho conservata. = You are right, I kept it. #P
++ Ho già imbiancato la camera. = I have already painted the bedroom. #P
+- Non era necessario! = It wasn’t necessary! #P
+~ Preferisco restituirla come l’[avevo trovata|avrò trovata|trovassi]. = I prefer to return it as I had found it. #P
+- Magari fossero tutti come Lei. = If only everyone were like you. #N
+> E la cauzione, quando la riavrò? = And the deposit, when will I get it back? #F / E la cauzione, quando l’ho riavuta domani? / E la cauzione, chi la dorme?
+-* Appena avrò controllato l’appartamento. = As soon as I have checked the flat. #F
++ Possiamo farlo insieme sabato? = Can we do it together on Saturday? #N
+- Sabato mattina sono libero. = On Saturday morning I am free. #N
+~ Nel frattempo [disdico|disdicevo|avrò disdire] luce e gas. = In the meantime I will cancel electricity and gas. #N
+- Li intesti pure a me. = Just put them in my name. #N
+> Sa già chi verrà ad abitarci? = Do you already know who will come to live here? #F / Sa già chi è venuto domani? / Sa già chi abita la luce?
+- Una coppia giovane. Aspettano un bambino. = A young couple. They are expecting a baby. #N
++ Allora le pareti pulite serviranno. = Then the clean walls will be useful. #F
+- Le confesso che La rimpiangerò. = I confess that I will miss you. #F
+~ Non si preoccupi, [passerò|sono passato|passassi] a salutarLa. = Don’t worry, I will come by to say hello. #F
+- Porti Beppe e il suo caffè! = Bring Beppe and his coffee! #N
+? You gave notice in September. = T
+? Rossi asked you to paint the bedroom. = F
+? You will check the flat together on Saturday. = T
+% decidere | to decide | decido | ho deciso | deciderò
+% consegnare | to hand over | consegno | ho consegnato | consegnerò
+% avvisare | to let know | avviso | ho avvisato | avviserò
+% restituire | to give back | restituisco | ho restituito | restituirò
+% controllare | to check | controllo | ho controllato | controllerò
+% rimpiangere | to miss, to regret | rimpiango | ho rimpianto | rimpiangerò
+
+@B2|pina|Una vita in tre tempi|A life in three tenses|3
+- Guardi questa foto. Avevo vent’anni. = Look at this photo. I was twenty. #P
+> Era bellissima! Dove si trovava? = You were beautiful! Where were you? #P / Era bellissima! Dove si troverà? / Era una foto! Dove dormiva il muro?
+- A Napoli. Studiavo e sognavo di viaggiare. = In Naples. I studied and dreamed of travelling. #P
++ E poi ha viaggiato? = And then did you travel? #P
+- No, poi conobbi mio marito. = No, then I met my husband. #P
+~ Se non l’[avesse|aveva|avrebbe] conosciuto, sarebbe partita? = If you hadn’t met him, would you have left? #P
+-* Forse. Avevo già comprato la valigia. = Maybe. I had already bought the suitcase. #P
+> Ce l’ha ancora? = Do you still have it? #N / Ce l’ha domani? / Ce l’ha viaggiata?
+- È sull’armadio. Piena di quaderni. = It is on top of the wardrobe. Full of notebooks. #N
++ Quaderni dei Suoi alunni? = Your pupils’ notebooks?
+- Sì, ne ho avuti quasi mille. = Yes, I had almost a thousand of them. #P
+~ E si [ricorda|ricorderà ieri|ricordasse] di tutti? = And do you remember them all? #N
+- Dei nomi no, degli errori sì! = Not the names, the mistakes yes!
+> E adesso, come passa le giornate? = And now, how do you spend your days? #N / E adesso, come passerà ieri? / E adesso, chi passa l’armadio?
+-* Leggo, cucino e insegno a Lei. = I read, I cook and I teach you. #N
++ Sono fortunato, allora. = I am lucky, then. #N
+- Anch’io. Prima che arrivasse Lei, parlavo solo con Micio. = Me too. Before you arrived, I only talked to Micio. #P
+~ E Micio [rispondeva|risponderà|rispondesse]? = And did Micio answer? #P
+- Certo, ma sbagliava i congiuntivi. = Of course, but he got the subjunctives wrong. #P
+> C’è un viaggio che farebbe ancora? = Is there a trip you would still make? #F / C’è un viaggio che ha fatto domani? / C’è un gatto che viaggerebbe la valigia?
+- Lisbona. Me l’ero promessa. = Lisbon. I had promised it to myself. #P
++ Allora la valigia servirà davvero. = Then the suitcase will really be useful. #F
+- Alla mia età? Chi mi accompagnerà? = At my age? Who will come with me? #F
+~ Quando [avrò finito|avevo finito|finissi] di lavorare, in primavera, ci andremo insieme. = When I have finished working, in spring, we will go together. #F
+- Non prometta se non manterrà! = Don’t promise if you won’t keep it! #F
+> Glielo scrivo su un quaderno. = I will write it down for you in a notebook. #N / Glielo scrivevo su Lisbona. / Il quaderno Le scrive me.
+- E io glielo correggerò! = And I will correct it for you! #F
+? Pina studied in Naples. = T
+? The suitcase is full of clothes. = F
+? You plan to go to Lisbon together. = T
+% viaggiare | to travel | viaggio | ho viaggiato | viaggerò
+% sognare | to dream | sogno | ho sognato | sognerò
+% conoscere | to know, to meet | conosco | ho conosciuto | conoscerò
+% insegnare | to teach | insegno | ho insegnato | insegnerò
+% promettere | to promise | prometto | ho promesso | prometterò
+% mantenere | to keep | mantengo | ho mantenuto | manterrò
+
+@B2|beppe|Un conto sbagliato|A wrong bill|4
+- Hai la faccia di uno che ha litigato. = You have the face of someone who has argued. #P
+> Quasi. Mi hanno fatto pagare il doppio. = Almost. They made me pay double. #P / Quasi. Mi faranno pagare ieri. / Quasi. Ho pagato la faccia.
+- Dove? Al ristorante nuovo? = Where? At the new restaurant?
++ Sì. Eravamo in due, abbiamo mangiato una pizza. = Yes. There were two of us, we had a pizza. #P
+- E quanto vi hanno chiesto? = And how much did they ask you for? #P
+~ Sessanta euro. Avevano aggiunto un vino che non [avevamo ordinato|ordineremo|ordiniamo]. = Sixty euros. They had added a wine we hadn’t ordered. #P
+-* E tu non hai controllato lo scontrino? = And you didn’t check the receipt? #P
+> L’ho letto solo quando ero già fuori. = I only read it when I was already outside. #P / L’ho letto solo quando sarò fuori. / Lo scontrino ha letto me fuori.
+- Errore da principianti! E poi? = Beginner’s mistake! And then?
++ Sono rientrato e ho spiegato tutto. = I went back in and explained everything. #P
+- In italiano? = In Italian?
+~ Sì! Mi tremava la voce, ma non mi [sono arreso|arrenderò|arrendessi]. = Yes! My voice was shaking, but I didn’t give up. #P
+- Sono fiero di te. Che cosa ti hanno risposto? = I am proud of you. What did they answer? #P
+> Che il cameriere aveva sbagliato tavolo. = That the waiter had got the wrong table. #P / Che il tavolo sbaglierà cameriere. / Che la voce era una pizza.
+-* Succede. Anch’io una volta ho portato il conto al postino! = It happens. I once brought the bill to the postman too! #P
++ E ha pagato? = And did he pay? #P
+- Sì! Poi gli ho offerto caffè per un mese. = Yes! Then I gave him free coffee for a month. #P
+~ A me hanno restituito i soldi e [si sono scusati|si scuseranno|si scusassero]. = They gave me the money back and apologised. #P
+- Allora ci tornerai? = So will you go back? #F
+> Ci penserò. La pizza era buona. = I will think about it. The pizza was good. #F / Ci ho pensato domani. La pizza sarà ieri. / Ci penserò quando ero pizza.
+- La prossima volta leggi prima di pagare. = Next time read before you pay. #N
++ Lo farò, anche qui da te! = I will, even here at yours! #F
+- Qui il conto lo faccio a mente! = Here I do the bill in my head! #N
+~ Appunto. Da domani [controllerò|ho controllato|controllavo] due volte! = Exactly. From tomorrow I will check twice! #F
+- Ingrato! Il caffè oggi lo paghi doppio! = Ungrateful! Today you are paying double for your coffee! #N
+? The restaurant added a wine you didn’t order. = T
+? The restaurant refused to give the money back. = F
+? Beppe once gave a bill to the postman. = T
+% aggiungere | to add | aggiungo | ho aggiunto | aggiungerò
+% spiegare | to explain | spiego | ho spiegato | spiegherò
+% sbagliare | to get wrong | sbaglio | ho sbagliato | sbaglierò
+% arrendersi | to give up | mi arrendo | mi sono arreso | mi arrenderò
+% scusarsi | to apologise | mi scuso | mi sono scusato | mi scuserò
+% offrire | to offer | offro | ho offerto | offrirò
+
+@B2|rita|L’autobus in panne|The bus breaks down|4
+- Signori, mi dispiace: si è spento il motore. = Ladies and gentlemen, I am sorry: the engine has stopped. #P
+> Che cosa pensi che sia successo? = What do you think happened? #N / Che cosa pensi che succederà ieri? / Che cosa pensi che sia il pane?
+- Da stamattina sentivo un rumore strano. = I had been hearing a strange noise since this morning. #P
++ Non l’avevi segnalato? = Hadn’t you reported it? #P
+- Certo! Mi hanno detto di partire lo stesso. = Of course! They told me to leave anyway. #P
+~ Incredibile. E adesso quanto [dovremo|abbiamo dovuto|dovessimo] aspettare? = Unbelievable. And now how long will we have to wait? #F
+-* Hanno già mandato un altro mezzo. = They have already sent another vehicle. #P
+> Fa freddo. Posso scendere a camminare? = It is cold. Can I get off and walk? #N / Fa freddo. Posso scendere il freddo? / Farà freddo ieri. Scendevo?
+- Meglio di no, siamo in curva. È pericoloso. = Better not, we are on a bend. It is dangerous. #N
++ Mio fratello mi aspetta in stazione. = My brother is waiting for me at the station. #N
+- Avvisalo subito. A che ora parte il treno? = Let him know now. What time does the train leave? #N
+~ Tra un’ora. Se lo [perdiamo|perdevamo|abbiamo perso domani], dovremo dormire lì. = In an hour. If we miss it, we will have to sleep there. #F
+- Tre anni fa rimasi ferma sotto la neve per cinque ore. = Three years ago I was stuck in the snow for five hours. #P
+> E come avete fatto? = And how did you manage? #P / E come avete nevicato? / E come farete tre anni fa?
+-* Abbiamo cantato, e una signora ha diviso la torta. = We sang, and a lady shared her cake. #P
++ Io ho solo due mele. = I only have two apples. #N
+- Le mele vanno benissimo! = Apples are just fine! #N
+~ Le [taglierò|ho tagliato ieri|tagliassi] a pezzi per tutti. = I will cut them into pieces for everyone. #F
+- Vedi? I guasti fanno conoscere le persone. = See? Breakdowns help people get to know each other. #N
+> È vero, non avevo mai parlato con nessuno qui. = It is true, I had never talked to anyone here. #P / È vero, non parlerò mai ieri. / È vero, le mele parlavano con nessuno.
+- Luci! Sta arrivando l’altro autobus. = Lights! The other bus is arriving. #N
++ Ce la faremo per il treno? = Will we make it for the train? #F
+- Se non troveremo traffico, sì. = If we don’t find traffic, yes. #F
+~ Domani ti [porterò|ho portato|portavo] una torta, per la prossima neve! = Tomorrow I will bring you a cake, for the next snow! #F
+- La mangeremo prima, fidati! = We will eat it before then, trust me! #F
+? Rita had heard a strange noise. = T
+? A lady shared a cake in the snow. = T
+? You get off and walk to the station. = F
+% segnalare | to report | segnalo | ho segnalato | segnalerò
+% dovere | to have to | devo | ho dovuto | dovrò
+% scendere | to get off | scendo | sono sceso | scenderò
+% dividere | to share | divido | ho diviso | dividerò
+% rimanere | to stay | rimango | sono rimasto | rimarrò
+% fidarsi | to trust | mi fido | mi sono fidato | mi fiderò

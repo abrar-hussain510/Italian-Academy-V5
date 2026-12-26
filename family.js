@@ -27,7 +27,7 @@
   VIEWS.practise7 = () => {
     const html = practise(), at = html.indexOf('<h2 class="j-h">Native Italian</h2>'), done = Object.keys(state.family || {}).length;
     const talks = Object.keys(state.familyTalks || {}).length;
-    const card = `<button class="fam-card" onclick="go('family7')"><img src="./family/face-family.jpg" alt="" width="900" height="860" loading="lazy"><span><b>My Italian family</b><small>${talks ? `${talks} of 24 long talks done` : done ? `You talked with ${done} of 11` : 'Long talks from A1 to C2'}</small></span></button>`;
+    const card = `<button class="fam-card" onclick="go('family7')"><img src="./family/face-family.jpg" alt="" width="900" height="860" loading="lazy"><span><b>My Italian family</b><small>${talks ? `${talks} of 44 long talks done` : done ? `You talked with ${done} of 11` : 'Long talks from A1 to C2'}</small></span></button>`;
     return at < 0 ? html + card : html.slice(0, at) + card + html.slice(at);
   };
 })();
