@@ -46,7 +46,7 @@
   }
   document.addEventListener('tino', e => { const say = e.target.closest('.t-home')?.querySelector('.t-say'); if (!say) return; const [it, en] = TALK[e.detail]; say.querySelector('b').textContent = it; say.querySelector('small').textContent = en; say.style.animation = 'none'; void say.offsetWidth; say.style.animation = ''; });
   const oldHome = VIEWS.home6; VIEWS.home6 = () => hello() + oldHome();
-  const oldFamily = VIEWS.family7; VIEWS.family7 = () => { const html = oldFamily(); return `<div style="position:relative">${html.replace('onload="familyFit()"', 'onload="familyFit();motion.arrived(this)"')}<div class="t-wait">${body('run')}<span lang="it" data-plain>Arrivo!</span></div></div>`; };
+  const oldFamily = VIEWS.family7; VIEWS.family7 = () => { const html = oldFamily(); setTimeout(() => { if (document.querySelector('.t-wait:not(.out)')) sound('hops'); }, 120); return `<div style="position:relative">${html.replace('onload="familyFit()"', 'onload="familyFit();motion.arrived(this)"')}<div class="t-wait">${body('run')}<span lang="it" data-plain>Arrivo!</span></div></div>`; };
 
   /* ---------- The bunny looks in after an answer ---------- */
   const YES = ['Bravo!', 'Esatto!', 'Ottimo!', 'Così si fa!', 'Perfetto!', 'Benissimo!'], NO = ['Quasi!', 'Riprova!', 'Coraggio!', 'Non fa niente!']; let turn = 0, gone = 0;
@@ -99,6 +99,6 @@
   /* The celebration gets the bunny in the middle. */
   window.fxData.onParty = (box, big) => { if (calm()) return; box.insertAdjacentHTML('beforeend', big ? body('joy eat') : `<div class="t-run" data-tino="run"></div>`); $$('[data-tino]', box).forEach(mount); if (big) box.querySelector('.yay-title')?.style.setProperty('top', '20%'); };
 
-  window.motion = {mount, play, peek, watch, arrived(iframe) { const wait = iframe.parentElement?.querySelector('.t-wait'); setTimeout(() => { wait?.classList.add('out'); setTimeout(() => wait?.remove(), 320); }, 350); try { const d = iframe.contentDocument; watch(d, iframe); } catch (err) { /* another address */ } }};
+  window.motion = {mount, play, peek, watch, arrived(iframe) { const wait = iframe.parentElement?.querySelector('.t-wait'); setTimeout(() => { wait?.classList.add('out'); setTimeout(() => wait?.remove(), 320); }, 350); try { const d = iframe.contentDocument; watch(d, iframe); window.fxData.listen(d); } catch (err) { /* another address */ } }};
   watch(document); $$('[data-tino]').forEach(mount); render(); for (const name of ['wave', 'yes', 'sad']) setTimeout(() => sheet(name), 2500);
 })();

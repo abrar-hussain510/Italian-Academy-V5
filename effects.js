@@ -11,15 +11,18 @@
     tap: [[0, 520, .06, .07, 'pluck', 380]], pop: [[0, 420, .09, .16, 'pluck', 860]], swish: [[0, 700, .2, .05, 'air', 2600]],
     ok: [[0, 784, .32, .2, 'bell'], [.09, 1175, .5, .22, 'bell']],
     no: [[0, 311, .2, .13, 'tone', 294], [.15, 247, .34, .13, 'tone', 220]],
-    row: [[0, 784, .3, .18, 'bell'], [.08, 988, .3, .18, 'bell'], [.16, 1175, .3, .18, 'bell'], [.24, 1568, .7, .2, 'bell'], [.3, 900, .3, .05, 'air', 4200]],
-    done: [[0, 523, .4, .17, 'bell'], [.12, 659, .4, .17, 'bell'], [.24, 784, .4, .17, 'bell'], [.36, 1047, .9, .2, 'bell'], [.36, 659, .8, .1, 'bell'], [.36, 262, .7, .12, 'tone'], [.56, 1319, .8, .14, 'bell'], [.7, 1568, .9, .12, 'bell'], [.3, 800, .6, .05, 'air', 5200]],
+    /* Three hops and a rising tune: as long as the bunny needs to cross the screen. */
+    row: [[0, 784, .3, .18, 'bell'], [.12, 988, .3, .18, 'bell'], [.24, 1175, .3, .18, 'bell'], [.36, 1568, .5, .2, 'bell'], [.1, 170, .16, .2, 'pluck', 420], [.62, 190, .16, .2, 'pluck', 470], [1.14, 210, .16, .2, 'pluck', 520], [.72, 1175, .3, .16, 'bell'], [.84, 1568, .3, .16, 'bell'], [.96, 1976, .4, .16, 'bell'], [1.26, 1568, .8, .18, 'bell'], [1.26, 2349, .9, .12, 'bell'], [1.2, 900, .5, .05, 'air', 5200]],
+    done: [[0, 523, .4, .17, 'bell'], [.14, 659, .4, .17, 'bell'], [.28, 784, .4, .17, 'bell'], [.42, 1047, .6, .2, 'bell'], [.42, 262, .5, .13, 'tone'], [.72, 880, .3, .16, 'bell'], [.86, 1047, .3, .16, 'bell'], [1.0, 1319, .6, .2, 'bell'], [1.0, 349, .5, .13, 'tone'], [1.34, 1175, .3, .16, 'bell'], [1.48, 1319, .3, .16, 'bell'], [1.62, 1568, 1.2, .2, 'bell'], [1.62, 1047, 1.2, .12, 'bell'], [1.62, 262, 1.0, .14, 'tone'], [1.7, 2093, 1.1, .09, 'bell'], [.3, 800, .6, .05, 'air', 5200], [1.55, 900, .8, .06, 'air', 6000],
+      ...Array.from({length: 26}, (_, i) => [.5 + i * .085 + (i * 7 % 5) * .012, 1150 + (i * 13 % 7) * 130, .05, .05 + .05 * Math.sin(i / 25 * Math.PI), 'bite'])],
+    hops: [[.05, 170, .13, .09, 'pluck', 380], [.42, 180, .13, .09, 'pluck', 400]],
     end: [[0, 523, .4, .13, 'bell'], [.15, 587, .5, .13, 'bell']],
     crunch: [[0, 1900, .05, .3, 'bite'], [.045, 1300, .06, .24, 'bite'], [.13, 1700, .04, .14, 'bite'], [.2, 1100, .05, .1, 'bite']],
     boing: [[0, 180, .32, .2, 'pluck', 620], [.6, 200, .22, .13, 'pluck', 560]], hello: [[0, 659, .3, .14, 'bell'], [.13, 880, .45, .15, 'bell']]
   };
   let noise = null;
   function note(at, pitch, length, volume, kind, to) {
-    const out = audio.createGain(); out.connect(audio.destination); out.gain.setValueAtTime(.0001, at);
+    const out = audio.createGain(); out.connect(bus); out.gain.setValueAtTime(.0001, at);
     if (kind === 'air' || kind === 'bite') {
       if (!noise) { noise = audio.createBuffer(1, audio.sampleRate, audio.sampleRate); const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
       const n = audio.createBufferSource(), f = audio.createBiquadFilter(); n.buffer = noise; f.type = 'bandpass'; f.Q.value = kind === 'air' ? .8 : 1.4; f.frequency.setValueAtTime(pitch, at); if (to) f.frequency.exponentialRampToValueAtTime(to, at + length);
@@ -32,24 +35,45 @@
   }
   let audio = null, rest = 0, row = 0;
   const log = [];
+  /* An iPhone lets sound start only from a tap, and stops it after a call, the microphone or another app. So every tap makes the sound ready (wake),
+     it stays ready while you practise, and it lets go at once when the microphone starts (hush). */
+  let bus = null, asleep = 0;
+  const session = type => { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) { /* older phone */ } };
+  function make() { const Audio = window.AudioContext || window.webkitAudioContext; if (!Audio) return null; audio = new Audio(); noise = null; bus = audio.createDynamicsCompressor(); bus.threshold.value = -14; bus.ratio.value = 5; const loud = audio.createGain(); loud.gain.value = 1.5; loud.connect(bus); bus.connect(audio.destination); bus = loud; return audio; }
+  function wake() {
+    if (!isOn()) return;
+    try {
+      if (audio && (audio.state === 'closed' || asleep && Date.now() - asleep > 700 && audio.state !== 'running')) { audio.close?.().catch(() => {}); audio = null; }
+      if (!audio && !make()) return; if (audio.state !== 'running') { session('playback'); asleep ||= Date.now(); audio.resume().then(() => { asleep = 0; }, () => {}); } later();
+    } catch (e) { /* No sound is never a reason to stop the lesson. */ }
+  }
+  function later() { clearTimeout(rest); rest = setTimeout(hush, 20000); }
+  function hush() { clearTimeout(rest); asleep = 0; session('auto'); try { if (audio?.state === 'running') audio.suspend().catch(() => {}); } catch (e) { /* nothing to stop */ } }
   function play(name) {
     log.push(name);
     if (!isOn()) return;
     try {
-      const Audio = window.AudioContext || window.webkitAudioContext;
-      if (!Audio) return;
-      audio ||= new Audio();
+      if (!audio) wake(); if (!audio) return; const mine = audio, asked = Date.now();
       const start = () => {
+        if (mine !== audio || Date.now() - asked > 600) return; asleep = 0;
         const now = audio.currentTime + .01;
         /* Every right answer in a row sounds one step higher. */
         const up = name === 'ok' ? 2 ** ([0, 2, 4, 5, 7][Math.max(0, row - 1) % 5] / 12) : 1;
         TUNES[name].forEach(([at, pitch, length, volume, kind, to]) => note(now + at, pitch * up, length, volume, kind, to));
       };
-      if (audio.state === 'running') start(); else audio.resume().then(start, () => {});
-      /* Let go of the phone's audio afterwards, so the microphone and the Italian voice are not disturbed. */
-      clearTimeout(rest); rest = setTimeout(() => audio.suspend().catch(() => {}), 1400);
+      if (audio.state === 'running') start(); else { wake(); audio.resume().then(start, () => {}); }
+      later();
     } catch (e) { /* No sound is never a reason to stop the lesson. */ }
   }
+  const MIC = '.lp-mic, [class*="mic"], [onclick*="isten("], [onclick*="record"], [onclick*="micStart"]';
+  const tapped = e => { if (!e.target.closest?.(MIC)) wake(); };
+  function listen(doc) { doc.addEventListener('touchend', tapped, {capture: true, passive: true}); doc.addEventListener('click', tapped, true); }
+  listen(document);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) hush(); });
+  /* The microphone comes first. */
+  const Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (Speech?.prototype?.start) { const start = Speech.prototype.start; Speech.prototype.start = function () { hush(); return start.apply(this, arguments); }; }
+  if (navigator.mediaDevices?.getUserMedia) { const ask = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices); navigator.mediaDevices.getUserMedia = wants => { hush(); return ask(wants); }; }
 
   /* ---------- Celebration: confetti, and the little red train crossing the screen ---------- */
   const TRAIN = '<svg viewBox="0 0 230 62" aria-hidden="true"><path d="M8 14h150q44 0 62 34v4H8q-6 0-6-6V20q0-6 6-6z" fill="#d62a3c"/><path d="M2 40h214l4 8v4H8q-6 0-6-6z" fill="#fff"/><path d="M2 46h217v6H8q-6 0-6-6z" fill="#c22437"/><g fill="#cfe9f7"><rect x="14" y="21" width="24" height="14" rx="3"/><rect x="46" y="21" width="24" height="14" rx="3"/><rect x="78" y="21" width="24" height="14" rx="3"/><rect x="110" y="21" width="24" height="14" rx="3"/><path d="M144 21h16q18 0 30 14h-46z"/></g><g fill="#14285a"><circle cx="34" cy="54" r="7"/><circle cx="70" cy="54" r="7"/><circle cx="136" cy="54" r="7"/><circle cx="172" cy="54" r="7"/></g></svg>';
@@ -124,5 +148,5 @@
   window.fxToggle = () => { state.effects = !isOn(); save(); render(); if (isOn()) { play('done'); celebrate(2, 'Bravo!'); } else stop(); };
   const oldProfile = VIEWS.profile4;
   VIEWS.profile4 = () => { const html = oldProfile(), at = html.indexOf('</section>') + 10; return html.slice(0, at) + `<section class="card yay-card"><h2>Sounds and celebration</h2><button role="switch" aria-checked="${isOn()}" class="${isOn() ? 'active' : ''}" onclick="fxToggle()">${isOn() ? 'On' : 'Off'}</button></section>` + html.slice(at); };
-  window.fxData = {log, look, celebrate, play};
+  window.fxData = {log, look, celebrate, play, listen, hush};
 })();
