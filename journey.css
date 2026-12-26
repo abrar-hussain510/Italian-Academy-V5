@@ -271,3 +271,12 @@
 .lp-goals { display: grid; gap: 10px; margin: 18px 0; } #langPick .lp-goals b { font-size: 20px; } #langPick .lp-goals small { color: #42537f; } #langPick .lp-go { width: 100%; min-height: 58px; font-size: 18px; } #langPick .lp-go:disabled { opacity: .45; }
 #langPick .lang-two button { background: #fff; color: #14285a; border-color: transparent; }
 :root.ur #jTitle { overflow: visible; padding: 4px 0; line-height: 1.9 !important; font-size: 25px; } :root.ur .bottom6 .u { line-height: 1.7 !important; } :root.ur :is(.j-tile, .fwt-topics button) .u { line-height: 1.8 !important; } :root.ur .j-tile :is(b, span) { width: 100%; } :root.ur .j-poster-copy { max-width: 62%; }
+
+/* Sounds and celebration */
+.fx-party { position: fixed; inset: 0; z-index: 8000; pointer-events: none; overflow: hidden; } .fx-party canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fx-title { position: absolute; left: 50%; top: 24%; transform: translate(-50%, -50%); padding: 10px 24px; border-radius: 24px; background: #ffc73a; color: #14285a; font: 800 30px/1.3 var(--head); white-space: nowrap; animation: fx-pop 1.9s both; } .fx-party .fx-title.u { font-size: 26px; }
+.fx-train { position: absolute; bottom: max(96px, 13vh); left: 0; width: 230px; animation: fx-ride 2.3s cubic-bezier(.4, .1, .5, 1) both; }
+@keyframes fx-pop { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.5); } 14% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); } 22%, 78% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 100% { opacity: 0; transform: translate(-50%, -60%) scale(1); } }
+@keyframes fx-ride { from { transform: translateX(-240px); } to { transform: translateX(calc(100vw + 20px)); } }
+@media (prefers-reduced-motion: reduce) { .fx-title { animation: none; } }
+.fx-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .fx-card h2 { margin: 0 !important; } .studio .fx-card button { min-width: 84px; border-radius: 24px; } .studio .fx-card button.active { background: var(--brand); border-color: var(--brand); color: var(--panel); }
