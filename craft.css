@@ -1,0 +1,39 @@
+/* Finish: how the app feels on a phone, and text that is easy to read. Loaded last.
+   Rules from three open design guides: Emil Kowalski's skills (MIT), Impeccable (Apache-2.0) and Taste (MIT). */
+:root { --out: cubic-bezier(.23, 1, .32, 1); --drawer: cubic-bezier(.32, .72, 0, 1); }
+
+/* ---- It behaves like an app, not like a web page ---- */
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* As an installed app the page must not pull down to reload. In a browser it still can. */
+@media (display-mode: standalone) { html, body { overscroll-behavior-y: none; } }
+/* A long press on a button must not select its words. Lesson text can still be copied. */
+button, summary, .bottom6, .l-tino, .j-tino { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+a, summary, [role="button"], input, select, textarea { touch-action: manipulation; }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
+
+/* ---- Movement: things you do all day are quick, celebrations keep their bounce ---- */
+.studio button, .line, .bank button { transition: transform .14s var(--out), box-shadow .14s var(--out), background-color .14s ease, border-color .14s ease; }
+.studio button:not(:disabled):active { transition-duration: .06s; }
+.m-in > * { animation: c-up .2s var(--out) both; } .m-next { animation: c-next .22s var(--out) both; } .m-back { animation: c-back .2s var(--out) both; }
+.m-in .j-tiles > *, .m-in .l-boxes > * { animation: c-tile .24s var(--out) both !important; } .m-in :is(.j-tiles, .l-boxes) > :nth-child(2) { animation-delay: .03s !important; } .m-in :is(.j-tiles, .l-boxes) > :nth-child(3) { animation-delay: .05s !important; } .m-in :is(.j-tiles, .l-boxes) > :nth-child(4) { animation-delay: .07s !important; } .m-in :is(.j-tiles, .l-boxes) > :nth-child(n+5) { animation-delay: .09s !important; }
+.studio .bottom6 button.m-hop svg { animation: c-hop .22s var(--out); } .m-tip { animation: c-tip .26s var(--out) both; } #wordSheet:not([hidden]) .ws-in { animation: m-sheet .34s var(--drawer) both; }
+@keyframes c-up { from { opacity: 0; transform: translateY(8px); } } @keyframes c-next { from { opacity: 0; transform: translateX(24px); } } @keyframes c-back { from { opacity: 0; transform: translateX(-20px); } } @keyframes c-tile { from { opacity: 0; transform: scale(.95); } } @keyframes c-hop { 45% { transform: translateY(-4px); } } @keyframes c-tip { from { opacity: 0; transform: translateY(24px); } }
+@media (prefers-reduced-motion: reduce) { .m-in > *, .m-in .j-tiles > *, .m-in .l-boxes > *, .m-next, .m-back, .m-tip, #wordSheet:not([hidden]) .ws-in { animation: c-fade .16s ease both !important; } .studio .bottom6 button.m-hop svg { animation: none !important; } }
+@keyframes c-fade { from { opacity: 0; } }
+
+/* ---- Helping words, pronouns and the grammar tables: no tiny text ---- */
+table.cs { font-size: 15px; } table.cs thead th { font-size: 13px; vertical-align: bottom; } table.cs small { font-size: 13px; line-height: 1.3; } table.cs th, table.cs td { padding: 8px 7px; }
+table.hw-wrap th, table.hw-wrap td { font-size: 15px; } table.hw-wrap thead th { font-size: 13px; } table.hw-wrap .w { font-size: inherit; }
+.hw-sum, .hw-tag, .hw-for { font-size: 14px; } table.hw-matrix td b { font-size: 16px; }
+/* A wide table slides sideways; its first column stays, and a soft edge shows that there is more. */
+.cs-wrap { overscroll-behavior-x: contain; border-radius: 10px; background: linear-gradient(90deg, var(--panel) 40%, transparent) 0 0 / 40px 100% no-repeat local, linear-gradient(270deg, var(--panel) 40%, transparent) 100% 0 / 40px 100% no-repeat local, linear-gradient(90deg, #14285a33, transparent) 0 0 / 14px 100% no-repeat scroll, linear-gradient(270deg, #14285a40, transparent) 100% 0 / 16px 100% no-repeat scroll; }
+/* The big table (a, da, di, in, su) must fit on one phone screen. */
+table.cs.hw-matrix th, table.cs.hw-matrix td { padding: 9px 4px; } table.cs.hw-matrix td:nth-child(2) { font-size: 13px; line-height: 1.25; } table.cs.hw-matrix td b { font-size: 15px; }
+table.cs.hw-full { min-width: 620px; } table.cs.hw-full :is(tbody th, thead th:first-child) { position: sticky; left: 0; z-index: 1; min-width: 92px; box-shadow: 1px 0 0 var(--line); } table.cs.hw-full thead th:first-child { background: var(--brand-soft); }
+/* Colour says masculine or feminine: a soft tint on the whole card instead of a stripe at its side. */
+.hw-row { border-left-width: 1px; padding: 14px; border-radius: 16px; } .hw-row.hw-m { background: color-mix(in srgb, #2f6fb3 9%, var(--panel)); border-color: color-mix(in srgb, #2f6fb3 30%, var(--panel)); } .hw-row.hw-f { background: color-mix(in srgb, #c2477a 9%, var(--panel)); border-color: color-mix(in srgb, #c2477a 30%, var(--panel)); } .hw-row.hw-mf { background: color-mix(in srgb, #7a5ac2 9%, var(--panel)); border-color: color-mix(in srgb, #7a5ac2 30%, var(--panel)); }
+.lp-note, .lp-remember, .tn-ex { border-left-width: 0; border-radius: 14px; padding: 12px 14px; } .lp-note { background: color-mix(in srgb, var(--lp-gold, #ffc73a) 14%, var(--panel)); } .tn-ex { border: 1px solid color-mix(in srgb, var(--tc) 35%, var(--panel)); background: color-mix(in srgb, var(--tc) 8%, var(--panel)); }
+.cs-sec { padding: 6px 9px; border-radius: 16px; }
+
+/* White words on the coloured boxes: a little more contrast. */
+.studio .l-red { background: linear-gradient(140deg, #cb3b28, #b0225a); } .studio .l-blue { background: linear-gradient(140deg, #1c65c0, #4640c4); } .studio .l-orange { background: linear-gradient(140deg, #ad4f00, #a03326); }

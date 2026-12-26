@@ -38,7 +38,7 @@
 .studio-mark { display: grid; flex: none; place-items: center; background: #174b37; color: #fff9e9; border-radius: 12px; width: 44px; height: 44px; font: italic 700 27px/1 Georgia, serif; }
 .studio #studioNav { display: grid; gap: 5px; }
 .studio #studioNav button { display: flex; align-items: center; gap: 11px; background: none; border: 0; color: var(--muted); text-align: left; font-weight: 650; }
-.studio #studioNav button:hover, .studio #studioNav button[aria-current] { background: var(--brand-soft); color: var(--brand); }
+.studio #studioNav button[aria-current] { background: var(--brand-soft); color: var(--brand); } @media (hover: hover) and (pointer: fine) { .studio #studioNav button:hover { background: var(--brand-soft); color: var(--brand); } }
 .studio-library { margin-top: 23px; border-top: 1px solid var(--line); padding-top: 12px; }
 .studio-library > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 10px; color: var(--muted); font-weight: 650; }
 .studio-library > summary::before { content: '›'; }
@@ -81,7 +81,7 @@
 .studio-hero h2 { font: 500 clamp(38px, 5.25vw, 78px)/.91 Georgia, 'Times New Roman', serif; letter-spacing: -.065em; color: #fffbed; margin: 20px 0 12px; }
 .studio-hero p { color: #f0eddc; margin: 0 0 19px; max-width: 31ch; font-size: 14px; text-shadow: 0 1px 5px #112c21; }
 .studio-hero button { display: inline-flex; align-items: center; gap: 12px; background: #e8edce; border: 0; border-radius: 10px; color: #173627; font-weight: 730; }
-.studio-hero button:hover { background: #fff8df; color: #173627; }
+@media (hover: hover) and (pointer: fine) { .studio-hero button:hover { background: #fff8df; color: #173627; } }
 .studio-section-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .studio-section-title h2, .studio-panel h2 { color: var(--ink); margin: 0; font-size: 18px; font-weight: 760; }
 .studio-practice { margin-top: 22px; }
@@ -89,7 +89,7 @@
 .studio .studio-link { color: var(--brand); background: none; border: 0; padding: 6px; }
 .studio-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .studio .studio-shortcut { position: relative; display: grid; justify-items: start; min-height: 126px; gap: 3px; padding: 14px 36px 14px 14px; text-align: left; border: 1px solid transparent; border-radius: 17px; color: #233830; }
-.studio .studio-shortcut:hover { border-color: #205943; }
+@media (hover: hover) and (pointer: fine) { .studio .studio-shortcut:hover { border-color: #205943; } }
 .studio-shortcut.speaking { background: #e3eddb; }
 .studio-shortcut.words { background: #f3e4d7; }
 .studio-shortcut.listening { background: #dce8ea; }

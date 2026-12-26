@@ -14,7 +14,7 @@
 
 /* The bunny looks in after an answer */
 #tPeek { position: fixed; z-index: 7000; right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); display: flex; align-items: flex-end; pointer-events: none; animation: t-in .4s cubic-bezier(.2, 1.4, .4, 1) both; }
-#tPeek.out { animation: t-out .28s ease-in both; } #tPeek .t-body { width: 118px; height: 141px; } #tPeek b { margin: 0 -8px 66px 0; padding: 9px 15px; border-radius: 18px 18px 4px 18px; background: #0a7a4e; color: #fff; font: 800 18px/1.15 var(--head); } #tPeek.no b { background: #fff; color: #14285a; box-shadow: 0 2px 12px #14285a33; }
+#tPeek.out { animation: t-out .2s cubic-bezier(.4, 0, .6, 1) both; } #tPeek .t-body { width: 118px; height: 141px; } #tPeek b { margin: 0 -8px 66px 0; padding: 9px 15px; border-radius: 18px 18px 4px 18px; background: #0a7a4e; color: #fff; font: 800 18px/1.15 var(--head); } #tPeek.no b { background: #fff; color: #14285a; box-shadow: 0 2px 12px #14285a33; }
 .yay-party .t-body { position: absolute; left: 50%; top: 27%; width: 230px; height: 275px; margin-left: -115px; animation: t-drop .6s cubic-bezier(.3, 1.3, .5, 1) both; } .yay-party .t-run { position: absolute; bottom: max(96px, 13vh); left: 0; width: 130px; height: 155px; animation: t-cross 1.7s linear both; } .yay-party .yay-title { z-index: 2; }
 .t-xp { position: fixed; z-index: 7500; pointer-events: none; padding: 4px 11px; border-radius: 13px; background: #ffc73a; color: #14285a; font: 800 17px/1.2 var(--head); animation: t-xp 1s ease-out both; }
 .t-spark { position: fixed; z-index: 7400; width: 8px; height: 8px; border-radius: 50%; pointer-events: none; }
