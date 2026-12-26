@@ -1019,6 +1019,7 @@ risp|= rispondi|Rispondi appena puoi.|Answer as soon as you can.`]
     ${chips(S.level, 'ntLevel')}
     <div class="j-tiles nt-top"><button class="j-tile j-red" onclick="ntSurprise()"><b>Surprise me</b><span>A random conversation</span></button><button class="j-tile j-navy" onclick="nqStart('${S.level}')"><b>Quick answers</b><span>They ask, you answer</span></button><button class="j-tile j-yellow" onclick="go('nativewords')"><b>Short words</b><span>boh, dai, magari, cioè</span></button><button class="j-tile j-green" onclick="go('native')"><b>Phrase list</b><span>By situation</span></button></div>
     <h2 class="j-h">Choose a place</h2><div class="nt-places" role="group" aria-label="Place">${PLACES.map(place => `<button aria-pressed="${place === S.place}" class="${place === S.place ? 'active' : ''}" onclick="ntPlace('${place}')">${place}</button>`).join('')}</div>
+    ${S.place === 'Gym' ? `<div class="nt-gym"><button class="primary" onclick="go('gymwords')">Gym words: body, exercises, machines, equipment</button></div>` : ''}
     ${!show.length ? `<p>No ${S.level} conversation for ${esc(S.place.toLowerCase())} yet. Tap Mix to see the other levels.</p>` : rows.map(([level, items]) => `<h2 class="j-h">${level}</h2><div class="nt-list">${items.map(item => `<button onclick="ntOpen('${item.id}')"><span><b lang="it">${esc(item.it)}</b><small>${esc(item.en)}</small></span><i>${done()[item.id] ? '✓ Done' : esc(item.topic)}</i></button>`).join('')}</div>`).join('')}`;
   };
 

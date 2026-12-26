@@ -38,7 +38,7 @@
     });
     everyday6.forEach(row => { add(row[1]); add(row[3]); }); familyRows.forEach(row => add(row.it));
     VISUAL.forEach(group => group.items.forEach(item => { add(item[0]); add(item[3]); })); NATIVE.forEach(group => group.phrases.forEach(item => add(item[0])));
-    HR.forEach(item => { add(item.a); add(item.q); }); window.prepositionData?.sentences.forEach(add); window.nativeTalkData?.sentences.forEach(add); CITIES.forEach(add); COUNTRIES.forEach(add);
+    HR.forEach(item => { add(item.a); add(item.q); }); window.prepositionData?.sentences.forEach(add); window.nativeTalkData?.sentences.forEach(add); window.gymData?.sentences.forEach(add); CITIES.forEach(add); COUNTRIES.forEach(add);
     return lexicon;
   }
   function known(word) {
