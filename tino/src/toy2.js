@@ -260,3 +260,4 @@ export function makePerson(id) {
   return root;
 }
 export {RoundedBoxGeometry, V, W, clamp};
+export {surface, cap, both, add, cut, hyp};

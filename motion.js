@@ -5,11 +5,11 @@
 (function () {
   const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches, sound = name => window.fxData?.play(name), $$ = (q, from = document) => [...from.querySelectorAll(q)];
   /* name: [pictures, per second, repeats, columns, width, height, and where the cut-out sits on the full picture: x, y, w, h] */
-  const CLIPS = {"idle": [48, 12, 1, 10, 243, 435, 0.2611, 0.1163, 0.5583, 0.836], "wave": [40, 20, 0, 9, 272, 444, 0.2, 0.0988, 0.625, 0.8535], "eat": [60, 12.5, 1, 9, 262, 433, 0.1208, 0.1198, 0.6028, 0.8326], "joy": [36, 20, 0, 10, 253, 494, 0.2153, 0.0, 0.5819, 0.95], "yes": [22, 20, 0, 12, 207, 441, 0.2625, 0.1035, 0.475, 0.8488], "sad": [33, 15, 0, 6, 397, 427, 0.0403, 0.1326, 0.9125, 0.8209], "think": [38, 12, 1, 9, 271, 432, 0.2861, 0.1221, 0.6222, 0.8302], "sleep": [40, 10, 1, 7, 337, 356, 0.0097, 0.2686, 0.7736, 0.6837], "run": [12, 20, 1, 10, 248, 500, 0.2708, 0.0198, 0.5694, 0.9616]};
+  const CLIPS = {"idle": [56, 14, 1, 9, 285, 331, 0.1125, 0.1849, 0.7736, 0.7512], "wave": [44, 22, 0, 8, 320, 354, 0.0542, 0.1302, 0.8681, 0.8035], "eat": [60, 12.5, 1, 7, 328, 323, 0.0736, 0.2023, 0.8917, 0.7349], "joy": [46, 24, 0, 7, 358, 412, 0.0167, 0.0, 0.9722, 0.9372], "yes": [26, 24, 0, 8, 323, 368, 0.0681, 0.0965, 0.8764, 0.8372], "sad": [35, 16, 0, 8, 298, 317, 0.0944, 0.2198, 0.8083, 0.7198], "think": [45, 14, 1, 9, 275, 326, 0.0889, 0.1977, 0.7458, 0.7407], "sleep": [48, 12, 1, 8, 290, 260, 0.0931, 0.3453, 0.7875, 0.5919], "run": [12, 20, 1, 10, 250, 426, 0.2361, 0.0326, 0.6778, 0.9674]};
   const BITES = [.56, 2.16, 3.76], sheets = new Map();
   function sheet(name) {
     let img = sheets.get(name); if (img) { sheets.delete(name); sheets.set(name, img); return img; }
-    img = new Image(); img.decoding = 'async'; img.src = `./tino/${name}.webp`; sheets.set(name, img); if (sheets.size > 4) { const old = sheets.keys().next().value; sheets.delete(old); } return img;
+    img = new Image(); img.decoding = 'async'; img.src = `./tino/b-${name}.webp`; sheets.set(name, img); if (sheets.size > 4) { const old = sheets.keys().next().value; sheets.delete(old); } return img;
   }
   const actors = new Map(), W = 360, H = 430; let frame = 0;
   function play(el, list, loud) { const a = actors.get(el); if (!a) return; a.list = list.split(' '); a.at = 0; a.k = 0; a.shown = -1; a.loud = loud; a.bite = 0; wake(); }

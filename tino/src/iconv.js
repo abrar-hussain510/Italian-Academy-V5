@@ -1,0 +1,4 @@
+import {makeBunny, makeStage, LOOKS} from './mascot.js';
+const st = makeStage(1024, 1024), b = makeBunny(LOOKS.viola); st.s.add(b);
+const P = {a: [{mouth: 'big', brow: .45, look: [0, .1], ears: [[.1, 0, 0], [.12, .5, 0]]}, [0, 1.92, 5.6], [0, 1.8, 0]], b: [{mouth: 'big', brow: .5, eye: 'wink', ry: .0, ears: [[.1, 0, 0], [.12, .5, 0]]}, [0, 1.98, 5.6], [0, 1.83, 0]], c: [{mouth: 'big', brow: .6, wide: .2, look: [.25, -.15], arms: [[-1, .3], [.06, 1.12]], carrot: {n: 0, hand: 1, eat: 1}, ears: [[.1, 0, 0], [.12, .5, 0]]}, [.12, 1.95, 5.9], [.12, 1.78, 0]]};
+window.shot = k => { b.pose(P[k][0]); st.draw(P[k][1], P[k][2]); return st.canvas.toDataURL('image/png'); }; window.still = () => { b.pose({mouth: 'grin'}); st.draw([0, 2.6, 11], [0, 2.1, 0]); return st.canvas.toDataURL('image/png'); }; window.ready = 1;
