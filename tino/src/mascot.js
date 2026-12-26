@@ -1,6 +1,7 @@
 import * as T from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
-import {ell, surface, cap, both, add, hyp, mesh, hose, gloss, V, clamp} from './toy2.js';
+import {ell, surface as surfaceOf, cap, both, add, hyp, mesh, hose, gloss, V, clamp} from './toy2.js';
+let rough = 1; export const detail = v => { rough = v; }; const surface = (f, a, b, step) => surfaceOf(f, a, b, step * rough);
 const PI = Math.PI, S = .036, sin = Math.sin, cos = Math.cos, furs = {}, fur = c => furs[c] ||= new T.MeshPhysicalMaterial({color: c, roughness: .7, sheen: .5, sheenRoughness: .45, sheenColor: new T.Color(c).lerp(new T.Color('#fff'), .5)});
 const SHAPES = {bean: (x, y, z) => add(ell(x, y, z, 0, .32, 0, 1.0, .94, .86), ell(x, y, z, 0, -.52, .02, 1.04, .78, .88), .7), pear: (x, y, z) => add(ell(x, y, z, 0, .42, 0, .96, .86, .84), ell(x, y, z, 0, -.55, .02, 1.14, .8, .94), .55)};
 const disc = (r, h, d, m) => { const q = mesh(new T.SphereGeometry(1, 40, 28), m); q.scale.set(r, h, d); q.castShadow = false; return q; };

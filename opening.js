@@ -16,7 +16,7 @@
         const g = pen.createRadialGradient(wide / 2, Y(360), 10, wide / 2, Y(360), Math.max(wide, high) * .7); g.addColorStop(0, SKY[0]); g.addColorStop(1, SKY[1]); pen.globalAlpha = 1; pen.fillStyle = g; pen.fillRect(0, 0, wide, high); const rays = up(t, 1.1, 1.4), flash = up(t, 1.42, 1.5) - up(t, 1.55, 1.85); if (!rays) return;
         pen.save(); pen.translate(wide / 2, Y(360)); pen.rotate(t * .5); pen.fillStyle = '#fff'; pen.globalAlpha = .22 * rays + .3 * flash; for (let k = 0; k < 12; k++) { pen.beginPath(); pen.moveTo(0, 0); pen.arc(0, 0, Math.hypot(wide, high) * rays, k * PI / 6, k * PI / 6 + PI / 12); pen.fill(); } pen.restore();
       }
-      const film = (t, part) => { const f = FILM.f[Math.min(FILM.n - 1, Math.floor(t * FILM.fps))][part]; if (f) pen.drawImage(films[f[0]], f[1], f[2], f[3], f[4], X(f[5]), Y(f[6]), f[7] * size, f[8] * size); };
+      let live = null; const film = (t, part) => { if (live) { const cut = live.opening(t, part, Math.min(1.5, size * ratio)); if (cut) pen.drawImage(...cut, X(-120), Y(-200), 720 * size, 980 * size); return; }  const f = FILM.f[Math.min(FILM.n - 1, Math.floor(t * FILM.fps))][part]; if (f) pen.drawImage(films[f[0]], f[1], f[2], f[3], f[4], X(f[5]), Y(f[6]), f[7] * size, f[8] * size); };
       const face = getComputedStyle(document.documentElement).getPropertyValue('--head') || 'system-ui', name = 'Italian Academy';
       function draw(now) {
         if (over) return; start ||= now; const t = (now - start) / 1000; if (t > LENGTH) return finish(); sky(t);
@@ -29,8 +29,12 @@
         if (t > 2.98) { let big = 50 * size; pen.font = `800 ${big}px ${face}`; const fit = Math.min(1, wide * .88 / pen.measureText(name).width); big *= fit; pen.font = `800 ${big}px ${face}`; let x = (wide - pen.measureText(name).width) / 2; const y = Math.min(high - 60, Y(655)); [...name].forEach((letter, k) => { const w = pen.measureText(letter).width, q = t - 3 - k * .022; if (q > 0) { const pop = 1 - Math.exp(-q * 9) * cos(q * 20); pen.save(); pen.translate(x + w / 2, y); pen.scale(pop, pop); pen.lineJoin = 'round'; pen.lineWidth = big * .2; pen.strokeStyle = '#5b3ad0'; pen.strokeText(letter, -w / 2, 0); pen.fillStyle = '#fff'; pen.fillText(letter, -w / 2, 0); pen.restore(); } x += w; }); const f = out(t, 3.3, 3.55); ['#12a35f', '#fff', '#e2304a'].forEach((color, k) => { pen.fillStyle = color; pen.fillRect(wide / 2 + (k * 44 - 66) * size, y + 16 * size, 44 * size * clamp(f * 3 - k, 0, 1), 9 * size); }); }
         requestAnimationFrame(draw);
       }
-      sky(0); const slow = setTimeout(finish, 6000);
-      Promise.all(Array.from({length: FILM.sheets}, (_, i) => new Promise((ok, bad) => { const img = new Image(); img.onload = () => img.decode().then(() => ok(img), () => ok(img)); img.onerror = bad; img.src = `./tino/b-open${i}.webp`; }))).then(list => { clearTimeout(slow); if (over) return; films = list; if (loud || navigator.userActivation?.hasBeenActive) window.fxData?.play('opening'); requestAnimationFrame(draw); }, finish);
+      sky(0); const slow = setTimeout(finish, 9000);
+      const begin = () => { clearTimeout(slow); if (over) return; if (loud || navigator.userActivation?.hasBeenActive) window.fxData?.play('opening'); requestAnimationFrame(draw); };
+      /* Live 3D when the phone has it; the recorded film when it has not, or when 3D takes too long. */
+      const recorded = () => Promise.all(Array.from({length: FILM.sheets}, (_, i) => new Promise((ok, bad) => { const img = new Image(); img.onload = () => img.decode().then(() => ok(img), () => ok(img)); img.onerror = bad; img.src = `./tino/b-open${i}.webp`; }))).then(list => { films = list; begin(); }, finish);
+      const choose = () => { const L = window.TinoLive; if (L?.ready && !L.lost) { live = L; begin(); } else recorded(); };
+      if (window.TinoLive) choose(); else { let done = false; const once = () => { if (!done) { done = true; choose(); } }; addEventListener('tinolive', once, {once: true}); setTimeout(once, 3000); }
     });
   }
   window.openingShow = () => { const box = document.createElement('div'); box.id = 'splash'; document.body.append(box); return show(box, true); };

@@ -11,30 +11,66 @@
     let img = sheets.get(name); if (img) { sheets.delete(name); sheets.set(name, img); return img; }
     img = new Image(); img.decoding = 'async'; img.src = `./tino/b-${name}.webp`; sheets.set(name, img); if (sheets.size > 4) { const old = sheets.keys().next().value; sheets.delete(old); } return img;
   }
-  const actors = new Map(), W = 360, H = 430; let frame = 0;
-  function play(el, list, loud) { const a = actors.get(el); if (!a) return; a.list = list.split(' '); a.at = 0; a.k = 0; a.shown = -1; a.loud = loud; a.bite = 0; wake(); }
+  /* Live 3D (tino-live.js) draws him when the phone can. Without it, or on a slow device, the film sheets above are used, and new moves fall back to old ones. */
+  const LIKE = {dance: 'joy', flip: 'joy', spin: 'joy', laugh: 'yes', love: 'yes', clap: 'yes', cheer: 'wave', wow: 'yes', oops: 'sad', listen: 'think', juggle: 'eat', hop: 'yes', dizzy: 'sad', look: 'idle', sniff: 'idle', tap: 'idle', stretch: 'idle'};
+  const NOISE = {joy: 'boing', wave: 'hello', flip: 'boing', spin: 'swish', laugh: 'laugh', love: 'love', clap: 'clap', wow: 'wow', hop: 'pop', dizzy: 'dizzy', dance: 'dance', cheer: 'hello', juggle: 'hops'};
+  /* What he does by himself while he waits. */
+  const LIFE = ['look', 'sniff', 'tap', 'look', 'hop', 'stretch', 'look', 'sniff', 'juggle', 'tap', 'dance'];
+  let finger = [innerWidth / 2, innerHeight / 2, 0];
+  const actors = new Map(), W = 360, H = 430; let frame = 0, slow = 0, last = 0, shy = false; const alive = () => { const L = window.TinoLive; return L?.ready && !L.lost && !shy ? L : null; };
+  const seen = new IntersectionObserver(list => { for (const e of list) { const a = actors.get(e.target); if (a) a.seen = e.isIntersecting; } wake(); }, {rootMargin: '40px'});
+  function play(el, list, loud) { const a = actors.get(el); if (!a) return; a.list = list.split(' '); a.at = 0; a.k = 0; a.shown = -1; a.loud = loud; a.bite = 0; a.extra = ''; wake(); }
   function mount(el) {
-    if (actors.has(el)) return; const canvas = document.createElement('canvas'), first = sheet('idle'); canvas.width = W; canvas.height = H; canvas.setAttribute('aria-hidden', 'true'); el.prepend(canvas);
-    actors.set(el, {canvas, pen: canvas.getContext('2d'), list: ['idle'], at: 0, k: 0, shown: -1, bite: 0}); play(el, el.dataset.tino || 'idle', el.dataset.loud);
-    if (getComputedStyle(el).pointerEvents !== 'none') el.addEventListener('click', e => { e.stopPropagation(); const tricks = ['eat idle', 'joy idle', 'wave idle'], n = el.trick = ((el.trick ?? -1) + 1) % 3; play(el, tricks[n], true); if (n === 1) sound('boing'); if (n === 2) sound('hello'); el.dispatchEvent(new CustomEvent('tino', {bubbles: true, detail: n})); });
+    if (actors.has(el)) return; const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; canvas.setAttribute('aria-hidden', 'true'); el.prepend(canvas);
+    actors.set(el, {canvas, pen: canvas.getContext('2d'), list: ['idle'], at: 0, k: 0, shown: -1, bite: 0, seen: true, look: [0, 0], life: Math.floor(Math.random() * LIFE.length), poke: 0, taps: 0}); seen.observe(el); play(el, el.dataset.tino || 'idle', el.dataset.loud);
+    if (getComputedStyle(el).pointerEvents !== 'none') el.addEventListener('click', e => { e.stopPropagation(); poke(el, e); });
   }
+  /* A tap: the head tickles, the belly laughs, the feet hop. Five quick taps make him dizzy. */
+  function poke(el, e) {
+    const a = actors.get(el), now = performance.now(), box = el.getBoundingClientRect(), high = (e.clientY - box.top) / box.height; a.taps = now - a.poke < 900 ? a.taps + 1 : 1; a.poke = now; const n = el.trick = ((el.trick ?? -1) + 1) % 12; let move;
+    if (!alive()) move = ['eat', 'joy', 'wave'][n % 3]; else if (a.taps >= 5) { move = 'dizzy'; a.taps = 0; } else move = ['eat', 'flip', 'wave', 'juggle', 'dance', 'love', 'spin', 'clap', 'wow', 'joy', 'laugh', 'cheer'][n]; if (alive() && n && a.taps === 2) move = high < .45 ? 'love' : high < .8 ? 'laugh' : 'hop';
+    play(el, move + ' idle', true); el.dispatchEvent(new CustomEvent('tino', {bubbles: true, detail: /eat|juggle/.test(move) ? 0 : /wave|cheer/.test(move) ? 2 : 1}));
+  }
+  function start(a, name) { if (a.loud && NOISE[name]) sound(NOISE[name]); }
   function draw(now) {
-    frame = 0; let busy = false;
+    frame = 0; if (window.TinoLive?.ready && document.getElementById('splash')) { last = 0; frame = requestAnimationFrame(draw); return; } let busy = false; const L = alive(), gap = now - last; if (L && gap < 14) { frame = requestAnimationFrame(draw); return; } last = now;
+    /* A device that cannot keep up gets the film instead. */
+    if (L && gap < 1000 && !window.TINO_KEEP) { slow = slow * .95 + gap * .05; if (slow > 85) { shy = true; for (const a of actors.values()) a.shown = -1; } }
     for (const [el, a] of actors) {
-      if (!el.isConnected) { actors.delete(el); continue; }
-      const name = a.list[a.k], [n, fps, loop, cols, w, h, x, y, ww, hh] = CLIPS[name], img = sheet(name); busy = true;
-      if (!img.complete || !img.naturalWidth) continue;
-      if (!a.at) a.at = now; const t = (now - a.at) / 1000; let i = calm() ? Math.floor(n * (name === 'idle' ? .1 : .4)) : Math.floor(t * fps);
-      if (a.loud && name === 'eat' && a.bite < 3 && t > BITES[a.bite]) { a.bite++; sound('crunch'); }
-      if (i >= n) { if (a.k < a.list.length - 1 && (!loop || !a.list.stay)) { a.k++; a.at = 0; continue; } i = loop ? i % n : n - 1; if (loop && i === 0) a.loud = false; }
-      if (name + i === a.shown) continue; a.shown = name + i;
-      const next = a.list[a.k + 1]; if (next) sheet(next);
-      if (el.style.background !== 'none') el.style.background = 'none'; a.pen.clearRect(0, 0, W, H); a.pen.drawImage(img, i % cols * w, Math.floor(i / cols) * h, w, h, x * W, y * H, ww * W, hh * H);
+      if (!el.isConnected) { actors.delete(el); seen.unobserve(el); continue; } if (!a.seen) continue; busy = true; L ? live(L, el, a, now) : sheets2(el, a, now);
     }
     if (busy && !document.hidden) frame = requestAnimationFrame(draw);
   }
+  function live(L, el, a, now) {
+    let name = a.extra || a.list[a.k], m = L.moves[name] || L.moves.idle; if (!a.at) { a.at = now; a.from = a.pose; start(a, name); a.rest = now + 2600 + Math.random() * 3200; } let t = (now - a.at) / 1000;
+    if (a.loud && name === 'eat' && a.bite < 3 && t > BITES[a.bite]) { a.bite++; sound('crunch'); }
+    const next = () => { a.at = now; a.from = a.pose; t = 0; name = a.extra || a.list[a.k]; m = L.moves[name] || L.moves.idle; };
+    if (t >= m.len && !calm()) { if (a.extra) { a.extra = ''; a.rest = now + 2200 + Math.random() * 4200; next(); } else if (a.k < a.list.length - 1) { a.k++; a.loud = a.loud && a.list[a.k] !== 'idle'; next(); start(a, name); a.rest = now + 1800 + Math.random() * 2500; } else if (m.loop) a.loud = false; }
+    else if (name === 'idle' && !a.extra && now > a.rest && !calm() && el.clientWidth > 70 && !el.closest('#tPeek')) { a.extra = LIFE[a.life++ % LIFE.length]; next(); }
+    if (calm()) { if (a.shown === name) return; a.shown = name; t = m.len * .4; }
+    const box = a.box && now - a.boxAt < 400 ? a.box : (a.boxAt = now, a.box = el.getBoundingClientRect()), wide = el.clientWidth || box.width, tall = el.clientHeight || box.height, E = L.edge, ratio = Math.min(3, devicePixelRatio || 1), cw = Math.min(900, Math.round(wide * (1 + E.left + E.right) * ratio)), ch = Math.round(cw * (H * (1 + E.top + E.bottom)) / (W * (1 + E.left + E.right))); if (!cw) return;
+    if (a.canvas.width !== cw || a.canvas.height !== ch || !a.live) { a.live = true; a.canvas.width = cw; a.canvas.height = ch; a.canvas.style.cssText = `position:absolute;pointer-events:none;width:${(1 + E.left + E.right) * 100}%;height:${(1 + E.top + E.bottom) * 100}%;left:${-E.left * 100}%;top:${-E.top * 100}%`; }
+    let p = L.at(name, t); if (a.from && t < .18 && !calm()) p = L.blend(a.from, p, t / .18 * (2 - t / .18));
+    /* His eyes and body follow the finger. */
+    const near = Date.now() - finger[2] < 2600 && name === 'idle', want = near ? [Math.max(-1, Math.min(1, (finger[0] - box.left - box.width / 2) / 130)), Math.max(-1, Math.min(1, (box.top + box.height * .45 - finger[1]) / 150))] : null; a.near = (a.near || 0) + ((near ? 1 : 0) - (a.near || 0)) * .16; if (want) a.look = a.look.map((v, i) => v + (want[i] - v) * .22); if (a.near > .02) { const k = a.near; p.look = p.look.map((v, i) => v + (a.look[i] - v) * k); p.ry += a.look[0] * .38 * k; p.rx -= a.look[1] * .1 * k; }
+    /* A soft squash under the finger. */
+    const since = (now - a.poke) / 1000; if (a.poke && since < .6) p.sq -= .26 * Math.exp(-since * 7) * Math.cos(since * 24);
+    a.pose = p; L.draw(a.pen, cw, ch, p, name, t); if (el.style.background !== 'none') el.style.background = 'none';
+  }
+  function sheets2(el, a, now) {
+      const name = CLIPS[a.list[a.k]] ? a.list[a.k] : LIKE[a.list[a.k]] || 'idle', [n, fps, loop, cols, w, h, x, y, ww, hh] = CLIPS[name], img = sheet(name); a.extra = '';
+      if (!img.complete || !img.naturalWidth) return; if (a.live) { a.live = false; a.canvas.width = W; a.canvas.height = H; a.canvas.style.cssText = ''; a.shown = -1; }
+      if (!a.at) { a.at = now; start(a, name); } const t = (now - a.at) / 1000; let i = calm() ? Math.floor(n * (name === 'idle' ? .1 : .4)) : Math.floor(t * fps);
+      if (a.loud && name === 'eat' && a.bite < 3 && t > BITES[a.bite]) { a.bite++; sound('crunch'); }
+      if (i >= n) { if (a.k < a.list.length - 1) { a.k++; a.at = 0; if (a.list[a.k] === 'idle') a.loud = false; return; } i = loop ? i % n : n - 1; if (loop && i === 0) a.loud = false; }
+      if (name + i === a.shown) return; a.shown = name + i;
+      const next = a.list[a.k + 1]; if (next && CLIPS[next]) sheet(next);
+      if (el.style.background !== 'none') el.style.background = 'none'; a.pen.clearRect(0, 0, W, H); a.pen.drawImage(img, i % cols * w, Math.floor(i / cols) * h, w, h, x * W, y * H, ww * W, hh * H);
+  }
   function wake() { if (!frame && !document.hidden) frame = requestAnimationFrame(draw); }
-  document.addEventListener('visibilitychange', wake);
+  document.addEventListener('visibilitychange', () => { last = 0; slow = 0; wake(); }); addEventListener('tinolive', () => { last = 0; slow = 0; wake(); });
+  /* He listens when Italian is played, and while the microphone is on. */
+  const hear = () => { for (const [el, a] of actors) if (a.seen && !el.closest('#tPeek, .yay-party')) play(el, 'listen idle'); };
   const body = clips => `<div class="t-body" data-tino="${clips}"><span class="t-shade"></span></div>`;
 
   /* ---------- Home: hello, and what to do next ---------- */
@@ -49,13 +85,12 @@
   const oldFamily = VIEWS.family7; VIEWS.family7 = () => { const html = oldFamily(); setTimeout(() => { if (document.querySelector('.t-wait:not(.out)')) sound('hops'); }, 120); return `<div style="position:relative">${html.replace('onload="familyFit()"', 'onload="familyFit();motion.arrived(this)"')}<div class="t-wait">${body('run')}<span lang="it" data-plain>Arrivo!</span></div></div>`; };
 
   /* ---------- The bunny looks in after an answer ---------- */
-  const YES = ['Bravo!', 'Esatto!', 'Ottimo!', 'Così si fa!', 'Perfetto!', 'Benissimo!'], NO = ['Quasi!', 'Riprova!', 'Coraggio!', 'Non fa niente!']; let turn = 0, gone = 0;
+  const YES = ['Bravo!', 'Esatto!', 'Ottimo!', 'Così si fa!', 'Perfetto!', 'Benissimo!'], NO = ['Quasi!', 'Riprova!', 'Coraggio!', 'Non fa niente!']; let turn = 0, gone = 0; const HAPPY = ['yes', 'clap', 'spin', 'love', 'flip', 'cheer', 'joy', 'laugh'], KIND = ['sad', 'oops', 'think', 'oops'];
   function peek(right) {
     if (state.effects === false || current === 'family7' || document.querySelector('.j-tino')) return; clearTimeout(gone); document.getElementById('tPeek')?.remove();
-    const box = document.createElement('div'); box.id = 'tPeek'; box.className = right ? '' : 'no'; box.setAttribute('aria-hidden', 'true'); box.innerHTML = `<b lang="it">${(right ? YES : NO)[turn++ % (right ? 6 : 4)]}</b>${body(right ? 'yes idle' : 'sad idle')}`; document.body.append(box); mount(box.lastChild);
+    const box = document.createElement('div'); box.id = 'tPeek'; box.className = right ? '' : 'no'; box.setAttribute('aria-hidden', 'true'); box.innerHTML = `<b lang="it">${(right ? YES : NO)[turn++ % (right ? 6 : 4)]}</b>${body(right ? `${HAPPY[turn % HAPPY.length]} idle` : `${KIND[turn % KIND.length]} idle`)}`; document.body.append(box); mount(box.lastChild);
     gone = setTimeout(() => { box.classList.add('out'); setTimeout(() => box.remove(), 300); }, 1500);
   }
-  let finger = [innerWidth / 2, innerHeight / 2, 0];
   function spark(x, y, colors = ['#ffc73a', '#0b9a5b', '#ff8a1f', '#fff']) { if (calm()) return; for (let i = 0; i < 9; i++) { const s = document.createElement('i'), a = i / 9 * 6.28, r = 26 + Math.random() * 26; s.className = 't-spark'; s.style.cssText = `left:${x - 4}px;top:${y - 4}px;background:${colors[i % colors.length]}`; document.body.append(s); s.animate([{transform: 'scale(.4)', opacity: 1}, {transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r}px) scale(1)`, opacity: 1, offset: .6}, {transform: `translate(${Math.cos(a) * r * 1.2}px,${Math.sin(a) * r * 1.2 + 14}px) scale(.2)`, opacity: 0}], {duration: 560, easing: 'cubic-bezier(.1,.7,.4,1)'}).onfinish = () => s.remove(); } }
   const oldXP = addXP; addXP = function (points) { oldXP(points); if (!(points > 0) || current === 'family7' && !points) return; const fresh = Date.now() - finger[2] < 1500, x = fresh ? finger[0] : innerWidth / 2, y = fresh ? finger[1] : innerHeight / 2, tag = document.createElement('div'); tag.className = 't-xp'; tag.setAttribute('aria-hidden', 'true'); tag.textContent = `+${points} XP`; tag.style.cssText = `left:${Math.max(8, Math.min(innerWidth - 84, x - 36))}px;top:${Math.max(60, y - 58)}px`; document.body.append(tag); setTimeout(() => tag.remove(), 1000); spark(x, y); };
 
@@ -63,9 +98,9 @@
   const PUT = '.j-tray button, .j-bank button, .bank button, .built button, .wo-ex button:not([data-wo])', QUIET = '.audio, [data-say], .lp-mic, [class*="mic"], [data-ws="back"], .w-tap, .t-body, [data-ans], [data-act], [data-verb], [data-pair], [data-tf], .j-options button, .lp-choice, .opt, .eq-choice, [onclick^="check"], [onclick^="runCoach"], [onclick^="sendChat"], [onclick^="card"], [onclick^="jCheck"]';
   function watch(doc, outer) {
     let fly = null; const shift = () => { const f = outer?.getBoundingClientRect(); return f ? [f.left, f.top] : [0, 0]; };
-    doc.addEventListener('pointerdown', e => { const [x, y] = shift(); finger = [e.clientX + x, e.clientY + y, Date.now()]; }, true);
+    doc.addEventListener('pointerdown', e => { const [x, y] = shift(); finger = [e.clientX + x, e.clientY + y, Date.now()]; }, true); doc.addEventListener('pointermove', e => { const [x, y] = shift(); finger = [e.clientX + x, e.clientY + y, Date.now()]; }, {passive: true});
     doc.addEventListener('click', e => {
-      const b = e.target.closest?.('button, summary, .line'); if (!b || b.disabled) return;
+      if (e.target.closest?.('.audio, [data-say], [class*="mic"]')) hear(); const b = e.target.closest?.('button, summary, .line'); if (!b || b.disabled) return;
       if (b.matches(PUT)) { const r = b.getBoundingClientRect(); fly = {text: b.textContent.trim(), r, b}; sound('pop'); requestAnimationFrame(land); return; }
       if (b.closest('.bottom6')) { requestAnimationFrame(() => { const on = document.querySelector('.bottom6 [aria-current], .bottom6 .active'); on?.classList.add('m-hop'); setTimeout(() => on?.classList.remove('m-hop'), 500); }); }
       if (!b.matches(QUIET) && !b.classList.contains('lp-listening') && !doc.querySelector('.lp-listening')) sound('tap');
@@ -97,8 +132,8 @@
     requestAnimationFrame(() => { const hit = page.querySelectorAll(right ? '.j-options .is-ok, .j-tray.is-ok button, .eq-right, .lp-choice.is-right, .lp-yes, .wo-ok' : '.j-options .is-no, .j-tray.is-no, .eq-wrong, .lp-choice.is-wrong, .lp-no, .wo-bad'); [...hit].slice(0, 14).forEach((x, i) => { x.style.animationDelay = i * 45 + 'ms'; x.classList.add(right ? 'm-win' : 'm-no'); }); page.querySelector('.j-tip.is-ok, .j-tip.is-no, .lp-feedback')?.classList.add('m-tip'); peek(right); });
   };
   /* The celebration gets the bunny in the middle. */
-  window.fxData.onParty = (box, big) => { if (calm()) return; box.insertAdjacentHTML('beforeend', big ? body('joy eat') : `<div class="t-run" data-tino="run"></div>`); $$('[data-tino]', box).forEach(mount); if (big) box.querySelector('.yay-title')?.style.setProperty('top', '20%'); };
+  let party = 0; window.fxData.onParty = (box, big) => { if (calm()) return; box.insertAdjacentHTML('beforeend', big ? body(['flip dance', 'joy dance', 'spin juggle', 'clap dance', 'flip eat'][party++ % 5]) : `<div class="t-run" data-tino="run"></div>`); $$('[data-tino]', box).forEach(mount); if (big) box.querySelector('.yay-title')?.style.setProperty('top', '20%'); };
 
-  window.motion = {mount, play, peek, watch, arrived(iframe) { const wait = iframe.parentElement?.querySelector('.t-wait'); setTimeout(() => { wait?.classList.add('out'); setTimeout(() => wait?.remove(), 320); }, 350); try { const d = iframe.contentDocument; watch(d, iframe); window.fxData.listen(d); } catch (err) { /* another address */ } }};
-  watch(document); $$('[data-tino]').forEach(mount); render(); for (const name of ['wave', 'yes', 'sad']) setTimeout(() => sheet(name), 2500);
+  window.motion = {mood: (right, i) => right ? HAPPY[i % HAPPY.length] : KIND[i % KIND.length], actors, mount, play, peek, watch, arrived(iframe) { const wait = iframe.parentElement?.querySelector('.t-wait'); setTimeout(() => { wait?.classList.add('out'); setTimeout(() => wait?.remove(), 320); }, 350); try { const d = iframe.contentDocument; watch(d, iframe); window.fxData.listen(d); } catch (err) { /* another address */ } }};
+  watch(document); $$('[data-tino]').forEach(mount); render(); setTimeout(() => { if (!alive()) for (const name of ['idle', 'wave', 'yes', 'sad']) sheet(name); }, 4000);
 })();

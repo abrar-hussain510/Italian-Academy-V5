@@ -31,7 +31,7 @@
     const step = next && state.lessonRuns?.[next.id]?.step, talk = nextTalk(), did = steps(), count = did.filter(Boolean).length, at = did.indexOf(false), hour = new Date().getHours();
     const due = Object.values(reviewRecords()).filter(entry => entry && entry.due <= Date.now()).length;
     const open = next ? `openChallengeLesson(${next.id})` : "go('course5')", calls = [open, `familyOpen('${talk.id}')`, 'jStart()'];
-    return `<div class="l-page l-home">${hero(next ? `${jCities[level]}, lesson ${list.indexOf(next) + 1}` : `${jCities[level]}, level ${level}`, next ? next.title : `${level} finished!`, count === 3 ? 'joy eat' : hour > 22 || hour < 6 ? 'sleep' : 'wave idle', next ? step || done ? 'Continue' : 'Start' : 'Choose your next stop', open)}
+    return `<div class="l-page l-home">${hero(next ? `${jCities[level]}, lesson ${list.indexOf(next) + 1}` : `${jCities[level]}, level ${level}`, next ? next.title : `${level} finished!`, count === 3 ? 'flip eat idle' : hour > 22 || hour < 6 ? 'sleep' : 'wave idle', next ? step || done ? 'Continue' : 'Start' : 'Choose your next stop', open)}
       <section class="l-card" aria-labelledby="lToday"><div class="j-row"><h2 id="lToday">${count === 3 ? 'All done today! 🥕' : 'Today'}</h2><b>${count} of 3</b></div>
         <div class="l-steps">${['Lesson', 'Talk', '10 minutes'].map((name, i) => `<button onclick="${calls[i]}" class="${did[i] ? 'is-done' : i === at ? 'is-next' : ''}"><i>${did[i] ? tick : i + 1}</i>${name}</button>`).join('')}</div></section>
       <button class="l-card l-talk" onclick="familyOpen('${talk.id}')"><img src="./family/face-${who(talk)}.jpg" alt="" width="66" height="66"><span><b lang="it">${esc(talk.it)}</b><small>Talk of the day · ${NAMES[who(talk)]}</small></span><em>Talk</em></button>
@@ -51,7 +51,7 @@
   /* ---------- Practise ---------- */
   function practise() {
     const saved = Object.keys(jMistakes()).length, due = jDueMistakes().length, daily = jDaily(), left = Object.keys(jGroups).filter(item => !daily.done[item]).length;
-    return `<div class="l-page">${hero(left ? 'Every day' : 'Done for today', '10 minutes with Tino', left ? 'think' : 'eat', !left ? 'Go again' : left < 4 ? 'Continue' : 'Start', 'jStart()')}
+    return `<div class="l-page">${hero(left ? 'Every day' : 'Done for today', '10 minutes with Tino', left ? 'cheer idle' : 'eat idle', !left ? 'Go again' : left < 4 ? 'Continue' : 'Start', 'jStart()')}
       ${boxes([['mistakes7', 'My mistakes', due ? `${due} ready to practise` : saved ? `${saved} saved for later` : 'None saved yet', 'mistakes', 'red'], ['words8', 'Words', 'Home, farm, gym, doctor', 'words', 'green'], ['sentences8', 'Sentences', 'Word order, writing', 'sentences', 'blue'], ['quiz', 'Quiz', `Mixed ${jLevel()} questions`, 'quiz', 'purple'], ['work8', 'Work', 'Stock, office, interviews', 'work', 'navy'], ['exams8', 'Exams', 'A1 to C2, Patente B', 'exams', 'orange']])}</div>`;
   }
   VIEWS.words8 = () => { const cards = Object.values(reviewRecords()).filter(entry => entry && entry.due <= Date.now()).length;

@@ -156,7 +156,7 @@ html{scroll-padding-bottom:85px}
 #splash{position:fixed;inset:0;z-index:99999;overflow:hidden;background:radial-gradient(90% 60% at 50% 48%,#ffc9e0,#ff86b8);-webkit-tap-highlight-color:transparent}
 </style>
 <div id="splash" role="presentation" aria-hidden="true"></div>
-<script>(function(){var s=document.getElementById("splash");if(!s)return;var seen=false;try{seen=sessionStorage.getItem("ia-splash")==="1";sessionStorage.setItem("ia-splash","1")}catch(e){}if(seen){s.parentNode.removeChild(s);return}setTimeout(function(){if(s.parentNode&&!s.querySelector("canvas"))s.parentNode.removeChild(s)},8000)})();</script>
+<script>(function(){var s=document.getElementById("splash");if(!s)return;var seen=false;try{seen=sessionStorage.getItem("ia-splash")==="1";sessionStorage.setItem("ia-splash","1")}catch(e){}if(seen){s.parentNode.removeChild(s);return}setTimeout(function(){if(s.parentNode&&!s.querySelector("canvas"))s.parentNode.removeChild(s)},11000)})();</script>
 
 
 <aside id="sidebar" aria-label="Academy menu">
@@ -2141,6 +2141,7 @@ writeHistory5(true);
 <script src="./motion.js"></script>
 <script src="./layout.js"></script>
 <script src="./opening.js"></script>
+<script src="./tino-live.js" async></script>
 <script>
 /* ===== 18. BOOT ===== */
 $('speed').value=String(state.speed||0.9);

@@ -260,7 +260,7 @@ window.jGo = function () {
 };
 window.jQuit = function () { if (trail5.length) back5(); else go('home6'); };
 
-const jRabbit = sad => { const result = jRun?.result, end = current === 'fastrun' ? sad === false && fastData.run && fastData.run.i >= fastData.run.steps.length : jRun && jRun.i >= jRun.queue.length; return `<div class="j-tino" data-tino="${end ? 'joy eat' : sad ? 'sad think' : current !== 'fastrun' && result === 'ok' ? 'yes idle' : 'idle'}"></div>`; };
+const jRabbit = sad => { const result = jRun?.result, end = current === 'fastrun' ? sad === false && fastData.run && fastData.run.i >= fastData.run.steps.length : jRun && jRun.i >= jRun.queue.length; return `<div class="j-tino" data-tino="${end ? 'flip dance' : sad ? (window.motion?.mood(false, jRun?.i || 0) || 'sad') + ' think' : current !== 'fastrun' && result === 'ok' ? (window.motion?.mood(true, jRun?.i || 0) || 'yes') + ' idle' : 'idle'}"></div>`; };
 
 VIEWS.session7 = () => {
   if (!jRun) { setTimeout(() => { if (current === 'session7' && !jRun) jQuit(); }, 0); return ''; }
