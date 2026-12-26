@@ -34,7 +34,7 @@ const jRoots = {home6: 'Ciao, Abrar!', course5: 'Your journey', practise7: 'Prac
 studioTabs.splice(0, studioTabs.length,
   ['home6', 'home', 'Home', ['home6', 'explore']],
   ['course5', 'train', 'Journey', ['course5', 'levels', 'lessons']],
-  ['practise7', 'bolt', 'Practise', ['practise7', 'session7', 'mistakes7', 'cards', 'quiz', 'talk4', 'daily4', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5',
+  ['practise7', 'bolt', 'Practise', ['practise7', 'session7', 'mistakes7', 'cards', 'quiz', 'talk4', 'daily4', 'nativescene', 'nativeqa', 'nativewords', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5',
     'listen4', 'writing4', 'native', 'translation', 'coach', 'patterns', 'words4', 'families', 'visual', 'everyday6', 'fav', 'exams4', 'finals', 'exam6', 'placement', 'drive6']],
   ['grammar7', 'learn', 'Grammar', ['grammar7', 'grammar4', 'grammar', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'prepositions', 'prepquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli']],
   ['profile4', 'person', 'Profile', ['profile4', 'dashboard', 'plan4']]);
@@ -315,7 +315,7 @@ VIEWS.home6 = () => {
       <button onclick="${next ? `openChallengeLesson(${next.id})` : "go('course5')"}">${next ? step ? 'Continue lesson' : 'Start lesson' : 'Choose your next stop'} ${studioIcon('arrow')}</button></section>
     <div class="j-side">${jTodayCard()}
     ${jTiles([['grammar7', 'Verbs', `${VERBS.length} verbs, ${TENSES.length} tenses`, 'green'], ['voice5', 'Speaking', 'Talk and get corrected', 'red', "go('coach')"],
-      ['daily4', 'Daily talk', 'Bus, shop, doctor', 'yellow'], ['exams4', 'Exams', 'A1 to C2, Patente B', 'navy']])}</div>
+      ['daily4', 'Native Italian', 'Real conversations', 'yellow'], ['exams4', 'Exams', 'A1 to C2, Patente B', 'navy']])}</div>
     <section class="j-panel"><div class="j-row"><h2>${level} progress</h2><b>${done} of ${list.length}</b></div>
       <div class="j-line" role="progressbar" aria-label="${level} lessons finished" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><i style="width:${percent}%"></i></div>
       <dl><div><dt>XP</dt><dd>${state.xp || 0}</dd></div><div><dt>Cards due</dt><dd>${due}</dd></div><div><dt>Quiz accuracy</dt><dd>${state.attempts ? Math.round(100 * state.correct / state.attempts) + '%' : 'None yet'}</dd></div></dl>
@@ -360,8 +360,9 @@ VIEWS.practise7 = () => {
   return `${jTodayCard()}
     ${jTiles([['mistakes7', 'My mistakes', due ? `${due} ready to practise` : saved ? `${saved} saved for later` : 'None saved yet', 'yellow'], ['', 'Word order', 'Build 10 sentences', 'navy', "jStart(['order'])"],
       ['cards', 'Flashcards', cards ? `${cards} due now` : 'All decks', 'green'], ['quiz', 'Practice quiz', `Mixed ${jLevel()} questions`, 'red']])}
-    <h2 class="j-h">Speak and listen</h2>${jTiles([['daily4', 'Daily talk', 'Bus, shop, doctor', 'plain'], ['coach', 'Sentence coach', 'Say it, get it corrected', 'plain'], ['chat', 'Chat partner', 'Practise a scene', 'plain'],
-      ['voice5', 'Voice lab', 'Record and compare', 'plain'], ['listen4', 'Listening', 'Train your ear', 'plain'], ['native', 'Native phrases', 'How Italians say it', 'plain']])}
+    <h2 class="j-h">Native Italian</h2>${jTiles([['daily4', 'Conversations', 'Train, bar, doctor, work', 'plain'], ['nativeqa', 'Quick answers', 'They ask, you answer', 'plain'], ['nativewords', 'Short words', 'boh, dai, magari, cioè', 'plain'], ['native', 'Phrase list', 'By situation', 'plain']])}
+    <h2 class="j-h">Speak and listen</h2>${jTiles([['coach', 'Sentence coach', 'Say it, get it corrected', 'plain'], ['chat', 'Chat partner', 'Practise a scene', 'plain'],
+      ['voice5', 'Voice lab', 'Record and compare', 'plain'], ['listen4', 'Listening', 'Train your ear', 'plain']])}
     <h2 class="j-h">Words</h2>${jTiles([['everyday6', 'Everyday words', 'With example sentences', 'plain'], ['families', 'Word families', 'Connected vocabulary', 'plain'], ['visual', 'Visual dictionary', 'Learn with pictures', 'plain'], ['fav', 'Favourites', `${state.fav.length} saved verbs`, 'plain']])}
     <h2 class="j-h">Work and writing</h2>${jTiles([['professional4', 'Work Italian', 'Stock, retail, office', 'plain'], ['hr', 'Job interviews', 'Questions and answers', 'plain'], ['translation', 'Translation', 'English to Italian', 'plain'], ['patterns', 'Useful phrases', 'Ready-made patterns', 'plain']])}
     <h2 class="j-h">Exams</h2>${jTiles([['exams4', 'Exam centre', 'A1 to C2', 'plain'], ['drive6', 'Patente B', 'Driving vocabulary', 'plain']])}`;

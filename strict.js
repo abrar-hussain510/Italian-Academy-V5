@@ -38,7 +38,7 @@
     });
     everyday6.forEach(row => { add(row[1]); add(row[3]); }); familyRows.forEach(row => add(row.it));
     VISUAL.forEach(group => group.items.forEach(item => { add(item[0]); add(item[3]); })); NATIVE.forEach(group => group.phrases.forEach(item => add(item[0])));
-    HR.forEach(item => { add(item.a); add(item.q); }); window.prepositionData?.sentences.forEach(add); CITIES.forEach(add); COUNTRIES.forEach(add);
+    HR.forEach(item => { add(item.a); add(item.q); }); window.prepositionData?.sentences.forEach(add); window.nativeTalkData?.sentences.forEach(add); CITIES.forEach(add); COUNTRIES.forEach(add);
     return lexicon;
   }
   function known(word) {
@@ -140,7 +140,7 @@
       }
     });
     /* Domani a Milano: a time word or a subject, but no verb */
-    const plain = tokens.filter(token => !stop(token)), hasVerb = plain.some(token => map.has(token.w) || PRESENT.has(token.w) || /(are|ere|ire|arsi|ersi|irsi|ando|endo|iamo|at[oaie]|ut[oaie]|it[oaie])$/.test(token.w) || /^(ecco|c'|c'è|buon.*|ciao|grazie|scusi|scusa)$/.test(token.w));
+    const plain = tokens.filter(token => !stop(token)), hasVerb = plain.some(token => map.has(token.w) || PRESENT.has(token.w) || /(are|ere|ire|arsi|ersi|irsi|ando|endo|iamo|at[oaie]|ut[oaie]|it[oaie])$/.test(token.w) || /^((?:va|fa|da|di|sta)(?:cci|mmi|tti|llo|lla|lli|lle|nne)|ecco|c'|c'è|buon.*|ciao|grazie|scusi|scusa)$/.test(token.w));
     if (!hasVerb && plain.length >= 3 && !/[?]/.test(source) && !/per favore|per piacere|prego|a domani/i.test(source) && (plain[0].w in SUBJECT || /^(domani|oggi|ieri|stasera)$/.test(plain[0].w)))
       out.push({start: 0, end: 0, wrong: source, right: '', explanation: 'I can’t find a verb. Every sentence needs one, for example vado, sono or ho.', type: 'verb'});
     return out;

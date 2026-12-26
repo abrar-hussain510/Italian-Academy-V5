@@ -21,7 +21,7 @@ function studioIcon(name) {
 const studioTabs = [
   ['home6', 'home', 'Home', ['home6']],
   ['course5', 'learn', 'Learn', ['course5', 'levels', 'lessons', 'grammar', 'grammar4', 'words4', 'families', 'visual', 'everyday6', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'prepositions', 'prepquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli', 'patterns', 'coach']],
-  ['talk4', 'talk', 'Talk', ['talk4', 'daily4', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5', 'listen4', 'writing4', 'native', 'translation']],
+  ['talk4', 'talk', 'Talk', ['talk4', 'daily4', 'nativescene', 'nativeqa', 'nativewords', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5', 'listen4', 'writing4', 'native', 'translation']],
   ['exams4', 'exam', 'Exams', ['exams4', 'exam6', 'quiz', 'placement', 'drive6']],
   ['profile4', 'person', 'Profile', ['profile4', 'dashboard', 'cards', 'fav', 'plan4']]
 ];
@@ -56,7 +56,7 @@ VIEWS.explore = () => `<div class="studio-page-intro"><h1>Explore academies</h1>
   <div class="studio-academies">${studioAcademyCards()}</div>`;
 
 const studioShortcuts = [
-  ['daily4', 'talk', 'Daily Talk', 'Practise real-life Italian', 'speaking'],
+  ['daily4', 'talk', 'Native Italian', 'Real conversations by level', 'speaking'],
   ['words4', 'cards', 'Vocabulary', 'Build your working vocabulary', 'words'],
   ['listen4', 'headphones', 'Listening', 'Train your ear for Italian', 'listening'],
   ['writing4', 'pen', 'Reading & writing', 'Work with Italian texts', 'writing']
