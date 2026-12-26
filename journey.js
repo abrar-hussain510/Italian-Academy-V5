@@ -34,7 +34,7 @@ const jRoots = {home6: 'Ciao, Abrar!', course5: 'Your journey', practise7: 'Prac
 studioTabs.splice(0, studioTabs.length,
   ['home6', 'home', 'Home', ['home6', 'explore']],
   ['course5', 'train', 'Journey', ['course5', 'levels', 'lessons']],
-  ['practise7', 'bolt', 'Practise', ['practise7', 'session7', 'mistakes7', 'cards', 'quiz', 'talk4', 'daily4', 'nativescene', 'nativeqa', 'nativewords', 'gymwords', 'gymquiz', 'farmwords', 'farmquiz', 'toolwords', 'toolquiz', 'homewords', 'homequiz', 'marketwords', 'marketquiz', 'doctorwords', 'doctorquiz', 'fastwords', 'fastrun', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5',
+  ['practise7', 'bolt', 'Practise', ['practise7', 'session7', 'mistakes7', 'cards', 'quiz', 'family7', 'talk4', 'daily4', 'nativescene', 'nativeqa', 'nativewords', 'gymwords', 'gymquiz', 'farmwords', 'farmquiz', 'toolwords', 'toolquiz', 'homewords', 'homequiz', 'marketwords', 'marketquiz', 'doctorwords', 'doctorquiz', 'fastwords', 'fastrun', 'professional4', 'news4', 'politics4', 'hr', 'chat', 'voice5',
     'listen4', 'writing4', 'native', 'translation', 'coach', 'patterns', 'words4', 'families', 'visual', 'everyday6', 'fav', 'exams4', 'finals', 'exam6', 'placement', 'drive6']],
   ['grammar7', 'learn', 'Grammar', ['grammar7', 'grammar4', 'grammar', 'verbs4', 'verbs', 'tenses', 'tensequiz', 'cheat', 'endquiz', 'prepositions', 'prepquiz', 'helpers', 'helpquiz', 'pronouns', 'pronquiz', 'drills', 'modals', 'articoli']],
   ['profile4', 'person', 'Profile', ['profile4', 'dashboard', 'plan4']]);
