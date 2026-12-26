@@ -260,7 +260,7 @@ window.jGo = function () {
 };
 window.jQuit = function () { if (trail5.length) back5(); else go('home6'); };
 
-const jRabbit = sad => `<svg class="j-rabbit" aria-hidden="true" viewBox="0 0 150 112"><path d="M52 52C38 18 42 2 52 2s16 20 14 48zM98 52c14-34 10-50 0-50S82 22 84 50z" fill="#fff"/><path d="M55 46C48 24 48 12 53 12s8 16 7 34zM95 46c7-22 7-34 2-34s-8 16-7 34z" fill="#f4a3a8"/><ellipse cx="75" cy="72" rx="40" ry="32" fill="#fff"/><path d="M44 52c8-16 54-16 62 0l3 6H41z" fill="#14285a"/><rect x="41" y="55" width="68" height="6" rx="3" fill="#c22437"/><circle cx="60" cy="74" r="3.500" fill="#14285a"/><circle cx="90" cy="74" r="3.500" fill="#14285a"/><ellipse cx="75" cy="81" rx="5" ry="3.500" fill="#d3283b"/><path d="${sad ? 'M68 94c4-4 10-4 14 0' : 'M66 88c4 6 14 6 18 0'}" fill="none" stroke="#14285a" stroke-width="2.500" stroke-linecap="round"/></svg>`;
+const jRabbit = sad => { const result = jRun?.result, end = current === 'fastrun' ? sad === false && fastData.run && fastData.run.i >= fastData.run.steps.length : jRun && jRun.i >= jRun.queue.length; return `<div class="j-tino" data-tino="${end ? 'joy eat' : sad ? 'sad think' : current !== 'fastrun' && result === 'ok' ? 'yes idle' : 'idle'}"></div>`; };
 
 VIEWS.session7 = () => {
   if (!jRun) { setTimeout(() => { if (current === 'session7' && !jRun) jQuit(); }, 0); return ''; }

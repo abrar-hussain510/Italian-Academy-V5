@@ -5,15 +5,32 @@
 (function () {
   const isOn = () => state.effects !== false, calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Sounds: [start in seconds, frequency, length, loudness] ---------- */
+  /* ---------- Sounds: [start in seconds, frequency, length, loudness, kind, glides to] ----------
+     bell = a soft wooden bell, pluck = a short drop, air = moving air, bite = a crunchy bite, tone = a plain soft tone */
   const TUNES = {
-    ok: [[0, 659, .12, .16], [.09, 988, .22, .16]],
-    no: [[0, 233, .16, .13], [.12, 185, .24, .11]],
-    row: [[0, 659, .1, .15], [.08, 784, .1, .15], [.16, 988, .1, .15], [.24, 1319, .3, .16]],
-    done: [[0, 523, .16, .16], [.13, 659, .16, .16], [.26, 784, .16, .16], [.39, 1047, .5, .18], [.39, 659, .5, .09]],
-    end: [[0, 523, .18, .12], [.15, 587, .3, .12]]
+    tap: [[0, 520, .06, .07, 'pluck', 380]], pop: [[0, 420, .09, .16, 'pluck', 860]], swish: [[0, 700, .2, .05, 'air', 2600]],
+    ok: [[0, 784, .32, .2, 'bell'], [.09, 1175, .5, .22, 'bell']],
+    no: [[0, 311, .2, .13, 'tone', 294], [.15, 247, .34, .13, 'tone', 220]],
+    row: [[0, 784, .3, .18, 'bell'], [.08, 988, .3, .18, 'bell'], [.16, 1175, .3, .18, 'bell'], [.24, 1568, .7, .2, 'bell'], [.3, 900, .3, .05, 'air', 4200]],
+    done: [[0, 523, .4, .17, 'bell'], [.12, 659, .4, .17, 'bell'], [.24, 784, .4, .17, 'bell'], [.36, 1047, .9, .2, 'bell'], [.36, 659, .8, .1, 'bell'], [.36, 262, .7, .12, 'tone'], [.56, 1319, .8, .14, 'bell'], [.7, 1568, .9, .12, 'bell'], [.3, 800, .6, .05, 'air', 5200]],
+    end: [[0, 523, .4, .13, 'bell'], [.15, 587, .5, .13, 'bell']],
+    crunch: [[0, 1900, .05, .3, 'bite'], [.045, 1300, .06, .24, 'bite'], [.13, 1700, .04, .14, 'bite'], [.2, 1100, .05, .1, 'bite']],
+    boing: [[0, 180, .32, .2, 'pluck', 620], [.6, 200, .22, .13, 'pluck', 560]], hello: [[0, 659, .3, .14, 'bell'], [.13, 880, .45, .15, 'bell']]
   };
-  let audio = null, rest = 0;
+  let noise = null;
+  function note(at, pitch, length, volume, kind, to) {
+    const out = audio.createGain(); out.connect(audio.destination); out.gain.setValueAtTime(.0001, at);
+    if (kind === 'air' || kind === 'bite') {
+      if (!noise) { noise = audio.createBuffer(1, audio.sampleRate, audio.sampleRate); const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+      const n = audio.createBufferSource(), f = audio.createBiquadFilter(); n.buffer = noise; f.type = 'bandpass'; f.Q.value = kind === 'air' ? .8 : 1.4; f.frequency.setValueAtTime(pitch, at); if (to) f.frequency.exponentialRampToValueAtTime(to, at + length);
+      out.gain.linearRampToValueAtTime(volume, at + (kind === 'air' ? length * .45 : .004)); out.gain.exponentialRampToValueAtTime(.0001, at + length); n.connect(f).connect(out); n.start(at, Math.random() * .5); n.stop(at + length + .02); return;
+    }
+    out.gain.linearRampToValueAtTime(volume, at + (kind === 'tone' ? .025 : .005)); out.gain.exponentialRampToValueAtTime(.0001, at + length);
+    for (const [times, loud, short] of kind === 'bell' ? [[1, 1, 1], [3.93, .22, .25], [9.2, .06, .1]] : kind === 'tone' ? [[1, .8, 1], [2, .2, 1]] : [[1, 1, 1]]) {
+      const o = audio.createOscillator(), g = audio.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(pitch * times, at); if (to) o.frequency.exponentialRampToValueAtTime(to * times, at + length * (kind === 'pluck' ? .7 : 1)); g.gain.setValueAtTime(loud, at); if (short < 1) g.gain.exponentialRampToValueAtTime(.0001, at + length * short); o.connect(g).connect(out); o.start(at); o.stop(at + length + .03);
+    }
+  }
+  let audio = null, rest = 0, row = 0;
   const log = [];
   function play(name) {
     log.push(name);
@@ -24,12 +41,9 @@
       audio ||= new Audio();
       const start = () => {
         const now = audio.currentTime + .01;
-        TUNES[name].forEach(([at, pitch, length, volume]) => {
-          const tone = audio.createOscillator(), gain = audio.createGain();
-          tone.type = name === 'no' ? 'sine' : 'triangle'; tone.frequency.value = pitch;
-          gain.gain.setValueAtTime(0, now + at); gain.gain.linearRampToValueAtTime(volume, now + at + .015); gain.gain.exponentialRampToValueAtTime(.0001, now + at + length);
-          tone.connect(gain).connect(audio.destination); tone.start(now + at); tone.stop(now + at + length + .03);
-        });
+        /* Every right answer in a row sounds one step higher. */
+        const up = name === 'ok' ? 2 ** ([0, 2, 4, 5, 7][Math.max(0, row - 1) % 5] / 12) : 1;
+        TUNES[name].forEach(([at, pitch, length, volume, kind, to]) => note(now + at, pitch * up, length, volume, kind, to));
       };
       if (audio.state === 'running') start(); else audio.resume().then(start, () => {});
       /* Let go of the phone's audio afterwards, so the microphone and the Italian voice are not disturbed. */
@@ -49,8 +63,8 @@
     box.className = 'yay-party' + (calm() ? ' is-calm' : ''); box.setAttribute('aria-hidden', 'true');
     box.innerHTML = `${title ? `<b class="yay-title">${title}</b>` : ''}${size > 1 && !calm() ? `<canvas></canvas><div class="yay-train">${TRAIN}</div>` : calm() ? '' : '<canvas></canvas>'}`;
     document.body.append(box);
-    party = {box, frame: 0};
-    const canvas = box.querySelector('canvas'), length = size > 1 ? 2600 : 1300;
+    party = {box, frame: 0}; window.fxData?.onParty?.(box, size > 1);
+    const canvas = box.querySelector('canvas'), length = size > 1 ? 3400 : 1700;
     if (!canvas) { setTimeout(() => { if (party?.box === box) stop(); }, 1800); return; }
     const wide = innerWidth, high = innerHeight, ratio = Math.min(2, devicePixelRatio || 1), pen = canvas.getContext('2d');
     canvas.width = wide * ratio; canvas.height = high * ratio; pen.scale(ratio, ratio);
@@ -71,10 +85,10 @@
   }
 
   /* ---------- When: watch the page for a new result ---------- */
-  let row = 0, lastSound = 0;
+  let lastSound = 0;
   function answered(right) {
     if (Date.now() - lastSound < 200) return;
-    lastSound = Date.now(); row = right ? row + 1 : 0;
+    lastSound = Date.now(); row = right ? row + 1 : 0; window.fxData?.onAnswer?.(right);
     if (right && row % 5 === 0) { play('row'); celebrate(1, `${row} in a row!`); }
     else play(right ? 'ok' : 'no');
   }

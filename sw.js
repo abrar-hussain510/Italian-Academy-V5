@@ -1,17 +1,17 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-45';
+const CACHE = PREFIX + 'studio-46';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg',
   './lessons-a1.js', './lessons-a2.js', './lessons-b1.js', './lessons-b2.js', './lessons-c1.js', './lessons-c2.js',
   './lesson-standard.js', './finals.js', './finals-a1.js', './finals-a2.js', './finals-b1.js', './finals-b2.js', './finals-c1.js', './finals-c2.js',
-  './corrections-en.js', './grammar-notes.js', './verb-notes.js', './cheatsheet.js', './quiz-endings.js', './helpers.js', './pronouns.js', './word-order.js', './translate.js', './verb-stories-1.js', './verb-stories-2.js', './verb-stories-3.js', './verb-stories-4.js', './tenses.js', './learn-path.js', './learn-path.css', './journey.js', './prepositions.js', './native-talk.js', './pictures.js', './visuals.js', './gym-words.js', './farm-words.js', './tools-words.js', './life-words.js', './fast-words.js', './search-all.js', './effects.js', './words.js', './word-colors.js', './words.css',
+  './corrections-en.js', './grammar-notes.js', './verb-notes.js', './cheatsheet.js', './quiz-endings.js', './helpers.js', './pronouns.js', './word-order.js', './translate.js', './verb-stories-1.js', './verb-stories-2.js', './verb-stories-3.js', './verb-stories-4.js', './tenses.js', './learn-path.js', './learn-path.css', './journey.js', './prepositions.js', './native-talk.js', './pictures.js', './visuals.js', './gym-words.js', './farm-words.js', './tools-words.js', './life-words.js', './fast-words.js', './search-all.js', './effects.js', './words.js', './word-colors.js', './words.css', './motion.js', './motion.css', './tino/still.webp', './tino/idle.webp', './tino/wave.webp',
   './family.js', './family-find.js', './family/index.html', './family/family.js', './family/face-family.jpg', './family/face-nina.jpg', './family/face-beppe.jpg', './family/face-karim.jpg', './family/face-pina.jpg', './family/face-marco.jpg', './family/face-giulia.jpg', './family/face-rita.jpg', './family/face-rossi.jpg', './family/face-sofia.jpg', './family/face-pepe.jpg', './family/face-micio.jpg', './strict.js', './journey.css', './fonts/bricolage.woff2', './fonts/figtree.woff2'];
 /* Recorded voices. They are large and rarely change, so they live in their own cache and are not downloaded again with every update.
    After changing a recording, raise the number in VOICES. */
 const VOICES = 'italian-academy-voices-1:' + scope.pathname;
 const SOUND = ['./family/voice-nina.json', './family/voice-beppe.json', './family/voice-karim.json', './family/voice-pina.json', './family/voice-marco.json', './family/voice-giulia.json',
-  './family/voice-rita.json', './family/voice-rossi.json', './family/voice-sofia.json', './family/voice-pepe.json', './family/voice-micio.json', './family/voice-acts.json', './family/talk-a1-nina.json',
+  './family/voice-rita.json', './family/voice-rossi.json', './family/voice-sofia.json', './family/voice-pepe.json', './family/voice-micio.json', './family/voice-acts.json', './tino/eat.webp', './tino/joy.webp', './tino/yes.webp', './tino/sad.webp', './tino/think.webp', './tino/sleep.webp', './tino/run.webp', './family/talk-a1-nina.json',
   './family/talk-a1-beppe.json', './family/talk-a1-rita.json', './family/talk-a1-sofia.json', './family/talk-a2-karim.json', './family/talk-a2-giulia.json', './family/talk-a2-rossi.json',
   './family/talk-a2-pina.json', './family/talk-b1-marco.json', './family/talk-b1-karim.json', './family/talk-b1-nina.json', './family/talk-b1-pepe.json', './family/talk-b2-rossi.json',
   './family/talk-b2-giulia.json', './family/talk-b2-beppe.json', './family/talk-b2-marco.json', './family/talk-c1-pina.json', './family/talk-c1-rita.json', './family/talk-c1-karim.json',

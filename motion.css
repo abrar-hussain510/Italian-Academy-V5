@@ -1,0 +1,38 @@
+/* Movement: the bunny, page changes, words that fly, right and wrong answers. Every movement is short, and all of it stops with "Reduce motion". */
+[data-tino] { position: relative; } [data-tino] canvas { display: block; width: 100%; height: 100%; }
+.j-tino { position: absolute; right: 8px; top: -118px; width: 108px; height: 129px; cursor: pointer; } .j-tino + * { position: relative; }
+.t-shade { position: absolute; left: 50%; bottom: 1%; width: 52%; height: 8%; transform: translateX(-50%); border-radius: 50%; background: #0b254a2e; filter: blur(3px); }
+
+/* Home: the bunny says hello */
+.t-home { position: relative; display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: 4px; margin: 0 0 14px; padding: 8px 14px 0 6px; min-height: 164px; border-radius: 28px; background: linear-gradient(160deg, #8ee3a5, #2fb574 70%, #1d9c63); overflow: hidden; }
+.t-home::before { content: ''; position: absolute; left: 66px; top: 60%; width: 900px; height: 900px; margin: -450px; background: repeating-conic-gradient(#ffffff24 0 12deg, #0000 12deg 24deg); animation: t-spin 40s linear infinite; }
+.t-home .t-body { position: relative; width: 134px; height: 160px; cursor: pointer; align-self: end; }
+.t-say { position: relative; padding: 12px 15px; border-radius: 20px; background: #fff; color: #14285a; box-shadow: 0 3px 0 #0b5b3a40; transform-origin: 0 60%; animation: t-pop .45s cubic-bezier(.2, 1.5, .4, 1) both; }
+.t-say::before { content: ''; position: absolute; left: -9px; top: 50%; width: 20px; height: 20px; margin-top: -10px; border-radius: 4px; background: inherit; transform: rotate(45deg); }
+.t-say b { position: relative; display: block; font: 800 19px/1.2 var(--head); } .t-say small { position: relative; display: block; margin-top: 3px; font-size: 14px; line-height: 1.3; }
+.studio .t-say button { position: relative; min-height: 44px; margin-top: 8px; padding: 0 16px; border: 0; border-radius: 14px; background: #ff8a1f; color: #2a1200; font-weight: 750; box-shadow: 0 4px 0 #c65f07; }
+
+/* The bunny looks in after an answer */
+#tPeek { position: fixed; z-index: 7000; right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); display: flex; align-items: flex-end; pointer-events: none; animation: t-in .4s cubic-bezier(.2, 1.4, .4, 1) both; }
+#tPeek.out { animation: t-out .28s ease-in both; } #tPeek .t-body { width: 118px; height: 141px; } #tPeek b { margin: 0 -8px 66px 0; padding: 9px 15px; border-radius: 18px 18px 4px 18px; background: #0a7a4e; color: #fff; font: 800 18px/1.15 var(--head); } #tPeek.no b { background: #fff; color: #14285a; box-shadow: 0 2px 12px #14285a33; }
+.yay-party .t-body { position: absolute; left: 50%; top: 27%; width: 230px; height: 275px; margin-left: -115px; animation: t-drop .6s cubic-bezier(.3, 1.3, .5, 1) both; } .yay-party .t-run { position: absolute; bottom: max(96px, 13vh); left: 0; width: 130px; height: 155px; animation: t-cross 1.7s linear both; } .yay-party .yay-title { z-index: 2; }
+.t-xp { position: fixed; z-index: 7500; pointer-events: none; padding: 4px 11px; border-radius: 13px; background: #ffc73a; color: #14285a; font: 800 17px/1.2 var(--head); animation: t-xp 1s ease-out both; }
+.t-spark { position: fixed; z-index: 7400; width: 8px; height: 8px; border-radius: 50%; pointer-events: none; }
+.t-fly { position: fixed !important; z-index: 7300; margin: 0 !important; pointer-events: none; }
+.j-unit .is-next .t-stop { position: absolute; right: 6px; bottom: 4px; width: 62px; height: 74px; pointer-events: none; } .studio .j-unit .is-next button:has(.t-stop) { padding-right: 72px; }
+.t-wait { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 4px; border-radius: 28px; background: linear-gradient(#bfe9ff, #e4f7e9); color: #14285a; font: 800 20px/1.2 var(--head); transition: opacity .3s; } .t-wait .t-body { width: 150px; height: 179px; } .t-wait.out { opacity: 0; pointer-events: none; }
+
+/* Pages and parts come in */
+.m-in > * { animation: m-up .34s cubic-bezier(.2, .9, .3, 1) both; } .m-next { animation: m-next .3s cubic-bezier(.2, .9, .3, 1) both; } .m-back { animation: m-back .3s cubic-bezier(.2, .9, .3, 1) both; }
+.m-in .j-tiles > * { animation: m-tile .4s cubic-bezier(.2, 1.4, .4, 1) both; } .m-in .j-tiles > :nth-child(2) { animation-delay: .04s; } .m-in .j-tiles > :nth-child(3) { animation-delay: .08s; } .m-in .j-tiles > :nth-child(4) { animation-delay: .12s; } .m-in .j-tiles > :nth-child(n+5) { animation-delay: .16s; }
+#wordSheet:not([hidden]) .ws-in { animation: m-sheet .36s cubic-bezier(.2, 1, .3, 1) both; }
+.studio button, .line, .bank button { transition: transform .12s, box-shadow .12s; touch-action: manipulation; } .studio button:not(:disabled):active { transform: translateY(2px) scale(.975); }
+.studio .bottom6 button.m-hop svg { animation: m-hop .45s cubic-bezier(.3, 1.6, .5, 1); }
+/* Answers: right ones jump, wrong ones shake */
+.m-win { animation: m-win .5s cubic-bezier(.3, 1.4, .5, 1) both !important; } .m-no { animation: m-no .42s both !important; } .m-tip { animation: m-tip .38s cubic-bezier(.2, 1.2, .4, 1) both; }
+.j-line i.m-hot, .lp-meter i.m-hot { background-image: linear-gradient(90deg, #ffffff00, #ffffffb0, #ffffff00) !important; background-size: 60px 100% !important; background-repeat: no-repeat !important; animation: m-shine .7s .1s both; }
+@keyframes m-up { from { opacity: 0; transform: translateY(14px); } } @keyframes m-tile { from { opacity: 0; transform: scale(.86); } } @keyframes m-next { from { opacity: 0; transform: translateX(56px); } } @keyframes m-back { from { opacity: 0; transform: translateX(-40px); } } @keyframes m-sheet { from { opacity: 0; transform: translateY(60px); } }
+@keyframes m-hop { 40% { transform: translateY(-7px) scale(1.12); } 70% { transform: translateY(1px) scale(1.05, .92); } } @keyframes m-win { 30% { transform: translateY(-9px) scale(1.03); } 60% { transform: translateY(2px) scale(1.01, .97); } } @keyframes m-no { 15%, 55% { transform: translateX(-7px); } 35%, 75% { transform: translateX(7px); } } @keyframes m-tip { from { opacity: 0; transform: translateY(46px); } } @keyframes m-shine { from { background-position: -60px 0; } to { background-position: calc(100% + 60px) 0; } }
+@keyframes t-spin { to { transform: rotate(1turn); } } @keyframes t-pop { from { opacity: 0; transform: scale(.6); } } @keyframes t-in { from { transform: translateY(170px); } } @keyframes t-out { to { transform: translateY(190px); } } @keyframes t-drop { from { opacity: 0; transform: translateY(-60vh); } } @keyframes t-cross { from { transform: translateX(-140px); } to { transform: translateX(calc(100vw + 20px)); } } @keyframes t-xp { 0% { opacity: 0; transform: translateY(8px) scale(.7); } 20% { opacity: 1; transform: translateY(-8px) scale(1.12); } 75% { opacity: 1; } 100% { opacity: 0; transform: translateY(-52px); } }
+@media (prefers-reduced-motion: reduce) { .m-in > *, .m-in .j-tiles > *, .m-next, .m-back, .m-win, .m-no, .m-tip, #wordSheet .ws-in, .t-home::before, .t-say, #tPeek, .t-xp, .yay-party .t-body, .bottom6 button.m-hop svg { animation: none !important; } }
+body.j-focus:has(.j-session) { padding-bottom: 0 !important; }
