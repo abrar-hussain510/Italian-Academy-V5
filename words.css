@@ -1,0 +1,26 @@
+/* Coloured words: verb, preposition, article, pronoun. Used by the app and by the family page. */
+.w { --verb: #ad1277; --prep: #a84a00; --art: #0a7550; --pron: #1a5cc0; color: var(--wc) !important; -webkit-tap-highlight-color: transparent; }
+.w-verb { --wc: var(--verb); } .w-prep { --wc: var(--prep); } .w-art { --wc: var(--art); } .w-pron { --wc: var(--pron); }
+.w-tap { cursor: pointer; padding: .22em 0; } .w-tap.w-verb { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.w-tap:active { background: color-mix(in srgb, currentColor 18%, transparent); border-radius: 6px; }
+.w-on { --verb: #ffc2ea; --prep: #ffdc9c; --art: #c4ffe3; --pron: #cfe4ff; }
+button.yes .w, button.no .w, button.right .w, button.wrong .w, .correct .w, .is-right .w, .is-wrong .w { color: inherit !important; }
+
+#wordSheet { position: fixed; inset: 0; z-index: 9000; background: var(--bg, #e9f1fa); color: var(--ink, #14285a); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 0 16px calc(28px + env(safe-area-inset-bottom)); }
+#wordSheet:focus { outline: none; } .words-card button[aria-checked="true"] { background: #0a6b45 !important; color: #fff !important; }
+#wordSheet[hidden] { display: none; } body.ws-open { overflow: hidden; }
+#wordSheet .ws-in { max-width: 620px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+#wordSheet .ws-top { position: sticky; top: 0; z-index: 2; margin: 0 -16px; padding: calc(10px + env(safe-area-inset-top)) 16px 10px; background: var(--bg, #e9f1fa); }
+#wordSheet .ws-back { min-height: 48px; padding: 0 18px; border: 0; border-radius: 16px; background: var(--ink, #14285a); color: var(--bg, #fff); font: inherit; font-weight: 750; }
+#wordSheet header.ws-head { padding: 18px; border-radius: 22px; color: #fff; background: linear-gradient(120deg, #b3126f, #7a2bb8); }
+#wordSheet header.prep { background: linear-gradient(120deg, #a84a00, #b3245a); } #wordSheet header.art { background: linear-gradient(120deg, #0a7550, #0b6a86); } #wordSheet header.pron { background: linear-gradient(120deg, #1a5cc0, #5a3fc4); }
+#wordSheet header h1 { margin: 2px 0; font-size: 34px; line-height: 1.15; color: #fff; } #wordSheet header p { margin: 0; color: #fff; font-size: 17px; } #wordSheet header small { font-size: 14px; font-weight: 700; }
+#wordSheet section { background: var(--panel, #fff); border-radius: 20px; padding: 16px; } #wordSheet h2 { font-size: 18px; margin: 0 0 10px; } #wordSheet section p { margin: 0 0 8px; line-height: 1.45; } #wordSheet section p:last-child { margin: 0; }
+#wordSheet .ws-say { font-size: 20px; font-weight: 700; } #wordSheet mark { background: #ffe08a; color: #14285a; border-radius: 6px; padding: 0 4px; }
+#wordSheet .ws-time { display: inline-block; padding: 3px 11px; border-radius: 12px; font-weight: 750; font-size: 14px; background: #d9dff2; color: #14285a; } #wordSheet .ws-time.P { background: #ffd799; } #wordSheet .ws-time.N { background: #bfe6cf; } #wordSheet .ws-time.F { background: #bcd8ff; }
+#wordSheet .ws-row { display: grid; grid-template-columns: 1fr 44px; gap: 2px 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line, #d0ddee); } #wordSheet .ws-row:first-of-type { border: 0; } #wordSheet .ws-row.three { grid-template-columns: 82px 1fr 44px; }
+#wordSheet .ws-row b { font-size: 18px; display: block; } #wordSheet .ws-row small { font-size: 14px; color: var(--muted, #42537f); display: block; } #wordSheet .ws-row.here { background: #fff1c4; color: #14285a; border-radius: 14px; padding: 8px 10px; margin: 0 -10px; } #wordSheet .ws-row.here small { color: #42537f; }
+#wordSheet .ws-tabs { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px 10px; padding: 0 16px 4px; scrollbar-width: none; } #wordSheet .ws-tabs button, #wordSheet .ws-link { flex: none; min-height: 44px; padding: 0 15px; border: 1px solid var(--line, #d0ddee); border-radius: 14px; background: none; color: inherit; font: inherit; font-weight: 700; } #wordSheet .ws-tabs [aria-pressed="true"] { background: var(--ink, #14285a); color: var(--bg, #fff); }
+#wordSheet .audio { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--panel-2, #e9f1fa); }
+#wordSheet header .audio { background: #ffffff33; vertical-align: middle; } .ws-key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-weight: 700; }
+:root[data-theme="dark"] .ws-key .w { --verb: #ffb3e4; --prep: #ffd08a; --art: #a9f0cf; --pron: #b8d8ff; }
