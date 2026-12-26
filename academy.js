@@ -240,8 +240,8 @@ function recordReview(recalled) {
   const records = reviewRecords();
   const key = reviewKey(card);
   const old = records[key];
-  const interval = recalled ? Math.min(60, Math.max(1, (Number(old?.interval) || 0) * 2)) : 0;
-  records[key] = {interval, due: Date.now() + (interval ? interval * reviewDay : 600000)};
+  const next = memoryNext(old, recalled);
+  records[key] = {...next, due: Date.now() + (next.interval ? next.interval * reviewDay : 600000)};
   save();
 }
 

@@ -65,7 +65,9 @@
   function plan(word, isNew) {
     const words = store().words, old = words[word.id], bad = run.missed.has(word.id);
     const box = bad ? 1 : isNew ? 1 : Math.min(GAPS.length, (old?.box || 0) + 1);
-    words[word.id] = {box, due: new Date(jDay() + 'T00:00').getTime() + GAPS[box - 1] * 864e5};
+    /* A new or missed word returns tomorrow; after that the memory model decides (memory.js). */
+    const next = memoryNext(old, !bad, old?.s ? undefined : old?.box ? GAPS[Math.min(GAPS.length, old.box) - 1] : 0), wait = bad || isNew ? 1 : next.interval;
+    words[word.id] = {...next, interval: wait, box, due: new Date(jDay() + 'T00:00').getTime() + wait * 864e5};
     if (isNew) store().fresh += 1;
     save();
   }

@@ -33,7 +33,7 @@
   }
   function start(a, name) { if (a.loud && NOISE[name]) sound(NOISE[name]); }
   function draw(now) {
-    frame = 0; if (window.TinoLive?.ready && document.getElementById('splash')) { last = 0; frame = requestAnimationFrame(draw); return; } let busy = false; const L = alive(), gap = now - last; if (L && gap < 14) { frame = requestAnimationFrame(draw); return; } last = now;
+    frame = 0; if (window.TinoLive ? TinoLive.ready && document.getElementById('splash') : now < 5000) { last = 0; frame = requestAnimationFrame(draw); return; } let busy = false; const L = alive(), gap = now - last; if (L && gap < 14) { frame = requestAnimationFrame(draw); return; } last = now;
     /* A device that cannot keep up gets the film instead. */
     if (L && gap < 1000 && !window.TINO_KEEP) { slow = slow * .95 + gap * .05; if (slow > 85) { shy = true; for (const a of actors.values()) a.shown = -1; } }
     for (const [el, a] of actors) {

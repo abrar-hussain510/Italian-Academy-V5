@@ -237,8 +237,8 @@ window.jPick = function (index) {
 window.jFlip = function () { jRun.flipped = !jRun.flipped; render(); };
 window.jKnow = function (known) {
   const item = jRun.queue[jRun.i], records = reviewRecords(), old = records[item.key];
-  const interval = known ? Math.min(60, Math.max(1, (Number(old?.interval) || 0) * 2)) : 0;
-  records[item.key] = {interval, due: Date.now() + (interval ? interval * 864e5 : 600000)};
+  const next = memoryNext(old, known);
+  records[item.key] = {...next, due: Date.now() + (next.interval ? next.interval * 864e5 : 600000)};
   jScore(known);
   jGo();
 };
