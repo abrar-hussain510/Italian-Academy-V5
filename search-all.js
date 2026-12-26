@@ -17,22 +17,22 @@
     }, 60);
   }
   searchIndex = function () {
-    const rows = oldIndex(), add = (it, en, detail, page, run, more = '', art = '') => { if (it && en) rows.push({it: String(it), en: String(en), detail, page, run, more, art}); };
+    const rows = oldIndex(), add = (it, en, detail, page, run, more = '', art = '', english = '') => { if (it && en) rows.push({it: String(it), en: String(en), detail, page, run, more, art, english}); };
     (window.wordBooks || []).forEach(({book, all, S}) => all.forEach(row => {
       const open = () => openAt(book.page, row.it, () => { S.part = row.part; S.query = ''; }), art = ['body', 'muscles', 'exercises'].includes(row.part) && row.part !== 'body' ? '' : pic(row.it, book.scope);
-      add(row.it, row.en, book.title, book.page, open, row.extraEn ? '' : row.extra, art);
-      if (row.extraEn) add(row.extra, row.extraEn, `${book.title}: ${row.it}`, book.page, open);
+      add(row.it, row.en, book.title, book.page, open, row.extraEn ? '' : row.extra, art, row.english);
+      if (row.extraEn) add(row.extra, row.extraEn, `${book.title}: ${row.it}`, book.page, open, '', '', row.english);
     }));
     const native = nativeTalkData;
     native.scenes.forEach(scene => {
-      add(scene.it, scene.en, `Conversation, ${scene.level}`, 'daily4', () => ntOpen(scene.id), scene.topic, pic('place/' + scene.topic));
-      scene.lines.forEach(line => add(line.it, line.en, `Conversation: ${scene.it}`, 'nativescene', () => { ntOpen(scene.id); openAt('nativescene', line.it); }));
+      add(scene.it, scene.en, `Conversation, ${scene.level}`, 'daily4', () => ntOpen(scene.id), scene.topic, pic('place/' + scene.topic), scene.english);
+      scene.lines.forEach(line => add(line.it, line.en, `Conversation: ${scene.it}`, 'nativescene', () => { ntOpen(scene.id); openAt('nativescene', line.it); }, '', '', line.english));
       scene.words.forEach(([it, en]) => add(it, en, `Conversation: ${scene.it}`, 'nativescene', () => { ntOpen(scene.id); openAt('nativescene', it); }));
     });
-    native.pairs.forEach(pair => { add(pair.q, pair.qen, 'Quick answers', 'nativeqa', () => nqOpen(pair)); add(pair.a, pair.aen, 'Quick answers', 'nativeqa', () => nqOpen(pair)); });
-    native.words.forEach(group => group.rows.forEach(([it, en, ex, exEn]) => { const open = () => openAt('nativewords', it); add(it, en, 'Short words', 'nativewords', open); add(ex, exEn, 'Short words', 'nativewords', open); }));
+    native.pairs.forEach(pair => { add(pair.q, pair.qen, 'Quick answers', 'nativeqa', () => nqOpen(pair), '', '', pair.english); add(pair.a, pair.aen, 'Quick answers', 'nativeqa', () => nqOpen(pair), '', '', pair.english); });
+    native.words.forEach(group => group.rows.forEach(([it, en, ex, exEn, english]) => { const open = () => openAt('nativewords', it); add(it, en, 'Short words', 'nativewords', open, '', '', english); add(ex, exEn, 'Short words', 'nativewords', open, '', '', english); }));
     const preps = prepositionData;
-    [...preps.GROUPS.map(group => group.rows), ...preps.MORE.map(part => part[1]), ...preps.VERB_PREPS.map(part => part[1])].flat().forEach(row => { const open = () => openAt('prepositions', row.phrase); add(row.phrase, row.en, 'Prepositions', 'prepositions', open); add(row.it, row.itEn, 'Prepositions', 'prepositions', open); });
+    [...preps.GROUPS.map(group => group.rows), ...preps.MORE.map(part => part[1]), ...preps.VERB_PREPS.map(part => part[1])].flat().forEach(row => { const open = () => openAt('prepositions', row.phrase); add(row.phrase, row.en, 'Prepositions', 'prepositions', open, '', '', row.english); add(row.it, row.itEn, 'Prepositions', 'prepositions', open, '', '', row.english); });
     helpersData.PREPS.forEach(prep => prep.rows.forEach(([form, article, noun, it, en]) => { add(form, `${prep.en.split(' · ')[0]} the (${prep.id} + ${article})`, 'Helping words', 'helpers', () => openAt('helpers', it)); add(it, en, 'Helping words', 'helpers', () => openAt('helpers', it)); }));
     pronounData.items.forEach(item => add(item.it, item.en, 'Pronouns', 'pronouns', () => openAt('pronouns', item.it), item.form));
     lessonWorkshops.forEach((lesson, id) => {
@@ -47,8 +47,8 @@
   /* Meanings are compared one by one, so "belt" finds "weightlifting belt" and "bar" finds "barbell, bar". */
   function prepare(row) {
     const it = searchNorm(row.it), bare = it.replace(/^(il|lo|la|i|gli|le|l|un|uno|una) (?=.)/, '');
-    row.names = [it, bare, ...String(row.en).split(/[,;(/=·]/).map(text => searchNorm(text).replace(/^(the|a|an|to) (?=.)/, ''))].filter(Boolean);
-    row.text = ` ${it} ${searchNorm(row.en)} `; row.wide = `${row.text}${searchNorm(row.more)} ${searchNorm(row.detail)} `;
+    row.names = [it, bare, ...`${row.en}${row.english ? ', ' + row.english : ''}`.split(row.english ? /[,;(/=·،؛]/ : /[,;(/=·]/).map(text => searchNorm(text).replace(/^(the|a|an|to) (?=.)/, ''))].filter(Boolean);
+    row.text = ` ${it} ${searchNorm(row.en)} ${row.english ? searchNorm(row.english) + ' ' : ''}`; row.wide = `${row.text}${searchNorm(row.more)} ${searchNorm(row.detail)} `;
     return row;
   }
   function score(row, q, words) {

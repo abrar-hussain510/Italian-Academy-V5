@@ -1,11 +1,11 @@
 const scope = new URL(self.registration.scope);
 const PREFIX = 'italian-academy-v6-' + scope.pathname + ':';
-const CACHE = PREFIX + 'studio-38';
+const CACHE = PREFIX + 'studio-39';
 const SHELL = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './progress.js', './academy.js', './cefr-lessons.js', './a1-lessons.js', './lesson-workshop.js', './studio.js', './studio.css', './academy-rome.jpg',
   './lessons-a1.js', './lessons-a2.js', './lessons-b1.js', './lessons-b2.js', './lessons-c1.js', './lessons-c2.js',
   './lesson-standard.js', './finals.js', './finals-a1.js', './finals-a2.js', './finals-b1.js', './finals-b2.js', './finals-c1.js', './finals-c2.js',
-  './corrections-en.js', './grammar-notes.js', './verb-notes.js', './cheatsheet.js', './quiz-endings.js', './helpers.js', './pronouns.js', './word-order.js', './translate.js', './verb-stories-1.js', './verb-stories-2.js', './verb-stories-3.js', './verb-stories-4.js', './tenses.js', './learn-path.js', './learn-path.css', './journey.js', './prepositions.js', './native-talk.js', './pictures.js', './visuals.js', './gym-words.js', './farm-words.js', './tools-words.js', './life-words.js', './fast-words.js', './search-all.js', './strict.js', './journey.css', './fonts/bricolage.woff2', './fonts/figtree.woff2'];
+  './corrections-en.js', './grammar-notes.js', './verb-notes.js', './cheatsheet.js', './quiz-endings.js', './helpers.js', './pronouns.js', './word-order.js', './translate.js', './verb-stories-1.js', './verb-stories-2.js', './verb-stories-3.js', './verb-stories-4.js', './tenses.js', './learn-path.js', './learn-path.css', './journey.js', './prepositions.js', './native-talk.js', './pictures.js', './visuals.js', './gym-words.js', './farm-words.js', './lang.js', './lang-ui.js', './ur/words-1.js', './ur/words-2.js', './ur/native.js', './ur/prepositions.js', './ur/ui.js', './fonts/nastaliq.woff2', './fonts/nastaliq-bold.woff2', './tools-words.js', './life-words.js', './fast-words.js', './search-all.js', './strict.js', './journey.css', './fonts/bricolage.woff2', './fonts/figtree.woff2'];
 const assets = new Set(SHELL.map(file => new URL(file, scope).pathname));
 
 self.addEventListener('install', event => {

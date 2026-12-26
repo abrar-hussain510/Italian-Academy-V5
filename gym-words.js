@@ -5,6 +5,7 @@
 function wordBook(book) {
   const PARTS = book.parts, P = book.prefix;
   PARTS.forEach(part => { part.groups = part.groups.map(([title, text]) => ({title, rows: text.trim().split('\n').map(line => { const [it, en, extra = '', extraEn = ''] = line.split('|'); return {it, en, extra, extraEn, part: part.id}; })})); part.rows = part.groups.flatMap(group => group.rows); });
+  if (window.urBook) urBook(book);
   const all = PARTS.flatMap(part => part.rows);
   const S = {part: PARTS[0].id, query: '', on: false, quiz: '', list: [], i: 0, score: 0, picked: null, spoken: '', wrong: []};
   const shuffle = list => { const out = list.slice(); for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out; };
