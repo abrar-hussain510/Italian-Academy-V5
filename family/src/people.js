@@ -16,7 +16,7 @@ export const ORDER = ['nina', 'beppe', 'karim', 'pina', 'marco', 'giulia', 'rita
 export const MORE = {
   marco: [
     {say: 'Prendi quella scatola, per favore.', en: '', ask: 'What does Marco want?', ok: 'Take that box, please', no: ['Open that door, please', 'Close the window, please'], after: 'Bravo, grazie!', afterEn: 'Well done, thanks!'},
-    {say: 'Che cosa faccio?', en: 'What am I doing?', act: 'sollevare', ask: 'What is Marco doing?', ok: 'Sollevi i pesi.', no: ['Leggi un libro.', 'Mangi una mela.'], after: 'Sì! Facile!', afterEn: 'Yes! Easy!'},
+    {say: 'Che cosa faccio?', en: 'What am I doing?', act: 'cassa', ask: 'What is Marco doing?', ok: 'Sollevi una cassa.', no: ['Leggi un libro.', 'Mangi una mela.'], after: 'Sì! Facile!', afterEn: 'Yes! Easy!'},
     {say: 'A che ora cominci domani?', en: 'What time do you start tomorrow?', ask: 'Answer Marco', ok: 'Comincio alle otto.', no: ['Sono otto scatole.', 'Ho ventisette anni.'], after: 'Perfetto. Non fare tardi!', afterEn: 'Perfect. Don’t be late!'}],
   giulia: [
     {say: 'Dove Le fa male?', en: 'Where does it hurt?', ask: 'Answer Giulia', ok: 'Mi fa male la schiena.', no: ['Mi piace la schiena.', 'Vado a scuola.'], after: 'Capisco. La aiuto io.', afterEn: 'I see. I will help you.'},
@@ -36,10 +36,10 @@ export const MORE = {
     {say: 'Il biglietto, per favore.', en: 'Your ticket, please.', ask: 'Answer Rita', ok: 'Sì, eccolo!', no: ['Sì, è lunedì.', 'No, sono Rita.'], after: 'Grazie. Buon viaggio!', afterEn: 'Thanks. Have a good trip!', then: 'salutare'}],
   sofia: [
     {say: 'Quale di questi è un animale?', en: 'Which of these is an animal?', ask: 'Help Sofia with her homework', ok: 'Il cavallo', no: ['Il cavolo', 'Il cappello'], after: 'Sì, il cavallo!', afterEn: 'Yes, the horse!'},
-    {say: 'Indovina! Che cosa faccio?', en: 'Guess! What am I doing?', act: 'correre', ask: 'What is Sofia doing?', ok: 'Corri!', no: ['Dormi!', 'Studi!'], after: 'Sì! Corro a scuola!', afterEn: 'Yes! I am running to school!', then: 'correre'},
+    {say: 'Indovina! Che cosa faccio?', en: 'Guess! What am I doing?', act: 'palla', ask: 'What is Sofia doing?', ok: 'Giochi a palla!', no: ['Dormi!', 'Studi!'], after: 'Sì! Gioco a palla!', afterEn: 'Yes! I am playing ball!', then: 'palla'},
     {say: 'Uno, due, tre, quattro…', en: 'One, two, three, four…', ask: 'What comes next?', ok: 'cinque', no: ['quindici', 'sette'], after: 'Evviva!', afterEn: 'Hooray!'}],
   micio: [
-    {say: 'Miao! Ho molta sete.', en: '', ask: 'What does Micio want?', ok: 'Something to drink', no: ['Something to eat', 'To go out'], after: 'Che buono!', afterEn: 'So good!', then: 'bere'},
+    {say: 'Miao! Ho molta sete.', en: '', ask: 'What does Micio want?', ok: 'Something to drink', no: ['Something to eat', 'To go out'], after: 'Che buono!', afterEn: 'So good!', then: 'latte'},
     {say: 'Dove sono? Sono sotto il tavolo!', en: '', ask: 'Where is Micio?', ok: 'Under the table', no: ['On the table', 'Behind the door'], after: 'Mi hai trovato!', afterEn: 'You found me!'},
     {say: 'Il cane è grande. Io sono…', en: 'The dog is big. I am…', ask: 'Finish the sentence', ok: 'piccolo', no: ['pieno', 'lungo'], after: 'Piccolo ma bello!', afterEn: 'Small but handsome!'}],
   pepe: [
