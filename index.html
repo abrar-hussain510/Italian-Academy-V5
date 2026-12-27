@@ -2192,6 +2192,6 @@ document.addEventListener('keydown',e=>{
   if(e.key===' '&&current==='cards'){e.preventDefault();flipCard();}
 });
 </script>
-<script>if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("./sw.js").catch(console.warn);</script>
+<script>if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("./sw.js").then(function(r){var look=function(){r.update().catch(function(){})};setTimeout(look,3000);document.addEventListener("visibilitychange",function(){if(!document.hidden)look()})}).catch(console.warn);</script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 'use strict';
 
-/* The past, step by step: 14 small lessons before the A2 lessons “Passato prossimo”, “Imperfect” and “Past contrast”.
+/* The past, step by step: 24 small lessons, from very easy to the way Italians really speak. Steps 1 to 14 come before the A2 lessons “Passato prossimo”, “Imperfect” and “Past contrast”.
    One idea at a time: the idea, a picture of the rule, examples to hear, one typical mistake, then ten questions from easy to hard.
    The questions are also in the Word quiz memory, so the ones that were missed come back. */
 (function () {
@@ -187,8 +187,139 @@ Noi ___ parlato un po’.|We talked a little.|abbiamo/siamo/hanno|Parlare is one
 Dopo il lavoro ___ al supermercato.|After work I went to the supermarket.|sono andato/ho andato/andavo|One thing that happened, moving: sono andato.
 Mia moglie è ___ alle sei.|My wife came back at six.|tornata/tornato/tornate|One woman: -a.
 I bambini ___ i compiti.|The children did their homework.|hanno fatto/sono fatti/ha fatto|Did… what? The homework → hanno; fare → fatto.
-Alla fine ___ stanco, ma contento.|In the end I was tired, but happy.|ero/ho/sono stato|How you were: ero.`}
+Alla fine ___ stanco, ma contento.|In the end I was tired, but happy.|ero/ho/sono stato|How you were: ero.`},
+    {id: 15, lv: 'Advanced', t: 'The past before the past: “I had eaten”', idea: ['Two things happened. Which one was <b>first</b>? For the first one, English says “I <b>had</b> eaten”.', 'Italian does the same. Change the helper: <b lang="it">ho → avevo</b>, <b lang="it">sono → ero</b>. The action stays the same.', '<span lang="it">Quando sono arrivato, il treno <b>era partito</b>.</span> First the train left. Then I arrived.'],
+      table: ['ho mangiato|avevo mangiato|I had eaten', 'ho finito|avevo finito|I had finished', 'sono uscito|ero uscito|I had gone out', 'è partito|era partito|it had left', 'abbiamo visto|avevamo visto|we had seen', 'sono arrivati|erano arrivati|they had arrived'], ex: ['Quando sono arrivato, avevano già mangiato.|When I arrived, they had already eaten.', 'Non avevo fame perché avevo mangiato tardi.|I wasn’t hungry because I had eaten late.', 'Ho trovato le chiavi che avevo perso.|I found the keys that I had lost.', 'Prima di allora non ero mai stato in Italia.|Before then I had never been to Italy.', 'Me l’avevi già detto.|You had already told me.'],
+      care: ['Quando sono arrivato, il treno è già partito.', 'Quando sono arrivato, il treno era già partito.', 'The train left first, so it needs the older past: era partito.'],
+      q: `?Avevo già mangiato.||I had already eaten./I have already eaten./I was eating.|avevo + mangiato = had eaten.
+Quando sono arrivato, il treno ___ già partito.|When I arrived, the train had already left.|era/è/ha|The train left first: era partito.
+Non avevo fame perché ___ già mangiato.|I wasn’t hungry because I had already eaten.|avevo/ho/ero|First I ate: avevo mangiato.
+Ho trovato le chiavi che ___ perso.|I found the keys that I had lost.|avevo/ho/ero|First I lost them: avevo perso.
+Quando ho chiamato, Maria ___ già uscita.|When I called, Maria had already gone out.|era/aveva/è|Moving → essere: era uscita.
+Prima di allora non ___ mai stato in Italia.|Before then I had never been to Italy.|ero/avevo/sono|stato wants essere: ero stato.
+Il cliente era arrabbiato perché ___ due ore.|The customer was angry because he had waited two hours.|aveva aspettato/ha aspettato/aspetta|First he waited, then he was angry.
+Noi ___ già finito l’inventario.|We had already finished the stock count.|avevamo/abbiamo/eravamo|noi → avevamo.
+Sapevo la risposta perché ___ il libro.|I knew the answer because I had read the book.|avevo letto/ho letto/leggevo|First I read, then I knew.
+Quando siamo arrivati, i negozi ___ già chiuso.|When we arrived, the shops had already closed.|avevano/hanno/erano|i negozi hanno chiuso → avevano chiuso.`},
+    {id: 16, lv: 'Advanced', t: 'One verb, two helpers', idea: ['Some verbs can take <b>both</b> helpers. Use the question from step 9: <b>“What?”</b>', '<span lang="it"><b>Ho</b> finito il lavoro.</span> I finished… what? The work. → <b lang="it">ho</b>', '<span lang="it">Il film <b>è</b> finito.</span> The film ended. No “what”. → <b lang="it">è</b>'],
+      table: ['finire|Ho finito il lavoro.|È finito il film.', 'iniziare|Ho iniziato il corso.|Il corso è iniziato.', 'cambiare|Ho cambiato casa.|Sei cambiato!', 'passare|Ho passato una bella serata.|È passato il treno.', 'salire|Ho salito le scale.|Sono salito in ufficio.', 'aumentare|Hanno aumentato i prezzi.|I prezzi sono aumentati.'], ex: ['Ho iniziato il nuovo lavoro lunedì.|I started the new job on Monday.', 'La riunione è iniziata alle nove.|The meeting started at nine.', 'I prezzi sono aumentati molto.|Prices have gone up a lot.', 'Il fornitore ha aumentato i prezzi.|The supplier put up the prices.', 'Come passa il tempo! È già passato un anno.|How time flies! A year has already gone by.', 'Ha piovuto tutta la notte.|It rained all night.'],
+      care: ['La riunione ha iniziato alle nove.', 'La riunione è iniziata alle nove.', 'The meeting does not start something. It starts by itself: è iniziata.'],
+      q: `___ finito il lavoro.|I finished the work.|Ho/Sono/È|Finished… what? The work → ho.
+Il film ___ finito tardi.|The film ended late.|è/ha/sta|No “what”: è finito.
+La riunione ___ iniziata alle nove.|The meeting started at nine.|è/ha/sta|It started by itself: è iniziata.
+Marco ___ iniziato un corso di italiano.|Marco started an Italian course.|ha/è/si è|Started… what? A course → ha.
+I prezzi ___ aumentati.|The prices have gone up.|sono/hanno/si hanno|They went up by themselves: sono aumentati.
+Il fornitore ___ aumentato i prezzi.|The supplier put up the prices.|ha/è/sono|Put up… what? The prices → ha.
+Come sei ___ !|How you have changed! (to Anna)|cambiata/cambiato/cambiati|With essere, and Anna is a woman: cambiata.
+___ cambiato numero di telefono.|I changed my phone number.|Ho/Sono/Mi sono|Changed… what? The number → ho.
+Abbiamo ___ una bella serata.|We had a lovely evening.|passato/passata/passati|With avere the end does not change: passato.
+Le vacanze sono ___ in fretta.|The holidays went by quickly.|passate/passato/passati|le vacanze + essere → -e.`},
+    {id: 17, lv: 'Advanced', t: 'Had to, could, wanted: dovevo or ho dovuto?', idea: ['With <b lang="it">dovere, potere, volere, sapere</b> the two pasts have <b>different meanings</b>.', '<b>Video</b>, <span lang="it">dovevo</span>: that was the idea. We don’t know if it happened. “I was supposed to”.', '<b>Photo</b>, <span lang="it">ho dovuto</span>: I had to, and <b>I did it</b>.'],
+      table: ['dovevo|was supposed to|maybe I did not', 'ho dovuto|had to|and I did it', 'potevo|could, was able|it was possible', 'ho potuto|managed to|and I did it', 'sapevo|knew|I had the information', 'ho saputo|found out|I heard the news', 'conoscevo|knew a person|already', 'ho conosciuto|met|for the first time'], ex: ['Dovevo lavorare, ma sono rimasto a casa.|I was supposed to work, but I stayed at home.', 'Ho dovuto lavorare fino alle nove.|I had to work until nine. (and I did)', 'Lo sapevo già.|I already knew it.', 'Ho saputo che hai cambiato lavoro.|I heard that you changed jobs.', 'Ho conosciuto mia moglie in Pakistan.|I met my wife in Pakistan.', 'Sono dovuto tornare a casa.|I had to go back home.'],
+      care: ['Ieri ho saputo già la notizia.', 'Ieri sapevo già la notizia.', '“I already knew” is a video: sapevo. “Ho saputo” means “I found out”.'],
+      q: `___ lavorare, ma sono rimasto a casa.|I was supposed to work, but I stayed at home.|Dovevo/Ho dovuto/Devo|It did not happen: dovevo.
+Ieri ___ lavorare fino alle nove.|Yesterday I had to work until nine, and I did.|ho dovuto/dovevo/devo|It really happened: ho dovuto.
+Lo ___ già.|I already knew it.|sapevo/ho saputo/so|I had the information: sapevo.
+___ che hai cambiato lavoro.|I heard that you changed jobs.|Ho saputo/Sapevo/So sapere|I found out, one moment: ho saputo.
+Ho ___ mia moglie in Pakistan.|I met my wife in Pakistan.|conosciuto/conoscevo/saputo|Met for the first time: ho conosciuto.
+Non ___ nessuno a Milano, all’inizio.|I didn’t know anybody in Milan at first.|conoscevo/ho conosciuto/sapevo|For people, use conoscere; how it was: conoscevo.
+Non sono ___ venire alla festa.|I couldn’t come to the party.|potuto/potevo/potere|venire wants essere: non sono potuto venire.
+Scusa, ieri non ___ telefonarti.|Sorry, I couldn’t phone you yesterday. (I didn’t)|ho potuto/posso/potere|Finished, it did not happen: non ho potuto.
+Marco non è ___ venire.|Marco didn’t want to come.|voluto/voleva/volere|venire wants essere: non è voluto venire.
+Il treno ___ arrivare alle otto, ma è in ritardo.|The train was supposed to arrive at eight, but it is late.|doveva/ha dovuto/deve|Supposed to: doveva.`},
+    {id: 18, lv: 'Advanced', t: 'I saw him, I bought them: l’ho visto', idea: ['“I saw <b>him</b>”: the small word goes <b>before</b> the helper: <span lang="it"><b>L’</b>ho visto.</span>', 'And now something new. After <b lang="it">lo, la, li, le</b>, the last letter follows the small word, also with <b lang="it">ho</b>.', '<span lang="it">Hai visto Maria? Sì, l’ho vist<b>a</b>.</span>'],
+      table: ['il pane (lo)|l’ho comprato|I bought it', 'la pizza (la)|l’ho comprata|I bought it', 'i libri (li)|li ho comprati|I bought them', 'le mele (le)|le ho comprate|I bought them', 'di mele, due (ne)|ne ho comprate due|I bought two of them'], ex: ['Hai chiamato Marco? Sì, l’ho chiamato.|Did you call Marco? Yes, I called him.', 'Dove hai messo la chiave? L’ho messa sul tavolo.|Where did you put the key? I put it on the table.', 'I documenti? Li ho già mandati.|The documents? I have already sent them.', 'Le fatture? Le ho controllate ieri.|The invoices? I checked them yesterday.', 'Quante scatole hai preso? Ne ho prese tre.|How many boxes did you take? I took three of them.', 'Gli ho scritto una mail.|I wrote him an email.'],
+      care: ['Le chiavi? Le ho perso.', 'Le chiavi? Le ho perse.', 'After “le” the end is -e. After “gli” (to him) nothing changes: gli ho scritto.'],
+      q: `Hai visto Marco? Sì, ___ ho visto.|Did you see Marco? Yes, I saw him.|l’/gli/li|him = lo, and before ho it becomes l’.
+La chiave? L’ho ___ sul tavolo.|The key? I put it on the table.|messa/messo/messe|la chiave → -a: messa.
+I documenti? Li ho già ___ .|The documents? I have already sent them.|mandati/mandato/mandate|li → -i: mandati.
+Le fatture? ___ ho controllate ieri.|The invoices? I checked them yesterday.|Le/Li/L’|le fatture → le.
+Quante scatole hai preso? ___ ho prese tre.|How many boxes did you take? I took three of them.|Ne/Le/Ci|With a number, use ne.
+Ho parlato con Luca e ___ ho detto tutto.|I spoke with Luca and told him everything.|gli/lo/l’|to him = gli.
+Maria? L’ho ___ ieri al mercato.|Maria? I saw her yesterday at the market.|vista/visto/viste|her → -a: vista.
+Ho scritto a mia madre e le ho ___ una foto.|I wrote to my mother and sent her a photo.|mandato/mandata/mandate|Here le means “to her”, so nothing changes: mandato.
+Il pane? L’ho già ___ .|The bread? I have already bought it.|comprato/comprata/comprati|il pane → -o.
+Le chiavi? Non ___ .|The keys? I didn’t find them.|le ho trovate/l’ho trovato/le ho trovato|le → trovate.`},
+    {id: 19, lv: 'Native', t: 'I was doing, I was about to', idea: ['Italians use <b lang="it">stavo</b> all the time when they talk.', '<b lang="it">Stavo mangiando</b> = I was eating, <b>in that moment</b>.', '<b lang="it">Stavo per mangiare</b> = I was <b>about to</b> eat. It had not started yet.', 'Watch the little <b lang="it">per</b>. It changes everything.'],
+      table: ['stavo + -ando, -endo|stavo mangiando|I was eating', '|stavo leggendo|I was reading', '|stavo uscendo|I was going out', 'stavo per + verb|stavo per uscire|I was about to go out', '|stavo per dire|I was about to say'], ex: ['Scusa, stavo parlando al telefono.|Sorry, I was talking on the phone.', 'Stavo giusto pensando a te!|I was just thinking of you!', 'Stavo per chiamarti.|I was about to call you.', 'Che cosa stavi dicendo?|What were you saying?', 'Stavamo per perdere il treno.|We nearly missed the train.'],
+      care: ['Stavo per uscendo quando ha chiamato.', 'Stavo per uscire quando ha chiamato.', 'After “stavo per”, use the basic form of the verb.'],
+      q: `?Stavo per uscire.||I was about to go out./I was going out every day./I have gone out.|stavo per = I was about to.
+?Stavo uscendo.||I was going out (in that moment)./I was about to go out./I went out.|stavo + -endo: it was happening.
+Scusa, stavo ___ al telefono.|Sorry, I was talking on the phone.|parlando/parlare/parlato|stavo + -ando.
+Stavo per ___ .|I was about to call you.|chiamarti/chiamando/chiamato|After stavo per: the basic form.
+Che cosa ___ dicendo?|What were you saying?|stavi/stai/eri|tu, in the past → stavi.
+Quando sei arrivato, noi ___ mangiando.|When you arrived, we were eating.|stavamo/eravamo/siamo|noi → stavamo.
+Stavamo ___ perdere il treno.|We were about to miss the train.|per/a/di|stavamo per + verb.
+I bambini stavano ___ .|The children were sleeping.|dormendo/dormire/dormito|-ire → -endo: dormendo.
+Il negozio stava ___ chiudere.|The shop was about to close.|per/di/già|stava per + chiudere.
+Mentre ___ leggendo, è andata via la luce.|While I was reading, the power went out.|stavo/sto/sono|Past, in that moment: stavo leggendo.`},
+    {id: 20, lv: 'Native', t: 'I liked it, it came to me: mi è piaciuto', idea: ['With <b lang="it">piacere</b> the <b>thing</b> does the action, not you: “the film pleased me”.', 'So the past follows the <b>thing</b>, and the helper is always <b lang="it">essere</b>: <span lang="it">Il film mi <b>è piaciuto</b>. La cena mi <b>è piaciuta</b>.</span>', 'Many real Italian phrases work like this: <span lang="it">mi è successo, mi è mancato, mi è venuto in mente</span>.'],
+      table: ['il film|mi è piaciuto|I liked it', 'la cena|mi è piaciuta|I liked it', 'i libri|mi sono piaciuti|I liked them', 'le foto|mi sono piaciute|I liked them', 'mia moglie|mi è mancata|I missed her', 'un’idea|mi è venuta|I had an idea'], ex: ['Ti è piaciuta la cena?|Did you like the dinner?', 'Mi sei mancato!|I missed you!', 'Mi è venuta un’idea.|I’ve had an idea.', 'Mi è successa una cosa strana.|A strange thing happened to me.', 'Non mi è venuto in mente.|It didn’t occur to me.', 'Mi è caduto il telefono.|I dropped my phone.'],
+      care: ['Ho piaciuto il film.', 'Mi è piaciuto il film.', 'The film pleased me: always “mi è piaciuto”.'],
+      q: `Il film mi ___ piaciuto.|I liked the film.|è/ha/ho|The film does it, with essere: è piaciuto.
+La cena mi è ___ .|I liked the dinner.|piaciuta/piaciuto/piaciute|la cena → -a.
+Le foto mi ___ molto.|I liked the photos a lot.|sono piaciute/hanno piaciuto/è piaciuto|More than one, feminine: sono piaciute.
+Mi ___ venuta un’idea.|I’ve had an idea.|è/ha/ho|The idea came to me: è venuta.
+Ti è ___ il telefono?|Did you drop your phone?|caduto/caduta/cadere|il telefono → -o.
+Mi è ___ una cosa strana.|A strange thing happened to me.|successa/successo/succeduta|una cosa → -a.
+Ciao Anna, mi sei ___ !|Hi Anna, I missed you!|mancata/mancato/mancati|Anna is a woman: mancata.
+Che cosa ti ___ successo?|What happened to you?|è/ha/sei|Che cosa ti è successo? You will hear it every day.
+Non mi è venuto in ___ .|It didn’t occur to me.|mente/mano/idea|The phrase is “venire in mente”.
+I tuoi amici mi sono ___ simpatici.|I found your friends nice (at once).|sembrati/sembrato/sembrare|i tuoi amici → -i: mi sono sembrati.`},
+    {id: 21, lv: 'Native', t: 'The polite past: “Volevo chiederle…”', idea: ['Italians often use the past to be <b>soft and polite</b>, even when they speak about <b>now</b>.', '<span lang="it">Voglio un caffè</span> sounds hard. <span lang="it"><b>Volevo</b> un caffè</span> sounds kind, like “I was hoping for…”.', 'The video past is also used in easy speech for things you wish were different: <span lang="it">Se lo sapevo, venivo.</span> You will hear it. When you write, use step 22.'],
+      table: ['Volevo un’informazione.|polite|I’d like some information', 'Volevo chiederle una cosa.|polite|I wanted to ask you something', 'Cercavo il direttore.|polite|I’m looking for the manager', 'Pensavo di uscire.|soft idea|I was thinking of going out', 'Dovevi vedere!|feeling|You should have seen it!'], ex: ['Buongiorno, volevo un’informazione.|Good morning, I’d like some information.', 'Volevo chiederle se il posto è ancora libero.|I wanted to ask you if the job is still open.', 'Scusi, cercavo il signor Rossi.|Excuse me, I’m looking for Mr Rossi.', 'Pensavo di prendere un giorno di ferie.|I was thinking of taking a day off.', 'Dovevi vedere la sua faccia!|You should have seen his face!'],
+      care: ['Voglio chiederle una cosa.', 'Volevo chiederle una cosa.', 'The first is correct grammar, but it sounds hard. In an office or a shop, say “volevo” or “vorrei”.'],
+      q: `?Buongiorno, volevo un’informazione.||Good morning, I’d like some information./Good morning, I had some information./Good morning, I don’t want information.|Volevo is polite here. He wants it now.
+Buongiorno, ___ chiederle una cosa. (polite)|Good morning, I wanted to ask you something.|volevo/voglio/ho voluto|The polite past: volevo.
+Scusi, ___ il signor Rossi. (polite)|Excuse me, I’m looking for Mr Rossi.|cercavo/ho cercato/cercare|The polite past: cercavo.
+___ di prendere un giorno di ferie.|I was thinking of taking a day off.|Pensavo/Ho pensare/Penso che|A soft idea: pensavo di.
+Dovevi ___ la sua faccia!|You should have seen his face!|vedere/visto/vedevi|dovevi + the basic form.
+?Se lo sapevo, venivo.||If I had known, I would have come./I knew it and I came./If I know it, I come.|Easy speech for “se lo avessi saputo, sarei venuto”.
+Volevo ___ se il posto è ancora libero.|I wanted to know if the job is still open.|sapere/so/sapevo|volevo + the basic form.
+In un negozio: “Buonasera, ___ vedere quella giacca.”|In a shop: “Good evening, I’d like to see that jacket.”|volevo/ho voluto/volere|The polite past: volevo.
+Che cosa ___ dirmi?|What did you want to tell me?|volevi/vuoi stato/hai volere|tu → volevi.
+Pensavamo ___ andare al lago domenica.|We were thinking of going to the lake on Sunday.|di/a/per|pensare di + verb.`},
+    {id: 22, lv: 'Native', t: 'If I had known: regrets and “should have”', idea: ['Now you can speak about what did <b>not</b> happen.', '<b lang="it">Avrei dovuto</b> = I should have. <b lang="it">Avrei potuto</b> = I could have. <b lang="it">Avrei voluto</b> = I would have liked to.', 'With “if”: <span lang="it">Se <b>avessi saputo</b>, <b>sarei venuto</b>.</span> After <b lang="it">se</b> comes <b lang="it">avessi</b> or <b lang="it">fossi</b>. The result has <b lang="it">avrei</b> or <b lang="it">sarei</b>.'],
+      table: ['avrei dovuto|I should have|', 'avrei potuto|I could have|', 'avrei voluto|I would have liked to|', 'se avessi saputo|if I had known|', 'se fossi venuto|if I had come|', 'sarei venuto|I would have come|', 'avrei comprato|I would have bought|'], ex: ['Avrei dovuto studiare di più.|I should have studied more.', 'Potevi dirmelo! Avrei cucinato per tutti.|You could have told me! I would have cooked for everyone.', 'Se avessi saputo, sarei venuto prima.|If I had known, I would have come earlier.', 'Se fossi partito alle sei, non avrei perso il treno.|If I had left at six, I wouldn’t have missed the train.', 'Non avrei mai immaginato di vivere in Italia.|I would never have imagined living in Italy.'],
+      care: ['Se avrei saputo, sarei venuto.', 'Se avessi saputo, sarei venuto.', 'Never “se avrei”. After “se” use avessi or fossi.'],
+      q: `___ dovuto studiare di più.|I should have studied more.|Avrei/Sarei/Avessi|avrei dovuto = I should have.
+Se ___ saputo, sarei venuto.|If I had known, I would have come.|avessi/avrei/avevo avuto|After se: avessi.
+Se avessi saputo, ___ venuto.|If I had known, I would have come.|sarei/avrei/fossi|venire wants essere: sarei venuto.
+Se ___ partito prima, non avrei perso il treno.|If I had left earlier, I wouldn’t have missed the train.|fossi/avessi/sarei|partire wants essere: fossi partito.
+Se avessi avuto i soldi, ___ comprato la casa.|If I had had the money, I would have bought the house.|avrei/sarei/avessi|The result: avrei comprato.
+Avresti ___ dirmelo!|You could have told me!|potuto/potere/potevi|avresti potuto = you could have.
+Non ___ mai immaginato di vivere in Italia.|I would never have imagined living in Italy.|avrei/avessi/sarei|avrei immaginato = I would have imagined.
+Se il fornitore ___ chiamato, avremmo cambiato l’ordine.|If the supplier had called, we would have changed the order.|avesse/avrebbe/ha|lui, after se: avesse.
+Mia moglie sarebbe ___ volentieri.|My wife would gladly have come.|venuta/venuto/venire|With essere, a woman: venuta.
+?Avrei voluto vederti.||I would have liked to see you./I wanted to see you and I did./I want to see you.|avrei voluto = I would have liked to. It did not happen.`},
+    {id: 23, lv: 'Native', t: 'The past in books: “andò, disse, nacque”', idea: ['In books, history and fairy tales you meet another past, in <b>one</b> word: <b lang="it">passato remoto</b>. In the south of Italy people also say it every day.', 'In northern Italy people almost never say it. So <b>understand it</b>, but you do not need to speak it.', 'It means the same as the photo past: <b lang="it">andò</b> = <span lang="it">è andato</span>.'],
+      table: ['andò|è andato|he went', 'arrivò|è arrivato|he arrived', 'fu|è stato|he was', 'ebbe|ha avuto|he had', 'disse|ha detto|he said', 'fece|ha fatto|he did, made', 'vide|ha visto|he saw', 'nacque|è nato|he was born', 'morì|è morto|he died', 'venne|è venuto|he came'], ex: ['Dante nacque a Firenze nel 1265.|Dante was born in Florence in 1265.', 'Il re disse di no.|The king said no.', 'Cristoforo Colombo arrivò in America nel 1492.|Christopher Columbus arrived in America in 1492.', 'La bambina vide un lupo e scappò.|The little girl saw a wolf and ran away.', 'Vissero felici e contenti.|They lived happily ever after.'],
+      care: ['Ieri andai al supermercato. (in the north)', 'Ieri sono andato al supermercato.', 'For your own day, in the north, always use the photo past.'],
+      q: `?Dante nacque a Firenze.||Dante was born in Florence./Dante died in Florence./Dante lives in Florence.|nacque = è nato.
+?Il re disse di no.||The king said no./The king says no./The king was not there.|disse = ha detto.
+?La bambina vide un lupo.||The little girl saw a wolf./The little girl sees a wolf./The little girl had a wolf.|vide = ha visto.
+?Arrivò tardi.||He arrived late./I arrive late./He will arrive late.|arrivò, with the accent at the end = è arrivato.
+?Fu una grande festa.||It was a big party./It will be a big party./There is a big party.|fu = è stata.
+Andò = ___|he went|è andato/ha andato/andava|andò is the book form of è andato.
+Fece = ___|he did, he made|ha fatto/è fatto/faceva|fece is the book form of ha fatto.
+Ebbe = ___|he had|ha avuto/è avuto/aveva|ebbe is the book form of ha avuto.
+Vissero felici e ___ .|They lived happily ever after.|contenti/stanchi/grandi|The last line of every Italian fairy tale.
+A Novara, un amico racconta: “Ieri ___ al cinema.”|In Novara, a friend says: “Yesterday I went to the cinema.”|sono andato/andai/andò|In the north people say sono andato.`},
+    {id: 24, lv: 'Native', t: 'Tell it like an Italian', idea: ['Italians do not only use correct verbs. They <b>tell</b> a story: they open it, they stop you, they close it.', 'Open: <b lang="it">Allora…</b>, <b lang="it">Senti, non sai cosa mi è successo!</b>', 'In the middle: <b lang="it">a un certo punto</b> (at some point), <b lang="it">e niente…</b> (and so…), <b lang="it">fatto sta che</b> (the fact is that).', 'Close: <b lang="it">Insomma</b>, <b lang="it">alla fine</b>, <b lang="it">per fortuna</b>. And everybody uses these verbs: <b lang="it">me ne sono andato, ce l’ho fatta, ci sono rimasto male</b>.'],
+      table: ['Ce l’ho fatta!|I made it!|', 'Non ce l’ho fatta.|I couldn’t manage it.|', 'Me ne sono andato.|I left.|', 'Me la sono cavata.|I got by all right.|', 'Ci sono rimasto male.|I was hurt by it.|', 'Me lo sono dimenticato.|I forgot it.|', 'Ci ho messo un’ora.|It took me an hour.|', 'Non me ne sono accorto.|I didn’t notice.|'], ex: ['Senti, non sai cosa mi è successo ieri!|Listen, you won’t believe what happened to me yesterday!', 'Allora, stavo andando al lavoro, ed ero già in ritardo.|So, I was going to work, and I was already late.', 'A un certo punto mi accorgo che avevo dimenticato le chiavi.|At some point I realise that I had forgotten my keys.', 'E niente, sono dovuto tornare indietro.|And so, I had to go back.', 'Ci ho messo un’ora, ma alla fine ce l’ho fatta.|It took me an hour, but in the end I made it.', 'Insomma, me la sono cavata.|In short, I got by all right.'],
+      care: ['Ho andato via perché ero stanco.', 'Me ne sono andato perché ero stanco.', 'Both “sono andato via” and “me ne sono andato” are right. The second sounds very Italian.'],
+      q: `?Ce l’ho fatta!||I made it!/I made him do it!/I have it!|farcela = to manage, to make it.
+?Me ne sono andato.||I left./I went there./I have two of them.|andarsene = to leave.
+?Ci sono rimasto male.||I was hurt by it./I stayed there and was ill./It is bad there.|rimanerci male = to feel hurt.
+Alla fine ce l’ho ___ !|In the end I made it!|fatta/fatto/fatti|Always -a in this phrase: ce l’ho fatta.
+___ ho messo un’ora.|It took me an hour.|Ci/Mi/Ne|metterci = to take time: ci ho messo.
+Non me ne sono ___ .|I didn’t notice.|accorto/accorso/accorgere|accorgersi → accorto.
+Senti, non sai cosa mi ___ successo ieri!|Listen, you won’t believe what happened to me yesterday!|è/ha/sta|mi è successo.
+A un certo ___ ho visto Luca.|At some point I saw Luca.|punto/momento fa/volta|The phrase is “a un certo punto”.
+Il colloquio? Me la sono ___ .|The interview? I got by all right.|cavata/cavato/cavate|cavarsela → me la sono cavata.
+Scusa, me ne sono ___ !|Sorry, I forgot about it!|dimenticato/dimentico/dimenticare|me ne sono dimenticato = I forgot about it.`}
   ];
+  const NOTE = {Easy: 'You learn: I ate, I worked, I didn’t sleep.', Medium: 'You learn: I went, I got up, never, already.', Hard: 'You learn: I was, I used to, and how to tell your day.', Advanced: 'You learn: I had eaten, I was supposed to, I saw her.', Native: 'You learn: how Italians really speak and tell a story.'};
   const TITLE = 'The past', group = s => `${TITLE} ${s.id}: ${s.t}`, st = () => { if (!state.past || typeof state.past !== 'object') state.past = {}; return state.past; }, isDone = s => !!st()[s.id], LESSON = [20, 21, 22];
   window.pastQuestions = STEPS.flatMap(s => s.q.split('\n').map((l, i) => { const [text, en, opts, why] = l.split('|'); return {text, en, opts: opts.split('/'), why, g: group(s), n: i, step: s.id}; }));
   const nextStep = () => STEPS.find(s => !isDone(s));
@@ -201,26 +332,27 @@ Alla fine ___ stanco, ma contento.|In the end I was tired, but happy.|ero/ho/son
   const h = t => esc(t).replace(/(^|[\s(“])-(?=[a-z])/g, '$1\u2011');
   const line = x => { const [it, en] = x.split('|'); return `<li><b lang="it">${esc(it)}</b> ${audioBtn(it)}<span>${esc(en)}</span></li>`; };
   VIEWS.past8 = () => {
+    const full = `<h2 class="j-h">Now try real conversations</h2><div class="pa-list">${LESSON.map(id => `<button onclick="openChallengeLesson(${id})"><i>A2</i><b>${esc({20: 'Passato prossimo, with a conversation', 21: 'Imperfetto, with a conversation', 22: 'Both together'}[id])}</b></button>`).join('')}</div>`;
     const n = nextStep(), did = STEPS.filter(isDone).length, tick = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-    return `<section class="l-hero mw-hero"><p role="heading" aria-level="1">The past, step by step</p><h2>${n ? esc(n.t) : 'You know the past!'}</h2><div class="l-tino" data-tino="${n ? 'wave idle' : 'flip eat idle'}"><span class="t-shade"></span></div><button class="l-go" onclick="${n ? `pastOpen(${n.id})` : `openChallengeLesson(${LESSON[0]})`}">${n ? did ? `Continue: step ${n.id}` : 'Start with step 1' : 'Open the full lesson'}</button></section>
-      ${['Easy', 'Medium', 'Hard'].map(lv => `<h2 class="j-h">${lv}</h2><div class="pa-list">${STEPS.filter(s => s.lv === lv).map(s => `<button onclick="pastOpen(${s.id})" class="${isDone(s) ? 'is-done' : s === n ? 'is-next' : ''}"><i>${isDone(s) ? tick + '<span class="sr-only">done</span>' : s.id}</i><b>${h(s.t)}</b></button>`).join('')}</div>`).join('')}
-      <h2 class="j-h">Then the full lessons</h2><div class="pa-list">${LESSON.map(id => `<button onclick="openChallengeLesson(${id})"><i>A2</i><b>${esc({20: 'Passato prossimo, with a conversation', 21: 'Imperfetto, with a conversation', 22: 'Both together'}[id])}</b></button>`).join('')}</div>`;
+    return `<section class="l-hero mw-hero"><p role="heading" aria-level="1">The past, step by step</p><h2${n && n.t.length > 22 ? ' class="is-long"' : ''}>${n ? esc(n.t) : 'You know the past!'}</h2><div class="l-tino" data-tino="${n ? 'wave idle' : 'flip eat idle'}"><span class="t-shade"></span></div><button class="l-go" onclick="${n ? `pastOpen(${n.id})` : `fqStart('The past')`}">${n ? did ? `Continue: step ${n.id}` : 'Start with step 1' : 'Repeat all steps'}</button></section>
+      ${['Easy', 'Medium', 'Hard', '', 'Advanced', 'Native'].map(lv => !lv ? full : `<h2 class="j-h">${lv}</h2>${NOTE[lv] ? `<p class="pa-note">${NOTE[lv]}</p>` : ''}<div class="pa-list">${STEPS.filter(s => s.lv === lv).map(s => `<button onclick="pastOpen(${s.id})" class="${isDone(s) ? 'is-done' : s === n ? 'is-next' : ''}"><i>${isDone(s) ? tick + '<span class="sr-only">done</span>' : s.id}</i><b>${h(s.t)}</b></button>`).join('')}</div>`).join('')}
+      `;
   };
   VIEWS.paststep = () => {
     const s = STEPS[open - 1];
     return `<div class="pa"><section class="card mu"><p class="pa-lv pa-${s.lv.toLowerCase()}">Step ${s.id} of ${STEPS.length} · ${s.lv}</p><h1>${h(s.t)}</h1>${s.idea.map(p => `<p>${p}</p>`).join('')}
         ${s.box ? `<div class="pa-box" data-plain>${s.box.map(([a, b]) => `<div><b>${esc(a)}</b><small>${esc(b)}</small></div>`).join('')}</div>` : ''}
         ${s.table ? `<table class="pa-table" data-plain><tbody>${s.table.map(r => { const [a, b, c] = r.split('|'); return `<tr><td lang="it">${esc(a)}</td><td class="pa-b">${h(b)}</td>${c ? `<td>${h(c)}</td>` : ''}</tr>`; }).join('')}</tbody></table>` : ''}</section>
-      <section class="card mu"><h2>${s.id === 14 ? 'The story' : 'Examples'}</h2><p>Listen and repeat each one.</p><ul>${s.ex.map(line).join('')}</ul></section>
+      <section class="card mu"><h2>${s.id === 14 || s.id === 24 ? 'The story' : 'Examples'}</h2><p>Listen and repeat each one.</p><ul>${s.ex.map(line).join('')}</ul></section>
       <section class="card mu"><h2>Be careful</h2><p class="pa-no" lang="it" data-plain><span class="sr-only">Wrong: </span>${esc(s.care[0])}</p><p class="pa-yes" lang="it" data-plain><span class="sr-only">Right: </span>${esc(s.care[1])} ${audioBtn(s.care[1])}</p><p>${h(s.care[2])}</p></section>
-      ${s.id === 14 ? `<section class="card mu"><h2>Your turn</h2><p>Write four sentences about your day yesterday. The Sentence coach checks them.</p><button class="pa-second" onclick="go('coach')">Open the Sentence coach</button></section>` : ''}
+      ${s.id === 14 || s.id === 24 ? `<section class="card mu"><h2>Your turn</h2><p>${s.id === 14 ? 'Write four sentences about your day yesterday.' : 'Tell something funny or strange that happened to you. Start with “Senti, non sai cosa mi è successo!”'} The Sentence coach checks them.</p><button class="pa-second" onclick="go('coach')">Open the Sentence coach</button></section>` : ''}
       <button class="mu-go" onclick="pastPractise(${s.id})">Practise: 10 questions</button><button class="pa-second" onclick="go('past8')">All steps</button></div>`;
   };
   PAGES.push({id: 'past8', label: 'The past', icon: ''}, {id: 'paststep', label: 'The past', icon: ''});
 
   /* ---------- Doors ---------- */
   const door = text => `<button class="mw-door pa-door" onclick="go('past8')"><img src="./tino/icons/book.webp" alt="" width="64" height="64"><span><b>The past, step by step</b><small>${text}</small></span></button>`;
-  const status = () => { const did = STEPS.filter(isDone).length; return did === STEPS.length ? 'All 14 steps done' : did ? `${did} of 14 steps done` : 'New here? Start with step 1, very easy'; };
+  const status = () => { const did = STEPS.filter(isDone).length; return did === STEPS.length ? 'All steps done' : did ? `${did} of ${STEPS.length} steps done` : 'From very easy to native. Start with step 1'; };
   /* The first page of the three A2 lessons: the steps come first, the long rule is folded. */
   const course = VIEWS.course5;
   VIEWS.course5 = () => {
