@@ -257,6 +257,8 @@ orgoglioso / orgogliosa|proud|Mia moglie è orgogliosa di me.|My wife is proud o
 geloso / gelosa|jealous|Marco è geloso di suo fratello.|Marco is jealous of his brother.
 imbarazzato / imbarazzata|embarrassed|Ero imbarazzato per l’errore.|I was embarrassed about the mistake.
 innamorato / innamorata|in love|Luca è innamorato di Anna.|Luca is in love with Anna.
+solo / sola|alone, lonely|Maria è sola a casa.|Maria is alone at home.
+soli / sole|alone (more than one)|Siamo soli in ufficio.|We are alone in the office.
 di buon umore|in a good mood|Oggi sono di buon umore.|Today I am in a good mood.
 di cattivo umore|in a bad mood|Il capo è di cattivo umore.|The boss is in a bad mood.
 la paura|fear|La paura è normale.|Fear is normal.
