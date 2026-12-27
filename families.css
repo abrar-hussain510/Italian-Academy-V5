@@ -19,4 +19,4 @@
 .pa-fold { margin-top: 14px; } .pa-fold summary { padding: 12px 0; font-weight: 700; cursor: pointer; }
 .pa .pa-advanced { background: #6a35c0; } .pa .pa-native { background: #14285a; } [data-theme="dark"] .pa .pa-native { background: #ffc73a; color: #14285a; } .pa-note { margin: -4px 4px 10px; font-size: 15px; line-height: 1.45; color: var(--muted); }
 .fam-forms { margin: 8px 0 0; padding: 8px 12px; border-radius: 14px; background: var(--panel-2, #e9f1fa); font-size: 17px; font-weight: 700; line-height: 1.5; }
-html:not([data-theme="dark"]) .j-tip.is-no .w { color: inherit; }
+html:not([data-theme="dark"]) .j-tip.is-no .w { color: inherit !important; }
