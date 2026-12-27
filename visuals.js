@@ -1,6 +1,11 @@
 'use strict';
 
 /* Pictures for words, the body you can tap, and small muscle maps for exercises. Data: pictures.js. */
+/* Real photo of an exercise or machine (start and end position, fading in turn). Photos: free-exercise-db, public domain. */
+function exercisePhoto(word) {
+  const id = typeof EXERCISE_PHOTOS === 'undefined' ? '' : EXERCISE_PHOTOS[word];
+  return id ? `<span class="ex-photo" aria-hidden="true"><img src="./exercise-photos/${id}-0.jpg" alt="" loading="lazy"><img class="ex-end" src="./exercise-photos/${id}-1.jpg" alt="" loading="lazy"></span>` : '';
+}
 function pic(word, scope = '') {
   const art = PIC_ART[PIC_NAMES[`${scope}/${word}`] || PIC_NAMES[word]];
   return art ? `<svg class="pic" aria-hidden="true" viewBox="0 0 ${art[0]} ${art[1]}">${art[2]}</svg>` : '';

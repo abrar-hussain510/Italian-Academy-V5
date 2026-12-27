@@ -12,6 +12,8 @@ function wordBook(book) {
 
   /* A picture of the thing, or the body with the muscles in red. */
   function wordPicture(row) {
+    const photo = exercisePhoto(row.it);
+    if (photo) return photo;
     if (row.part === 'exercises') return muscleMap(row.extra);
     if (row.part === 'muscles') return muscleMap(row.it);
     const art = pic(row.it, book.scope);
@@ -41,7 +43,7 @@ function wordBook(book) {
     <div class="j-find gw-find"><label for="${P}Query">${book.find}</label><input id="${P}Query" type="search" value="${esc(S.query)}" placeholder="${book.holder}" autocomplete="off" oninput="${P}Find(this.value)"></div>
     <div id="${P}Out" class="gw-out">${results()}</div>
     <button onclick="${P}Start('')">Quiz: everything mixed</button> <button onclick="${P}Talks()">${book.talks}</button>
-    <p class="pic-credit">Pictures: Fluent Emoji (Microsoft), Material Design Icons, Health Icons, react-native-body-highlighter, and game-icons.net by Lorc, Delapouite and contributors (CC BY 3.0).</p>`;
+    <p class="pic-credit">Exercise photos: free-exercise-db (public domain). Pictures: Fluent Emoji (Microsoft), Material Design Icons, Health Icons, react-native-body-highlighter, and game-icons.net by Lorc, Delapouite and contributors (CC BY 3.0).</p>`;
   window[P + 'Talks'] = () => { nativeTalkData.S.place = book.place; nativeTalkData.S.level = 'Mix'; go('daily4'); };
 
   /* ---------- Quiz: English to Italian, tap or speak ---------- */
