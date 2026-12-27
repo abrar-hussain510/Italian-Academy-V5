@@ -1,7 +1,7 @@
 'use strict';
 
 /* Vocabulary families: repairs, more words with an example sentence, and a page about molto, tanto, troppo and poco.
-   The categories stay as they were. */
+   Since studio-60: words that break an ending rule have their own category (Exceptions), the double categories are joined, and there are five new ones. */
 (function () {
   const row = (g, it) => familyRows.find(r => r.g === g && r.it === it);
   /* ---------- Meanings that were wrong or could mislead ---------- */
@@ -239,7 +239,142 @@ Ho capito male.|I misunderstood.`;
     [S]: 'supermercato|supermarket;farmacia|pharmacy;stadio|stadium;museo|museum;teatro|theatre;radio|radio;film|film;chilometro|kilometre;numero|number;lista|list;gruppo|group;centro|centre;parco|park;porto|port;garage|garage;taxi|taxi;autobus|bus;pasta|pasta;insalata|salad;zucchero|sugar;tè|tea;vino|wine;paziente|patient;codice|code;etichetta|label;catalogo|catalogue;ordine|order',
     [F]: 'camera|bedroom, room (not a photo camera);confetti|sugared almonds (not paper confetti);pretendere|to demand, to expect (not “pretend”);attendere|to wait for (not “attend”);eventualmente|if needed, possibly (not “eventually”);parcheggio|car park, parking space;annoiato|bored (annoyed = infastidito);caldo|hot (not “cold”: freddo);magazzino|warehouse (a magazine = una rivista);crudo|raw (not “crude”);delusione|disappointment (not “delusion”);educato|polite (educated = istruito);firma|signature (a firm = un’azienda);gentile|kind (not “gentle”: delicato);grosso|big (gross weight = peso lordo);novella|short story (a novel = un romanzo);peperoni|bell peppers (the sausage = salame piccante);rumore|noise (a rumour = una voce);simpatico|nice, friendly (not “sympathetic”: comprensivo);straniero|foreigner (a stranger = uno sconosciuto);bravo|good at something (brave = coraggioso);incidente|accident (not only “incident”);casuale|random, by chance (casual clothes = casual, informale);patente|driving licence (a patent = un brevetto);domanda|question / market demand;ultimamente|lately (ultimately = alla fine);assumere|to hire (to assume = supporre);tasto|key, button (taste = gusto);cantina|cellar (a canteen = una mensa);rata|instalment (a rate = un tasso);sopportare|to bear, to put up with (to support = sostenere)'
   };
-  const after = {}; familyRows.forEach((r, i) => { after[r.g] = i; });
+
+  /* ---------- New categories ---------- */
+  const TOPICS = {
+    'Feelings': `felice|happy|Sono felice di vederti.|I am happy to see you.
+triste|sad|Oggi Sofia è triste.|Today Sofia is sad.
+contento / contenta|glad, pleased|Sono contento del mio lavoro.|I am pleased with my job.
+arrabbiato / arrabbiata|angry|Il cliente è arrabbiato.|The customer is angry.
+stanco / stanca|tired|Stasera sono stanco.|This evening I am tired.
+preoccupato / preoccupata|worried|Sono preoccupato per l’esame.|I am worried about the exam.
+nervoso / nervosa|nervous|Prima del colloquio sono nervoso.|Before the interview I am nervous.
+tranquillo / tranquilla|calm|Stai tranquillo, va tutto bene.|Stay calm, everything is fine.
+annoiato / annoiata|bored|I bambini sono annoiati.|The children are bored.
+sorpreso / sorpresa|surprised|Sono sorpreso della notizia.|I am surprised by the news.
+deluso / delusa|disappointed|Siamo delusi del servizio.|We are disappointed with the service.
+orgoglioso / orgogliosa|proud|Mia moglie è orgogliosa di me.|My wife is proud of me.
+geloso / gelosa|jealous|Marco è geloso di suo fratello.|Marco is jealous of his brother.
+imbarazzato / imbarazzata|embarrassed|Ero imbarazzato per l’errore.|I was embarrassed about the mistake.
+innamorato / innamorata|in love|Luca è innamorato di Anna.|Luca is in love with Anna.
+di buon umore|in a good mood|Oggi sono di buon umore.|Today I am in a good mood.
+di cattivo umore|in a bad mood|Il capo è di cattivo umore.|The boss is in a bad mood.
+la paura|fear|La paura è normale.|Fear is normal.
+la gioia|joy|Che gioia vederti!|What a joy to see you!
+la rabbia|anger|Parla senza rabbia.|Speak without anger.
+la noia|boredom|Che noia questo film!|How boring this film is!
+la speranza|hope|C’è ancora speranza.|There is still hope.
+la fiducia|trust|Ho fiducia in te.|I trust you.
+sentirsi|to feel|Come ti senti oggi?|How do you feel today?
+piangere|to cry|Il bambino piange.|The child is crying.
+ridere|to laugh|Mi fai ridere!|You make me laugh!
+mi manca|I miss (one person)|Mi manca la mia famiglia.|I miss my family.`,
+    'Weather': `il sole|the sun|Oggi c’è il sole.|Today it is sunny.
+la pioggia|the rain|La pioggia è forte.|The rain is heavy.
+la neve|the snow|In montagna c’è la neve.|There is snow in the mountains.
+il vento|the wind|C’è molto vento.|It is very windy.
+la nebbia|the fog|A novembre c’è spesso la nebbia.|In November there is often fog.
+la nuvola|the cloud|Non c’è una nuvola nel cielo.|There isn’t a cloud in the sky.
+nuvoloso|cloudy|Il cielo è nuvoloso.|The sky is cloudy.
+sereno|clear (sky)|Domani il cielo sarà sereno.|Tomorrow the sky will be clear.
+il temporale|the thunderstorm|Stanotte c’è stato un temporale.|Last night there was a thunderstorm.
+il ghiaccio|the ice|Attento, c’è ghiaccio sulla strada.|Careful, there is ice on the road.
+la temperatura|the temperature|La temperatura scende di notte.|The temperature drops at night.
+fa caldo|it is hot|D’estate fa caldo.|In summer it is hot.
+fa freddo|it is cold|Fa freddo, metti la giacca.|It is cold, put on your jacket.
+fa fresco|it is cool|La sera fa fresco.|In the evening it is cool.
+piove|it is raining|Piove, prendi l’ombrello.|It is raining, take the umbrella.
+nevica|it is snowing|Guarda, nevica!|Look, it’s snowing!
+tira vento|it is windy|Oggi tira vento.|It is windy today.
+bel tempo|good weather|Con il bel tempo andiamo al lago.|In good weather we go to the lake.
+brutto tempo|bad weather|Restiamo a casa per il brutto tempo.|We are staying at home because of the bad weather.
+umido|humid, damp|D’estate qui è umido.|In summer it is humid here.
+le previsioni del tempo|the weather forecast|Hai visto le previsioni del tempo?|Have you seen the weather forecast?
+la primavera|spring|In primavera ci sono i fiori.|In spring there are flowers.
+l’estate|summer|L’estate è la mia stagione preferita.|Summer is my favourite season.
+l’autunno|autumn|In autunno piove spesso.|In autumn it often rains.
+l’inverno|winter|L’inverno qui è lungo.|Winter here is long.`,
+    'Health': `la salute|health|La salute è importante.|Health is important.
+il medico di base|the family doctor|Devo chiamare il medico di base.|I must call my family doctor.
+la ricetta|the prescription (also: recipe)|Ho bisogno di una ricetta.|I need a prescription.
+la farmacia|the pharmacy|La farmacia chiude alle otto.|The pharmacy closes at eight.
+il pronto soccorso|the emergency room|Dov’è il pronto soccorso?|Where is the emergency room?
+l’appuntamento|the appointment|Vorrei prendere un appuntamento.|I would like to make an appointment.
+la visita|the medical examination|La visita è alle nove.|The examination is at nine.
+gli esami del sangue|the blood tests|Domani faccio gli esami del sangue.|Tomorrow I am having blood tests.
+la febbre|the fever|Mio figlio ha la febbre.|My son has a fever.
+la tosse|the cough|Ho la tosse da tre giorni.|I have had a cough for three days.
+il raffreddore|the cold (illness)|Ho il raffreddore.|I have a cold.
+l’influenza|the flu|Sono a letto con l’influenza.|I am in bed with the flu.
+il mal di testa|the headache|Ho mal di testa.|I have a headache.
+il mal di gola|the sore throat|Ho mal di gola.|I have a sore throat.
+il mal di schiena|the back pain|Il mal di schiena è forte.|The back pain is strong.
+mi fa male|it hurts (one part)|Mi fa male la gamba.|My leg hurts.
+mi fanno male|they hurt (more parts)|Mi fanno male i piedi.|My feet hurt.
+il dolore|the pain|Il dolore è passato.|The pain is gone.
+allergico / allergica|allergic|Sono allergico alle noci.|I am allergic to walnuts.
+malato / malata|ill|Oggi sono malato.|I am ill today.
+guarire|to get better, to recover|Spero di guarire presto.|I hope to recover soon.
+la tessera sanitaria|the health card|Mi dà la tessera sanitaria?|Can you give me your health card?
+la pressione|blood pressure|Il medico misura la pressione.|The doctor measures the blood pressure.
+la ferita|the wound|La ferita è piccola.|The wound is small.
+il certificato medico|the medical certificate|Serve un certificato medico.|A medical certificate is needed.`,
+    'Money and documents': `i soldi|the money (always plural)|I soldi sono sul tavolo.|The money is on the table.
+il contante|cash|Pago in contanti.|I pay in cash.
+la carta di credito|the credit card|Posso pagare con la carta di credito?|Can I pay by credit card?
+il conto|the bill / the account|Il conto, per favore.|The bill, please.
+lo scontrino|the receipt|Vuole lo scontrino?|Would you like the receipt?
+la fattura|the invoice|La fattura è pronta.|The invoice is ready.
+il resto|the change (money)|Ecco il resto.|Here is your change.
+lo sconto|the discount|C’è uno sconto del dieci per cento.|There is a ten per cent discount.
+lo stipendio|the salary|Lo stipendio arriva il dieci.|The salary arrives on the tenth.
+la busta paga|the payslip|Ho ricevuto la busta paga.|I have received the payslip.
+le tasse|the taxes|Devo pagare le tasse.|I must pay the taxes.
+l’affitto|the rent|L’affitto è caro.|The rent is expensive.
+la bolletta|the utility bill|È arrivata la bolletta della luce.|The electricity bill has arrived.
+il bonifico|the bank transfer|Faccio il bonifico domani.|I’ll make the transfer tomorrow.
+risparmiare|to save (money)|Voglio risparmiare un po’.|I want to save a little.
+prestare|to lend|Mi puoi prestare dieci euro?|Can you lend me ten euros?
+la carta d’identità|the identity card|Mi fa vedere la carta d’identità?|Can you show me your identity card?
+il permesso di soggiorno|the residence permit|Devo rinnovare il permesso di soggiorno.|I have to renew the residence permit.
+il codice fiscale|the tax code|Qual è il suo codice fiscale?|What is your tax code?
+il passaporto|the passport|Il passaporto è scaduto.|The passport has expired.
+il modulo|the form|Compili questo modulo, per favore.|Fill in this form, please.
+la firma|the signature|Manca la firma.|The signature is missing.
+la scadenza|the expiry date, the deadline|Controlla la scadenza del documento.|Check the document’s expiry date.
+rinnovare|to renew|Dove posso rinnovare la patente?|Where can I renew my driving licence?
+il Comune|the town hall|Vado in Comune per un certificato.|I’m going to the town hall for a certificate.
+la marca da bollo|the revenue stamp|Serve una marca da bollo.|A revenue stamp is needed.`,
+    'Work and warehouse': `il magazzino|the warehouse|Il magazzino è pieno.|The warehouse is full.
+le scorte|the stock|Le scorte sono basse.|Stock is low.
+la giacenza|the stock on hand|Controllo la giacenza ogni lunedì.|I check the stock on hand every Monday.
+l’inventario|the stock count, inventory|Facciamo l’inventario due volte all’anno.|We do the stock count twice a year.
+la merce|the goods|La merce arriva domani.|The goods arrive tomorrow.
+la consegna|the delivery|La consegna è in ritardo.|The delivery is late.
+la spedizione|the shipment|La spedizione parte stasera.|The shipment leaves this evening.
+il fornitore|the supplier|Chiamo subito il fornitore.|I’ll call the supplier at once.
+l’ordine|the order|L’ordine è confermato.|The order is confirmed.
+lo scaffale|the shelf|Metti le scatole sullo scaffale.|Put the boxes on the shelf.
+il bancale|the pallet|Il bancale è troppo alto.|The pallet is too high.
+il carrello elevatore|the forklift|Sai guidare il carrello elevatore?|Can you drive the forklift?
+il codice a barre|the barcode|Leggi il codice a barre.|Read the barcode.
+il reparto|the department|Lavoro nel reparto vendite.|I work in the sales department.
+il turno|the shift|Ho il turno di notte.|I am on the night shift.
+lo straordinario|overtime|Oggi faccio lo straordinario.|I’m doing overtime today.
+le ferie|holidays from work|Ad agosto sono in ferie.|In August I am on holiday.
+il collega|the colleague|Il mio collega è gentile.|My colleague is kind.
+il capo|the boss|Il capo vuole parlarti.|The boss wants to talk to you.
+la riunione|the meeting|La riunione è alle dieci.|The meeting is at ten.
+il colloquio|the job interview|Domani ho un colloquio.|Tomorrow I have a job interview.
+il contratto a tempo determinato|the fixed-term contract|Ho un contratto a tempo determinato.|I have a fixed-term contract.
+il contratto a tempo indeterminato|the permanent contract|Cerco un contratto a tempo indeterminato.|I’m looking for a permanent contract.
+assumere|to hire|L’azienda assume nuovi lavoratori.|The company is hiring new workers.
+esaurito|sold out, out of stock|Il prodotto è esaurito.|The product is out of stock.
+la previsione della domanda|the demand forecast|La previsione della domanda è più precisa.|The demand forecast is more accurate.
+il riordino|the reorder|Il sistema prepara il riordino.|The system prepares the reorder.
+i guanti|the gloves|Metti sempre i guanti.|Always wear your gloves.
+le scarpe antinfortunistiche|the safety shoes|Le scarpe antinfortunistiche sono obbligatorie.|Safety shoes are compulsory.`
+  };
   const fresh = [], put = (g, it, en, type, ex, exEn, note) => { if (familyRows.some(r => r.g === g && r.it.toLowerCase() === it.toLowerCase() && r.it === it)) return; fresh.push({g, it, en, type}); if (ex) helperExamples[g + '|' + it] = [note || '', [[ex, exEn]]]; };
   const lines = t => t.split('\n').map(l => l.split('|'));
   Object.entries(PATTERN).forEach(([g, t]) => t.split(';').forEach(x => { const [it, en] = x.split('|'); put(g, it, en, 'Word patterns'); }));
@@ -247,8 +382,20 @@ Ho capito male.|I misunderstood.`;
   lines(NATIVE).forEach(([it, en]) => put('Native expressions', it, en, 'Native expressions'));
   Object.entries(EVERY).forEach(([g, t]) => lines(t).forEach(([it, en, ex, exEn]) => { put('Everyday · ' + g, it, en, 'Everyday words', ex, exEn); everyday6.push([g, it, en, ex, exEn]); }));
   everyday6.forEach(([g, it, , ex, exEn]) => { helperExamples[`Everyday · ${g}|${it}`] ||= ['', [[ex, exEn]]]; });
+  Object.entries(TOPICS).forEach(([g, t]) => { lines(t).forEach(([it, en, ex, exEn]) => put(g, it, en, 'Everyday words', ex, exEn)); });
+  Object.assign(familyIcons, {'Exceptions': '❗', 'Feelings': '😊', 'Weather': '🌦️', 'Health': '🩺', 'Money and documents': '💶', 'Work and warehouse': '📦', 'Place and direction': '🧭', 'Everyday · Speed': '⚡', 'Everyday · Size': '📏', 'Everyday · Quality': '✨', 'Everyday · Manner': '🙂'});
+  familyRows.push(...fresh);
+  /* Words that do not follow the ending rule of their group: one category for all. */
+  const move = (r, g) => { const a = r.g + '|' + r.it, b = g + '|' + r.it; if (helperExamples[a]) { const old = helperExamples[b]; helperExamples[b] = old ? [old[0] || helperExamples[a][0], [...old[1], ...helperExamples[a][1].filter(x => !old[1].some(y => y[0] === x[0]))]] : helperExamples[a]; delete helperExamples[a]; } r.g = g; };
+  const ENDS = {'-tion → -zione': /zione$/, '-ation → -azione': /azione$/, '-sion → -sione': /sione$/, '-ity → -ità': /t[àù]$/, '-ment → -mento': /mento$/, '-ance/-ence → -anza/-enza': /[ae]nza$/, '-able/-ible → -abile/-ibile': /[ai]bile$/, '-ous → -oso': /oso$/, '-ive → -ivo': /ivo$/, '-al/-ic → -ale/-ico': /(ale|ile|ico)$/, '-ism/-ist → -ismo/-ista': /is(mo|ta)$/, '-logy/-graphy → -logia/-grafia': /(logia|grafia)$/, '-ary/-ory → -ario/-orio': /[ao]rio$/, '-ly → -mente': /mente$/, '-or/-er → -ore': /ore$/, '-ure → -ura': /ura$/};
+  familyRows.forEach(r => { const end = ENDS[r.g]; if (!end || end.test(r.it.replace(/ \(.*$/, ''))) return; const [en, it] = r.g.split(' → '); move(r, 'Exceptions'); helperExamples['Exceptions|' + r.it] = [`In English it looks like a ${en} word, but in Italian it does not end in ${it}.`, []]; });
+  /* Double categories become one, and a word that was in both gets one line. */
+  const JOIN = {'Everyday · Time': 'Time', 'Everyday · Quantity': 'Quantity', 'Place': 'Place and direction', 'Everyday · Direction': 'Place and direction', 'Everyday · Distance': 'Place and direction'}, seen = new Map(), all0 = [];
+  const parts = t => t.split(/\s*[/,]\s*/).map(x => x.trim()).filter(Boolean);
+  familyRows.forEach(r => { if (JOIN[r.g]) move(r, JOIN[r.g]); const key = r.g + '|' + r.it, old = seen.get(key); if (old) { const have = parts(old.en), more = parts(r.en).filter(x => !have.includes(x)); if (more.length && !/\(/.test(old.en + r.en)) old.en = [...have, ...more].join(' / '); return; } seen.set(key, r); all0.push(r); });
+  const kept = familyGroups.slice(1).map(g => JOIN[g] || g).filter((g, i, a) => a.indexOf(g) === i); kept.splice(kept.indexOf('Similar'), 0, 'Exceptions'); kept.push(...Object.keys(TOPICS)); familyGroups.splice(1, familyGroups.length, ...kept);
   /* New words go to the end of their own category. */
-  const order = familyGroups.slice(1), all = [...familyRows, ...fresh].map((r, i) => [r, i]).sort((a, b) => order.indexOf(a[0].g) - order.indexOf(b[0].g) || a[1] - b[1]).map(x => x[0]); const so = all.find(r => r.g === 'Quantity' && r.it === 'tanto'); all.splice(all.indexOf(so), 1); all.splice(all.findIndex(r => r.g === 'Quantity' && r.it === 'molto') + 1, 0, so); familyRows.splice(0, familyRows.length, ...all);
+  const order = kept, all = all0.map((r, i) => [r, i]).sort((a, b) => order.indexOf(a[0].g) - order.indexOf(b[0].g) || a[1] - b[1]).map(x => x[0]); const so = all.find(r => r.g === 'Quantity' && r.it === 'tanto'); all.splice(all.indexOf(so), 1); all.splice(all.findIndex(r => r.g === 'Quantity' && r.it === 'molto') + 1, 0, so); familyRows.splice(0, familyRows.length, ...all);
   Object.assign(helperExamples, {
     'Quantity|molto': ['Before a thing it changes: molto, molta, molti, molte. After a verb, or before “bello, tardi…”, it never changes.', [['Ho molto tempo.', 'I have a lot of time.'], ['Ho molta fame.', 'I am very hungry.'], ['Lavoro molto.', 'I work a lot.'], ['Maria è molto gentile.', 'Maria is very kind.']]],
     'Quantity|tanto': ['Like molto, but with more feeling: “so much”. It changes in the same way: tanto, tanta, tanti, tante.', [['Ho tanto lavoro oggi.', 'I have a lot of work today.'], ['C’è tanta gente!', 'There are so many people!'], ['Ti voglio tanto bene.', 'I love you so much.']]],
@@ -257,6 +404,7 @@ Ho capito male.|I misunderstood.`;
   });
 
   /* ---------- Molto, tanto, troppo, poco ---------- */
+  const MUCH = 'Molto, tanto, troppo, poco';
   const TABLE = [['molto', 'a lot', 'molto pane', 'molta acqua', 'molti amici', 'molte persone'], ['tanto', 'so much', 'tanto pane', 'tanta acqua', 'tanti amici', 'tante persone'], ['troppo', 'too much', 'troppo pane', 'troppa acqua', 'troppi amici', 'troppe persone'], ['poco', 'little', 'poco pane', 'poca acqua', 'pochi amici', 'poche persone']];
   const QUIZ = [
     ['Ho ___ amici a Milano.', 'I have many friends in Milan.', ['molti', 'molto', 'molte'], 'Amici is a thing you can count, masculine and plural, so it changes: molti.'],
@@ -270,22 +418,33 @@ Ho capito male.|I misunderstood.`;
     ['Bevo ___ acqua.', 'I drink a lot of water.', ['molta', 'molto', 'molti'], 'Acqua is a thing, feminine and singular: molta acqua.'],
     ['Le ragazze sono ___ brave.', 'The girls are very good.', ['molto', 'molte', 'molta'], 'Brave tells how they are, so molto stays the same, also for many girls.'],
     ['Ho ___ fame!', 'I am so hungry!', ['tanta', 'tanto', 'tante'], 'In Italian you “have hunger”. La fame is a feminine thing: tanta fame.'],
-    ['Costa ___ .', 'It costs too much.', ['troppo', 'troppa', 'troppi'], 'After a verb it never changes: costa troppo.']
+    ['Costa ___ .', 'It costs too much.', ['troppo', 'troppa', 'troppi'], 'After a verb it never changes: costa troppo.'],
+    ['Ci sono ___ scatole in magazzino.', 'There are many boxes in the warehouse.', ['molte', 'molti', 'molto'], 'Scatole is a thing, feminine and plural: molte scatole.'],
+    ['Ho ___ esperienza nel commercio.', 'I have a lot of experience in retail.', ['molta', 'molto', 'molte'], 'Esperienza is feminine and singular: molta esperienza.'],
+    ['Oggi ho ___ lavoro.', 'Today I have a lot of work.', ['molto', 'molta', 'molti'], 'Lavoro is masculine and singular here, so: molto lavoro.'],
+    ['Il treno è ___ lento.', 'The train is too slow.', ['troppo', 'troppi', 'troppa'], 'Lento tells how the train is, so troppo stays the same.'],
+    ['I miei figli mangiano ___ .', 'My children eat little.', ['poco', 'pochi', 'poca'], 'After a verb it never changes, also for many people: mangiano poco.'],
+    ['Oggi ci sono ___ clienti.', 'Today there are few customers.', ['pochi', 'poco', 'poche'], 'Clienti is masculine and plural: pochi clienti. We write “ch” to keep the hard sound.'],
+    ['Abbiamo ___ informazioni.', 'We have few pieces of information.', ['poche', 'pochi', 'poco'], 'Informazioni is feminine and plural: poche informazioni.'],
+    ['Ti ringrazio ___ .', 'Thank you so much.', ['tanto', 'tanta', 'tanti'], 'After a verb it never changes: ti ringrazio tanto.'],
+    ['Nel caffè c’è ___ zucchero.', 'There is too much sugar in the coffee.', ['troppo', 'troppa', 'troppi'], 'Zucchero is masculine and singular: troppo zucchero.'],
+    ['Ho ___ sete!', 'I am so thirsty!', ['tanta', 'tanto', 'tanti'], 'La sete is a feminine thing: tanta sete.'],
+    ['I prezzi sono ___ alti.', 'The prices are very high.', ['molto', 'molti', 'molte'], 'Alti tells how the prices are, so molto does not change.'],
+    ['Ho ___ domande.', 'I have so many questions.', ['tante', 'tanti', 'tanto'], 'Domande is feminine and plural: tante domande.'],
+    ['Parlo ___ italiano.', 'I speak a little Italian.', ['un po’ di', 'poca', 'pochi'], 'Un po’ di = a little. Good for an interview: it sounds positive.'],
+    ['La merce arriva ___ tardi.', 'The goods arrive too late.', ['troppo', 'troppa', 'troppe'], 'Tardi is not a thing, so troppo does not change.'],
+    ['Ho ___ soldi.', 'I have little money.', ['pochi', 'poco', 'poca'], 'Soldi is always plural in Italian: pochi soldi.'],
+    ['Studio ___ la sera.', 'I study a lot in the evening.', ['molto', 'molta', 'molte'], 'It goes with the verb (studio), not with la sera, so it does not change.'],
+    ['C’è ___ traffico stamattina.', 'There is so much traffic this morning.', ['tanto', 'tanta', 'tanti'], 'Traffico is masculine and singular: tanto traffico.'],
+    ['Lei è ___ brava nel suo lavoro.', 'She is very good at her job.', ['molto', 'molta', 'molti'], 'Brava tells how she is, so molto does not change, also for a woman.'],
+    ['Fa ___ caldo oggi.', 'It is too hot today.', ['troppo', 'troppa', 'troppe'], 'In “fa caldo”, troppo never changes.'],
+    ['Lavoro qui da ___ anni.', 'I have worked here for many years.', ['molti', 'molto', 'molte'], 'Anni is masculine and plural: molti anni.'],
+    ['Ho ___ pazienza con i bambini.', 'I have a lot of patience with children.', ['molta', 'molto', 'molti'], 'Pazienza is feminine and singular: molta pazienza.'],
+    ['Queste scarpe sono ___ piccole.', 'These shoes are too small.', ['troppo', 'troppe', 'troppi'], 'Piccole tells how the shoes are, so troppo does not change.'],
+    ['Vado ___ al cinema.', 'I seldom go to the cinema.', ['poco', 'poca', 'pochi'], 'After a verb it never changes: vado poco.'],
+    ['Grazie, sei ___ gentile!', 'Thank you, you are so kind!', ['tanto', 'tanta', 'tanti'], 'Gentile tells how the person is, so tanto does not change.']
   ];
-  let at = -1, good = 0, order2 = [], picks = [], picked = null;
-  const say = t => t.replace(' .', '.');
-  const next = () => { at++; picked = null; picks = [...QUIZ[order2[at]]?.[2] || []].sort(() => Math.random() - .5); };
-  window.muchStart = () => { order2 = QUIZ.map((_, i) => i).sort(() => Math.random() - .5); at = -1; good = 0; next(); render(); document.querySelector('.mu-quiz')?.scrollIntoView({block: 'center'}); };
-  window.muchNext = () => { next(); render(); document.querySelector('.mu-quiz')?.scrollIntoView({block: 'center'}); };
-  window.muchPick = i => { if (picked !== null) return; picked = i; const right = picks[i] === QUIZ[order2[at]][2][0]; if (right) good++; state.attempts = (state.attempts || 0) + 1; if (right) { state.correct = (state.correct || 0) + 1; addXP(1); } render(); document.querySelector('.mu-quiz .j-tip')?.scrollIntoView({block: 'nearest'}); };
-  function quiz() {
-    if (at < 0) return `<button class="mu-go" onclick="muchStart()">Practise: 12 sentences</button>`;
-    if (at >= QUIZ.length) return `<h2>${good} of ${QUIZ.length} right</h2><p>${good > 9 ? 'Bravo! Now you know them.' : 'Good start. Read the two rules again, then try once more.'}</p><button class="mu-go" onclick="muchStart()">Again</button>`;
-    const q = QUIZ[order2[at]], right = q[2][0], full = say(q[0].replace('___', right));
-    return `<p class="muted">${at + 1} of ${QUIZ.length}</p><p class="mu-q" lang="it" data-plain>${esc(say(q[0])).replace('___', picked === null ? '<span class="mu-gap" role="img" aria-label="missing word"></span>' : `<b>${esc(right)}</b>`)}</p><p class="muted">${esc(q[1])}</p>
-      <div class="mu-opts">${picks.map((o, i) => `<button lang="it" data-plain ${picked !== null ? 'disabled' : ''} class="${picked === null ? '' : o === right ? 'is-right' : i === picked ? 'is-wrong' : ''}" onclick="muchPick(${i})">${esc(o)}</button>`).join('')}</div>
-      ${picked === null ? '' : `<div class="j-tip ${picks[picked] === right ? 'is-ok' : 'is-no'}" role="status"><b>${picks[picked] === right ? 'Right!' : `It is “${esc(right)}”.`}</b> ${esc(q[3])} ${audioBtn(full)}</div><button class="mu-go" onclick="muchNext()">${at + 1 < QUIZ.length ? 'Next' : 'See my result'}</button>`}`;
-  }
+  window.muchQuestions = QUIZ;
   const line = (it, en) => `<li><b lang="it">${esc(it)}</b> ${audioBtn(it)}<span>${esc(en)}</span></li>`;
   VIEWS.muchmany = () => `<section class="card mu"><h1>Molto, tanto, troppo, poco</h1><p>Look at the word that comes <b>after</b>. Is it a thing? Then change it. Is it not a thing? Then never change it.</p></section>
     <section class="card mu"><h2>1. Before a thing: it changes</h2><p>It takes the same ending as the thing.</p><div class="mu-wrap" tabindex="0" role="region" aria-label="Table of endings"><table data-plain><thead><tr><th scope="col">il</th><th scope="col">la</th><th scope="col">i</th><th scope="col">le</th></tr></thead><tbody>${TABLE.map(r => `<tr class="mu-row"><th colspan="4" scope="rowgroup">${r[0]}: ${r[1]}</th></tr><tr>${r.slice(2).map(x => { const [a, b] = x.split(' '); return `<td lang="it"><b>${a}</b> ${b}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div></section>
@@ -294,7 +453,7 @@ Ho capito male.|I misunderstood.`;
       <p>Some phrases are fixed:</p><ul>${[['Ti voglio tanto bene.', 'I love you so much. (family, friends)'], ['Ogni tanto vado al cinema.', 'Now and then I go to the cinema.'], ['Grazie tante!', 'Thanks a lot!']].map(x => line(...x)).join('')}</ul></section>
     <section class="card mu"><h2>Poco or un po’?</h2><ul>${[['Ho poco tempo.', 'I have little time. It is not enough.'], ['Ho un po’ di tempo.', 'I have a little time. It is enough.']].map(x => line(...x)).join('')}</ul></section>
     <section class="card mu"><h2>These never change</h2><ul>${[['abbastanza pane, abbastanza amici', 'enough bread, enough friends'], ['più acqua, più libri', 'more water, more books'], ['meno traffico, meno macchine', 'less traffic, fewer cars'], ['qualche giorno', 'some days (always a singular word)']].map(x => line(...x)).join('')}</ul></section>
-    <section class="card mu mu-quiz">${quiz()}</section>`;
+    <section class="card mu mu-quiz"><h2>Practise</h2><p>${QUIZ.length} sentences. The ones you miss come back until you know them.</p><button class="mu-go" onclick="fqStart('${MUCH}')">Start the quiz</button></section>`;
   const oldMarkup = familyMarkup;
-  familyMarkup = () => { const q = familyQuery.toLowerCase().trim(); return (familyFilter === 'Quantity' || familyFilter === 'Everyday · Quantity' || /^(molt|tant|tropp|poc)/.test(q) ? `<section class="card mu"><h2>Molto, tanto, troppo, poco</h2><p>When do they change? Two simple rules, examples and practice.</p><button class="mu-go" onclick="go('muchmany')">Learn them</button></section>` : '') + oldMarkup(); };
+  familyMarkup = () => { const q = familyQuery.toLowerCase().trim(); return (familyFilter === 'Quantity' || /^(molt|tant|tropp|poc)/.test(q) ? `<section class="card mu"><h2>Molto, tanto, troppo, poco</h2><p>When do they change? Two simple rules, examples and practice.</p><button class="mu-go" onclick="go('muchmany')">Learn them</button></section>` : '') + oldMarkup(); };
 })();

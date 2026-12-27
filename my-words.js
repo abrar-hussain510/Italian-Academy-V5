@@ -41,6 +41,7 @@
     const own = (it, base) => bad => { const old = saved()[it] || base, next = memoryNext(old.last ? old : null, !bad); saved()[it] = {...old, ...next, due: Date.now() + (next.interval ? next.interval * DAY : 600000)}; };
     for (const [it, word] of Object.entries(saved())) if (word) add(it, word.en, word, own(it), {ex: word.ex, exEn: word.exEn, star: true});
     for (const it of state.fav || []) { if (saved()[it]) continue; const verb = VERBS.find(item => item.it === it); if (verb) { const base = {en: 'to ' + verb.en.replace(/^to /, ''), at: 0}; add(it, base.en, {}, own(it, base), {star: true}); } }
+    for (const word of window.famQuiz?.studied() || []) add(word.it, word.en, word.rec, word.plan, {ex: word.ex, exEn: word.exEn});
     return [...words.values()].map(word => {
       const {rec} = word, days = daysOf(rec), fresh = !rec.last && !rec.box && !rec.interval && !rec.due;
       return {...word, days, due: fresh ? 0 : Number(rec.due) || 0, ready: fresh || (Number(rec.due) || 0) <= now, fails: Number(rec.f) || 0, kind: fresh ? 'new' : days >= KNOWN ? 'known' : 'learning', hard: !fresh && ((Number(rec.f) || 0) > 1 || (Number(rec.f) || 0) > 0 && days < KNOWN || !days && !!rec.last)};
@@ -189,6 +190,6 @@
   PAGES.push({id: 'mywords', label: 'My words', icon: ''}, {id: 'mywordsrun', label: 'My words', icon: ''});
   const words8 = VIEWS.words8;
   VIEWS.words8 = () => { const all = list(), ready = all.filter(word => word.ready).length; return words8().replace('<div class="l-boxes">', `<button class="mw-door" onclick="go('mywords')"><img src="./tino/icons/words.webp" alt="" width="64" height="64"><span><b>My words</b><small>${all.length ? `${all.length} ${all.length === 1 ? 'word' : 'words'}${ready ? `, ${ready} ready now` : ', all done for now'}` : 'Every word you learn, in one place'}</small></span></button><div class="l-boxes">`); };
-  const drawn = render; render = function () { drawn.apply(this, arguments); document.body.classList.toggle('j-focus', ['session7', 'fastrun', 'mywordsrun'].includes(current)); try { stars(); } catch (err) { console.warn(err); } };
+  const drawn = render; render = function () { drawn.apply(this, arguments); document.body.classList.toggle('j-focus', ['session7', 'fastrun', 'mywordsrun', 'famrun'].includes(current)); try { stars(); } catch (err) { console.warn(err); } };
   window.myWords = {list, sheet, star, dict, get run() { return run; }};
 })();
