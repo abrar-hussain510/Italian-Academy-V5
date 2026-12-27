@@ -71,8 +71,9 @@
     for (const row of globalIndex) { const points = score(row, q, words); if (points) hits.push([points - (row.vi !== undefined && row.ti !== undefined && row.detail !== 'Infinitive' ? 8 : 0) - Math.min(row.it.length, 60) / 12, row]); }
     hits.sort((x, y) => y[0] - x[0]);
     globalHits = hits.slice(0, 60).map(hit => hit[1]);
-    out.innerHTML = hits.length ? `<p class="muted">${hits.length > 60 ? `${hits.length} results, the best 60 first` : `${hits.length} result${hits.length > 1 ? 's' : ''}`}. Tap one to open it.</p><div class="sa-list">${globalHits.map((row, i) => `<div class="sa-row"><button onclick="globalOpen(${i})">${row.art ? `<em class="pic-tile">${row.art}</em>` : ''}<span><b lang="it">${esc(row.art ? '' : row.em || '')} ${esc(row.it)}</b><span class="sa-en">${esc(row.en)}</span><small>${esc(row.detail || PAGES.find(page => page.id === row.page)?.label || '')}</small></span></button>${audioBtn(row.it)}</div>`).join('')}</div>`
-      : '<p>Nothing found. Try one word, in English or Italian.</p>';
+    const whole = $('globalQuery').value.trim(), ask = whole.split(/\s+/).length > 2 ? `<button class="sa-tr" onclick="trOpen($('globalQuery').value)"><b>Translate this sentence</b><span>${esc(whole)}</span></button>` : '';
+    out.innerHTML = ask + (hits.length ? `<p class="muted">${hits.length > 60 ? `${hits.length} results, the best 60 first` : `${hits.length} result${hits.length > 1 ? 's' : ''}`}. Tap one to open it.</p><div class="sa-list">${globalHits.map((row, i) => `<div class="sa-row"><button onclick="globalOpen(${i})">${row.art ? `<em class="pic-tile">${row.art}</em>` : ''}<span><b lang="it">${esc(row.art ? '' : row.em || '')} ${esc(row.it)}</b><span class="sa-en">${esc(row.en)}</span><small>${esc(row.detail || PAGES.find(page => page.id === row.page)?.label || '')}</small></span></button>${audioBtn(row.it)}</div>`).join('')}</div>`
+      : '<p>Nothing found. Try one word, in English or Italian.</p>');
   };
   globalOpen = function (index) {
     const row = globalHits[index];

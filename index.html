@@ -166,6 +166,7 @@ html{scroll-padding-bottom:85px}
 <link rel="stylesheet" href="./my-words.css">
 <link rel="stylesheet" href="./jobs.css">
 <link rel="stylesheet" href="./coach.css">
+<link rel="stylesheet" href="./translator.css">
 <link rel="stylesheet" href="./craft.css">
 
 
@@ -2006,6 +2007,20 @@ function englishForm(v,t,p,full=false){
  if(t===1){aux=have;verb=f[2]+tail;}if(t===2)aux='will';if(t===3){aux='used to';if(q||neg){aux='did';verb='use to '+w+tail;}}if(t===4)aux='would';if(t===5){aux=be;verb=f[3]+tail;}if(t===6){aux='had';verb=f[2]+tail;}if(t===7){aux='will';verb='have '+f[2]+tail;}
  let out=q?`${aux} ${sub}${neg?' not':''} ${verb}`:`${sub} ${aux}${neg?' not':''} ${verb}`;out=out.replace(/\s+/g,' ').trim();if(full){out+=' '+(CTX_EN[v.it]||'')+' '+['today','yesterday','tomorrow','usually','gladly','right now','before the meeting','by tomorrow'][t];if(t===1&&!neg&&!q)out=sub+' '+f[1]+tail+' '+(CTX_EN[v.it]||'')+' yesterday';}out=out.replace(/\s+/g,' ').trim();return out.charAt(0).toUpperCase()+out.slice(1)+(q?'?':'');
 }
+/* Verbs that only a thing or the weather can do: “it happens”, never “you happen”. For a person Italian says “mi succede” (it happens to me). */
+const THING_VERBS={succedere:'to',accadere:'to',capitare:'to',bastare:'for',occorrere:'for',bisognare:'',piovere:'',nevicare:'',grandinare:'',tuonare:''};
+window.thingVerb=it=>Object.prototype.hasOwnProperty.call(THING_VERBS,it);
+{const plainEnglish=englishForm;
+englishForm=function(v,t,p,full=false){
+  if(!thingVerb(v.it))return plainEnglish(v,t,p,full);
+  const link=THING_VERBS[v.it],it=()=>plainEnglish(v,t,2,full).replace(/\b[Ss]?[Hh]e\b/,m=>/^[HS]/.test(m)?'It':'it');
+  if(p===2)return it();if(p===5)return link?plainEnglish(v,t,5,full).replace(/\bThey\b/,'Things').replace(/\bthey\b/,'things'):'Not used';
+  if(!link)return 'Not used';
+  const form=['mi','ti','','ci','vi'][p]+' '+conj(v.it,t,2,false),en=it().replace(/ (today|yesterday|tomorrow|usually|gladly|right now|before the meeting|by tomorrow)(\??)$/,'$2')+` ${link} ${['me','you','','us','you all'][p]}`;
+  return full?en:`Not said. Say “${form}”: ${en.charAt(0).toLowerCase()+en.slice(1)}`;
+};
+const plainExample=example;
+example=function(v,t,p){if(!thingVerb(v))return plainExample(v,t,p);if(p===2||p===5||!THING_VERBS[v])return plainExample(v,t,p===5&&THING_VERBS[v]?5:2).replace(/^(Lui|Lei|Loro) (.)/,(m,w,c)=>c.toUpperCase());const x=conj(v,t,2,false);return ['Mi','Ti','','Ci','Vi'][p]+' '+x+'.';};}
 function enLine(v,t,p,full=false){return `<div class="en-soft">${esc(englishForm(v,t,p,full))}</div>`;}
 function cheatSheet(v){const b=baseOf(v.it),k=b.endsWith('are')?0:b.endsWith('ere')?1:2;const group=['-ARE','-ERE','-IRE'][k];const present=[['o','i','a','iamo','ate','ano'],['o','i','e','iamo','ete','ono'],['o','i','e','iamo','ite','ono']][k];if(ISC_VERBS.has(b))[0,1,2,5].forEach(i=>present[i]='isc'+present[i]);const stem=k===2?'ir':'er',im=['a','e','i'][k],pp=['ato','uto','ito'][k],ger=k===0?'ando':'endo',aux=ESSERE_VERBS.has(b)||v.it.endsWith('si')?'essere':'avere';const rows=PERSONS.map((p,i)=>[p,'-'+present[i],auxForm(aux,0,i)+' + participle (-'+pp+')','-'+stem+['ò','ai','à','emo','ete','anno'][i],'-'+im+['vo','vi','va','vamo','vate','vano'][i],'-'+stem+['ei','esti','ebbe','emmo','este','ebbero'][i],IRREG.stare[0].split(' ')[i]+' + -'+ger,auxForm(aux,3,i)+' + participle',auxForm(aux,2,i)+' + participle']);return `<div class="card"><h2>📌 Schema rapido / Conjugation cheat sheet · ${group}</h2><p class="muted">Regular patterns, not universal rules. Irregular verbs and spelling changes may differ. With essere, participles agree in gender and number. Reflexive verbs also require a reflexive pronoun.</p><div class="scroll"><table><thead><tr><th>Persona / Person</th>${TEN_EN.map((x,i)=>`<th>${TENSES[i]}<div class="en-soft">${x}</div></th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((x,i)=>`<td ${i?'class="ending-highlight"':''}>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">English glosses are generated from the stored verb meaning; context and irregular English forms can vary.</p></div>`;}
 
@@ -2026,7 +2041,7 @@ function searchIndex(){const rows=[];const add=(it,en,page,detail='',extra={})=>
 VISUAL.forEach(g=>g.items.forEach(([it,en,em,art])=>add((art==='—'?'':art.endsWith("'")?art:art+' ')+it,en,'visual',g.cat,{cat:g.cat,query:it,em})));
 familyRows.forEach(x=>{add(x.it,x.en,'families',x.g,{query:x.it,cat:x.g});const ex=helperExamples[x.g+'|'+x.it];if(ex)ex[1].forEach(([it,en])=>add(it,en,'families',x.g,{query:x.it,cat:x.g}))});
 modalRows.forEach(x=>add(x.it,x.en,'modals',x.g));
-VERBS.forEach((v,i)=>{add(v.it,v.en,'verbs','Infinitive',{vi:i,ti:0,pi:0});for(let t=0;t<8;t++)for(let p=0;p<6;p++){try{add(conj(v.it,t,p),englishForm(v,t,p),'verbs',TENSES[t]+' / '+TEN_EN[t],{vi:i,ti:t,pi:p})}catch(e){}}});
+VERBS.forEach((v,i)=>{add(v.it,v.en,'verbs','Infinitive',{vi:i,ti:0,pi:0});for(let t=0;t<8;t++)for(let p=0;p<6;p++){if(thingVerb(v.it)&&p!==2&&p!==5)continue;try{add(conj(v.it,t,p),englishForm(v,t,p),'verbs',TENSES[t]+' / '+TEN_EN[t],{vi:i,ti:t,pi:p})}catch(e){}}});
 LESSONS.forEach(l=>{add(l.title,l.rule,'course5',l.level,{lesson:l.id});add(l.it,l.en,'course5',l.title,{lesson:l.id});l.vocab.forEach(v=>add(v.it,v.en,'course5',l.title,{lesson:l.id}))});GRAMMAR.forEach(g=>{add(g.title,g.body.replace(/<[^>]+>/g,''),'grammar',g.level);g.ex.forEach(([it,en])=>add(it,en,'grammar',g.title))});NATIVE.forEach(g=>g.phrases.forEach(([it,en])=>add(it,en,'native',g.title)));HR.forEach(x=>{add(x.q,x.qe,'hr','Recruiter');add(x.a,x.ae,'hr','Recruiter')});WORKPLACE.forEach(g=>g.lines.forEach(([,it,en])=>add(it,en,'hr',g.title)));TRANSLATION_BANK.forEach(x=>add(x.it,x.en,'translation',x.level));PHRASE_PATTERNS.forEach(g=>g.items.forEach(x=>{add(x.it,x.en,'patterns',g.cat);add(x.ex_it,x.ex_en,'patterns',g.cat)}));[...DEFINITE_ARTICLES,...INDEFINITE_ARTICLES,...SIMPLE_PREPS].forEach(x=>{add(x.art||x.p,x.en,'articoli',x.rule||'Preposition');add(x.ex_it,x.ex_en,'articoli')});ARTICULATED.forEach(g=>g.forms.forEach(x=>{add(x.form,g.base_en+' the','articoli');add(x.ex_it,x.ex_en,'articoli')}));return rows.map(x=>({...x,a:searchNorm(x.it),b:searchNorm(x.en),d:searchNorm(x.detail)}));}
 let globalIndex=null,globalHits=[];function globalSearch(){const q=searchNorm($('globalQuery').value),out=$('globalResults');out.hidden=!q;if(!q){out.innerHTML='';return}if(!globalIndex)globalIndex=searchIndex();const words=q.split(' ');const matches=globalIndex.map(x=>{const a=x.a,b=x.b,d=x.d;let score=a===q||b===q?100:a.startsWith(q)||b.startsWith(q)?80:a.includes(q)||b.includes(q)?60:words.every(w=>(a+' '+b+' '+d).includes(w))?30:0;return {x,score}}).filter(x=>x.score).sort((a,b)=>b.score-a.score);globalHits=matches.slice(0,80).map(x=>x.x);out.innerHTML=`<p class="muted">${matches.length} matches · showing ${globalHits.length} · select a result to open its section</p><div style="max-height:420px;overflow:auto">${globalHits.map((x,i)=>`<div style="display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0"><button style="flex:1;text-align:left;border:0" onclick="globalOpen(${i})"><b>${esc(x.em||'')} ${esc(x.it)}</b><div class="en-soft">${esc(x.en)}</div><small class="muted">${esc(PAGES.find(p=>p.id===x.page)?.label||x.page)} · ${esc(x.detail)}</small></button>${audioBtn(x.it)}</div>`).join('')||'<p>No results / Nessun risultato</p>'}</div>`;}
 function globalOpen(i){const x=globalHits[i];if(!x)return;if(x.lesson!==undefined){openChallengeLesson(x.lesson);$('globalResults').hidden=true;return;}if(x.page==='verbs'&&x.vi!==undefined){vi=x.vi;ti=x.ti;pi=x.pi;mode='statement'}if(x.page==='visual'&&x.cat){visCat=x.cat;visQuery=x.query}if(x.page==='families'&&x.cat){familyFilter=x.cat;familyQuery=x.query;familyPage6=0}go(x.page);$('globalResults').hidden=true;}
@@ -2156,6 +2171,7 @@ writeHistory5(true);
 <script src="./layout.js"></script>
 <script src="./my-words.js"></script>
 <script src="./jobs.js"></script>
+<script src="./translator.js"></script>
 <script src="./opening.js"></script>
 <script src="./tino-live.js" async></script>
 <script>

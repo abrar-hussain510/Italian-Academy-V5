@@ -150,6 +150,7 @@ function jDaily() {
 const jVerbOfDay = () => { const it = jCommon[Math.floor(new Date(jDay() + 'T12:00').getTime() / 864e5) % jCommon.length]; return VERBS.find(verb => verb.it === it); };
 
 function jVerbQuestion(verb, tense, person) {
+  if (thingVerb(verb.it)) person = person > 2 ? 5 : 2; /* only “it” or “things” can happen */
   const forms = [0, 1, 2, 3, 4, 5].map(p => conj(verb.it, tense, p, false)), answer = forms[person];
   let options = [...new Set(forms)].filter(form => form !== answer);
   let why = `${PERSONS.map((name, p) => `${name.toLowerCase()} ${forms[p]}`).join(', ')}.`;
@@ -397,11 +398,11 @@ function jMark(form, tense, person, essere) {
 function jVerbHead() {
   const verb = VERBS[vi], essere = ESSERE_VERBS.has(baseOf(verb.it)) || verb.it.endsWith('si');
   const raw = verb.en.replace(/^to /, '').split(/\s*[/;]\s*/)[0].trim();
-  const plain = index => englishForm(verb, index, 0).replace(/^I (am |have |will )?/, '');
+  const who = thingVerb(verb.it) ? 2 : 0, plain = index => englishForm(verb, index, who).replace(/^(I|It) (am |is |have |has |will )?/, '');
   const known = !/^English meaning/.test(englishForm(verb, 0, 0));
   const irregular = EN_IR[raw.split(' ')[0]], tail = raw.split(' ').slice(1).join(' ');
   const past = known ? irregular && irregular[1] !== irregular[2] ? `${irregular[1]}, ${irregular[2]} ${tail}`.trim() : plain(1) : 'past';
-  const key = [[known ? raw : 'now', conj(verb.it, 0, 0, gender)], [past, conj(verb.it, 1, 0, gender)], [known ? `will ${raw}` : 'future', conj(verb.it, 2, 0, gender)]];
+  const key = [[known ? raw : 'now', conj(verb.it, 0, who, gender)], [past, conj(verb.it, 1, who, gender)], [known ? `will ${raw}` : 'future', conj(verb.it, 2, who, gender)]];
   const sentence = example(verb.it, ti, pi), saved = state.fav.includes(verb.it);
   return `<header class="j-verb"><div class="j-row"><span>${IRREG[baseOf(verb.it)] ? 'Irregular' : 'Regular'}, past with ${essere ? 'essere' : 'avere'}</span>
       <button class="j-round" onclick="toggleFav()" aria-pressed="${saved}" aria-label="${saved ? 'Remove from favourites' : 'Save to favourites'}">${studioIcon('star')}</button></div>

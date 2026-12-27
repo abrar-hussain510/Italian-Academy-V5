@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "from": "it",
+ "to": "en",
+ "gemmPrecision": "int8shiftAlphaAll",
+ "files": {
+  "model": {
+   "size": 31561787,
+   "sha256": "21b70978ce2f3b4da7a06b5de86a09abe3acd30b9eee1b2ebb3582b9bad790bf",
+   "parts": [
+    {
+     "path": "model.iten.intgemm.alphas.bin.1",
+     "size": 8388608,
+     "sha256": "30bcc00089d4611071e952a5f78cc82ae4c809091a0d8a0aa9f2653f00304f7a"
+    },
+    {
+     "path": "model.iten.intgemm.alphas.bin.2",
+     "size": 8388608,
+     "sha256": "9690f7858397699b814e2a9ca89550941a186f762957abcadabe33075a7f9c72"
+    },
+    {
+     "path": "model.iten.intgemm.alphas.bin.3",
+     "size": 8388608,
+     "sha256": "aa59a7b84649ae42dcaa59cd5271fbcb2d99091f29db908462e4026ca62275dc"
+    },
+    {
+     "path": "model.iten.intgemm.alphas.bin.4",
+     "size": 6395963,
+     "sha256": "254bc362976c6647c14450ea1ef277059667d9e655a65c9cff678e3974acf681"
+    }
+   ]
+  },
+  "vocab": {
+   "size": 812724,
+   "sha256": "3ef0211d4ae6db21440892f180f2019fe2bfc110a330ffa9d2eca9665e4f2bc5",
+   "parts": [
+    {
+     "path": "vocab.iten.spm",
+     "size": 812724,
+     "sha256": "3ef0211d4ae6db21440892f180f2019fe2bfc110a330ffa9d2eca9665e4f2bc5"
+    }
+   ]
+  }
+ }
+}
