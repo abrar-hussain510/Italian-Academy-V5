@@ -70,7 +70,7 @@
   document.querySelector('.topbar').insertAdjacentHTML('beforeend', `<button id="lProfile" class="j-round" onclick="go('profile4')" aria-label="Profile">${studioIcon('person')}</button>`);
   function tabs() {
     const practice = oldTabs.find(tab => tab[0] === 'practise7'), was = Object.fromEntries(oldTabs.map(tab => [tab[0], tab]));
-    studioTabs.splice(0, studioTabs.length, ...(isNew() ? [was.home6, was.course5, ['talk8', 'chat8', 'Talk', TALK], ['practise7', 'bolt', 'Practise', [...practice[3].filter(id => !TALK.includes(id)), 'words8', 'mywords', 'mywordsrun', 'sentences8', 'work8', 'jobs8', 'jobanswer', 'jobrun', 'exams8']], was.grammar7] : oldTabs));
+    studioTabs.splice(0, studioTabs.length, ...(isNew() ? [was.home6, was.course5, ['talk8', 'chat8', 'Talk', TALK], ['practise7', 'bolt', 'Practise', [...practice[3].filter(id => !TALK.includes(id)), 'words8', 'mywords', 'mywordsrun', 'sentences8', 'work8', 'jobs8', 'muchmany', 'jobanswer', 'jobrun', 'exams8']], was.grammar7] : oldTabs));
     bottomBar6.innerHTML = studioNavItems();
     $('studioNav').innerHTML = isNew() ? studioNavItems() + `<button data-studio-tab="profile4" onclick="go('profile4')">${studioIcon('person')}<span>Profile</span></button><button data-studio-tab="explore" onclick="go('explore')">${studioIcon('grid')}<span>Explore academies</span></button>` : oldLibrary;
     document.body.classList.toggle('l-new', isNew());
