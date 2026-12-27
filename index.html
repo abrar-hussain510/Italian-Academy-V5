@@ -164,6 +164,8 @@ html{scroll-padding-bottom:85px}
 <link rel="stylesheet" href="./motion.css">
 <link rel="stylesheet" href="./layout.css">
 <link rel="stylesheet" href="./my-words.css">
+<link rel="stylesheet" href="./jobs.css">
+<link rel="stylesheet" href="./coach.css">
 <link rel="stylesheet" href="./craft.css">
 
 
@@ -845,7 +847,8 @@ function analyze(text){
   for(let i=0;i<tokens.length-2;i++){const w=tokens[i].toLowerCase();const n=tokens[i+2].toLowerCase().replace(/[.,!?;:]/g,'');if(auxMap[w]&&PAST_PARTICIPLES_ESSERE.has(n)){push(tokens[i]+' '+tokens[i+2],auxMap[w]+' '+tokens[i+2],`"${n}" is an intransitive verb that takes ESSERE, not AVERE. Movement and state verbs (andare, venire, arrivare, partire, nascere, etc.) and all reflexive verbs use essere in the passato prossimo.`,'auxiliary');tokens[i]=auxMap[w];corrected=tokens.join('');}}
   CITIES.forEach(city=>{const re=new RegExp('\\bin\\s+('+city+')\\b','gi');if(re.test(corrected)){push('in '+city,'a '+city,`With city names, use "a", not "in". "Vado a Milano" is correct; "in Milano" is not. Use "in" with countries and regions (in Italia, in Lombardia).`,'preposition');corrected=corrected.replace(re,'a $1');}});
   COUNTRIES.forEach(c=>{const re=new RegExp('\\ba\\s+('+c+')\\b','gi');if(re.test(corrected)){push('a '+c,'in '+c,`With countries and regions, use "in", not "a". "Vivo in Italia" is correct; "a Italia" is not.`,'preposition');corrected=corrected.replace(re,'in $1');}});
-  corrected=corrected.replace(/\b(il|lo|la)\s+([aeiouàèéìòùAEIOUÀÈÉÌÒÙ]\w+)/g,(m,art,word)=>{push(m,"l'"+word,`Before a vowel, "il", "lo", and "la" become "l'". So "${m}" should be "l'${word}".`,'article');return "l'"+word;});
+  corrected=corrected.replace(/\b(il|lo|la)\s+([aeiouàèéìòùAEIOUÀÈÉÌÒÙ][\wàèéìòù]+)/gi,(m,art,word)=>{/* “lo uso”, “la apro”: a pronoun before a verb keeps its vowel. */if(art.toLowerCase()!=='il'&&(!/a$/i.test(word)||/lo/i.test(art))&&window.wordKit?.has(word.toLowerCase()))return m;const el=(/^[A-Z]/.test(art)?"L'":"l'")+word;push(m,el,`Before a vowel, "il", "lo", and "la" become "l'". So "${m}" should be "${el}".`,'article');return el;});
+  corrected=corrected.replace(/\b(mi|ti|gli|le|ci|vi)\s+(piace|piaceva|piacerà)\s+(i|gli|le)\s+(?=[a-zàèéìòù])/gi,(m,who,verb,art)=>{const many={piace:'piacciono',piaceva:'piacevano',piacerà:'piaceranno'}[verb.toLowerCase()],good=`${who} ${many} ${art} `;push(m.trim(),good.trim(),`More than one thing is liked, so the verb is plural: "${many}".`,'agreement');return good;});
   const femNouns=new Set(['casa','donna','città','stazione','macchina','porta','finestra','tavola','sedia','scuola','strada','piazza','famiglia','madre','sorella','figlia','moglie','acqua','pasta','pizza','carne','frutta','verdura','mela','birra','riunione','società','università','lingua','storia','domanda','risposta','lezione','ora','settimana','sera','mattina','notte','stanza','camera','cucina','banca','posta','farmacia','chiesa','televisione','musica','persona']);
   const mascNouns=new Set(['uomo','libro','tavolo','bicchiere','piatto','coltello','ragazzo','figlio','marito','padre','fratello','amico','medico','lavoro','ufficio','progetto','documento','computer','telefono','treno','autobus','aereo','biglietto','albergo','mare','giornale','film','ristorante','caffè','vino','pane','riso','pesce','formaggio','problema','sistema','programma','poeta','pianeta','clima','dramma']);
   const artAgr=/\b(il|lo|la)\s+(\w+)/gi;let m;
@@ -2141,6 +2144,8 @@ writeHistory5(true);
 <script src="./life-words.js"></script>
 <script src="./fast-words.js"></script>
 <script src="./strict.js"></script>
+<script src="./coach-brain.js"></script>
+<script src="./coach.js"></script>
 <script src="./family-find.js"></script>
 <script src="./search-all.js"></script>
 <script src="./family.js"></script>
@@ -2150,6 +2155,7 @@ writeHistory5(true);
 <script src="./motion.js"></script>
 <script src="./layout.js"></script>
 <script src="./my-words.js"></script>
+<script src="./jobs.js"></script>
 <script src="./opening.js"></script>
 <script src="./tino-live.js" async></script>
 <script>

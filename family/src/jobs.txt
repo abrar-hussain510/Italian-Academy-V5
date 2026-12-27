@@ -1,0 +1,341 @@
+@A2|ferri|La telefonata|The phone call|job1
+- Buongiorno, chiamo per la Sua candidatura. = Good morning, I am calling about your application. #N
+> Buongiorno! Grazie per la chiamata. = Good morning! Thank you for calling. #N / Buonanotte! Vado a dormire. / Buongiorno! Vorrei un caffè.
+- Ha qualche minuto per parlare? = Do you have a few minutes to talk? #N
++ Sì, certo. Sono disponibile. = Yes, of course. I am available. #N
+- Dove abita adesso? = Where do you live now? #N
+~ Abito [in|a|di] provincia di Novara. = I live in the province of Novara. #N
+-* Da quanto tempo vive in Italia? = How long have you been living in Italy? #N
+> Vivo in Italia da pochi mesi. = I have been living in Italy for a few months. #N / Vivo in Italia con il treno. / Vivo in Italia l’anno scorso.
+- Che lavoro faceva prima? = What job did you do before? #P
++ Controllavo le scorte per una grande azienda. = I controlled the stock for a big company. #P
+- Interessante! E dove lavorava? = Interesting! And where did you work? #P
+~ [Ho lavorato|Lavoro|Lavorerò] a Dubai per tre anni. = I worked in Dubai for three years. #P
+- Parla bene l’italiano? = Do you speak Italian well? #N
+> Sto imparando. Studio ogni giorno. = I am learning. I study every day. #N / Sto mangiando. Cucino ogni giorno. / Stavo imparando domani mattina.
+- Si sente che studia! = I can hear that you study! #N
++ Può parlare più lentamente, per favore? = Can you speak more slowly, please? #N
+- Certo. Può venire a un colloquio giovedì? = Of course. Can you come to an interview on Thursday? #F
+~ Sì, giovedì [sarò|ero|sono stato] libero tutto il giorno. = Yes, on Thursday I will be free all day. #F
+-* Alle dieci va bene? = Is ten o’clock all right? #F
+> Va benissimo. Dove devo venire? = That is perfect. Where do I have to come? #N / Va benissimo. Quanto costa? / Va benissimo. Chi è malato?
+- Le mando l’indirizzo per email. = I will send you the address by email. #F
++ Perfetto. Porterò il mio curriculum. = Perfect. I will bring my CV. #F
+- Benissimo. A giovedì! = Very good. See you on Thursday! #F
+~ Grazie mille, [arrivederci|buon appetito|buonanotte]! = Thank you very much, goodbye!
+? The recruiter calls about your application. = T
+? The interview is on Tuesday. = F
+? You will bring your CV. = T
+% chiamare | to call | chiamo | ho chiamato | chiamerò
+% abitare | to live | abito | ho abitato | abiterò
+% lavorare | to work | lavoro | ho lavorato | lavorerò
+% venire | to come | vengo | sono venuto | verrò
+% portare | to bring | porto | ho portato | porterò
+
+@A2|marco|Colloquio in magazzino|Interview at the warehouse|job2
+- Ciao, io sono Marco. Prego, siediti. = Hi, I am Marco. Please, sit down. #N
++ Piacere. Sono contento di essere qui. = Nice to meet you. I am happy to be here. #N
+- Hai già lavorato in un magazzino? = Have you worked in a warehouse before? #P
+> Sì, ho lavorato con le scorte per molti anni. = Yes, I worked with stock for many years. #P / Sì, ho giocato con le scorte al parco. / Sì, lavorerò con le scorte l’anno scorso.
+- Che cosa facevi ogni giorno? = What did you do every day? #P
+~ [Contavo|Conto|Conterò] la merce e controllavo gli arrivi. = I counted the goods and checked the deliveries. #P
+- Sai usare il muletto? = Can you use a forklift? #N
++ No, ma voglio imparare. = No, but I want to learn. #N
+- Bene. Il corso lo paghiamo noi. = Good. We pay for the course. #N
+> Ottimo! Quando comincia il corso? = Great! When does the course start? #F / Ottimo! Quando finisce la pizza? / Ottimo! Dove dorme il corso?
+-* Puoi sollevare i pesi? = Can you lift heavy things? #N
+~ Sì, ma [faccio|fa|facevo] attenzione alla schiena. = Yes, but I take care of my back. #N
+- Bravo. La sicurezza viene prima di tutto. = Good. Safety comes first. #N
++ Uso sempre i guanti e le scarpe di sicurezza. = I always use gloves and safety shoes. #N
+- Lavoriamo su due turni. Va bene? = We work in two shifts. Is that all right? #N
+> Sì, posso lavorare la mattina o il pomeriggio. = Yes, I can work in the morning or in the afternoon. #N / Sì, posso dormire la mattina e il pomeriggio. / Sì, ho lavorato domani mattina.
+-* A volte lavoriamo anche il sabato. = Sometimes we also work on Saturdays. #N
+~ Nessun problema, se lo [so|sa|sanno] prima. = No problem, if I know it beforehand. #N
+- Hai mai risolto un problema al lavoro? = Have you ever solved a problem at work? #P
++ Sì, ho trovato un errore nell’inventario. = Yes, I found a mistake in the inventory. #P
+- E che cosa hai fatto? = And what did you do? #P
+> Ho contato tutto di nuovo e ho corretto i dati. = I counted everything again and corrected the data. #P / Ho dimenticato tutto e ho chiuso gli occhi. / Conterò tutto di nuovo ieri sera.
+- Mi piace! Quando puoi iniziare? = I like that! When can you start? #F
+~ [Posso|Potevo|Può] iniziare anche lunedì. = I can even start on Monday. #F
+- Allora ti chiamo domani. = Then I will call you tomorrow. #F
++ Grazie, aspetto la tua chiamata. = Thank you, I will wait for your call. #N
+? You can already use a forklift. = F
+? The company pays for the course. = T
+? You can start on Monday. = T
+% contare | to count | conto | ho contato | conterò
+% controllare | to check | controllo | ho controllato | controllerò
+% imparare | to learn | imparo | ho imparato | imparerò
+% correggere | to correct | correggo | ho corretto | correggerò
+% iniziare | to start | inizio | ho iniziato | inizierò
+
+@B1|rossi|Mi parli di Lei|Tell me about yourself|job3
+- Buongiorno, si accomodi. Ha trovato facilmente l’ufficio? = Good morning, have a seat. Did you find the office easily? #P
+> Sì, grazie. Le indicazioni erano chiare. = Yes, thank you. The directions were clear. #P / Sì, grazie. L’ufficio aveva fame. / Sì, grazie. Le indicazioni saranno ieri.
+- Bene. Mi parli un po’ di Lei. = Good. Tell me a bit about yourself. #N
++ Ho più di dodici anni di esperienza nel commercio. = I have more than twelve years of experience in retail. #N
+- Da dove ha cominciato? = Where did you start? #P
+~ [Ho cominciato|Comincio|Comincerò] come responsabile di negozio. = I started as a store manager. #P
+-* E poi che cosa ha fatto? = And then what did you do? #P
+> Poi sono passato all’analisi delle scorte. = Then I moved to stock analysis. #P / Poi sono passato dal dentista. / Poi passerò all’analisi l’anno scorso.
+- Che cosa Le piaceva di quel lavoro? = What did you like about that job? #P
++ Mi piaceva trovare la storia dietro i numeri. = I liked finding the story behind the numbers. #P
+- Bella risposta. Perché si è trasferito in Italia? = Nice answer. Why did you move to Italy? #P
+~ Mi sono trasferito [per|da|di] costruire il mio futuro qui. = I moved to build my future here. #P
+- E perché vuole lavorare con noi? = And why do you want to work with us? #N
+> Perché la vostra azienda sta crescendo. = Because your company is growing. #N / Perché la vostra azienda è vicina al bar. / Perché mia nonna sta crescendo.
+-* Che cosa sa di noi? = What do you know about us? #N
++ Ho letto che avete aperto due nuovi negozi. = I read that you have opened two new shops. #P
+- Vedo che si è preparato! = I see that you have prepared! #P
+~ Sì, ieri [ho studiato|studio|studierò] il vostro sito. = Yes, yesterday I studied your website. #P
+- Dove si vede tra cinque anni? = Where do you see yourself in five years? #F
+> Vorrei guidare un piccolo gruppo di analisti. = I would like to lead a small group of analysts. #F / Vorrei guidare un piccolo gruppo di pecore. / Vorrei guidare la macchina cinque anni fa.
+- È un obiettivo concreto. = It is a concrete goal. #N
++ Intanto voglio migliorare il mio italiano. = Meanwhile I want to improve my Italian. #N
+- Lo parla già molto bene. = You already speak it very well. #N
+~ La ringrazio. [Mi esercito|Mi esercitavo|Si esercita] ogni giorno. = Thank you. I practise every day. #N
+? You started as a store manager. = T
+? You know nothing about the company. = F
+? You would like to lead a group of analysts. = T
+% cominciare | to start | comincio | ho cominciato | comincerò
+% trasferirsi | to move | mi trasferisco | mi sono trasferito | mi trasferirò
+% crescere | to grow | cresco | sono cresciuto | crescerò
+% prepararsi | to prepare | mi preparo | mi sono preparato | mi preparerò
+% migliorare | to improve | miglioro | ho migliorato | migliorerò
+
+@B1|ferri|Pregi e difetti|Strengths and weaknesses|job4
+- Qual è il Suo punto forte? = What is your strong point? #N
+> Sono preciso e non mi arrendo facilmente. = I am precise and I do not give up easily. #N / Sono alto e non mi vesto facilmente. / Ero preciso domani mattina.
+- Mi può fare un esempio? = Can you give me an example? #N
++ Una volta ho trovato un errore in diecimila righe. = Once I found a mistake in ten thousand rows. #P
+- Diecimila! E come ha fatto? = Ten thousand! And how did you do it? #P
+~ Ho scritto una query e [ho confrontato|confronto|confronterò] i dati. = I wrote a query and compared the data. #P
+-* E qual è il Suo punto debole? = And what is your weak point? #N
+> A volte controllo le cose troppe volte. = Sometimes I check things too many times. #N / Non ho nessun difetto, sono perfetto. / A volte controllavo le cose domani.
+- E che cosa fa per migliorare? = And what do you do to improve? #N
++ Adesso mi do un limite di tempo. = Now I give myself a time limit. #N
+- Come reagisce allo stress? = How do you react to stress? #N
+~ Faccio una lista e comincio [dalla|della|nella] cosa più urgente. = I make a list and start from the most urgent thing. #N
+- Ha mai avuto un conflitto con un collega? = Have you ever had a conflict with a colleague? #P
+> Sì, ma ne abbiamo parlato con calma. = Yes, but we talked about it calmly. #P / Sì, ma lo abbiamo mangiato con calma. / Sì, ma ne parleremo la settimana scorsa.
+-* E com’è finita? = And how did it end? #P
++ Abbiamo capito che volevamo la stessa cosa. = We understood that we wanted the same thing. #P
+- Preferisce lavorare da solo o in gruppo? = Do you prefer working alone or in a group? #N
+~ Mi piace il gruppo, ma [so|conosco|sono] lavorare anche da solo. = I like a group, but I also know how to work alone. #N
+- Che cosa direbbe di Lei il Suo ultimo capo? = What would your last boss say about you?
+> Direbbe che mantengo le promesse. = He would say that I keep my promises. / Direbbe che mangio le promesse. / Dirà che manterrò le promesse ieri.
+- Possiamo chiamarlo? = Can we call him? #N
++ Certo, Le lascerò il suo numero. = Of course, I will leave you his number. #F
+- Perfetto. È stato molto chiaro. = Perfect. You were very clear. #P
+~ Grazie. [È stato|Sono stato|È stata] un piacere parlare con Lei. = Thank you. It was a pleasure to talk with you. #P
+? You sometimes check things too many times. = T
+? You shouted at your colleague. = F
+? The recruiter can call your last boss. = T
+% trovare | to find | trovo | ho trovato | troverò
+% scrivere | to write | scrivo | ho scritto | scriverò
+% capire | to understand | capisco | ho capito | capirò
+% mantenere | to keep | mantengo | ho mantenuto | manterrò
+% lasciare | to leave | lascio | ho lasciato | lascerò
+
+@B1|rossi|I conti non tornano|The numbers do not add up|job5
+- Il sistema dice cento pezzi. Lei ne trova novanta. Che fa? = The system says a hundred pieces. You find ninety. What do you do? #N
+> Prima di tutto conto di nuovo la merce. = First of all I count the goods again. #N / Prima di tutto vado in vacanza. / Prima di tutto ho contato la merce domani.
+- E se mancano ancora dieci pezzi? = And if ten pieces are still missing? #N
++ Controllo i movimenti degli ultimi giorni. = I check the movements of the last few days. #N
+- Dove nascono di solito gli errori? = Where do mistakes usually come from? #N
+~ Spesso [all’|dall’|sull’]arrivo della merce. = Often when the goods arrive. #N
+-* Ogni quanto faceva l’inventario? = How often did you do the stock count? #P
+> Facevamo un conteggio ogni settimana. = We did a count every week. #P / Facevamo una torta ogni settimana. / Faremo un conteggio la settimana scorsa.
+- Quali articoli contava più spesso? = Which items did you count most often? #P
++ Contavo più spesso gli articoli di valore. = I counted the valuable items most often. #P
+- Giusto. Ha ridotto le differenze? = Right. Did you reduce the differences? #P
+~ Sì, in un anno le abbiamo [dimezzate|dimezzato|dimezzati]. = Yes, in one year we cut them by half. #P
+- Ottimo risultato! E come? = Excellent result! And how? #P
+> Ho formato i colleghi e ho cambiato la procedura. = I trained my colleagues and changed the procedure. #P / Ho fermato i colleghi e ho cambiato le scarpe. / Formerò i colleghi l’anno scorso.
+-* Che cosa fa con la merce danneggiata? = What do you do with damaged goods? #N
++ La separo, la registro e avviso il fornitore. = I set it apart, record it and inform the supplier. #N
+- E con i prodotti che scadono presto? = And with products that expire soon? #N
+~ Esce prima quello che [scade|scadeva|scadono] prima. = What expires first goes out first. #N
+- Quali programmi ha usato? = Which programs have you used? #P
+> Ho usato Excel, SQL e un gestionale. = I have used Excel, SQL and a management system. #P / Ho usato la forchetta e il cucchiaio. / Userò Excel e SQL dieci anni fa.
+- Le farò una piccola prova pratica. = I will give you a small practical test. #F
++ Volentieri. Posso cominciare anche adesso. = Gladly. I can start right now. #N
+- Con calma! La prova sarà lunedì. = Take it easy! The test will be on Monday. #F
+~ Allora [mi preparerò|mi preparavo|mi sono preparato] nel fine settimana. = Then I will get ready at the weekend. #F
+? Ten pieces are missing. = T
+? You counted the cheapest items most often. = F
+? There will be a practical test. = T
+% mancare | to be missing | manco | sono mancato | mancherò
+% ridurre | to reduce | riduco | ho ridotto | ridurrò
+% cambiare | to change | cambio | ho cambiato | cambierò
+% registrare | to record | registro | ho registrato | registrerò
+% avvisare | to inform | avviso | ho avvisato | avviserò
+
+@B1|ferri|Quanto venderemo?|How much will we sell?|job6
+- Come prepara una previsione di vendita? = How do you prepare a sales forecast? #N
+> Parto dalle vendite degli ultimi due anni. = I start from the sales of the last two years. #N / Parto dalla stazione alle otto. / Sono partito dalle vendite di domani.
+- E poi che cosa aggiunge? = And then what do you add? #N
++ Aggiungo le feste, le promozioni e la stagione. = I add holidays, promotions and the season. #N
+- Un prodotto nuovo non ha una storia. Come fa? = A new product has no history. What do you do? #N
+~ Cerco un prodotto [simile|simili|uguali] e guardo i suoi dati. = I look for a similar product and check its data. #N
+-* Ha mai sbagliato una previsione? = Have you ever got a forecast wrong? #P
+> Sì, una volta abbiamo ordinato troppo. = Yes, once we ordered too much. #P / Sì, una volta abbiamo dormito troppo. / Sì, una volta ordineremo troppo ieri.
+- Che cosa era successo? = What had happened? #P
++ Faceva freddo e nessuno comprava il gelato. = It was cold and nobody was buying ice cream. #P
+- E che cosa ha imparato? = And what did you learn? #P
+~ Adesso [guardo|guardavo|guardano] sempre anche il meteo. = Now I always check the weather too. #N
+- Le vendite vogliono più merce. Lei che cosa dice? = The sales team wants more stock. What do you say? #N
+> Chiedo i dati e cerchiamo un accordo. = I ask for the data and we look for an agreement. #N / Chiedo scusa e cerchiamo le chiavi. / Chiederò i dati la settimana scorsa.
+-* Meglio troppa merce o troppo poca? = Better too much stock or too little? #N
++ Dipende dal prodotto e da quanto costa. = It depends on the product and how much it costs. #N
+- Come capisce se la previsione è buona? = How do you know if the forecast is good? #N
+~ Ogni mese la confronto [con|da|su] le vendite reali. = Every month I compare it with the real sales. #N
+- E a chi presenta i risultati? = And who do you present the results to? #N
+> Li presento al direttore e all’ufficio acquisti. = I present them to the director and to the purchasing office. #N / Li presento al gatto e al cane. / Li presenterò al direttore un mese fa.
+- L’estate prossima apriremo dieci negozi. = Next summer we will open ten shops. #F
++ Allora avrete bisogno di un buon piano. = Then you will need a good plan. #F
+- Esatto. E di una persona come Lei! = Exactly. And of a person like you! #N
+~ [Sarò|Ero|Sarà] felice di aiutarvi. = I will be happy to help you. #F
+? You always check the weather now. = T
+? The company will close ten shops. = F
+? You compare the forecast with real sales every month. = T
+% aggiungere | to add | aggiungo | ho aggiunto | aggiungerò
+% sbagliare | to get wrong | sbaglio | ho sbagliato | sbaglierò
+% ordinare | to order | ordino | ho ordinato | ordinerò
+% confrontare | to compare | confronto | ho confrontato | confronterò
+% presentare | to present | presento | ho presentato | presenterò
+
+@B2|rossi|Il fornitore in ritardo|The late supplier|job7
+- Un fornitore consegna sempre in ritardo. Che cosa fa? = A supplier always delivers late. What do you do? #N
+> Prima raccolgo i dati, poi organizzo un incontro. = First I collect the data, then I arrange a meeting. #N / Prima raccolgo i fiori, poi organizzo una festa. / Prima raccoglievo i dati, poi organizzerò ieri.
+- E se il fornitore nega il problema? = And if the supplier denies the problem? #N
++ Gli mostro le date, senza accusare nessuno. = I show him the dates, without accusing anybody. #N
+- Nel frattempo i clienti aspettano. = In the meantime the customers are waiting. #N
+~ Se fosse urgente, [cercherei|cercherò|cercavo] un’alternativa. = If it were urgent, I would look for an alternative.
+-* Ha mai gestito una vera emergenza? = Have you ever managed a real emergency? #P
+> Sì, un container è rimasto bloccato in porto. = Yes, a container got stuck at the port. #P / Sì, un container è rimasto a cena da noi. / Sì, un container rimarrà bloccato l’anno scorso.
+- E come ne siete usciti? = And how did you get out of it? #P
++ Abbiamo spostato la merce da un negozio all’altro. = We moved the goods from one shop to another. #P
+- Quanto è costato? = How much did it cost? #P
+~ Meno di [quanto|quando|quale] temevamo all’inizio. = Less than we feared at the beginning. #P
+- Come sceglie tra prezzo e velocità? = How do you choose between price and speed? #N
+> Calcolo quanto ci costerebbe un ritardo. = I calculate how much a delay would cost us. #N / Calcolo quanto pesa il direttore. / Ho calcolato quanto costerà ieri.
+-* Quali indicatori seguiva? = Which indicators did you follow? #P
++ La puntualità, i trasporti e i giorni di scorta. = Punctuality, transport and days of stock.
+- Ridurrebbe le scorte per risparmiare? = Would you reduce the stock to save money?
+~ Sì, purché il servizio non ne [risenta|risente|risentirà]. = Yes, as long as the service does not suffer.
+- E come lavorerebbe con il magazzino? = And how would you work with the warehouse?
+> Ci andrei spesso, per vedere i problemi da vicino. = I would go there often, to see the problems up close. / Ci andrei spesso, per fare un pisolino. / Ci sono andato spesso la settimana prossima.
+- Pochi analisti vanno in magazzino. = Few analysts go to the warehouse. #N
++ Lì si capiscono cose che i numeri non dicono. = There you understand things that the numbers do not say. #N
+- Mi piace questo modo di pensare. = I like this way of thinking. #N
+~ Con la vostra fiducia, [vedrete|vedevate|vedeste] presto i risultati. = With your trust, you will soon see results. #F
+? A container got stuck at the port. = T
+? You would never go to the warehouse. = F
+? You show the supplier the dates. = T
+% consegnare | to deliver | consegno | ho consegnato | consegnerò
+% raccogliere | to collect | raccolgo | ho raccolto | raccoglierò
+% gestire | to manage | gestisco | ho gestito | gestirò
+% spostare | to move | sposto | ho spostato | sposterò
+% scegliere | to choose | scelgo | ho scelto | sceglierò
+
+@B2|ferri|I numeri raccontano|The numbers tell a story|job8
+- Mi racconti un progetto di cui è orgoglioso. = Tell me about a project you are proud of. #N
+> Ho creato un cruscotto per seguire le vendite. = I created a dashboard to follow the sales. #P / Ho creato un cruscotto per la mia bicicletta. / Creerò un cruscotto due anni fa.
+- E prima come facevate? = And how did you do it before? #P
++ Prima ogni negozio mandava un file diverso. = Before, every shop sent a different file. #P
+- Un classico! E dopo? = A classic! And afterwards? #P
+~ Dopo, tutti [guardavano|guardava|guarderanno] gli stessi numeri. = Afterwards, everybody looked at the same numbers. #P
+-* Quanto tempo avete risparmiato? = How much time did you save? #P
+> Circa due giorni di lavoro al mese. = About two days of work a month. / Circa due chili di pane al mese. / Circa due giorni di lavoro ieri sera.
+- Come verifica che i dati siano corretti? = How do you check that the data is correct? #N
++ Li confronto con una seconda fonte. = I compare them with a second source. #N
+- Le vendite calano. Da dove comincia? = Sales are falling. Where do you begin? #N
+~ Cerco di capire quando [è iniziato|inizierà|iniziare] il calo. = I try to understand when the drop started. #P
+- E se il direttore avesse un’altra opinione? = And if the director had another opinion?
+> Lo ascolterei e poi mostrerei i dati con rispetto. = I would listen to him and then show the data respectfully. / Lo ascolterei e poi chiuderei la porta. / Lo ascolterò e poi ho mostrato i dati domani.
+-* Come spiega un grafico a chi non ama i numeri? = How do you explain a chart to someone who does not like numbers? #N
++ Parto dalla domanda, non dal grafico. = I start from the question, not from the chart. #N
+- Mi faccia un esempio. = Give me an example. #N
+~ Invece [di|da|a] una percentuale, dico: un cliente su dieci. = Instead of a percentage, I say: one customer in ten. #N
+- Molto efficace! Conosce Python? = Very effective! Do you know Python? #N
+> Sì, lo uso per i lavori ripetitivi. = Yes, I use it for repetitive tasks. #N / Sì, lo uso per mescolare la pasta. / Sì, lo userò fino a ieri.
+- E l’intelligenza artificiale? = And artificial intelligence? #N
++ La sto studiando. Ci farà risparmiare molto tempo. = I am studying it. It will save us a lot of time. #F
+- Abbiamo bisogno di persone curiose. = We need curious people. #N
+~ Se non [fossi|sarei|ero] curioso, non farei questo lavoro. = If I were not curious, I would not do this job.
+? Before, every shop sent a different file. = T
+? You check the data with a second source. = T
+? You refuse to study artificial intelligence. = F
+% creare | to create | creo | ho creato | creerò
+% mandare | to send | mando | ho mandato | manderò
+% seguire | to follow | seguo | ho seguito | seguirò
+% spiegare | to explain | spiego | ho spiegato | spiegherò
+% risparmiare | to save | risparmio | ho risparmiato | risparmierò
+
+@B1|ferri|Stipendio e contratto|Salary and contract|job9
+- Siamo contenti di Lei. Vorremmo farLe una proposta. = We are happy with you. We would like to make you an offer. #N
+> Che bella notizia! La ascolto. = What good news! I am listening. #N / Che brutta notizia! Vado via. / Che bella notizia! L’ho ascoltata domani.
+- Quanto vorrebbe guadagnare? = How much would you like to earn?
++ Prima vorrei conoscere la vostra offerta. = First I would like to know your offer.
+- Lo stipendio è di trentamila euro all’anno. = The salary is thirty thousand euros a year. #N
+~ È la cifra [lorda|lordo|lordi] o netta? = Is it the gross or the net figure? #N
+-* Lorda, divisa in quattordici mesi. = Gross, divided into fourteen payments. #N
+> È possibile arrivare a trentaduemila? = Is it possible to get to thirty-two thousand? #N / È possibile arrivare in bicicletta? / Era possibile arrivare domani?
+- Ne parlerò con il direttore. = I will talk about it with the director. #F
++ La ringrazio. Che tipo di contratto è? = Thank you. What type of contract is it? #N
+- Un anno a tempo determinato, poi indeterminato. = One year fixed-term, then permanent. #F
+~ Quanto [dura|durano|duravano] il periodo di prova? = How long does the trial period last? #N
+- Due mesi. Avrà anche i buoni pasto. = Two months. You will also have meal vouchers. #F
+> Posso lavorare da casa qualche giorno? = Can I work from home some days? #N / Posso lavorare da cane qualche giorno? / Potevo lavorare da casa domani?
+-* Sì, due giorni alla settimana. = Yes, two days a week. #N
++ Perfetto. E quanti giorni di ferie avrò? = Perfect. And how many days of holiday will I have? #F
+- Ventisei giorni all’anno. = Twenty-six days a year. #N
+~ Posso [pensarci|pensarlo|pensarne] fino a domani? = Can I think about it until tomorrow? #F
+- Certo. Le mando tutto per iscritto. = Of course. I will send you everything in writing. #F
+> Leggerò il contratto con attenzione. = I will read the contract carefully. #F / Leggerò il giornale con i piedi. / Ho letto il contratto dopodomani.
+- Fa benissimo. Ha altre domande? = That is very wise. Do you have other questions? #N
++ Sì. Quando dovrei cominciare? = Yes. When should I start? #F
+- Il primo del mese, alle nove. = On the first of the month, at nine. #F
+~ Va bene. Le [darò|davo|ho dato] una risposta domani. = All right. I will give you an answer tomorrow. #F
+? The salary is a gross figure. = T
+? The trial period lasts six months. = F
+? You ask for time to think. = T
+% guadagnare | to earn | guadagno | ho guadagnato | guadagnerò
+% conoscere | to know | conosco | ho conosciuto | conoscerò
+% leggere | to read | leggo | ho letto | leggerò
+% pensare | to think | penso | ho pensato | penserò
+% dare | to give | do | ho dato | darò
+
+@A2|marco|Il primo giorno di lavoro|The first day at work|job10
+- Benvenuto! Ti presento la squadra. = Welcome! Let me introduce the team. #N
+> Piacere a tutti! Sono felice di essere qui. = Nice to meet you all! I am happy to be here. #N / Arrivederci a tutti! Sono già stanco. / Piacere a tutti! Ero felice domani.
+- Questa è la tua scrivania. = This is your desk. #N
++ Grazie. Dove posso mettere la giacca? = Thank you. Where can I put my jacket? #N
+- Nell’armadietto. Ecco la chiave. = In the locker. Here is the key. #N
+~ A che ora [facciamo|fanno|facevamo] la pausa? = What time do we take a break? #N
+-* A mezzogiorno e mezzo. Mangiamo insieme. = At half past twelve. We eat together. #N
+> Bene! Che cosa devo fare per primo? = Good! What do I have to do first? #N / Bene! Quando vado a casa? / Bene! Che cosa ho fatto domani?
+- Prima firma questi documenti. = First sign these documents. #N
++ Che cosa significa questa parola? = What does this word mean? #N
+- Straordinari? Sono le ore di lavoro in più. = Straordinari? It means extra working hours. #N
+~ Ah, ho [capito|capisco|capire]! Grazie. = Ah, I have understood! Thank you. #P
+-* Sei già entrato nel sistema? = Have you already logged in to the system? #P
+> Non ancora. Mi puoi aiutare? = Not yet. Can you help me? #N / Non ancora. Mi puoi cantare? / Non ancora. Ho già finito.
+- Certo. Karim ti mostrerà tutto. = Of course. Karim will show you everything. #F
++ Perfetto. Prenderò appunti. = Perfect. I will take notes. #F
+- Il mio primo giorno, io ho sbagliato porta. = On my first day, I went through the wrong door. #P
+~ Davvero? E dove [sei finito|finisci|finirai]? = Really? And where did you end up? #P
+- Nella riunione del direttore! = In the director’s meeting! #P
+> E che cosa ti ha detto? = And what did he tell you? #P / E che cosa ti ha mangiato? / E che cosa ti dirà ieri?
+- Ha detto: si sieda, ci servono idee! = He said: sit down, we need ideas! #P
++ Che bella storia! Oggi starò attento. = What a nice story! Today I will be careful. #F
+- Domani comincerai con l’inventario. = Tomorrow you will start with the stock count. #F
+~ Non [vedo|guardo|vedevo] l’ora! = I cannot wait! #N
+? The team eats together. = T
+? Karim will help you with the system. = T
+? Marco was never wrong on his first day. = F
+% firmare | to sign | firmo | ho firmato | firmerò
+% mettere | to put | metto | ho messo | metterò
+% aiutare | to help | aiuto | ho aiutato | aiuterò
+% entrare | to enter | entro | sono entrato | entrerò
+% stare | to stay, to be | sto | sono stato | starò

@@ -145,7 +145,7 @@
       out.push({start: 0, end: 0, wrong: source, right: '', explanation: 'I can’t find a verb. Every sentence needs one, for example vado, sono or ho.', type: 'verb'});
     return out;
   }
-  window.strictIssues = strictIssues;
+  window.strictIssues = strictIssues; window.appWords = words;
   window.unknownWords = text => [...new Set((clean(text).match(/[A-Za-zÀ-ÿ]+'?/g) || []).filter((word, index) => !(index && /^[A-ZÀ-Ý]/.test(word)) && !known(word.toLowerCase())))];
 
   const looseAnalyze = analyze;

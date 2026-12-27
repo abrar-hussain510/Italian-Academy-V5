@@ -48,3 +48,5 @@ export const MORE = {
     {say: 'Nina dice: “Alzati!”', en: '', ask: 'What does Nina tell Pepe?', ok: 'Get up!', no: ['Sit down!', 'Be quiet!'], after: 'Va bene, mi alzo!', afterEn: 'All right, I am getting up!'}]
 };
 export const NOPE = {pina: ['No, no, no! Riprovi, caro.', 'No, no, no! Try again, dear.'], marco: ['No! Dai, veloce, riprova!', 'No! Come on, quick, try again!'], giulia: ['Con calma. Riprovi!', 'Take it easy. Try again!'], pepe: ['Mmm… no. Che sonno.', 'Hmm… no. I am so sleepy.'], beppe: ['Eh no! Riprovi!', 'Oh no! Try again!'], micio: ['Miao! No!', 'Meow! No!'], sofia: ['Oh no! Ancora!', 'Oh no! Again!'], rossi: ['No, mi dispiace. Riprovi.', 'No, I am sorry. Try again.']};
+/* The recruiter of the job talks. She is not one of the family. */
+INFO.ferri = {...INFO.giulia, n: 'Dottoressa Ferri', d: 'Recruiter'}; NOPE.ferri = NOPE.giulia;

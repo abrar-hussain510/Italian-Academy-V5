@@ -14,7 +14,7 @@
   const steps = () => { const t = today(), daily = jDaily(); return [state.done.length > t.lessons, !!t.talk, Object.keys(jGroups).every(group => daily.done[group])]; };
   /* The next long talk: daily life first, at the learner's level, then higher. */
   function nextTalk() {
-    const done = state.familyTalks || {}, all = window.FAMILY_FIND || [], from = LEVELS.indexOf(jLevel()), day = talk => /-\d$/.test(talk.id) ? 0 : 1;
+    const done = state.familyTalks || {}, all = (window.FAMILY_FIND || []).filter(talk => !talk.id.includes('-job')), from = LEVELS.indexOf(jLevel()), day = talk => /-\d$/.test(talk.id) ? 0 : 1;
     for (let n = 0; n < LEVELS.length; n++) { const hit = all.filter(talk => talk.level === LEVELS[(from + n) % LEVELS.length]).sort((a, b) => day(a) - day(b)).find(talk => done[talk.id] === undefined); if (hit) return hit; }
     return all[new Date().getDate() % all.length];
   }
@@ -41,7 +41,7 @@
   }
 
   /* ---------- Talk ---------- */
-  VIEWS.talk8 = () => { const talk = nextTalk(), done = Object.keys(state.familyTalks || {}).length, total = (window.FAMILY_FIND || []).length;
+  VIEWS.talk8 = () => { const talk = nextTalk(), done = Object.keys(state.familyTalks || {}).filter(id => !id.includes('-job')).length, total = (window.FAMILY_FIND || []).filter(item => !item.id.includes('-job')).length;
     return `<div class="l-page"><section class="l-family"><button class="l-photo" onclick="go('family7')" aria-label="Open My Italian family"><img src="./family/face-family.jpg" alt="" width="900" height="860"></button><div><h2>My Italian family</h2><p>${done ? `${done} of ${total} long talks done` : `${total} long talks, A1 to C2`}</p><button class="l-go" onclick="familyOpen('${talk.id}')">${done ? 'Continue' : 'Start'} with ${NAMES[who(talk)]}</button><button class="l-more" onclick="go('family7')">All talks and people</button></div></section>
       ${boxes([['', 'Actions', `${(window.FAMILY_ACTS || []).length} verbs in video`, 'actions', 'red', "familyOpen('acts')"], ['daily4', 'Conversations', 'Train, bar, doctor', 'talks', 'blue'], ['nativeqa', 'Quick answers', 'They ask, you answer', 'quick', 'orange'], ['speak8', 'Speaking', 'Say it, get corrected', 'coach', 'green'], ['listen4', 'Listening', 'Train your ear', 'listen', 'purple'], ['phrases8', 'Phrases', 'Boh, dai, magari', 'phrases', 'navy']])}</div>`; };
   const group = (title, text, rows) => `<div class="l-page"><header class="l-head"><h1>${title}</h1><p>${text}</p></header>${boxes(rows)}</div>`;
@@ -70,7 +70,7 @@
   document.querySelector('.topbar').insertAdjacentHTML('beforeend', `<button id="lProfile" class="j-round" onclick="go('profile4')" aria-label="Profile">${studioIcon('person')}</button>`);
   function tabs() {
     const practice = oldTabs.find(tab => tab[0] === 'practise7'), was = Object.fromEntries(oldTabs.map(tab => [tab[0], tab]));
-    studioTabs.splice(0, studioTabs.length, ...(isNew() ? [was.home6, was.course5, ['talk8', 'chat8', 'Talk', TALK], ['practise7', 'bolt', 'Practise', [...practice[3].filter(id => !TALK.includes(id)), 'words8', 'mywords', 'mywordsrun', 'sentences8', 'work8', 'exams8']], was.grammar7] : oldTabs));
+    studioTabs.splice(0, studioTabs.length, ...(isNew() ? [was.home6, was.course5, ['talk8', 'chat8', 'Talk', TALK], ['practise7', 'bolt', 'Practise', [...practice[3].filter(id => !TALK.includes(id)), 'words8', 'mywords', 'mywordsrun', 'sentences8', 'work8', 'jobs8', 'jobanswer', 'jobrun', 'exams8']], was.grammar7] : oldTabs));
     bottomBar6.innerHTML = studioNavItems();
     $('studioNav').innerHTML = isNew() ? studioNavItems() + `<button data-studio-tab="profile4" onclick="go('profile4')">${studioIcon('person')}<span>Profile</span></button><button data-studio-tab="explore" onclick="go('explore')">${studioIcon('grid')}<span>Explore academies</span></button>` : oldLibrary;
     document.body.classList.toggle('l-new', isNew());
